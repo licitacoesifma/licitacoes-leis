@@ -9,9 +9,8 @@ com o motivo registrado abaixo.
 - Conta: `licitacoesifma`, nome `licitacoes-leis`, público.
 - Repositório criado em 06/12/2026 e publicado em
   https://github.com/licitacoesifma/licitacoes-leis (41 arquivos no
-  primeiro commit; ampliação para 50 normas no commit 27bdd70). A
-  ampliação desta seção 5 ainda está só local, aguardando verificação
-  e push.
+  primeiro commit; ampliação para 50 normas no commit 27bdd70;
+  auditoria SEGES no commit 34fed99, com 70 normas / 73 arquivos).
 
 ## 2. Normas que ficaram de fora — verificadas
 
@@ -190,7 +189,12 @@ alienação/reutilização de bens. Ambas foram incluídas na auditoria
   edicao`, sem `ementa:` e com `revogada: null`). Não mexido nesta
   auditoria; sugestão para uma próxima passada.
 
-## 6. Modelos e minutas da AGU (Lei 14.133) — inventário, decisão pendente
+## 6. Modelos e minutas da AGU (Lei 14.133) — DECIDIDO: FORA DO ESCOPO ❌
+
+Decisão definitiva do mantenedor em 06/12/2026: o repositório é
+focado **somente em decretos e INs da Lei 14.133/2021**. Minutas,
+listas de verificação e modelos da AGU **não entram** — não é uma
+pendência, é uma decisão. Não reapresentar como pendência.
 
 Página inventariada em 06/12/2026:
 https://www.gov.br/agu/pt-br/composicao/cgu/cgu/modelos/licitacoesecontratos/14133
@@ -206,19 +210,128 @@ repositório).
   pregão e concorrência (13 docs + Gerador de Editais), contratação
   direta (12 docs), TIC — IN SGD 94/2022 (23 itens), termos aditivos
   (2), parecer parametrizado (1). Há ainda ~60 itens arquivados como
-  desatualizados, que não devem entrar.
-- **Recomendação:** criar uma pasta separada `modelos-agu/` no
-  repositório (subpastas por grupo + README com data/versão de cada
-  arquivo), mantendo o repositório principal só de normas. Motivos:
-  minutas não são normas (misturar confundiria a consulta); os modelos
-  têm ciclo próprio, revisado semestralmente pela CNMLC (ciclo vigente
-  dez/2025–abr/2026); e o formato é .docx editável, diferente do texto
-  das normas.
-- **Ressalva:** a página da AGU não rende conteúdo em leitura de texto
-  (só título); o inventário foi montado por espelhos (impressão em PDF
-  da subpágina de pregão arquivada no SUAP/IFSP em 27/05/2026, página
-  de Modelos Antigos e página de templates TIC). O grupo de
-  contratação direta **não foi verificado na versão vigente** (há
-  indício de unificação dos contratos no ciclo dez/2025) — **não
-  baixar esse grupo a partir dos espelhos de 2024**. A verificação
-  definitiva exige navegação com JS no navegador.
+  desatualizados.
+- Motivos da exclusão: minutas não são normas; são documentos de
+  trabalho, com ciclo próprio revisado semestralmente pela CNMLC
+  (ciclo vigente dez/2025–abr/2026) e formato .docx editável. A
+  recomendação anterior de criar uma pasta `modelos-agu/` foi
+  descartada pela decisão do mantenedor.
+- **Ressalva do inventário:** a página da AGU não rende conteúdo em
+  leitura de texto (só título); o inventário foi montado por espelhos
+  (impressão em PDF da subpágina de pregão arquivada no SUAP/IFSP em
+  27/05/2026, página de Modelos Antigos e página de templates TIC).
+  O grupo de contratação direta **não foi verificado na versão
+  vigente** (há indício de unificação dos contratos no ciclo
+  dez/2025).
+
+## 7. Cruzamento com o quadro oficial de regulamentação da Lei 14.133/2021 — feito em 06/12/2026
+
+Fonte: "Lista de Atos Normativos e Estágios de Regulamentação da Lei
+nº 14.133, de 1º de abril de 2021", atualizada em 15/01/2026
+(PDF enviado pelo mantenedor, 89 itens + 6 de competência de outros
+órgãos). A tabela foi conferida **linha a linha** com o repositório.
+Só entra ato publicado e vigente, dentro do escopo (decretos e INs
+da 14.133).
+
+### 7.1 Decretos incluídos neste cruzamento (7)
+
+Textos integrais compilados do Planalto, baixados em 06/12/2026
+(acesso direto por `curl` funcionou nesta rodada; conferidos artigo
+a artigo).
+
+| Decreto | Objeto | Arquivo |
+|---|---|---|
+| 10.764/2021 | Comitê Gestor da Rede Nacional de Contratações Públicas (art. 174, § 1º) | `decretos/dec-10764-2021-comite-gestor.md` (5.121 B, arts. 1º–9º) |
+| 10.899/2021 | Adequação do CIPI (Cadastro Integrado de Projetos de Investimento) | `decretos/dec-10899-2021-cipi.md` (3.365 B, arts. 1º–3º) |
+| 10.929/2022 | Procedimento especial para consultas públicas de decretos da 14.133 | `decretos/dec-10929-2022-consultas-publicas.md` (2.588 B, arts. 1º–4º) |
+| 12.304/2024 | Programas de integridade (art. 25, § 4º, art. 60, IV, art. 163) | `decretos/dec-12304-2024-programas-integridade.md` (24.897 B, arts. 1º–24º) |
+| 12.516/2025 | Altera o Decreto 11.430/2023 (mulheres vítimas de violência doméstica; equidade como desempate) | `decretos/dec-12516-2025-altera-11430.md` (7.357 B, arts. 1º–3º do decreto + nova redação dos arts. 2º–5º do 11.430) |
+| 12.785/2025 | Circularidade de bens móveis inservíveis; revoga os Decretos 9.373/2018 e 10.340/2020 | `decretos/dec-12785-2025-bens-moveis-circularidade.md` (14.640 B, arts. 1º–24º) |
+| 12.807/2025 | Atualização dos valores da 14.133 (2025, vigente; em vigor desde 01/01/2026; revoga o Decreto 12.343/2024) | `decretos/dec-12807-2025-atualizacao-valores.md` (3.077 B, arts. 1º–5º + Anexo em tabela) |
+
+- **Decreto 10.899/2021 — por que entrou:** o objeto foi conferido
+  no texto: ele altera o Decreto 10.496/2020 (CIPI) citando
+  expressamente os arts. 19, III, e 174, § 3º, VI, "b", da Lei
+  14.133/2021 (recepção de imagens/vídeos de projetos de
+  investimento e disponibilização de informações de execução de
+  contratos no PNCP). Há vínculo real com a 14.133, não é só
+  cadastro de projetos de investimento.
+- **Decreto 10.929/2022 — ressalva:** não foi revogado, mas seu
+  efeito temporal se exauriu em 31/03/2023 (art. 1º autoriza o
+  procedimento especial somente até essa data). Registrado em nota
+  no arquivo.
+- **Cadeia de revogação dos decretos de atualização de valores,
+  conferida no Planalto:** 10.922/2021 → revogado pelo 11.317/2022
+  → revogado pelo 11.871/2023 → revogado pelo 12.343/2024 →
+  revogado pelo 12.807/2025 (vigente). Os quatro anteriores **não
+  entram**; só o 12.807/2025 está no repositório.
+
+### 7.2 INs da tabela — nenhuma faltante ✅
+
+Das 30 INs citadas na tabela, **27 já estavam no repositório**.
+As 3 ausentes continuam fora, com motivo:
+
+| IN | Motivo |
+|---|---|
+| 72/2021 | Revogada pela IN 91/2022 (linha 26 da tabela) |
+| 75/2021 | Revogada pela IN 90/2022 (linha 8 da tabela) |
+| 62/2021 | Sem objeto vigente — alterava a IN 53/2020, revogada pelo art. 19 da IN 82/2025 |
+
+Ponto em aberto: a **IN 90/2022** é citada na tabela só como a norma
+que revogou a IN 75/2021; sua vigência e objeto não foram verificados
+nesta rodada porque ela não é uma linha da tabela. Se for a regra
+atual de designação de fiscais e gestores, vale conferir numa próxima
+passada (a auditoria da seção 5 a classificou como "meramente
+revogatória", o que precisa ser confirmado).
+
+### 7.3 Vistos e excluídos por escopo (não são decretos nem INs)
+
+- **Portarias (16 na tabela):** 8.678/2021 (governança), 9.728/2021
+  (designação do Comitê Gestor, revogada), 15.496/2021 (designação
+  do Comitê Gestor, revogada), 538/2022, 938/2022 (catálogo
+  eletrônico), 7.828/2022, 12.663/2022, 14.542/2022, 592/2023,
+  720/2023 (regime de transição, revogada), 1.769/2023 (regime de
+  transição), 8.906/2023, 5.376/2023 (PLS), 4.392/2023, 6.521/2025
+  (AntecipaGov) e 7.604/2025 (AntecipaGov).
+- **Medida Provisória 1.167/2023** (linha 39 — prorrogação do regime
+  de transição, arts. 191 e 193 da 14.133).
+- **Orientação e Procedimento nº 37** (linha 31 — relatório de
+  gestão de riscos do PCA).
+
+### 7.4 Aguardando publicação (linhas 63–65, 67, 73–89 da tabela)
+
+Não entram enquanto não publicados. Estágio indicado na tabela em
+15/01/2026:
+
+| Linha | Ato | Estágio |
+|---|---|---|
+| 63 | Decreto de celebração eletrônica de contratos e termos aditivos; recebimento provisório e definitivo | Andamento — encaminhado à Presidência via SIDOF em 10/03/2025 (EM MGI 00008/2025) |
+| 64 | Decreto de gestão de riscos e controle preventivo | Proposta referendada pelo MGI (iniciativa CGU, coautoria MGI) |
+| 65 | Decreto de cota para oriundos e egressos do sistema prisional | Andamento — proposta analisada pelo MGI e devolvida ao MJ (iniciativa MJSP, coautoria MGI) |
+| 67 | Decreto do Cartão de Pagamento do Governo Federal (CPGF) | Andamento — elaboração de nova minuta |
+| 73 | Alteração da Portaria 8.678/2021 (PLS) | Andamento — elaboração de minuta (portaria: fora do escopo mesmo quando publicada) |
+| 74 | Nova portaria do Catálogo eletrônico de Padronização | Andamento — elaboração de minuta (portaria: fora do escopo) |
+| 75 | Integração de portal privado com o PNCP | Andamento — elaboração de minuta |
+| 76 | Contratação de serviços sob execução indireta | Andamento — elaboração de minuta |
+| 77 | Decreto de pesquisa de preços (obras e serviços de engenharia) e critérios de aceitabilidade | Andamento — reuniões técnicas com CGU e Casa Civil (iniciativa conjunta com a CGU) |
+| 78 | Decreto do Registro Cadastral Unificado | Andamento — elaboração de minuta |
+| 79 | IN sobre cláusulas de combate ao assédio e discriminação | Andamento — elaboração de minuta |
+| 80 | Gestão de bens móveis | Andamento — elaboração de minuta (ato não especificado na tabela) |
+| 81 | Decreto de Sanções | Andamento — elaboração de minuta |
+| 82 | Critérios de Sustentabilidade em compras públicas | Andamento — elaboração de minuta |
+| 83 | Pesquisa de preços (acesso a notas fiscais eletrônicas) | Regulamentação via decreto (art. 23, § 1º, V, e § 2º, IV) — sem estágio informado |
+| 84 | Pré-qualificação | Regulamentação via decreto (art. 78, § 1º) — sem estágio informado |
+| 85 | Procedimento de Manifestação de Interesse (PMI) | Regulamentação via decreto (art. 78, § 1º, e art. 81) — sem estágio informado |
+| 86 | Subcontratação | Regulamentação via decreto (art. 122, § 2º) — sem estágio informado |
+| 87 | Procedimentos para verificação de motivos de extinção do contrato | Regulamentação via decreto (art. 137, § 1º) — sem estágio; a tabela observa que não há exigência de regulamentação para operacionalizar a lei |
+| 88 | Remuneração variável | Regulamentação via decreto (art. 144, § 1º) — sem estágio informado |
+| 89 | Gestão contratual compartilhada com a sociedade | Regulamentação via decreto (art. 174, § 3º) — sem estágio informado |
+
+**Competência de outros órgãos (fora do acompanhamento):**
+contratações de repartições públicas no exterior (MRE, art. 1º,
+§ 2º); gestão de reservas internacionais (BCB, art. 1º, § 5º);
+Decreto BIM (Ministério da Infraestrutura, art. 19, § 3º); sanção
+(Poderes Legislativo e Judiciário, MP e Defensoria, art. 156,
+§ 6º, II); dispensa de licitação para produtos de P&D de obras e
+serviços de engenharia (Minfra, art. 72, § 5º); gestão estratégica
+das contratações de software (SGD, art. 43, § 2º).

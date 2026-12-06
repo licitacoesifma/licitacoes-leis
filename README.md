@@ -1,24 +1,74 @@
 # Leis de Licitações e Contratos — recorte para consulta
 
-Repositório enxuto, só com as normas federais de licitações e contratos
-em vigor, para que o Claude consulte o texto direto, sem carregar o
-acervo inteiro.
+Repositório enxuto com as normas federais de licitações e contratos
+em vigor, em Markdown, para que o Claude (ou outro LLM) consulte o
+texto direto, sem carregar um acervo inteiro.
 
-> **Não é um fork.** O repositório [ctresb/leis](https://github.com/ctresb/leis)
-> tem ~8,4 GB, 324.094 commits e mais de 323 mil normas (federal, estadual,
-> municipal, etc.). Um fork copiaria tudo isso. Este recorte tem
-> **70 arquivos de normas, 2,0 MB** (verificado em 06/12/2026, após
-> auditoria completa das INs SEGES vigentes no Portal de Compras).
+**Estado atual: 77 normas, ~2,0 MB, 80 arquivos** (verificado em
+06/12/2026). Repositório público:
+https://github.com/licitacoesifma/licitacoes-leis
+
+## Por que este repositório existe
+
+Para auxiliar agentes de contratação e pregoeiros a fazer os artefatos
+de licitação.
+
+Este projeto reúne só as normas de licitações e contratos do regime
+da Lei 14.133/2021 e correlatas, vigentes, em texto integral, para que
+o Claude (ou outro LLM) consulte o texto direto. Parte das normas veio
+do repositório [ctresb/leis](https://github.com/ctresb/leis), parte do
+Planalto, do Portal de Compras e do DOU (ver "Origem de cada arquivo").
+
+## O que o repositório é — e o que não é
+
+- **É:** leis, lei complementar, decretos e instruções normativas
+  (INs) **vigentes** do regime da Lei 14.133/2021 e de normas
+  correlatas ainda vigentes (estatais, concessões, PPP, ME/EPP,
+  publicidade).
+- **Não é:** arquivo histórico. Norma revogada ou substituída **não
+  entra** — a lista das excluídas está em "Excluídas" abaixo, e o
+  detalhe de cada decisão está em [PENDENCIAS.md](PENDENCIAS.md).
+- **Não entra:** minutas, listas de verificação e modelos da AGU
+  (decisão do mantenedor em 06/12/2026 — são documentos de trabalho,
+  não normas, com ciclo próprio de revisão). Também não entram
+  portarias, medidas provisórias e orientações: o foco são **decretos
+  e INs da Lei 14.133/2021**, mais as leis correlatas.
 
 ## Critério do recorte
 
-Só normas **vigentes** do regime da Lei 14.133/2021 e normas correlatas
-ainda vigentes (estatais, concessões, PPP, ME/EPP). Normas revogadas
-foram **excluídas** — ver "Excluídas" abaixo.
+1. **Vigência verificada na fonte oficial** — Planalto (leis e
+   decretos), Portal de Compras do Governo Federal e DOU (INs).
+   A lista de "INs vigentes" do Portal **não** é usada como única
+   prova: ela já se mostrou desatualizada (listava INs 42/2021 e
+   62/2021 como vigentes embora a norma-base tivesse sido revogada).
+   Cada norma teve objeto e vigência conferidos.
+2. **Texto integral compilado** — não entram stubs, retificações
+   isoladas nem trechos. Quando a fonte só tinha parte do texto
+   (ex.: a 14.133 no `ctresb/leis` tinha só 3,3 KB, com apenas as
+   partes vetadas republicadas), o integral foi buscado no Planalto.
+3. **Só o regime vigente** — a Lei 8.666/1993 e a Lei 10.520/2002
+   foram revogadas em 30/12/2023 e estão fora, assim como os
+   decretos e INs fundados nelas.
 
 Os textos têm caráter informativo e **não substituem a publicação no
-Diário Oficial**. Confira sempre a fonte indicada no cabeçalho de cada
-arquivo antes de citar.
+Diário Oficial**. Confira sempre a fonte indicada no cabeçalho YAML
+de cada arquivo antes de citar. Trechos com redação superada no
+texto compilado estão marcados com `~~tachado~~`.
+
+## Estrutura
+
+| Pasta | O que tem |
+|---|---|
+| `leis/` | Lei 14.133/2021 (integral) e outras leis correlatas |
+| `leis-complementares/` | LC 123/2006 (ME/EPP) |
+| `decretos/` | Decretos que regulamentam a 14.133 e correlatos |
+| `instrucoes-normativas/` | INs SEGES/MGI (e SGD, SLTI/MP) vigentes |
+| `baixar.sh` | Script para baixar novamente leis/decretos/LC da fonte `ctresb/leis` (não cobre INs, 14.133 nem normas buscadas no Planalto) |
+| `PENDENCIAS.md` | Histórico de decisões: o que entrou, o que ficou fora e por quê, e o que aguarda publicação |
+
+Cada arquivo de norma tem um cabeçalho YAML com título, tipo,
+número, data, ementa, situação (`revogada: false`), versão do texto,
+URN quando houver, fonte exata e data do download.
 
 ## Conteúdo
 
@@ -49,7 +99,9 @@ arquivo antes de citar.
 
 | Arquivo | Norma |
 |---|---|
+| `decretos/dec-10764-2021-comite-gestor.md` | Decreto 10.764/2021 — Comitê Gestor da Rede Nacional de Contratações Públicas (art. 174, § 1º) |
 | `decretos/dec-10818-2021-bens-consumo.md` | Decreto 10.818/2021 — bens de consumo comum e de luxo (art. 20) |
+| `decretos/dec-10929-2022-consultas-publicas.md` | Decreto 10.929/2022 — procedimento especial para consultas públicas de decretos da 14.133 |
 | `decretos/dec-10947-2022-pca.md` | Decreto 10.947/2022 — Plano de Contratações Anual, PCA (art. 12, VII) |
 | `decretos/dec-11246-2022-agente-contratacao.md` | Decreto 11.246/2022 — agente de contratação, equipe de apoio, comissão e fiscais/gestores (art. 8º, § 3º) |
 | `decretos/dec-11430-2023.md` | Decreto 11.430/2023 — mão de obra de mulheres vítimas de violência doméstica e equidade como desempate |
@@ -57,16 +109,21 @@ arquivo antes de citar.
 | `decretos/dec-11462-2023-srp.md` | Decreto 11.462/2023 — Sistema de Registro de Preços |
 | `decretos/dec-11878-2024-credenciamento.md` | Decreto 11.878/2024 — credenciamento (art. 79) |
 | `decretos/dec-11890-2024-margem-preferencia.md` | Decreto 11.890/2024 — margem de preferência (art. 26) |
-| `decretos/dec-8538-2015-me-epp.md` | Decreto 8.538/2015 — ME/EPP em licitações |
+| `decretos/dec-12174-2024.md` | Decreto 12.174/2024 — garantias trabalhistas na execução de contratos (jornada 44h → 40h) |
+| `decretos/dec-12304-2024-programas-integridade.md` | Decreto 12.304/2024 — programas de integridade (art. 25, § 4º, art. 60, IV, art. 163) |
+| `decretos/dec-12516-2025-altera-11430.md` | Decreto 12.516/2025 — altera o Decreto 11.430/2023 |
+| `decretos/dec-12785-2025-bens-moveis-circularidade.md` | Decreto 12.785/2025 — circularidade de bens móveis inservíveis |
+| `decretos/dec-12807-2025-atualizacao-valores.md` | Decreto 12.807/2025 — atualização dos valores da 14.133 (2025, vigente; os anteriores da série foram revogados em cadeia) |
 
 ### Outros decretos correlatos (texto integral compilado do Planalto)
 
 | Arquivo | Norma |
 |---|---|
+| `decretos/dec-10899-2021-cipi.md` | Decreto 10.899/2021 — adequação do CIPI (Cadastro Integrado de Projetos de Investimento) |
 | `decretos/dec-11531-2023.md` | Decreto 11.531/2023 — convênios e contratos de repasse (transferências da União) |
-| `decretos/dec-12174-2024.md` | Decreto 12.174/2024 — garantias trabalhistas na execução de contratos (jornada 44h → 40h, férias, reembolso-creche) |
 | `decretos/dec-7983-2013-orcamento-obras.md` | Decreto 7.983/2013 — orçamento de referência de obras e serviços de engenharia |
 | `decretos/dec-5355-2005-cpgf.md` | Decreto 5.355/2005 — Cartão de Pagamento do Governo Federal, CPGF |
+| `decretos/dec-8538-2015-me-epp.md` | Decreto 8.538/2015 — ME/EPP em licitações |
 
 ### Instruções Normativas — `instrucoes-normativas/`
 
@@ -142,6 +199,7 @@ Aplicando o mesmo critério da Lei 8.666/1993 (substituída pela 14.133):
 - **Lei 10.520/2002 (pregão)** — revogada em 30/12/2023
 - **Decreto 7.892/2013 (SRP antigo)** — revogado pelo Decreto 11.462/2023, art. 40, I
 - **Decreto 10.024/2019 (pregão eletrônico)** — base legal (Lei 10.520) revogada; pregão novo segue a 14.133 e a IN 73/2022
+- **Decretos de atualização de valores 10.922/2021, 11.317/2022, 11.871/2023 e 12.343/2024** — revogados em cadeia (10.922 pelo 11.317; 11.317 pelo 11.871; 11.871 pelo 12.343; 12.343 pelo 12.807); o vigente é o Decreto 12.807/2025
 - **IN SEGES/ME 40/2020 (ETP antiga)** — substituída pela IN 58/2022
 - **IN SEGES/ME 72/2021 (valor estimado de obras)** — revogada pela IN 91/2022
 - **IN SEGES/ME 75/2021 (fiscais e gestores)** — revogada pela IN 90/2022
@@ -149,7 +207,6 @@ Aplicando o mesmo critério da Lei 8.666/1993 (substituída pela 14.133):
 - **IN SEGES/ME 76/2020** — sem objeto vigente: mesmo fundamento (alterava a IN 53/2020, revogada pela IN 82/2025)
 - **IN SLTI/MP 5/2013** — RDC (Lei 12.462/2011, arts. 1º–47-A revogados pela 14.133)
 - **IN SEGES/ME 206/2019** — base no Decreto 10.024/2019, fundado na Lei 10.520/2002, revogada em 30/12/2023
-- **IN SEGES/ME 40/2020 (ETP antiga)** — sucedida pela IN 58/2022 (já no repositório); preservada só para procedimentos sob as leis revogadas
 - **IN SEGES/ME 73/2020 (pesquisa de preços antiga)** — sucedida pela IN 65/2021
 - **IN SLTI/MP 2/2016 (ordem cronológica antiga)** — sucedida pela IN 77/2022
 - **INs meramente revogatórias** (sem regra própria): 90/2022, 20/2022, 102/2020, 16/2020, 12/2020 e 210/2019
@@ -164,7 +221,6 @@ da 14.133 — por isso não entraram (detalhes em PENDENCIAS.md):
 
 - **IN SEGES/ME 5/2022** — aquisição de passagens aéreas (altera a IN 3/2015)
 - **IN SEGES/ME 19/2022** — Modelo de Governança e Gestão (Gestão.gov.br) para parcerias via Plataforma +Brasil
-- **IN SEGES/ME 20/2022** — norma meramente revogatória (revoga as INs 1/2019 e 4/2019)
 - **IN SEGES/MGI 412/2025** — transporte terrestre administrativo
 - **INs de passagens aéreas e bagagem:** 3/2015 e 5/2018 (passagens), 4/2017 (bagagens despachadas)
 - **IN SEGES/ME 4/2018** — elaboração e redação de atos normativos
@@ -207,6 +263,13 @@ da 14.133 — por isso não entraram (detalhes em PENDENCIAS.md):
   06/12/2026 (mesmo método da 14.133). O acesso direto ao Planalto por
   `curl` estava bloqueado neste ambiente; os textos foram extraídos via
   fetch da página e conferidos artigo a artigo.
+- **Cruzamento com o quadro oficial de regulamentação:** em 06/12/2026
+  os decretos e INs da tabela "Lista de Atos Normativos e Estágios de
+  Regulamentação da Lei nº 14.133/2021" (atualizada em 15/01/2026)
+  foram conferidos um a um com o repositório; os publicados e vigentes
+  que faltavam foram incluídos (ex.: Decretos 10.764/2021, 12.304/2024
+  e 12.807/2025). Atos ainda em elaboração na tabela ficam registrados
+  em PENDENCIAS.md como aguardando publicação.
 
 O script `baixar.sh` baixa novamente as leis/decretos/LC da fonte
 `ctresb/leis`. As INs, a 14.133 e as normas buscadas no Planalto têm
@@ -218,3 +281,18 @@ as cobre.
 - Clone o repositório e leia o arquivo da norma pelo caminho da tabela acima.
 - Ou consulte direto pelo GitHub, pelas pastas `leis/`, `decretos/`,
   `leis-complementares/` e `instrucoes-normativas/`.
+- Para saber **por que** uma norma está ou não está aqui, leia
+  [PENDENCIAS.md](PENDENCIAS.md): cada decisão de inclusão, exclusão
+  e pendência está registrada lá, com fonte e motivo.
+
+## Histórico resumido
+
+- **06/12/2026** — criação do repositório com 38 normas (14.133
+  integral do Planalto, decretos e INs centrais).
+- **06/12/2026** — inclusão das pendências originais (+12 normas:
+  Decretos 11.531/2023, 12.174/2024, 7.983/2013, 5.355/2005, Lei
+  12.232/2010 e INs do Decreto 12.174).
+- **06/12/2026** — auditoria completa das INs SEGES vigentes (+20
+  normas, incluindo INs 381/2025 e 82/2025).
+- **06/12/2026** — cruzamento com o quadro oficial de regulamentação
+  da 14.133 (+7 decretos publicados e vigentes que faltavam).
