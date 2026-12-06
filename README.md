@@ -4,8 +4,7 @@ Repositório enxuto com as normas federais de licitações e contratos
 em vigor, em Markdown, para que o Claude (ou outro LLM) consulte o
 texto direto, sem carregar um acervo inteiro.
 
-**Estado atual: 77 normas e 18 arquivos de acórdãos do TCU
-(15.313 acórdãos), ~54 MB, 97 arquivos** (verificado em 06/12/2026).
+**Estado atual: 77 normas, 18 arquivos de acórdãos do TCU (15.313 acórdãos) e 15 arquivos de Boletins de Jurisprudência do TCU (3.480 enunciados, 2019-2026), ~59 MB, 112 arquivos** (verificado em 06/12/2026).
 Repositório público:
 https://github.com/licitacoesifma/licitacoes-leis
 
@@ -64,6 +63,7 @@ texto compilado estão marcados com `~~tachado~~`.
 | `decretos/` | Decretos que regulamentam a 14.133 e correlatos |
 | `instrucoes-normativas/` | INs SEGES/MGI (e SGD, SLTI/MP) vigentes |
 | `acordaos-tcu/` | Acórdãos do TCU de 2020 a junho de 2026, em Markdown, por ano (ver "Jurisprudência — Acórdãos do TCU") |
+| `boletins-jurisprudencia/` | Boletins de Jurisprudência do TCU 2019-2026 por tema, em Markdown, + JSONL compacto (ver "Jurisprudência — Boletins de Jurisprudência do TCU") |
 | `baixar.sh` | Script para baixar novamente leis/decretos/LC da fonte `ctresb/leis` (não cobre INs, 14.133 nem normas buscadas no Planalto) |
 
 Cada arquivo de norma tem um cabeçalho YAML com título, tipo,
@@ -232,6 +232,41 @@ da decisão. Não trazem relatório nem voto — só o sumário e a decisão.
 Total: **15.313 acórdãos** (2020: 2.858; 2021: 2.665; 2022: 2.319;
 2023: 2.132; 2024: 2.204; 2025: 2.504; 2026: 631).
 
+## Jurisprudência — Boletins de Jurisprudência do TCU
+
+Boletins de Jurisprudência do TCU de 2019 a 2026 (247/2019 a 611/2026),
+3.480 enunciados em 365 boletins, em Markdown por tema, para consulta
+rápida de teses. Fonte: arquivo boletim-jurisprudencia.csv dos dados
+abertos do TCU (6.163 enunciados, 611 boletins, 2013-2026), filtrado
+para 2019-2026.
+
+Cada entrada traz boletim, acórdão, colegiado, tipo, relator e o
+enunciado completo. Um enunciado pode estar em mais de um tema, por
+isso a soma dos temas é maior que 3.480.
+
+Ponto de entrada: `boletins-jurisprudencia/temas/indice-temas.md`.
+Para processar em lote, use
+`boletins-jurisprudencia/boletim-jurisprudencia-2019-2026.jsonl` (um
+enunciado por linha, campos boletim, ano_boletim, enunciado, acordao,
+colegiado, tipo, relator). A classificação é por palavra-chave no
+enunciado, definida no dicionário TEMAS em
+`boletins-jurisprudencia/gerar_temas.py` — edite-o e rode o script
+para regenerar os temas.
+
+| Tema | Enunciados | Arquivo |
+|---|---:|---|
+| Processo, Recursos e Sanções | 1.058 | `temas/processo-recursos-e-sancoes.md` |
+| Tomada de Contas e Responsabilidade | 662 | `temas/tomada-de-contas-e-responsabilidade.md` |
+| Licitações | 653 | `temas/licitacoes.md` |
+| Pessoal e Remuneração | 616 | `temas/pessoal-e-remuneracao.md` |
+| Outros | 510 | `temas/outros.md` |
+| Contratos | 435 | `temas/contratos.md` |
+| Orçamento, Finanças e Repasses | 361 | `temas/orcamento-financas-e-repasses.md` |
+| Controle, Auditoria e Fiscalização | 284 | `temas/controle-auditoria-e-fiscalizacao.md` |
+| Prescrição e Prazos | 252 | `temas/prescricao-e-prazos.md` |
+| Obras e Engenharia | 189 | `temas/obras-e-engenharia.md` |
+| Saúde | 84 | `temas/saude.md` |
+
 ## Excluídas por revogação / substituição
 
 Aplicando o mesmo critério da Lei 8.666/1993 (substituída pela 14.133):
@@ -320,7 +355,7 @@ as cobre.
 
 - Clone o repositório e leia o arquivo da norma pelo caminho da tabela acima.
 - Ou consulte direto pelo GitHub, pelas pastas `leis/`, `decretos/`,
-  `leis-complementares/` e `instrucoes-normativas/`.
+  `leis-complementares/`, `instrucoes-normativas/` e `boletins-jurisprudencia/`.
 
 
 ## Histórico resumido
@@ -334,3 +369,6 @@ as cobre.
   normas, incluindo INs 381/2025 e 82/2025).
 - **06/12/2026** — cruzamento com o quadro oficial de regulamentação
   da 14.133 (+7 decretos publicados e vigentes que faltavam).
+- **06/12/2026** — inclusão dos Boletins de Jurisprudência do TCU
+  2019-2026 por tema (3.480 enunciados, 365 boletins, 15 arquivos em
+  boletins-jurisprudencia/).
