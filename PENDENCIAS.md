@@ -9,8 +9,9 @@ com o motivo registrado abaixo.
 - Conta: `licitacoesifma`, nome `licitacoes-leis`, público.
 - Repositório criado em 06/12/2026 e publicado em
   https://github.com/licitacoesifma/licitacoes-leis (41 arquivos no
-  primeiro commit). A ampliação desta data ainda está só local,
-  aguardando verificação e push.
+  primeiro commit; ampliação para 50 normas no commit 27bdd70). A
+  ampliação desta seção 5 ainda está só local, aguardando verificação
+  e push.
 
 ## 2. Normas que ficaram de fora — verificadas
 
@@ -92,13 +93,132 @@ As normas buscadas no Planalto (14.133, Decretos 11.531/2023,
 12.174/2024, 7.983/2013 e 5.355/2005, Lei 12.232/2010) e as INs não
 são cobertas pelo script.
 
-## 4. Novas pendências surgidas na verificação (não estavam na lista)
+## 4. Novas pendências surgidas na verificação — RESOLVIDAS em 06/12/2026 ✅
 
-- **IN SEGES/MGI 381/2025** — altera o Anexo I da IN 190/2024 (serviços
-  aptos à redução de jornada). Não foi baixada porque não estava na
-  lista; o texto consolidado da IN 190/2024 no Portal já reflete a
-  alteração. Avaliar se vale um arquivo próprio.
-- **IN SEGES/MGI 82/2025** — rege hoje as operações de crédito de
-  fornecedores via Portal AntecipaGov (vigente desde 02/06/2025) e
-  revogou a IN 53/2020. Se o repositório quiser cobrir o tema, é ela
-  que deve entrar — não as INs 42/2021 e 62/2021.
+- **IN SEGES/MGI 381/2025 — INCLUÍDA ✅** — altera o Anexo I da IN
+  190/2024 (novos serviços aptos à redução de jornada). Vigente desde
+  a publicação (DOU 19/09/2025, edição 179, seção 1, p. 68). O Anexo I
+  dela foi depois substituído pelo Anexo I da IN 148/2026, mas a 381 em
+  si não foi revogada. Arquivo:
+  `instrucoes-normativas/in-381-2025-anexo-in-190.md` (4.577 bytes, 2
+  artigos + Anexo I com 12 serviços; fonte: DOU, porque no Portal o
+  Anexo I está só como imagem). O arquivo da IN 190/2024 já presente
+  **não precisa de ajuste**: o Portal já refletia a 381 quando foi
+  baixado (linhas 7–12 do Anexo I) e já incorpora até a IN 148/2026.
+- **IN SEGES/MGI 82/2025 — INCLUÍDA ✅** — AntecipaGov, operações de
+  crédito de fornecedores. Vigente desde 02/06/2025 (DOU 24/02/2025);
+  art. 19 revoga a IN 53/2020 (com transição para operações já
+  realizadas). Arquivo:
+  `instrucoes-normativas/in-82-2025-antecipagov.md` (16.260 bytes, 21
+  artigos + Anexo com 8 itens; fonte: Portal, conferido contra o DOU).
+
+## 5. Auditoria completa das INs SEGES vigentes — feita em 06/12/2026
+
+Página auditada:
+https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/instrucoes-normativas
+(~81 entradas em 3 páginas). Das 81, 29 já estavam no repositório;
+52 eram faltantes: **20 incluídas** e **32 excluídas** com motivo.
+Cada faltante teve objeto e vigência conferidos no DOU ou na norma
+que a altera/revoga — a lista do Portal não foi usada como única
+prova (ela listava INs 42/2021 e 62/2021 como vigentes, embora a base
+tivesse sido revogada).
+
+### 5.1 INs incluídas na auditoria (20)
+
+| IN | Objeto | Arquivo |
+|---|---|---|
+| 01/2010 | Sustentabilidade ambiental nas contratações | `in-01-2010-sustentabilidade.md` (12.745 B, 11 arts.) |
+| 10/2012 | Plano de Logística Sustentável, PLS | `in-10-2012-pls.md` (23.225 B, 15 arts. + Anexos I–III) |
+| 06/2014 | Remanejamento de quantitativos em ARP | `in-06-2014-remanejamento-arp.md` (2.964 B, 4 arts.) |
+| 02/2018 | Compras institucionais (anexos revogados pela IN 3/2019) | `in-02-2018-compra-institucional.md` (8.140 B, 7 arts.) |
+| 03/2018 | Sicaf (texto atualizado) | `in-03-2018-sicaf.md` (29.752 B, 45 arts.) |
+| 06/2018 | Cláusulas trabalhistas em obras e engenharia | `in-06-2018-clausulas-trabalhistas-obras.md` (6.864 B, 6 arts.) |
+| 07/2018 | Altera a IN 5/2017 | `in-07-2018-altera-05-2017.md` (9.231 B, 3 arts. + Anexo VII-D) |
+| 11/2018 | Reuse.Gov — reutilização e alienação de bens ⚠️ | `in-11-2018-reuse-gov.md` (10.541 B, 14 arts.; o texto publicado não contém art. 4º — ver nota no arquivo) |
+| 03/2019 | Altera a IN 2/2018, revoga seus anexos | `in-03-2019-altera-02-2018-compra-institucional.md` (3.483 B, 3 arts.) |
+| 10/2020 | Altera a IN 3/2018 (Sicaf; texto atualizado) | `in-10-2020-altera-03-2018-sicaf.md` (5.925 B, 3 arts.) |
+| 49/2020 | Altera a IN 5/2017 | `in-49-2020-altera-05-2017.md` (2.830 B, 3 arts.) |
+| 64/2020 | Altera a IN 10/2020 (Sicaf) | `in-64-2020-altera-10-2020-sicaf.md` (1.848 B, 2 arts.) |
+| 107/2020 | Altera a IN 3/2018 (Sicaf) | `in-107-2020-altera-03-2018-sicaf.md` (2.669 B, 3 arts.) |
+| 51/2021 | Almoxarifado Virtual Nacional ⚠️ | `in-51-2021-almoxarifado-virtual.md` (27.692 B, 31 arts. + Anexos I e II) |
+| 52/2025 | Contrata+Brasil (texto original; alterada pela 460/2025) | `in-52-2025-contrata-brasil.md` (22.462 B, 47 arts.; fonte: PDF do DOU espelhado no site do Governo do ES, porque o link do Portal falhou e a URL direta do DOU retornou 404) |
+| 82/2025 | AntecipaGov (ver seção 4) | `in-82-2025-antecipagov.md` (16.260 B, 21 arts. + Anexo) |
+| 381/2025 | Altera o Anexo I da IN 190/2024 (ver seção 4) | `in-381-2025-anexo-in-190.md` (4.577 B, 2 arts. + Anexo I) |
+| 460/2025 | Altera a IN 52/2025 (texto da republicação do DOU) | `in-460-2025-altera-52-contrata-brasil.md` (9.292 B, 5 arts.) |
+| 129/2026 | Altera a IN 512/2025 (diálogo competitivo) | `in-129-2026-altera-512-dialogo-competitivo.md` (1.977 B, 2 arts.) |
+| 494/2026 | CICLOS — gestão dos PLS | `in-494-2026-ciclos.md` (16.701 B, 25 arts. + Anexo I; fonte: Portal; duas linhas do Anexo I vieram vazias na leitura — ver nota no arquivo) |
+
+⚠️ **Decisões limítrofes, para o usuário podar se quiser:** a IN
+51/2021 estava antes na lista de fora do recorte e a IN 11/2018 é de
+alienação/reutilização de bens. Ambas foram incluídas na auditoria
+(51/2021 por ser da mesma família da IN 4/2023, já no repositório;
+11/2018 porque alienação é modalidade licitatória, art. 28 da
+14.133). Se o recorte dever ficar estrito, pedir a remoção.
+
+### 5.2 INs excluídas na auditoria (32)
+
+- **Sem objeto vigente (base revogada):** 42/2021, 62/2021 e 76/2020
+  (alteravam a IN 53/2020, revogada pela IN 82/2025); 5/2013 (RDC);
+  206/2019 (base Decreto 10.024/2019, Lei 10.520/2002 revogada).
+- **Sucedidas (só valem para procedimentos sob as leis revogadas):**
+  40/2020 (ETP → IN 58/2022), 73/2020 (pesquisa de preços → IN
+  65/2021), 2/2016 (ordem cronológica → IN 77/2022).
+- **Meramente revogatórias:** 90/2022, 20/2022, 102/2020, 16/2020,
+  12/2020, 210/2019.
+- **Fora do recorte por objeto:** 412/2025 (transporte terrestre);
+  5/2022, 3/2015 e 5/2018 (passagens aéreas); 4/2017 (bagagens);
+  4/2018 (elaboração de atos normativos); 96/2020 e 6/2019 (doações);
+  13/2020 e 50/2020 (unidades protocolizadoras); 3/2008 (veículos
+  oficiais); 12/1997 (telefonia); 06/1995 (reciclagem de papel);
+  205/1988 (uso de material no SISG); 183/1986 (acidentes com
+  veículos oficiais); 2/2011 (SIASG); 9/2012 (contenção de despesas);
+  142/1983 (designação de material, Lei 4.320/1964).
+
+### 5.3 Pontos em aberto da auditoria
+
+- **IN 10/2012 × IN 494/2026:** a 494 re-regula o PLS via CICLOS,
+  mas revoga só arts. 7º–9º da Portaria 8.678/2021 e a Portaria
+  5.376/2023 — não a IN 10/2012. As duas estão no repositório; cabe
+  decidir se a 10/2012 permanece vigente em paralelo ou fica superada
+  na prática.
+- **IN 38/2020:** citada no texto consolidado da IN 10/2020, mas não
+  aparece na lista de vigentes do Portal. Sem arquivo próprio: seu
+  único efeito já está incorporado no texto da IN 10/2020. Mais uma
+  inconsistência da listagem do Portal.
+- **Padronização de YAML:** `in-11-2023-pagamento.md` e
+  `in-94-2022-tic.md` usam esquema antigo (com `orgao, publicacao,
+  edicao`, sem `ementa:` e com `revogada: null`). Não mexido nesta
+  auditoria; sugestão para uma próxima passada.
+
+## 6. Modelos e minutas da AGU (Lei 14.133) — inventário, decisão pendente
+
+Página inventariada em 06/12/2026:
+https://www.gov.br/agu/pt-br/composicao/cgu/cgu/modelos/licitacoesecontratos/14133
+(inventário completo em `/tmp/inventario-agu-14133.md`, fora do
+repositório).
+
+- **51 documentos vigentes, só modelos/minutas — nenhuma norma.**
+  12 minutas de contrato, 9 termos de referência, 5 minutas de edital,
+  5 listas de verificação, 2 termos aditivos, 1 ata de registro de
+  preços, 1 aviso de contratação direta, 1 ETP (só no ramo TIC), 1
+  termo de justificativas técnicas (engenharia), 1 parecer
+  parametrizado e 13 itens de planejamento/gestão de TIC. Grupos:
+  pregão e concorrência (13 docs + Gerador de Editais), contratação
+  direta (12 docs), TIC — IN SGD 94/2022 (23 itens), termos aditivos
+  (2), parecer parametrizado (1). Há ainda ~60 itens arquivados como
+  desatualizados, que não devem entrar.
+- **Recomendação:** criar uma pasta separada `modelos-agu/` no
+  repositório (subpastas por grupo + README com data/versão de cada
+  arquivo), mantendo o repositório principal só de normas. Motivos:
+  minutas não são normas (misturar confundiria a consulta); os modelos
+  têm ciclo próprio, revisado semestralmente pela CNMLC (ciclo vigente
+  dez/2025–abr/2026); e o formato é .docx editável, diferente do texto
+  das normas.
+- **Ressalva:** a página da AGU não rende conteúdo em leitura de texto
+  (só título); o inventário foi montado por espelhos (impressão em PDF
+  da subpágina de pregão arquivada no SUAP/IFSP em 27/05/2026, página
+  de Modelos Antigos e página de templates TIC). O grupo de
+  contratação direta **não foi verificado na versão vigente** (há
+  indício de unificação dos contratos no ciclo dez/2025) — **não
+  baixar esse grupo a partir dos espelhos de 2024**. A verificação
+  definitiva exige navegação com JS no navegador.

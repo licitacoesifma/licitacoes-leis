@@ -7,7 +7,8 @@ acervo inteiro.
 > **Não é um fork.** O repositório [ctresb/leis](https://github.com/ctresb/leis)
 > tem ~8,4 GB, 324.094 commits e mais de 323 mil normas (federal, estadual,
 > municipal, etc.). Um fork copiaria tudo isso. Este recorte tem
-> **50 arquivos de normas, 1,8 MB** (verificado em 06/12/2026).
+> **70 arquivos de normas, 2,0 MB** (verificado em 06/12/2026, após
+> auditoria completa das INs SEGES vigentes no Portal de Compras).
 
 ## Critério do recorte
 
@@ -104,6 +105,35 @@ texto atualizado/consolidado. Exceções indicadas no cabeçalho de cada arquivo
 | `in-147-2026-reembolso-creche.md` | IN SEGES/MGI 147/2026 — reembolso-creche em contratos com dedicação exclusiva (art. 3º, III, Decreto 12.174/2024; fonte: DOU) |
 | `in-148-2026-altera-190-reducao-jornada.md` | IN SEGES/MGI 148/2026 — altera a IN 190/2024, inclui novos serviços aptos à redução de jornada (fonte: DOU) |
 
+### INs incluídas na auditoria de 06/12/2026
+
+Auditoria completa da página de INs vigentes do Portal de Compras
+(~81 entradas). Entraram as vigentes dentro do recorte; as demais
+ficaram em "Excluídas" ou "Fora do recorte" (detalhes em PENDENCIAS.md).
+
+| Arquivo | Norma |
+|---|---|
+| `in-01-2010-sustentabilidade.md` | IN SLTI/MP 1/2010 — critérios de sustentabilidade ambiental nas contratações |
+| `in-10-2012-pls.md` | IN SLTI/MP 10/2012 — Plano de Logística Sustentável, PLS (arts. 1º–15º + Anexos I–III) |
+| `in-06-2014-remanejamento-arp.md` | IN SLTI/MP 6/2014 — remanejamento de quantitativos em ata de registro de preços |
+| `in-02-2018-compra-institucional.md` | IN SEGES/MP 2/2018 — compras institucionais de órgãos e entidades (anexos revogados pela IN 3/2019) |
+| `in-03-2018-sicaf.md` | IN SEGES/MP 3/2018 — Sicaf (texto atualizado; alterada pelas INs 10/2020 e 107/2020) |
+| `in-06-2018-clausulas-trabalhistas-obras.md` | IN SEGES/MP 6/2018 — cláusulas trabalhistas em obras e serviços de engenharia |
+| `in-07-2018-altera-05-2017.md` | IN SEGES/MP 7/2018 — altera a IN 5/2017 (execução indireta) |
+| `in-11-2018-reuse-gov.md` | IN SEGES/MP 11/2018 — Reuse.Gov, reutilização e alienação de bens (⚠️ inclusão limítrofe, ver PENDENCIAS.md) |
+| `in-03-2019-altera-02-2018-compra-institucional.md` | IN SEGES/ME 3/2019 — altera a IN 2/2018 e revoga seus anexos |
+| `in-10-2020-altera-03-2018-sicaf.md` | IN SEGES/ME 10/2020 — altera a IN 3/2018 (Sicaf; texto atualizado) |
+| `in-49-2020-altera-05-2017.md` | IN SEGES/ME 49/2020 — altera a IN 5/2017 (execução indireta) |
+| `in-64-2020-altera-10-2020-sicaf.md` | IN SEGES/ME 64/2020 — altera a IN 10/2020 (Sicaf) |
+| `in-107-2020-altera-03-2018-sicaf.md` | IN SEGES/ME 107/2020 — altera a IN 3/2018 (Sicaf) |
+| `in-51-2021-almoxarifado-virtual.md` | IN SEGES/ME 51/2021 — Almoxarifado Virtual Nacional (⚠️ inclusão limítrofe, ver PENDENCIAS.md) |
+| `in-52-2025-contrata-brasil.md` | IN SEGES/MGI 52/2025 — Contrata+Brasil, compras de ME/EPP (texto original; alterada pela IN 460/2025) |
+| `in-82-2025-antecipagov.md` | IN SEGES/MGI 82/2025 — AntecipaGov, operações de crédito de fornecedores (vigência 02/06/2025; revoga a IN 53/2020) |
+| `in-381-2025-anexo-in-190.md` | IN SEGES/MGI 381/2025 — altera o Anexo I da IN 190/2024 (novos serviços aptos à redução de jornada; fonte: DOU) |
+| `in-460-2025-altera-52-contrata-brasil.md` | IN SEGES/MGI 460/2025 — altera a IN 52/2025 (texto da republicação do DOU) |
+| `in-129-2026-altera-512-dialogo-competitivo.md` | IN SEGES/MGI 129/2026 — altera a IN 512/2025 (diálogo competitivo) |
+| `in-494-2026-ciclos.md` | IN SEGES/MGI 494/2026 — CICLOS, sistema de gestão dos Planos de Logística Sustentável, PLS (arts. 1º–25º + Anexo I; duas linhas do Anexo I vieram vazias na leitura do Portal — ver nota no arquivo) |
+
 ## Excluídas por revogação / substituição
 
 Aplicando o mesmo critério da Lei 8.666/1993 (substituída pela 14.133):
@@ -116,6 +146,13 @@ Aplicando o mesmo critério da Lei 8.666/1993 (substituída pela 14.133):
 - **IN SEGES/ME 72/2021 (valor estimado de obras)** — revogada pela IN 91/2022
 - **IN SEGES/ME 75/2021 (fiscais e gestores)** — revogada pela IN 90/2022
 - **IN SEGES/ME 42/2021 e IN SEGES/ME 62/2021** — sem objeto vigente: alteravam a IN 53/2020 (operação de crédito com cessão fiduciária), revogada pelo art. 19 da IN SEGES/MGI 82/2025 (vigência em 02/06/2025). A disciplina atual do tema é a IN 82/2025 (ver PENDENCIAS.md)
+- **IN SEGES/ME 76/2020** — sem objeto vigente: mesmo fundamento (alterava a IN 53/2020, revogada pela IN 82/2025)
+- **IN SLTI/MP 5/2013** — RDC (Lei 12.462/2011, arts. 1º–47-A revogados pela 14.133)
+- **IN SEGES/ME 206/2019** — base no Decreto 10.024/2019, fundado na Lei 10.520/2002, revogada em 30/12/2023
+- **IN SEGES/ME 40/2020 (ETP antiga)** — sucedida pela IN 58/2022 (já no repositório); preservada só para procedimentos sob as leis revogadas
+- **IN SEGES/ME 73/2020 (pesquisa de preços antiga)** — sucedida pela IN 65/2021
+- **IN SLTI/MP 2/2016 (ordem cronológica antiga)** — sucedida pela IN 77/2022
+- **INs meramente revogatórias** (sem regra própria): 90/2022, 20/2022, 102/2020, 16/2020, 12/2020 e 210/2019
 
 Se fizer falta alguma delas para consulta histórica, é só pedir que eu
 reponho numa pasta `historico/`.
@@ -128,7 +165,19 @@ da 14.133 — por isso não entraram (detalhes em PENDENCIAS.md):
 - **IN SEGES/ME 5/2022** — aquisição de passagens aéreas (altera a IN 3/2015)
 - **IN SEGES/ME 19/2022** — Modelo de Governança e Gestão (Gestão.gov.br) para parcerias via Plataforma +Brasil
 - **IN SEGES/ME 20/2022** — norma meramente revogatória (revoga as INs 1/2019 e 4/2019)
-- **IN SEGES/ME 51/2021** — suprimento de material via Almoxarifado Virtual Nacional
+- **IN SEGES/MGI 412/2025** — transporte terrestre administrativo
+- **INs de passagens aéreas e bagagem:** 3/2015 e 5/2018 (passagens), 4/2017 (bagagens despachadas)
+- **IN SEGES/ME 4/2018** — elaboração e redação de atos normativos
+- **INs de doação de bens móveis e serviços:** 96/2020 e 6/2019
+- **INs de unidades protocolizadoras:** 13/2020 e 50/2020
+- **Outras:** 3/2008 (veículos oficiais), 12/1997 (telefonia), 06/1995 (reciclagem de papel), 205/1988 (uso de material no SISG), 183/1986 (acidentes com veículos oficiais), 2/2011 (SIASG), 9/2012 (contenção de despesas), 142/1983 (designação de material de consumo/permanente, Lei 4.320/1964)
+
+> ⚠️ **Decisão pendente:** a IN 51/2021 (Almoxarifado Virtual Nacional)
+> estava nesta lista de fora do recorte, mas foi **incluída** na
+> auditoria de 06/12/2026 por ser da mesma família temática da IN 4/2023
+> (já no repositório). Se o recorte dever ficar estrito, é só pedir para
+> remover. O mesmo vale para a IN 11/2018 (Reuse.Gov — alienação é
+> modalidade licitatória, art. 28 da 14.133).
 
 ## Origem de cada arquivo
 
@@ -143,7 +192,16 @@ da 14.133 — por isso não entraram (detalhes em PENDENCIAS.md):
   buscado direto no Planalto.
 - **INs:** Portal de Compras do Governo Federal, baixadas em 06/12/2026,
   exceto IN 11/2023 e IN 94/2022, que vieram do `ctresb/leis` (DOU),
-  e IN 147/2026 e IN 148/2026, que vieram do DOU (in.gov.br).
+  e IN 147/2026, IN 148/2026 e IN 381/2025, que vieram do DOU (in.gov.br).
+  Em 06/12/2026 foi feita auditoria completa da página de INs vigentes
+  do Portal (~81 entradas): cada IN faltante teve objeto e vigência
+  conferidos no DOU ou na norma que a altera/revoga, porque a lista do
+  Portal já se mostrou desatualizada (listava INs 42/2021 e 62/2021 como
+  vigentes embora a base tivesse sido revogada). Exceção de fonte: a IN
+  52/2025 veio do PDF do DOU espelhado no site do Governo do ES (o link
+  do Portal falhou e a URL direta do DOU retornou 404); a IN 494/2026
+  veio da página do Portal (duas linhas do Anexo I vieram vazias na
+  leitura — ver nota no arquivo).
 - **Decretos 11.531/2023, 12.174/2024, 7.983/2013 e 5.355/2005 e Lei
   12.232/2010:** texto integral compilado do Planalto, baixados em
   06/12/2026 (mesmo método da 14.133). O acesso direto ao Planalto por
