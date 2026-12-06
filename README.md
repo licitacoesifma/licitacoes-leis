@@ -26,8 +26,7 @@ Planalto, do Portal de Compras e do DOU (ver "Origem de cada arquivo").
   correlatas ainda vigentes (estatais, concessões, PPP, ME/EPP,
   publicidade).
 - **Não é:** arquivo histórico. Norma revogada ou substituída **não
-  entra** — a lista das excluídas está em "Excluídas" abaixo, e o
-  detalhe de cada decisão está em [PENDENCIAS.md](PENDENCIAS.md).
+  entra** — a lista das excluídas está em "Excluídas" abaixo.
 - **Não entra:** minutas, listas de verificação e modelos da AGU
   (decisão do mantenedor em 06/12/2026 — são documentos de trabalho,
   não normas, com ciclo próprio de revisão). Também não entram
@@ -64,7 +63,6 @@ texto compilado estão marcados com `~~tachado~~`.
 | `decretos/` | Decretos que regulamentam a 14.133 e correlatos |
 | `instrucoes-normativas/` | INs SEGES/MGI (e SGD, SLTI/MP) vigentes |
 | `baixar.sh` | Script para baixar novamente leis/decretos/LC da fonte `ctresb/leis` (não cobre INs, 14.133 nem normas buscadas no Planalto) |
-| `PENDENCIAS.md` | Histórico de decisões: o que entrou, o que ficou fora e por quê, e o que aguarda publicação |
 
 Cada arquivo de norma tem um cabeçalho YAML com título, tipo,
 número, data, ementa, situação (`revogada: false`), versão do texto,
@@ -166,7 +164,7 @@ texto atualizado/consolidado. Exceções indicadas no cabeçalho de cada arquivo
 
 Auditoria completa da página de INs vigentes do Portal de Compras
 (~81 entradas). Entraram as vigentes dentro do recorte; as demais
-ficaram em "Excluídas" ou "Fora do recorte" (detalhes em PENDENCIAS.md).
+ficaram em "Excluídas" ou "Fora do recorte" abaixo.
 
 | Arquivo | Norma |
 |---|---|
@@ -177,13 +175,13 @@ ficaram em "Excluídas" ou "Fora do recorte" (detalhes em PENDENCIAS.md).
 | `in-03-2018-sicaf.md` | IN SEGES/MP 3/2018 — Sicaf (texto atualizado; alterada pelas INs 10/2020 e 107/2020) |
 | `in-06-2018-clausulas-trabalhistas-obras.md` | IN SEGES/MP 6/2018 — cláusulas trabalhistas em obras e serviços de engenharia |
 | `in-07-2018-altera-05-2017.md` | IN SEGES/MP 7/2018 — altera a IN 5/2017 (execução indireta) |
-| `in-11-2018-reuse-gov.md` | IN SEGES/MP 11/2018 — Reuse.Gov, reutilização e alienação de bens (⚠️ inclusão limítrofe, ver PENDENCIAS.md) |
+| `in-11-2018-reuse-gov.md` | IN SEGES/MP 11/2018 — Reuse.Gov, reutilização e alienação de bens (⚠️ inclusão limítrofe) |
 | `in-03-2019-altera-02-2018-compra-institucional.md` | IN SEGES/ME 3/2019 — altera a IN 2/2018 e revoga seus anexos |
 | `in-10-2020-altera-03-2018-sicaf.md` | IN SEGES/ME 10/2020 — altera a IN 3/2018 (Sicaf; texto atualizado) |
 | `in-49-2020-altera-05-2017.md` | IN SEGES/ME 49/2020 — altera a IN 5/2017 (execução indireta) |
 | `in-64-2020-altera-10-2020-sicaf.md` | IN SEGES/ME 64/2020 — altera a IN 10/2020 (Sicaf) |
 | `in-107-2020-altera-03-2018-sicaf.md` | IN SEGES/ME 107/2020 — altera a IN 3/2018 (Sicaf) |
-| `in-51-2021-almoxarifado-virtual.md` | IN SEGES/ME 51/2021 — Almoxarifado Virtual Nacional (⚠️ inclusão limítrofe, ver PENDENCIAS.md) |
+| `in-51-2021-almoxarifado-virtual.md` | IN SEGES/ME 51/2021 — Almoxarifado Virtual Nacional (⚠️ inclusão limítrofe) |
 | `in-52-2025-contrata-brasil.md` | IN SEGES/MGI 52/2025 — Contrata+Brasil, compras de ME/EPP (texto original; alterada pela IN 460/2025) |
 | `in-82-2025-antecipagov.md` | IN SEGES/MGI 82/2025 — AntecipaGov, operações de crédito de fornecedores (vigência 02/06/2025; revoga a IN 53/2020) |
 | `in-381-2025-anexo-in-190.md` | IN SEGES/MGI 381/2025 — altera o Anexo I da IN 190/2024 (novos serviços aptos à redução de jornada; fonte: DOU) |
@@ -203,7 +201,7 @@ Aplicando o mesmo critério da Lei 8.666/1993 (substituída pela 14.133):
 - **IN SEGES/ME 40/2020 (ETP antiga)** — substituída pela IN 58/2022
 - **IN SEGES/ME 72/2021 (valor estimado de obras)** — revogada pela IN 91/2022
 - **IN SEGES/ME 75/2021 (fiscais e gestores)** — revogada pela IN 90/2022
-- **IN SEGES/ME 42/2021 e IN SEGES/ME 62/2021** — sem objeto vigente: alteravam a IN 53/2020 (operação de crédito com cessão fiduciária), revogada pelo art. 19 da IN SEGES/MGI 82/2025 (vigência em 02/06/2025). A disciplina atual do tema é a IN 82/2025 (ver PENDENCIAS.md)
+- **IN SEGES/ME 42/2021 e IN SEGES/ME 62/2021** — sem objeto vigente: alteravam a IN 53/2020 (operação de crédito com cessão fiduciária), revogada pelo art. 19 da IN SEGES/MGI 82/2025 (vigência em 02/06/2025). A disciplina atual do tema é a IN 82/2025
 - **IN SEGES/ME 76/2020** — sem objeto vigente: mesmo fundamento (alterava a IN 53/2020, revogada pela IN 82/2025)
 - **IN SLTI/MP 5/2013** — RDC (Lei 12.462/2011, arts. 1º–47-A revogados pela 14.133)
 - **IN SEGES/ME 206/2019** — base no Decreto 10.024/2019, fundado na Lei 10.520/2002, revogada em 30/12/2023
@@ -217,7 +215,7 @@ reponho numa pasta `historico/`.
 ## Fora do recorte (verificadas em 06/12/2026)
 
 Normas vigentes, mas que não tratam de licitação/contrato no regime
-da 14.133 — por isso não entraram (detalhes em PENDENCIAS.md):
+da 14.133 — por isso não entraram:
 
 - **IN SEGES/ME 5/2022** — aquisição de passagens aéreas (altera a IN 3/2015)
 - **IN SEGES/ME 19/2022** — Modelo de Governança e Gestão (Gestão.gov.br) para parcerias via Plataforma +Brasil
@@ -268,8 +266,7 @@ da 14.133 — por isso não entraram (detalhes em PENDENCIAS.md):
   Regulamentação da Lei nº 14.133/2021" (atualizada em 15/01/2026)
   foram conferidos um a um com o repositório; os publicados e vigentes
   que faltavam foram incluídos (ex.: Decretos 10.764/2021, 12.304/2024
-  e 12.807/2025). Atos ainda em elaboração na tabela ficam registrados
-  em PENDENCIAS.md como aguardando publicação.
+  e 12.807/2025).
 
 O script `baixar.sh` baixa novamente as leis/decretos/LC da fonte
 `ctresb/leis`. As INs, a 14.133 e as normas buscadas no Planalto têm
@@ -281,9 +278,7 @@ as cobre.
 - Clone o repositório e leia o arquivo da norma pelo caminho da tabela acima.
 - Ou consulte direto pelo GitHub, pelas pastas `leis/`, `decretos/`,
   `leis-complementares/` e `instrucoes-normativas/`.
-- Para saber **por que** uma norma está ou não está aqui, leia
-  [PENDENCIAS.md](PENDENCIAS.md): cada decisão de inclusão, exclusão
-  e pendência está registrada lá, com fonte e motivo.
+
 
 ## Histórico resumido
 
