@@ -4,7 +4,7 @@ Repositório enxuto com as normas federais de licitações e contratos
 em vigor, em Markdown, para que o Claude (ou outro LLM) consulte o
 texto direto, sem carregar um acervo inteiro.
 
-**Estado atual: 77 normas, 18 arquivos de acórdãos do TCU (15.313 acórdãos), 15 arquivos de Boletins de Jurisprudência do TCU (3.480 enunciados, 2019-2026) e 1 manual oficial, ~62 MB, 113 arquivos** (verificado em 13/12/2026).
+**Estado atual: 77 normas, 18 arquivos de acórdãos do TCU (15.313 acórdãos), 15 arquivos de Boletins de Jurisprudência do TCU (3.480 enunciados, 2019-2026) e 2 manuais oficiais, ~62 MB, 114 arquivos** (verificado em 13/12/2026).
 Repositório público:
 https://github.com/licitacoesifma/licitacoes-leis
 
@@ -279,6 +279,7 @@ IN vigentes.
 | Arquivo | Manual | Tamanho |
 |---|---|---|
 | `manuais/manual-tcu-licitacoes-contratos-5ed-2025.md` | **TCU — Licitações & Contratos: Orientações e Jurisprudência do TCU**, 5ª edição, Brasília: TCU, Secretaria-Geral da Presidência, 2025, 1.017 p. Texto integral convertido para Markdown. Reprodução permitida pelo TCU, em parte ou no todo, sem alteração do conteúdo, desde que citada a fonte e sem fins comerciais | 3,2 MB |
+| `manuais/instrumento-padronizacao-procedimentos-contratacao-agu-mgi-2024.md` | **AGU/MGI — Instrumento de Padronização dos Procedimentos de Contratação**, Brasília: AGU/MGI, 2023 (versão de fevereiro de 2024), 93 p. Referência técnico-jurídica para a instrução das contratações comuns: planejamento, DFD, equipe de planejamento, ETP, gerenciamento de riscos, pesquisa de preços, TR, minuta de edital e de contrato, autorização e lista de verificação. Não aborda as especificidades de obras e serviços de engenharia, TIC, publicidade nem diálogo competitivo | 183 KB |
 
 ## Excluídas por revogação / substituição
 
@@ -389,3 +390,7 @@ as cobre.
 - **13/12/2026** — inclusão do Manual de Licitações & Contratos do
   TCU, 5ª edição (2025), texto integral em
   `manuais/manual-tcu-licitacoes-contratos-5ed-2025.md`.
+- **13/12/2026** — inclusão do Instrumento de Padronização dos
+  Procedimentos de Contratação AGU/MGI (versão de fevereiro de
+  2024), para contratações comuns, em
+  `manuais/instrumento-padronizacao-procedimentos-contratacao-agu-mgi-2024.md`.
