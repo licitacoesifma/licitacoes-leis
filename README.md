@@ -4,7 +4,7 @@ Repositório enxuto com as normas federais de licitações e contratos
 em vigor, em Markdown, para que o Claude (ou outro LLM) consulte o
 texto direto, sem carregar um acervo inteiro.
 
-**Estado atual: 77 normas, 18 arquivos de acórdãos do TCU (15.313 acórdãos) e 15 arquivos de Boletins de Jurisprudência do TCU (3.480 enunciados, 2019-2026), ~59 MB, 112 arquivos** (verificado em 06/12/2026).
+**Estado atual: 77 normas, 18 arquivos de acórdãos do TCU (15.313 acórdãos), 15 arquivos de Boletins de Jurisprudência do TCU (3.480 enunciados, 2019-2026) e 1 manual oficial, ~62 MB, 113 arquivos** (verificado em 13/12/2026).
 Repositório público:
 https://github.com/licitacoesifma/licitacoes-leis
 
@@ -24,14 +24,15 @@ Planalto, do Portal de Compras e do DOU (ver "Origem de cada arquivo").
 - **É:** leis, lei complementar, decretos e instruções normativas
   (INs) **vigentes** do regime da Lei 14.133/2021 e de normas
   correlatas ainda vigentes (estatais, concessões, PPP, ME/EPP,
-  publicidade).
+  publicidade), mais manuais oficiais selecionados em `manuais/`.
 - **Não é:** arquivo histórico. Norma revogada ou substituída **não
   entra** — a lista das excluídas está em "Excluídas" abaixo.
 - **Não entra:** minutas, listas de verificação e modelos da AGU
   (decisão do mantenedor em 06/12/2026 — são documentos de trabalho,
   não normas, com ciclo próprio de revisão). Também não entram
-  portarias, medidas provisórias e orientações: o foco são **decretos
-  e INs da Lei 14.133/2021**, mais as leis correlatas.
+  portarias e medidas provisórias: o foco são **decretos
+  e INs da Lei 14.133/2021**, mais as leis correlatas e os manuais
+  oficiais selecionados pelo mantenedor.
 
 ## Critério do recorte
 
@@ -64,6 +65,7 @@ texto compilado estão marcados com `~~tachado~~`.
 | `instrucoes-normativas/` | INs SEGES/MGI (e SGD, SLTI/MP) vigentes |
 | `acordaos-tcu/` | Acórdãos do TCU de 2020 a junho de 2026, em Markdown, por ano (ver "Jurisprudência — Acórdãos do TCU") |
 | `boletins-jurisprudencia/` | Boletins de Jurisprudência do TCU 2019-2026 por tema, em Markdown, + JSONL compacto (ver "Jurisprudência — Boletins de Jurisprudência do TCU") |
+| `manuais/` | Manuais oficiais selecionados, em Markdown (ver "Manuais") |
 | `baixar.sh` | Script para baixar novamente leis/decretos/LC da fonte `ctresb/leis` (não cobre INs, 14.133 nem normas buscadas no Planalto) |
 
 Cada arquivo de norma tem um cabeçalho YAML com título, tipo,
@@ -267,6 +269,17 @@ para regenerar os temas.
 | Obras e Engenharia | 189 | `temas/obras-e-engenharia.md` |
 | Saúde | 84 | `temas/saude.md` |
 
+## Manuais
+
+Manuais oficiais selecionados pelo mantenedor, em Markdown, para
+consulta junto às normas e à jurisprudência. Manual é orientação,
+não norma: em caso de divergência, prevalecem a lei, o decreto e a
+IN vigentes.
+
+| Arquivo | Manual | Tamanho |
+|---|---|---|
+| `manuais/manual-tcu-licitacoes-contratos-5ed-2025.md` | **TCU — Licitações & Contratos: Orientações e Jurisprudência do TCU**, 5ª edição, Brasília: TCU, Secretaria-Geral da Presidência, 2025, 1.017 p. Texto integral convertido para Markdown. Reprodução permitida pelo TCU, em parte ou no todo, sem alteração do conteúdo, desde que citada a fonte e sem fins comerciais | 3,2 MB |
+
 ## Excluídas por revogação / substituição
 
 Aplicando o mesmo critério da Lei 8.666/1993 (substituída pela 14.133):
@@ -355,7 +368,8 @@ as cobre.
 
 - Clone o repositório e leia o arquivo da norma pelo caminho da tabela acima.
 - Ou consulte direto pelo GitHub, pelas pastas `leis/`, `decretos/`,
-  `leis-complementares/`, `instrucoes-normativas/` e `boletins-jurisprudencia/`.
+  `leis-complementares/`, `instrucoes-normativas/`,
+  `boletins-jurisprudencia/` e `manuais/`.
 
 
 ## Histórico resumido
@@ -372,3 +386,6 @@ as cobre.
 - **06/12/2026** — inclusão dos Boletins de Jurisprudência do TCU
   2019-2026 por tema (3.480 enunciados, 365 boletins, 15 arquivos em
   boletins-jurisprudencia/).
+- **13/12/2026** — inclusão do Manual de Licitações & Contratos do
+  TCU, 5ª edição (2025), texto integral em
+  `manuais/manual-tcu-licitacoes-contratos-5ed-2025.md`.
