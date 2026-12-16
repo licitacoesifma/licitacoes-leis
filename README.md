@@ -4,7 +4,7 @@ Repositório enxuto com as normas federais de licitações e contratos
 em vigor, em Markdown, para que o Claude (ou outro LLM) consulte o
 texto direto, sem carregar um acervo inteiro.
 
-**Estado atual: 77 normas, 18 arquivos de acórdãos do TCU (15.313 acórdãos), 15 arquivos de Boletins de Jurisprudência do TCU (3.480 enunciados, 2019-2026) e 3 manuais oficiais, ~62 MB, 115 arquivos** (verificado em 15/12/2026).
+**Estado atual: 77 normas, 18 arquivos de acórdãos do TCU (15.313 acórdãos), 15 arquivos de Boletins de Jurisprudência do TCU (3.480 enunciados, 2019-2026) e 3 manuais oficiais, ~62 MB, 115 arquivos** (verificado em 16/12/2026).
 Repositório público:
 https://github.com/licitacoesifma/licitacoes-leis
 
@@ -278,7 +278,7 @@ IN vigentes.
 
 | Arquivo | Manual | Tamanho |
 |---|---|---|
-| `manuais/manual-tcu-licitacoes-contratos-5ed-2025.md` | **TCU — Licitações & Contratos: Orientações e Jurisprudência do TCU**, 5ª edição, Brasília: TCU, Secretaria-Geral da Presidência, 2025, 1.017 p. Texto integral convertido para Markdown. Reprodução permitida pelo TCU, em parte ou no todo, sem alteração do conteúdo, desde que citada a fonte e sem fins comerciais | 3,2 MB |
+| `manuais/manual-tcu-licitacoes-contratos-5ed-v4-2026.md` | **TCU — Licitações & Contratos: Orientações e Jurisprudência do TCU**, 5ª edição, versão 4.0, Brasília: TCU, Secretaria-Geral da Presidência, 2026, 1.046 p. (Portal TCU e manual interativo exibem atualização em 14/12/2026; a capa do PDF traz "Atualizado em 7/10/2026"). Texto integral convertido para Markdown a partir do PDF oficial, com títulos de capítulo marcados e os quadros da Figura 11 e dos Quadros 253/254 em tabela Markdown; os demais quadros seguem como texto corrido. Substitui a versão de 2025 (1.017 p.), removida. Reprodução permitida pelo TCU, em parte ou no todo, sem alteração do conteúdo, desde que citada a fonte e sem fins comerciais | 3,4 MB |
 | `manuais/instrumento-padronizacao-procedimentos-contratacao-agu-mgi-2024.md` | **AGU/MGI — Instrumento de Padronização dos Procedimentos de Contratação**, Brasília: AGU/MGI, 2023 (versão de fevereiro de 2024), 93 p. Referência técnico-jurídica para a instrução das contratações comuns: planejamento, DFD, equipe de planejamento, ETP, gerenciamento de riscos, pesquisa de preços, TR, minuta de edital e de contrato, autorização e lista de verificação. Não aborda as especificidades de obras e serviços de engenharia, TIC, publicidade nem diálogo competitivo | 183 KB |
 | `manuais/instrumento-padronizacao-procedimentos-contratacao-tic-agu-mgi-2024.md` | **AGU/MGI — Instrumento de Padronização dos Procedimentos de Contratação de Soluções de Tecnologia da Informação e Comunicação (TIC)**, fase de planejamento da contratação, edição atualizada em setembro de 2024, 137 p. Complementa o Instrumento de contratações comuns no segmento de TIC: aspectos gerais, DFD, equipe de planejamento, ETP, gerenciamento de riscos, pesquisa de preços, TR, minuta de edital e de contrato, autorização e lista de verificação. Texto integral convertido para Markdown a partir do PDF oficial | 309 KB |
 
@@ -399,3 +399,8 @@ as cobre.
   Procedimentos de Contratação de Soluções de TIC AGU/MGI (edição
   atualizada em setembro de 2024), convertido de PDF para Markdown,
   em `manuais/instrumento-padronizacao-procedimentos-contratacao-tic-agu-mgi-2024.md`.
+- **16/12/2026** — atualização do Manual de Licitações & Contratos do
+  TCU para a 5ª edição, versão 4.0 (2026, 1.046 p.), em
+  `manuais/manual-tcu-licitacoes-contratos-5ed-v4-2026.md`,
+  substituindo e removendo a versão de 2025
+  (`manuais/manual-tcu-licitacoes-contratos-5ed-2025.md`).
