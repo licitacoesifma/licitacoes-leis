@@ -1,12 +1,12 @@
-# Licitações e Contratos: Orientações e Jurisprudência do TCU
+# Manual do TCU - Licitações e Contratos - versão dez/2026
 
-> Tribunal de Contas da União (TCU). **5ª edição, versão 4.0**, 1.046 páginas no PDF.
+> Tribunal de Contas da União (TCU). Título oficial: *Licitações e Contratos: Orientações e Jurisprudência do TCU*. **5ª edição, versão 4.0**, 1.046 páginas no PDF.
 >
 > Texto integral convertido para Markdown a partir do PDF oficial baixado do Portal TCU em 16/12/2026: https://portal.tcu.gov.br/uploads/Manual_de_Licitacoes_e_Contratos_5a_edicao_versao_4_0_1d0589214f.pdf
 >
 > O Portal TCU e o manual interativo (https://licitacoesecontratos.tcu.gov.br/manual/) exibem atualização em 14/12/2026; a capa do PDF traz "Atualizado em 7/10/2026".
 >
-> Versão mesclada em 16/12/2026, sem publicação: mantém os 211 títulos (headings) desta conversão e reconstrói em tabela Markdown os três quadros que a conversão via MarkItDown reconheceu como tabela — Figura 11 (eventograma), Quadro 253 (cálculo da garantia adicional) e Quadro 254 (referências normativas da garantia adicional). Os demais quadros seguem como texto corrido, como nas duas conversões de origem.
+> Versão mesclada em 16/12/2026: mantém os 211 títulos (headings) desta conversão e reconstrói em tabela Markdown os três quadros que a conversão via MarkItDown reconheceu como tabela — Figura 11 (eventograma), Quadro 253 (cálculo da garantia adicional) e Quadro 254 (referências normativas da garantia adicional). Os demais quadros seguem como texto corrido, como nas duas conversões de origem.
 >
 > A diagramação original, figuras e cores não são reproduzidas nesta conversão; notas de rodapé aparecem no fluxo do texto. Em caso de divergência, prevalece o PDF oficial. Reprodução permitida pelo TCU, em parte ou no todo, sem alteração do conteúdo, desde que citada a fonte e sem fins comerciais.
 
