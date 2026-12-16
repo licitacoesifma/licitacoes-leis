@@ -8,7 +8,7 @@
 
 (Denúncia, Relator Ministro Jorge Oliveira)
 
-Em licitações de serviços de manutenção e reparo de veículos, é irregular a fixação de distância máxima entre as instalações do órgão e a oficina da contratada sem demonstração, no estudo técnico preliminar, de sua compatibilidade com as necessidades da Administração, do critério a ser utilizado para sua avaliação e dos efeitos sobre a competitividade e a economicidade do certame, por violação ao disposto nos arts. 5º, 9º, inciso I, alínea a, 18, § 1º, e 47, § 2º, da Lei 14.133/2021. 
+Em licitações de serviços de manutenção e reparo de veículos, é irregular a fixação de distância máxima entre as instalações do órgão e a oficina da contratada sem demonstração, no estudo técnico preliminar, de sua compatibilidade com as necessidades da Administração, do critério a ser utilizado para sua avaliação e dos efeitos sobre a competitividade e a economicidade do certame, por violação ao disposto nos arts. 5º, 9º, inciso I, alínea a, 18, § 1º, e 47, § 2º, da Lei 14.133/2021.
 
 Temas: Licitações.
 
@@ -16,7 +16,7 @@ Temas: Licitações.
 
 (Representação, Relator Ministro Odair Cunha)
 
-A vedação à subcontratação (art. 122, § 2º, da Lei 14.133/2021) sem a devida justificativa no estudo técnico preliminar ou no termo de referência contraria os princípios da motivação e da transparência, previstos no art. 5º da mencionada lei. 
+A vedação à subcontratação (art. 122, § 2º, da Lei 14.133/2021) sem a devida justificativa no estudo técnico preliminar ou no termo de referência contraria os princípios da motivação e da transparência, previstos no art. 5º da mencionada lei.
 
 ## Boletim 607/2026
 
@@ -24,7 +24,7 @@ A vedação à subcontratação (art. 122, § 2º, da Lei 14.133/2021) sem a dev
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-É aplicável a declaração de inidoneidade (art. 46 da Lei 8.443/1992) a empresa que, embora não assuma a condição de licitante ou contratada, participe do processo de contratação com intuito de fraudá-lo, a exemplo do oferecimento de proposta em pesquisa de preços viciada a fim de dar aparência de vantajosidade à adesão a ata de registro de preços. 
+É aplicável a declaração de inidoneidade (art. 46 da Lei 8.443/1992) a empresa que, embora não assuma a condição de licitante ou contratada, participe do processo de contratação com intuito de fraudá-lo, a exemplo do oferecimento de proposta em pesquisa de preços viciada a fim de dar aparência de vantajosidade à adesão a ata de registro de preços.
 
 Temas: Licitações.
 
@@ -47,8 +47,6 @@ Temas: Processo, Recursos e Sanções.
 ## Boletim 606/2026
 
 ### Acórdão 2759/2026 — Plenário
-
-(None, Relator None)
 
 No âmbito do Programa Farmácia Popular do Brasil (PFPB), modalidade "Aqui Tem Farmácia Popular", diante da relação contratual, e não convenial, entre o Ministério da Saúde e as farmácias privadas credenciadas, a pessoa jurídica é, em regra, a responsável pelas irregularidades apuradas, sendo inaplicável a Súmula TCU 286. A responsabilidade pessoal do administrador somente pode ocorrer quando: i) o estabelecimento for explorado por empresário individual, hipótese em que o titular é o próprio sujeito contratado; ii) a pessoa natural tiver concorrido diretamente para a irregularidade ou para o dano (art. 16, § 2º, alínea b, da Lei 8.443/1992); iii) houver disposição legal específica que estabeleça responsabilidade pessoal; ou iv) estiverem presentes os requisitos para a desconsideração da personalidade jurídica.
 
@@ -276,7 +274,7 @@ Nas contratações realizadas pelas entidades do Sistema S, a falta de divulgaç
 
 (Representação, Relator Ministro Antonio Anastasia)
 
-É irregular a supressão, sem justificativa no processo licitatório, de cláusula padrão constante de modelo de minuta de termo de referência, edital, contrato padronizado ou outros documentos elaborados pela Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União, por violar o art. 19, § 2º, da Lei 14.133/2021. 
+É irregular a supressão, sem justificativa no processo licitatório, de cláusula padrão constante de modelo de minuta de termo de referência, edital, contrato padronizado ou outros documentos elaborados pela Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União, por violar o art. 19, § 2º, da Lei 14.133/2021.
 
 Temas: Licitações.
 
@@ -296,7 +294,7 @@ Temas: Licitações.
 
 (Denúncia, Relator Ministro-Substituto Weder de Oliveira)
 
-No âmbito dos conselhos profissionais, são irregulares situações de exoneração de ocupante de cargo em comissão seguida de sua nova nomeação, por caracterizarem hipótese de "rescisão seguida de recontratação" (art. 312 da <ato_normativo_tcu tipo="Portaria" numero="671" ano="2021" >Portaria MTP 671/2021</ato_normativo_tcu>), além de submeterem a entidade a riscos de imagem e de questionamentos judiciais, podendo resultar desse procedimento a configuração de atos de gestão antieconômicos, passíveis de persecuções ressarcitória e sancionatória.
+No âmbito dos conselhos profissionais, são irregulares situações de exoneração de ocupante de cargo em comissão seguida de sua nova nomeação, por caracterizarem hipótese de "rescisão seguida de recontratação" (art. 312 da Portaria MTP 671/2021 ), além de submeterem a entidade a riscos de imagem e de questionamentos judiciais, podendo resultar desse procedimento a configuração de atos de gestão antieconômicos, passíveis de persecuções ressarcitória e sancionatória.
 
 Temas: Pessoal e Remuneração.
 
@@ -378,7 +376,7 @@ Temas: Licitações, Obras e Engenharia, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-Quando demonstrado que a empresa acionista controladora concorreu, em nível decisório, para os ilícitos praticados por sua empresa controlada em contrato com a Administração Pública, o TCU pode responsabilizar a controladora e seus administradores pelo prejuízo causado, solidariamente com a controlada, com fundamento no regime jurídico das sociedades por ações e no abuso do poder de controle (arts. 116 e 117 da Lei 6.404/1976); não sendo adequado o Tribunal recorrer à desconsideração da personalidade jurídica da empresa contratada para alcançar a holding. 
+Quando demonstrado que a empresa acionista controladora concorreu, em nível decisório, para os ilícitos praticados por sua empresa controlada em contrato com a Administração Pública, o TCU pode responsabilizar a controladora e seus administradores pelo prejuízo causado, solidariamente com a controlada, com fundamento no regime jurídico das sociedades por ações e no abuso do poder de controle (arts. 116 e 117 da Lei 6.404/1976); não sendo adequado o Tribunal recorrer à desconsideração da personalidade jurídica da empresa contratada para alcançar a holding.
 
 ## Boletim 572/2026
 
@@ -386,7 +384,7 @@ Quando demonstrado que a empresa acionista controladora concorreu, em nível dec
 
 (Recurso de Reconsideração, Relator Ministro Aroldo Cedraz)
 
-A subcontratação total do objeto, em que se evidencia a mera colocação de interposto entre a administração pública contratante e a empresa efetivamente executora (subcontratada), é irregularidade ensejadora de débito, o qual corresponde à diferença entre os pagamentos recebidos pela empresa contratada e os valores por ela pagos na subcontratação integral. 
+A subcontratação total do objeto, em que se evidencia a mera colocação de interposto entre a administração pública contratante e a empresa efetivamente executora (subcontratada), é irregularidade ensejadora de débito, o qual corresponde à diferença entre os pagamentos recebidos pela empresa contratada e os valores por ela pagos na subcontratação integral.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -406,7 +404,7 @@ Temas: Pessoal e Remuneração, Obras e Engenharia.
 
 (Solicitação do Congresso Nacional, Relator Ministro Aroldo Cedraz)
 
-Para a contratação de entidades executoras responsáveis pela operacionalização do Programa Nacional de Microcrédito Produtivo Orientado (PNMPO), como regra deve ser realizada licitação, pois a relação entre a estatal contratante e os operadores do programa é típica de contrato remunerado de prestação de serviços. 
+Para a contratação de entidades executoras responsáveis pela operacionalização do Programa Nacional de Microcrédito Produtivo Orientado (PNMPO), como regra deve ser realizada licitação, pois a relação entre a estatal contratante e os operadores do programa é típica de contrato remunerado de prestação de serviços.
 
 Temas: Licitações.
 
@@ -414,7 +412,7 @@ Temas: Licitações.
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-A penalidade de inabilitação para o exercício de cargo em comissão ou função de confiança no âmbito da Administração Pública (art. 60 da Lei 8.443/1992) não configura bis in idem com a pena de rescisão do contrato de trabalho de empregado público por justa causa. 
+A penalidade de inabilitação para o exercício de cargo em comissão ou função de confiança no âmbito da Administração Pública (art. 60 da Lei 8.443/1992) não configura bis in idem com a pena de rescisão do contrato de trabalho de empregado público por justa causa.
 
 Temas: Pessoal e Remuneração.
 
@@ -448,7 +446,7 @@ Temas: Licitações.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-A multa prevista em contrato que rege a aplicação de recursos em projetos de competência da Agência Nacional do Cinema (Ancine) não deve compor o débito imputado pelo TCU, pois a dívida apurada pelo Tribunal possui natureza ressarcitória pelo dano efetivamente causado ao erário, enquanto a multa prevista em contrato tem caráter sancionatório, de modo que a cumulação de ambas descaracteriza a natureza do débito; além disso, a aplicação da multa prevista no art. 57 da Lei 8.443/1992 sobre valor já acrescido de outra sanção configura dupla apenação pelo mesmo fato (bis in idem). 
+A multa prevista em contrato que rege a aplicação de recursos em projetos de competência da Agência Nacional do Cinema (Ancine) não deve compor o débito imputado pelo TCU, pois a dívida apurada pelo Tribunal possui natureza ressarcitória pelo dano efetivamente causado ao erário, enquanto a multa prevista em contrato tem caráter sancionatório, de modo que a cumulação de ambas descaracteriza a natureza do débito; além disso, a aplicação da multa prevista no art. 57 da Lei 8.443/1992 sobre valor já acrescido de outra sanção configura dupla apenação pelo mesmo fato (bis in idem).
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -510,7 +508,7 @@ A falta de oportunidade de trabalho no Brasil não justifica o descumprimento da
 
 (Recurso de Revisão, Relator Ministro Benjamin Zymler)
 
-Em convênio para a realização de evento, celebrado antes da edição da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-MTur 153/2009</ato_normativo_tcu>, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, podendo essa comprovação ser feita mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente, pois somente após a alteração do mencionado normativo, pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, os documentos comprobatórios do efetivo recebimento do cachê pelo artista passaram a ser exigidos na prestação de contas.
+Em convênio para a realização de evento, celebrado antes da edição da Portaria-MTur 153/2009 , envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, podendo essa comprovação ser feita mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente, pois somente após a alteração do mencionado normativo, pela Portaria-MTur 73/2010 , os documentos comprobatórios do efetivo recebimento do cachê pelo artista passaram a ser exigidos na prestação de contas.
 
 Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -582,7 +580,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Walton Alencar Rodrigues)
 
-O termo inicial para a contagem do prazo prescricional das pretensões punitiva e ressarcitória do TCU no caso previsto no art. 4º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> (data da apresentação da prestação de contas ao órgão competente para a sua análise inicial) aplica-se à empresa contratada pelo convenente, mesmo que ela tenha sido chamada aos autos apenas na fase externa da tomada de contas especial.
+O termo inicial para a contagem do prazo prescricional das pretensões punitiva e ressarcitória do TCU no caso previsto no art. 4º, inciso II, da Resolução TCU 344/2022 (data da apresentação da prestação de contas ao órgão competente para a sua análise inicial) aplica-se à empresa contratada pelo convenente, mesmo que ela tenha sido chamada aos autos apenas na fase externa da tomada de contas especial.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -592,7 +590,7 @@ Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-O TCU tem competência para determinar a instituição financeira oficial a devolução de saldo remanescente em conta corrente vinculada a convênio, não representando tal determinação afronta às regras de direito civil que regem o contrato de depósito. 
+O TCU tem competência para determinar a instituição financeira oficial a devolução de saldo remanescente em conta corrente vinculada a convênio, não representando tal determinação afronta às regras de direito civil que regem o contrato de depósito.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -612,7 +610,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
 (Recurso de Reconsideração, Relator Ministro Aroldo Cedraz)
 
-O fiscal de contrato designado, diante da sobrecarga de trabalho para exercer adequadamente suas competências, em razão de elevado número de contratos já sob sua fiscalização, deve comunicar a situação a seus superiores, para adoção das medidas pertinentes, sob risco de vir a responder por eventual prejuízo causado ao erário. 
+O fiscal de contrato designado, diante da sobrecarga de trabalho para exercer adequadamente suas competências, em razão de elevado número de contratos já sob sua fiscalização, deve comunicar a situação a seus superiores, para adoção das medidas pertinentes, sob risco de vir a responder por eventual prejuízo causado ao erário.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -622,7 +620,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Denúncia, Relator Ministro Jhonatan de Jesus)
 
-No âmbito da nova Lei de Licitações e Contratos Administrativos, o silêncio do edital acerca da participação de consórcio de empresas em certame licitatório equivale à sua autorização, ao passo que a decisão quanto à vedação dessa participação, por ser discricionária, deve estar prevista no instrumento convocatório e devidamente motivada no processo administrativo (art. 15 da Lei 14.133/2021).
+No âmbito da nova Lei de Licitações e Contratos Administrativos, o silêncio do edital acerca da participação de consórcio de empresas em certame licitatório equivale à sua autorização, ao passo que a decisão quanto à vedação dessa participação, por ser discricionária, deve estar prevista no instrumento convocatório e devidamente motivada no processo administrativo (art. 15 da Lei 14.133/2021).
 
 Temas: Licitações.
 
@@ -652,7 +650,7 @@ Temas: Obras e Engenharia.
 
 (Representação, Relator Ministro Jorge Oliveira)
 
-Em licitação de serviços de higienização de ambientes administrativos e médico-hospitalares, com fornecimento de saneantes hospitalares pela contratada, a ausência, no edital, da exigência de apresentação da Autorização de Funcionamento de Empresa (AFE), expedida pela Anvisa, e do Alvará Sanitário Estadual pela empresa vencedora do certame afronta o art. 3º da <ato_normativo_tcu tipo="Resolução" numero="16" ano="2014" >Resolução-RDC Anvisa 16/2014</ato_normativo_tcu> e o art. 2º da Lei 6.360/1976.
+Em licitação de serviços de higienização de ambientes administrativos e médico-hospitalares, com fornecimento de saneantes hospitalares pela contratada, a ausência, no edital, da exigência de apresentação da Autorização de Funcionamento de Empresa (AFE), expedida pela Anvisa, e do Alvará Sanitário Estadual pela empresa vencedora do certame afronta o art. 3º da Resolução-RDC Anvisa 16/2014 e o art. 2º da Lei 6.360/1976.
 
 Temas: Licitações.
 
@@ -690,7 +688,7 @@ Temas: Licitações.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-No caso de subcontratação não autorizada, em que a empresa contratada opera como simples intermediária perante a Administração contratante, constitui débito a diferença entre o valor que lhe foi pago e o repassado à subcontratada. 
+No caso de subcontratação não autorizada, em que a empresa contratada opera como simples intermediária perante a Administração contratante, constitui débito a diferença entre o valor que lhe foi pago e o repassado à subcontratada.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -806,7 +804,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-Em caso de apresentação intempestiva da prestação de contas, o termo inicial para a contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU é a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), e não a data da sua efetiva apresentação (art. 4º, inciso II, da mencionada resolução), entendimento que também se aplica à empresa contratada responsabilizada pelo dano.
+Em caso de apresentação intempestiva da prestação de contas, o termo inicial para a contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU é a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da Resolução TCU 344/2022 ), e não a data da sua efetiva apresentação (art. 4º, inciso II, da mencionada resolução), entendimento que também se aplica à empresa contratada responsabilizada pelo dano.
 
 Temas: Prescrição e Prazos.
 
@@ -826,7 +824,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Agravo, Relator Ministro Walton Alencar Rodrigues)
 
-O terceiro instado pelo TCU a se manifestar sobre fatos que possam resultar em decisão do Tribunal no sentido de desconstituir ato ou processo administrativo ou alterar contrato em seu desfavor (art. 250, inciso V, do Regimento Interno do TCU) automaticamente adquire a condição de parte interessada no processo. Nesse caso, o reconhecimento da razão legítima para intervir no processo decorre não da formulação de um pedido de ingresso nos autos, mas sim da possibilidade de a decisão do TCU afetar sua situação jurídica. 
+O terceiro instado pelo TCU a se manifestar sobre fatos que possam resultar em decisão do Tribunal no sentido de desconstituir ato ou processo administrativo ou alterar contrato em seu desfavor (art. 250, inciso V, do Regimento Interno do TCU) automaticamente adquire a condição de parte interessada no processo. Nesse caso, o reconhecimento da razão legítima para intervir no processo decorre não da formulação de um pedido de ingresso nos autos, mas sim da possibilidade de a decisão do TCU afetar sua situação jurídica.
 
 ### Acórdão 210/2025 — Plenário
 
@@ -858,7 +856,7 @@ Temas: Licitações.
 
 (Recurso de Revisão, Relator Ministro Jorge Oliveira)
 
-Em convênio para a realização de evento, celebrado antes da alteração da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-Mtur 153/2009</ato_normativo_tcu> pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente. 
+Em convênio para a realização de evento, celebrado antes da alteração da Portaria-Mtur 153/2009 pela Portaria-MTur 73/2010 , de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -866,7 +864,7 @@ Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
 (Representação, Relator Ministro-Substituto Marcos Bemquerer)
 
-A adesão a ata de registro de preços deve ser justificada pelo órgão não participante mediante detalhamento das necessidades que pretende suprir por meio do contrato e demonstração da sua compatibilidade com o objeto discriminado na ata, não servindo a esse propósito a mera reprodução, parcial ou integral, do plano de trabalho do órgão gerenciador. A comprovação da vantagem da adesão deve estar evidenciada pelo confronto entre os preços unitários dos bens e serviços constantes da ata de registro de preços e referenciais válidos de mercado, a serem obtidos nos termos do art. 23 da Lei 14.133/2021 e do art. 5º da IN Seges/ME 65/2021, que estabelecem, prioritariamente, a realização de consultas a painel de preços da Administração Pública e a contratações similares de outros entes públicos. 
+A adesão a ata de registro de preços deve ser justificada pelo órgão não participante mediante detalhamento das necessidades que pretende suprir por meio do contrato e demonstração da sua compatibilidade com o objeto discriminado na ata, não servindo a esse propósito a mera reprodução, parcial ou integral, do plano de trabalho do órgão gerenciador. A comprovação da vantagem da adesão deve estar evidenciada pelo confronto entre os preços unitários dos bens e serviços constantes da ata de registro de preços e referenciais válidos de mercado, a serem obtidos nos termos do art. 23 da Lei 14.133/2021 e do art. 5º da IN Seges/ME 65/2021, que estabelecem, prioritariamente, a realização de consultas a painel de preços da Administração Pública e a contratações similares de outros entes públicos.
 
 Temas: Licitações, Controle, Auditoria e Fiscalização.
 
@@ -976,7 +974,7 @@ Temas: Licitações, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Weder de Oliveira)
 
-As entidades do Sistema S, por gerirem recursos públicos e estarem sujeitas, portanto, aos princípios constitucionais inerentes à atividade administrativa, estão obrigadas a exigir prestação de contas, física e financeira, dos valores transferidos a entidades privadas por meio de contratos de patrocínio; bem como os terceiros patrocinados estão obrigados a prestá-las, por força do art. 70 da Constituição Federal. 
+As entidades do Sistema S, por gerirem recursos públicos e estarem sujeitas, portanto, aos princípios constitucionais inerentes à atividade administrativa, estão obrigadas a exigir prestação de contas, física e financeira, dos valores transferidos a entidades privadas por meio de contratos de patrocínio; bem como os terceiros patrocinados estão obrigados a prestá-las, por força do art. 70 da Constituição Federal.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -986,7 +984,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-A apresentação de autorização, atesto ou carta que confere exclusividade ao empresário do artista consagrado para dias e eventos específicos, em vez do necessário contrato de exclusividade registrado em cartório, para fins de contratação por inexigibilidade de licitação, representa impropriedade na execução do convênio e, por si só, não implica o julgamento pela irregularidade das contas, tampouco condenação em débito. 
+A apresentação de autorização, atesto ou carta que confere exclusividade ao empresário do artista consagrado para dias e eventos específicos, em vez do necessário contrato de exclusividade registrado em cartório, para fins de contratação por inexigibilidade de licitação, representa impropriedade na execução do convênio e, por si só, não implica o julgamento pela irregularidade das contas, tampouco condenação em débito.
 
 Temas: Licitações, Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
@@ -1142,7 +1140,7 @@ Temas: Orçamento, Finanças e Repasses, Obras e Engenharia.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Weder de Oliveira)
 
-A declaração de inidoneidade com base no art. 46 da Lei 8.443/1992 somente é cabível quando há comprovação de fraude à licitação, não sendo aplicável quando a irregularidade está relacionada à execução do contrato. 
+A declaração de inidoneidade com base no art. 46 da Lei 8.443/1992 somente é cabível quando há comprovação de fraude à licitação, não sendo aplicável quando a irregularidade está relacionada à execução do contrato.
 
 Temas: Licitações.
 
@@ -1208,7 +1206,7 @@ Temas: Licitações, Tomada de Contas e Responsabilidade, Orçamento, Finanças 
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-O termo inicial para a contagem do prazo prescricional das pretensões punitiva e ressarcitória do TCU no caso previsto no art. 4º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> (data da apresentação da prestação de contas ao órgão competente para a sua análise inicial) aplica-se à empresa contratada pelo convenente, mesmo que ela tenha sido chamada aos autos apenas na fase externa da tomada de contas especial. 
+O termo inicial para a contagem do prazo prescricional das pretensões punitiva e ressarcitória do TCU no caso previsto no art. 4º, inciso II, da Resolução TCU 344/2022 (data da apresentação da prestação de contas ao órgão competente para a sua análise inicial) aplica-se à empresa contratada pelo convenente, mesmo que ela tenha sido chamada aos autos apenas na fase externa da tomada de contas especial.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -1310,7 +1308,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Pedido de Reexame, Relator Ministro Benjamin Zymler)
 
-Na contratação de serviços advocatícios por inexigibilidade de licitação, é necessário que a Administração demonstre, previamente, que os honorários ajustados se encontram dentro de faixa de razoabilidade, segundo os padrões do mercado. Essa justificativa do preço deve ser lastreada em elementos que confiram objetividade à análise, a exemplo da comparação da proposta apresentada pelo profissional que se pretende contratar com os preços praticados em outros contratos com objeto análogo. 
+Na contratação de serviços advocatícios por inexigibilidade de licitação, é necessário que a Administração demonstre, previamente, que os honorários ajustados se encontram dentro de faixa de razoabilidade, segundo os padrões do mercado. Essa justificativa do preço deve ser lastreada em elementos que confiram objetividade à análise, a exemplo da comparação da proposta apresentada pelo profissional que se pretende contratar com os preços praticados em outros contratos com objeto análogo.
 
 Temas: Licitações.
 
@@ -1362,7 +1360,7 @@ A realização de atividades não previstas em contrato, sem que se tenha formal
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-Em convênio para a realização de evento, celebrado antes da alteração da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-Mtur 153/2009</ato_normativo_tcu> pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
+Em convênio para a realização de evento, celebrado antes da alteração da Portaria-Mtur 153/2009 pela Portaria-MTur 73/2010 , de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -1380,8 +1378,6 @@ Temas: Obras e Engenharia.
 
 ### Acórdão 2445/2023 — Plenário
 
-(None, Relator None)
-
 É regular a alteração unilateral, mediante redução de escopo da concessão, com a finalidade de outorgar a parcela suprimida a terceiro, em nova licitação, desde que haja motivada vantagem, especialmente quanto à modicidade tarifária, guardado o equilíbrio econômico-financeiro do contrato vigente e preservados, de forma razoável, o seu vulto e a sua natureza, para não caracterizar encampação.
 
 Temas: Licitações.
@@ -1392,7 +1388,7 @@ Temas: Licitações.
 
 (Pedido de Reexame, Relator Ministro Jorge Oliveira)
 
-A declaração de inconstitucionalidade, pelo STF na ADPF 854, das emendas de relator-geral do orçamento (RP-9) - mecanismo popularmente designado "orçamento secreto" - não conduz, por si só, à nulidade dos contratos custeados com recursos oriundos daquelas emendas, devendo ser avaliada em cada caso concreto a ocorrência de outras eventuais irregularidades aptas a ensejar determinação para anulação. 
+A declaração de inconstitucionalidade, pelo STF na ADPF 854, das emendas de relator-geral do orçamento (RP-9) - mecanismo popularmente designado "orçamento secreto" - não conduz, por si só, à nulidade dos contratos custeados com recursos oriundos daquelas emendas, devendo ser avaliada em cada caso concreto a ocorrência de outras eventuais irregularidades aptas a ensejar determinação para anulação.
 
 Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -1442,7 +1438,7 @@ Em licitações de serviços continuados, para fins de qualificação técnico-o
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração. 
+No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração.
 
 Temas: Pessoal e Remuneração, Orçamento, Finanças e Repasses, Obras e Engenharia, Processo, Recursos e Sanções.
 
@@ -1564,7 +1560,7 @@ Temas: Obras e Engenharia.
 
 (Embargos de Declaração, Relator Ministro Jorge Oliveira)
 
-Em caso de relicitação, deve ser incluído no edital da futura concessão dispositivo prevendo que os valores a serem ressarcidos à concessionária anterior estarão restritos àqueles para os quais tenha sido comprovado o atendimento dos parâmetros de desempenho exigíveis no marco contratual que estiver em vigor na extinção antecipada do contrato, conforme aferido em medições tão próximas quanto possível da transição para a nova concessão (art. 17, § 1º, inciso VII, da Lei 13.448/2017 e art. 2º, inciso IX, da <ato_normativo_tcu tipo="Resolução" numero="5.860" ano="2019" >Resolução-ANTT 5.860/2019</ato_normativo_tcu>).
+Em caso de relicitação, deve ser incluído no edital da futura concessão dispositivo prevendo que os valores a serem ressarcidos à concessionária anterior estarão restritos àqueles para os quais tenha sido comprovado o atendimento dos parâmetros de desempenho exigíveis no marco contratual que estiver em vigor na extinção antecipada do contrato, conforme aferido em medições tão próximas quanto possível da transição para a nova concessão (art. 17, § 1º, inciso VII, da Lei 13.448/2017 e art. 2º, inciso IX, da Resolução-ANTT 5.860/2019 ).
 
 Temas: Licitações.
 
@@ -1644,7 +1640,7 @@ Temas: Tomada de Contas e Responsabilidade, Obras e Engenharia.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-Na contratação direta, por inexigibilidade de licitação, de profissional do setor artístico por meio de empresário exclusivo, a apresentação de autorização, atesto ou carta de exclusividade restrita aos dias e à localidade do evento não atende aos pressupostos do art. 25, inciso III, da Lei 8.666/1993. Para tanto, é necessária a apresentação do contrato de representação exclusiva do artista consagrado com o empresário contratado, registrado em cartório. 
+Na contratação direta, por inexigibilidade de licitação, de profissional do setor artístico por meio de empresário exclusivo, a apresentação de autorização, atesto ou carta de exclusividade restrita aos dias e à localidade do evento não atende aos pressupostos do art. 25, inciso III, da Lei 8.666/1993. Para tanto, é necessária a apresentação do contrato de representação exclusiva do artista consagrado com o empresário contratado, registrado em cartório.
 
 Temas: Licitações, Controle, Auditoria e Fiscalização.
 
@@ -1680,7 +1676,7 @@ Temas: Saúde.
 
 (Acompanhamento, Relator Ministro Benjamin Zymler)
 
-Na execução de contratos, eventuais alterações do projeto licitado devem ser precedidas de procedimento administrativo no qual fiquem adequadamente consignadas as justificativas das alterações tidas por necessárias, que devem ser embasadas em pareceres e estudos técnicos pertinentes, bem como deve estar caracterizada a natureza superveniente, em relação ao momento da licitação, dos fatos ensejadores das alterações, vedada a utilização de quaisquer justificativas genéricas. 
+Na execução de contratos, eventuais alterações do projeto licitado devem ser precedidas de procedimento administrativo no qual fiquem adequadamente consignadas as justificativas das alterações tidas por necessárias, que devem ser embasadas em pareceres e estudos técnicos pertinentes, bem como deve estar caracterizada a natureza superveniente, em relação ao momento da licitação, dos fatos ensejadores das alterações, vedada a utilização de quaisquer justificativas genéricas.
 
 Temas: Licitações.
 
@@ -1694,7 +1690,7 @@ Na contratação integrada regida pela Lei 12.462/2011 (RDC), o risco inerente a
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-Em convênio para a realização de evento, celebrado antes da alteração da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-Mtur 153/2009</ato_normativo_tcu> pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente. 
+Em convênio para a realização de evento, celebrado antes da alteração da Portaria-Mtur 153/2009 pela Portaria-MTur 73/2010 , de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -1704,7 +1700,7 @@ Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
 (Consulta, Relator Ministro Antonio Anastasia)
 
-Existe amparo legal à utilização do modelo de locação sob medida, built to suit, em terrenos da União, sendo obrigatória a reversão do bem à Administração Pública ao final do contrato, hipótese em que se fazem necessários o procedimento licitatório, a concessão do direito de superfície ao eventual vencedor do certame e o atendimento às demais exigências dispostas no <acordao_decisao_tcu colegiado="Plenário" numero="1301" ano="2013" >Acórdão 1301/2013-TCU-Plenário</acordao_decisao_tcu>.
+Existe amparo legal à utilização do modelo de locação sob medida, built to suit, em terrenos da União, sendo obrigatória a reversão do bem à Administração Pública ao final do contrato, hipótese em que se fazem necessários o procedimento licitatório, a concessão do direito de superfície ao eventual vencedor do certame e o atendimento às demais exigências dispostas no Acórdão 1301/2013-TCU-Plenário .
 
 Temas: Licitações.
 
@@ -1834,7 +1830,7 @@ Temas: Licitações.
 
 (Auditoria, Relator Ministro-Substituto Augusto Sherman)
 
-A confirmação de superfaturamento em montante inferior ao que foi cautelarmente retido enseja a devolução dos valores elididos com a incidência de correção monetária, tendo em vista que esta objetiva a preservação do poder aquisitivo da moeda ao longo do tempo. Contudo, é indevida a incidência de juros de mora, uma vez que não se trata de inadimplemento de obrigações por parte da Administração, e sim de culpa da contratada por apresentar fatura com valores indevidos, que deu causa ao atraso no pagamento a que tinha direito. 
+A confirmação de superfaturamento em montante inferior ao que foi cautelarmente retido enseja a devolução dos valores elididos com a incidência de correção monetária, tendo em vista que esta objetiva a preservação do poder aquisitivo da moeda ao longo do tempo. Contudo, é indevida a incidência de juros de mora, uma vez que não se trata de inadimplemento de obrigações por parte da Administração, e sim de culpa da contratada por apresentar fatura com valores indevidos, que deu causa ao atraso no pagamento a que tinha direito.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -1844,7 +1840,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Levantamento, Relator Ministro Benjamin Zymler)
 
-Na hipótese de pagamentos de valores superfaturados em contrato, o marco inicial da contagem do prazo prescricional é a data do último pagamento em benefício do contratado, tendo em vista a natureza continuada da irregularidade ensejadora do dano (art. 4º, inciso V, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Na hipótese de pagamentos de valores superfaturados em contrato, o marco inicial da contagem do prazo prescricional é a data do último pagamento em benefício do contratado, tendo em vista a natureza continuada da irregularidade ensejadora do dano (art. 4º, inciso V, da Resolução TCU 344/2022 ).
 
 Temas: Prescrição e Prazos.
 
@@ -1872,7 +1868,7 @@ Temas: Licitações, Controle, Auditoria e Fiscalização.
 
 (Representação, Relator Ministro-Substituto Augusto Sherman)
 
-É aplicável a declaração de inidoneidade (art. 46 da Lei 8.443/1992) a empresa que, embora não assuma a condição de licitante ou não seja contratada, participe do processo licitatório com intuito de fraudá-lo, a exemplo do oferecimento de proposta para subsidiar pesquisa de preços viciada. 
+É aplicável a declaração de inidoneidade (art. 46 da Lei 8.443/1992) a empresa que, embora não assuma a condição de licitante ou não seja contratada, participe do processo licitatório com intuito de fraudá-lo, a exemplo do oferecimento de proposta para subsidiar pesquisa de preços viciada.
 
 Temas: Licitações.
 
@@ -1880,7 +1876,7 @@ Temas: Licitações.
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-No caso de débito decorrente da não apresentação pelo gestor convenente de documentos que comprovem a realização de evento artístico (fotografia, filmagem, publicação em jornais, revistas ou reportagens televisivas), não cabe a responsabilização solidária da empresa contratada. 
+No caso de débito decorrente da não apresentação pelo gestor convenente de documentos que comprovem a realização de evento artístico (fotografia, filmagem, publicação em jornais, revistas ou reportagens televisivas), não cabe a responsabilização solidária da empresa contratada.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1898,7 +1894,7 @@ Temas: Obras e Engenharia.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-Não é cabível a instauração de tomada de contas especial em decorrência do não pagamento, por particular, de dívida constituída em contrato de arrendamento, pois a responsabilização de particular perante o TCU não ocorre nas hipóteses de simples descumprimento de obrigações contratuais. 
+Não é cabível a instauração de tomada de contas especial em decorrência do não pagamento, por particular, de dívida constituída em contrato de arrendamento, pois a responsabilização de particular perante o TCU não ocorre nas hipóteses de simples descumprimento de obrigações contratuais.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -2044,7 +2040,7 @@ Temas: Licitações.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-Em convênio para a realização de evento, celebrado antes da alteração da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-Mtur 153/2009</ato_normativo_tcu> pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
+Em convênio para a realização de evento, celebrado antes da alteração da Portaria-Mtur 153/2009 pela Portaria-MTur 73/2010 , de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -2086,7 +2082,7 @@ Temas: Orçamento, Finanças e Repasses, Obras e Engenharia.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-A aplicação do disposto no subitem 9.2.1.1 do <acordao_decisao_tcu colegiado="Plenário" numero="205" ano="2018" >Acórdão 205/2018 - Plenário</acordao_decisao_tcu> - segundo o qual, para contratos firmados até a publicação do <acordao_decisao_tcu colegiado="Plenário" numero="950" ano="2007" >Acórdão 950/2007-Plenário</acordao_decisao_tcu>, não há necessidade de serem cobrados do contratado quaisquer ressarcimentos pela inclusão do IRPJ e da CSLL nas planilhas de preços, como item específico (custo direto) ou no BDI - não é automática, devendo-se investigar se há ou não ocorrência de superfaturamento por preço excessivo, por meio da comparação do preço contratado com o preço de referência, sendo este último composto pelo custo de referência e pelo percentual de BDI de referência.
+A aplicação do disposto no subitem 9.2.1.1 do Acórdão 205/2018 - Plenário - segundo o qual, para contratos firmados até a publicação do Acórdão 950/2007-Plenário , não há necessidade de serem cobrados do contratado quaisquer ressarcimentos pela inclusão do IRPJ e da CSLL nas planilhas de preços, como item específico (custo direto) ou no BDI - não é automática, devendo-se investigar se há ou não ocorrência de superfaturamento por preço excessivo, por meio da comparação do preço contratado com o preço de referência, sendo este último composto pelo custo de referência e pelo percentual de BDI de referência.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
@@ -2144,7 +2140,7 @@ Temas: Licitações, Obras e Engenharia.
 
 (Representação, Relator Ministro Antonio Anastasia)
 
-O risco de prejuízos para a Administração pode excepcionalmente justificar a convalidação de atos irregulares ocorridos na licitação e a continuidade da execução do contrato, em razão da prevalência do interesse público. 
+O risco de prejuízos para a Administração pode excepcionalmente justificar a convalidação de atos irregulares ocorridos na licitação e a continuidade da execução do contrato, em razão da prevalência do interesse público.
 
 Temas: Licitações.
 
@@ -2180,7 +2176,7 @@ Temas: Pessoal e Remuneração, Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Na contratação de profissional do setor artístico por inexigibilidade de licitação, a apresentação de atestado de exclusividade restrito ao dia e à localidade do evento, em vez do contrato de exclusividade entre o artista e o empresário contratado, caracteriza grave infração à norma legal, ensejando, ainda que não configurado dano ao erário, aplicação de multa e julgamento pela irregularidade das contas, haja vista que o contrato de exclusividade é imprescindível para caracterizar a inviabilidade de competição de que trata o art. 25, inciso III, da Lei 8.666/1993. 
+Na contratação de profissional do setor artístico por inexigibilidade de licitação, a apresentação de atestado de exclusividade restrito ao dia e à localidade do evento, em vez do contrato de exclusividade entre o artista e o empresário contratado, caracteriza grave infração à norma legal, ensejando, ainda que não configurado dano ao erário, aplicação de multa e julgamento pela irregularidade das contas, haja vista que o contrato de exclusividade é imprescindível para caracterizar a inviabilidade de competição de que trata o art. 25, inciso III, da Lei 8.666/1993.
 
 Temas: Licitações, Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -2190,7 +2186,7 @@ Temas: Licitações, Tomada de Contas e Responsabilidade, Processo, Recursos e S
 
 (Representação, Relator Ministro Antonio Anastasia)
 
-Embora não previsto na Lei 13.303/2016 (Lei das Estatais), admite-se a utilização do credenciamento pelas sociedades de economia mista, mediante aplicação analógica dos arts. 6º, inciso XLIII, e 79 da Lei 14.133/2021 (nova Lei de Licitações e Contratos Administrativos), uma vez que tais entidades, sujeitas ao mercado concorrencial, exigem instrumentos mais flexíveis e eficientes de contratação. 
+Embora não previsto na Lei 13.303/2016 (Lei das Estatais), admite-se a utilização do credenciamento pelas sociedades de economia mista, mediante aplicação analógica dos arts. 6º, inciso XLIII, e 79 da Lei 14.133/2021 (nova Lei de Licitações e Contratos Administrativos), uma vez que tais entidades, sujeitas ao mercado concorrencial, exigem instrumentos mais flexíveis e eficientes de contratação.
 
 ### Acórdão 1039/2022 — Segunda Câmara
 
@@ -2204,7 +2200,7 @@ Temas: Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
 (Prestação de Contas, Relator Ministro Aroldo Cedraz)
 
-A privatização de entidade federal afasta a competência do TCU para apurar eventual débito decorrente de execução contratual ocorrido anteriormente à privatização, pois a venda do controle acionário pressupõe que o adquirente assuma os bens, direitos e obrigações decorrentes da operação (art. 234 da Lei 6.404/1976). No entanto, verificada a prática de ato de gestão ilegítimo ou antieconômico em período anterior à privatização, os responsáveis sujeitam-se às sanções aplicáveis pelo Tribunal. 
+A privatização de entidade federal afasta a competência do TCU para apurar eventual débito decorrente de execução contratual ocorrido anteriormente à privatização, pois a venda do controle acionário pressupõe que o adquirente assuma os bens, direitos e obrigações decorrentes da operação (art. 234 da Lei 6.404/1976). No entanto, verificada a prática de ato de gestão ilegítimo ou antieconômico em período anterior à privatização, os responsáveis sujeitam-se às sanções aplicáveis pelo Tribunal.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -2280,7 +2276,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Admissão, Relator Ministro-Substituto André de Carvalho)
 
-A posse, a celebração do contrato de trabalho ou o efetivo exercício não precisam ocorrer dentro do prazo de validade do concurso público, mas apenas a convocação do aprovado, nos termos do art. 37, inciso IV, da Constituição Federal. 
+A posse, a celebração do contrato de trabalho ou o efetivo exercício não precisam ocorrer dentro do prazo de validade do concurso público, mas apenas a convocação do aprovado, nos termos do art. 37, inciso IV, da Constituição Federal.
 
 Temas: Pessoal e Remuneração.
 
@@ -2298,7 +2294,7 @@ Temas: Obras e Engenharia.
 
 (Pedido de Reexame, Relator Ministro Raimundo Carreiro)
 
-Em contratos de supervisão de obras celebrados sob a égide da Lei 8.666/1993 que tenham previsão de pagamento por homem-mês ou relacionado à mera permanência de mão de obra ou disponibilização de equipamentos, caso seja necessária a prorrogação de ajuste que se encontre aquém do limite legal de aditamento contratual, deve ser promovida alteração unilateral quantitativa do objeto com vistas a suprimir postos de trabalho, com base no art. 65, inciso I, alínea b, da Lei 8.666/1993 ou, ainda, repactuação da forma de pagamento avençada (art. 65, inciso II, alínea c, da referida lei), a fim de manter o equilíbrio econômico-financeiro do ajuste para diminuir ou suprimir a remuneração da contratada, de acordo com a mão de obra mínima necessária para prestação dos serviços. Se, ainda assim, tais providências se mostrarem infrutíferas para evitar aditamentos contratuais além do limite legal (art. 65, §§ 1º e 2º, da Lei 8.666/1993), deve ser realizado novo procedimento licitatório, ressalvada a inequívoca comprovação de sua desvantajosidade. 
+Em contratos de supervisão de obras celebrados sob a égide da Lei 8.666/1993 que tenham previsão de pagamento por homem-mês ou relacionado à mera permanência de mão de obra ou disponibilização de equipamentos, caso seja necessária a prorrogação de ajuste que se encontre aquém do limite legal de aditamento contratual, deve ser promovida alteração unilateral quantitativa do objeto com vistas a suprimir postos de trabalho, com base no art. 65, inciso I, alínea b, da Lei 8.666/1993 ou, ainda, repactuação da forma de pagamento avençada (art. 65, inciso II, alínea c, da referida lei), a fim de manter o equilíbrio econômico-financeiro do ajuste para diminuir ou suprimir a remuneração da contratada, de acordo com a mão de obra mínima necessária para prestação dos serviços. Se, ainda assim, tais providências se mostrarem infrutíferas para evitar aditamentos contratuais além do limite legal (art. 65, §§ 1º e 2º, da Lei 8.666/1993), deve ser realizado novo procedimento licitatório, ressalvada a inequívoca comprovação de sua desvantajosidade.
 
 Temas: Licitações, Pessoal e Remuneração, Obras e Engenharia.
 
@@ -2318,7 +2314,7 @@ Temas: Licitações.
 
 (Representação, Relator Ministro Raimundo Carreiro)
 
-É ilegal a exigência de que atestados de capacidade técnica estejam acompanhados de cópias de notas fiscais ou contratos que os lastreiem, uma vez que a relação de documentos de habilitação constante dos artigos 27 a 31 da Lei 8.666/1993 é taxativa. 
+É ilegal a exigência de que atestados de capacidade técnica estejam acompanhados de cópias de notas fiscais ou contratos que os lastreiem, uma vez que a relação de documentos de habilitação constante dos artigos 27 a 31 da Lei 8.666/1993 é taxativa.
 
 Temas: Licitações.
 
@@ -2368,7 +2364,7 @@ Controvérsias entre os jurisdicionados e terceiros, originadas da execução de
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração. 
+No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração.
 
 Temas: Pessoal e Remuneração, Orçamento, Finanças e Repasses, Obras e Engenharia, Processo, Recursos e Sanções.
 
@@ -2404,7 +2400,7 @@ Temas: Licitações, Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Bruno Dantas)
 
-Em convênio para a realização de evento, celebrado antes da alteração da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-Mtur 153/2009</ato_normativo_tcu> pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
+Em convênio para a realização de evento, celebrado antes da alteração da Portaria-Mtur 153/2009 pela Portaria-MTur 73/2010 , de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -2414,7 +2410,7 @@ Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-A partir da edição do Decreto 6.170/2007, afastou-se a obrigatoriedade, por parte das entidades privadas que gerem recursos públicos mediante convênio, contrato de repasse ou termo de execução descentralizada, da observância dos procedimentos licitatórios exigíveis para a Administração Pública direta e indireta. Nas contratações com recursos da União, exige-se-lhes a observância dos princípios da impessoalidade, da moralidade e da economicidade, sendo necessária, no mínimo, a realização de cotação prévia de preços no mercado antes da celebração de contrato (art. 11 do Decreto 6.170/2007). 
+A partir da edição do Decreto 6.170/2007, afastou-se a obrigatoriedade, por parte das entidades privadas que gerem recursos públicos mediante convênio, contrato de repasse ou termo de execução descentralizada, da observância dos procedimentos licitatórios exigíveis para a Administração Pública direta e indireta. Nas contratações com recursos da União, exige-se-lhes a observância dos princípios da impessoalidade, da moralidade e da economicidade, sendo necessária, no mínimo, a realização de cotação prévia de preços no mercado antes da celebração de contrato (art. 11 do Decreto 6.170/2007).
 
 Temas: Licitações, Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -2512,7 +2508,7 @@ Temas: Licitações.
 
 (Representação, Relator Ministro Aroldo Cedraz)
 
-A formalização de contratação de fornecimento de bens para entrega imediata e integral (art. 62, § 4º, da Lei 8.666/1993) não pode ser realizada por meio de nota de empenho quando forem necessários serviços de garantia e de suporte técnico, que caracterizam obrigação futura para a contratada. 
+A formalização de contratação de fornecimento de bens para entrega imediata e integral (art. 62, § 4º, da Lei 8.666/1993) não pode ser realizada por meio de nota de empenho quando forem necessários serviços de garantia e de suporte técnico, que caracterizam obrigação futura para a contratada.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -2542,7 +2538,7 @@ Temas: Licitações, Tomada de Contas e Responsabilidade, Processo, Recursos e S
 
 (Recurso de Reconsideração, Relator Ministro Vital do Rêgo)
 
-É ilegal a contratação, mediante a dispensa de licitação prevista no art. 24, inciso XI, da Lei 8.666/1993, de remanescente de contrato com base em condições diversas daquelas oferecidas pelo licitante vencedor. 
+É ilegal a contratação, mediante a dispensa de licitação prevista no art. 24, inciso XI, da Lei 8.666/1993, de remanescente de contrato com base em condições diversas daquelas oferecidas pelo licitante vencedor.
 
 Temas: Licitações.
 
@@ -2642,7 +2638,7 @@ O art. 38, parágrafo único, da Lei 8.666/1993, segundo o qual as minutas de ed
 
 (Auditoria, Relator Ministro Walton Alencar Rodrigues)
 
-A extrapolação excepcionalíssima dos limites estabelecidos no art. 65, §§ 1º e 2º, da Lei 8.666/1993 para alterações consensuais qualitativas de contratos de obras e serviços somente é possível se satisfeitas cumulativamente as seguintes exigências estabelecidas na Decisão 215/1999-Plenário: a) não acarretar para a Administração encargos contratuais superiores àqueles oriundos de uma eventual rescisão contratual por razões de interesse público, acrescidos aos custos da elaboração de um novo procedimento licitatório; b) não possibilitar a inexecução contratual, à vista do nível de capacidade técnica e econômico-financeira do contratado; c) decorrer de fatos supervenientes que impliquem dificuldades não previstas ou imprevisíveis por ocasião da contratação inicial; d) não ocasionar a transfiguração do objeto originalmente contratado em outro de natureza e propósito diversos; e) ser necessária para a completa execução do objeto original do contrato, para a otimização do cronograma de execução e para a antecipação dos benefícios sociais e econômicos decorrentes; f) restar demonstrado, na motivação do ato de alteração do contrato, que as consequências da rescisão contratual, seguida de nova licitação e contratação, importariam sacrifício insuportável ao interesse público a ser atendido pela obra ou serviço, inclusive quanto à sua urgência e emergência. 
+A extrapolação excepcionalíssima dos limites estabelecidos no art. 65, §§ 1º e 2º, da Lei 8.666/1993 para alterações consensuais qualitativas de contratos de obras e serviços somente é possível se satisfeitas cumulativamente as seguintes exigências estabelecidas na Decisão 215/1999-Plenário: a) não acarretar para a Administração encargos contratuais superiores àqueles oriundos de uma eventual rescisão contratual por razões de interesse público, acrescidos aos custos da elaboração de um novo procedimento licitatório; b) não possibilitar a inexecução contratual, à vista do nível de capacidade técnica e econômico-financeira do contratado; c) decorrer de fatos supervenientes que impliquem dificuldades não previstas ou imprevisíveis por ocasião da contratação inicial; d) não ocasionar a transfiguração do objeto originalmente contratado em outro de natureza e propósito diversos; e) ser necessária para a completa execução do objeto original do contrato, para a otimização do cronograma de execução e para a antecipação dos benefícios sociais e econômicos decorrentes; f) restar demonstrado, na motivação do ato de alteração do contrato, que as consequências da rescisão contratual, seguida de nova licitação e contratação, importariam sacrifício insuportável ao interesse público a ser atendido pela obra ou serviço, inclusive quanto à sua urgência e emergência.
 
 Temas: Licitações, Obras e Engenharia.
 
@@ -2662,7 +2658,7 @@ Não cabe, no âmbito do TCU, sancionar gestores ou determinar a anulação de c
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-Em convênio para a realização de evento, celebrado antes da edição da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-MTur 153/2009</ato_normativo_tcu>, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
+Em convênio para a realização de evento, celebrado antes da edição da Portaria-MTur 153/2009 , envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -2716,7 +2712,7 @@ A partir da ampliação da autonomia contratual concedida pelas Leis 14.121/2021
 
 (Consulta, Relator Ministro-Substituto Augusto Sherman)
 
-As restrições orçamentárias poderão, eventualmente, com fulcro no art. 65, inciso II, alínea d, da Lei 8.666/1993, fundamentar a revisão de preços de contratos referentes a produtos estratégicos de defesa - PED (art. 2º, inciso II, da Lei 12.598/2012), desde que seja devidamente demonstrado no processo administrativo, cumulativamente, que: a) a restrição orçamentária, previsível ou imprevisível, no caso da EC 95/2016 (teto de gastos), tenha tido contornos e consequências incalculáveis, alheias à vontade das partes e impossíveis de serem precisadas pelo gestor médio quando da celebração do contrato; b) a restrição orçamentária tenha configurado álea econômica extraordinária e extracontratual, não se tratando de risco inerente à álea ordinária e assumido pela contratada quando da apresentação da proposta, a exemplo de variação normal de mercado ou imprecisão do projeto básico, tornando a execução contratual excessivamente onerosa para a contratada, com quebra da equação original do contrato, não devendo ser admitidos pleitos de reequilíbrio econômico-financeiro sob o argumento de compatibilização com os preços de outros contratos firmados pela mesma contratada; c) a quantificação da alteração dos custos tenha sido promovida por meio de documentação hábil, a exemplo de planilhas de composição dos preços contratados, com todos os seus insumos, e dos critérios de apropriação dos custos indiretos da contratada, analisando-se o contrato como um todo, considerando-se o comportamento dos insumos relevantes que possam impactar o valor total do contrato, e não apenas daqueles custos alegados pela contratada; d) tenham sido observadas, relativamente ao projeto estratégico ao qual se refere o contrato em revisão, as disposições dos itens 9.1.2 e 9.1.3 do <acordao_decisao_tcu colegiado="Plenário" numero="1519" ano="2017" >Acórdão 1.519/2017-Plenário</acordao_decisao_tcu>, que dizem respeito à necessidade de estudo atualizado de viabilidade do projeto e de análise dos riscos da alteração de escopo, de prazo ou de custo.
+As restrições orçamentárias poderão, eventualmente, com fulcro no art. 65, inciso II, alínea d, da Lei 8.666/1993, fundamentar a revisão de preços de contratos referentes a produtos estratégicos de defesa - PED (art. 2º, inciso II, da Lei 12.598/2012), desde que seja devidamente demonstrado no processo administrativo, cumulativamente, que: a) a restrição orçamentária, previsível ou imprevisível, no caso da EC 95/2016 (teto de gastos), tenha tido contornos e consequências incalculáveis, alheias à vontade das partes e impossíveis de serem precisadas pelo gestor médio quando da celebração do contrato; b) a restrição orçamentária tenha configurado álea econômica extraordinária e extracontratual, não se tratando de risco inerente à álea ordinária e assumido pela contratada quando da apresentação da proposta, a exemplo de variação normal de mercado ou imprecisão do projeto básico, tornando a execução contratual excessivamente onerosa para a contratada, com quebra da equação original do contrato, não devendo ser admitidos pleitos de reequilíbrio econômico-financeiro sob o argumento de compatibilização com os preços de outros contratos firmados pela mesma contratada; c) a quantificação da alteração dos custos tenha sido promovida por meio de documentação hábil, a exemplo de planilhas de composição dos preços contratados, com todos os seus insumos, e dos critérios de apropriação dos custos indiretos da contratada, analisando-se o contrato como um todo, considerando-se o comportamento dos insumos relevantes que possam impactar o valor total do contrato, e não apenas daqueles custos alegados pela contratada; d) tenham sido observadas, relativamente ao projeto estratégico ao qual se refere o contrato em revisão, as disposições dos itens 9.1.2 e 9.1.3 do Acórdão 1.519/2017-Plenário , que dizem respeito à necessidade de estudo atualizado de viabilidade do projeto e de análise dos riscos da alteração de escopo, de prazo ou de custo.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -2768,7 +2764,7 @@ A celebração ou a manutenção de contrato com o BNDES, por deputados federais
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A subcontratação total do objeto, em que se evidencia a mera colocação de pessoa interposta entre a administração pública contratante e a empresa efetivamente executora (subcontratada), é situação ensejadora de débito, o qual corresponde à diferença entre os pagamentos recebidos pela empresa contratada e os valores por ela pagos na subcontratação integral. Pelo débito respondem, em regime de solidariedade, a empresa contratada e os gestores que permitiram a subcontratação total. 
+A subcontratação total do objeto, em que se evidencia a mera colocação de pessoa interposta entre a administração pública contratante e a empresa efetivamente executora (subcontratada), é situação ensejadora de débito, o qual corresponde à diferença entre os pagamentos recebidos pela empresa contratada e os valores por ela pagos na subcontratação integral. Pelo débito respondem, em regime de solidariedade, a empresa contratada e os gestores que permitiram a subcontratação total.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -2822,7 +2818,7 @@ Temas: Licitações, Tomada de Contas e Responsabilidade, Orçamento, Finanças 
 
 (Consulta, Relator Ministro Augusto Nardes)
 
-O restabelecimento total ou parcial de quantitativo de item anteriormente suprimido por aditivo contratual amparado no art. 65, §§ 1º e 2º, da Lei 8.666/1993, em razão de restrições orçamentárias, desde que observadas as mesmas condições e preços iniciais pactuados, não configura a compensação vedada pela jurisprudência do TCU, consubstanciada nos <acordao_decisao_tcu colegiado="Plenário" numero="1536" ano="2016" >acórdãos 1.536/2016-Plenário</acordao_decisao_tcu> e 2.554/2017-Plenário, visto que o objeto licitado fica inalterado, sendo possível, portanto, além do restabelecimento, novos acréscimos sobre o valor original do contrato, observados os limites estabelecidos no art. 65, § 1º, da Lei 8.666/1993.
+O restabelecimento total ou parcial de quantitativo de item anteriormente suprimido por aditivo contratual amparado no art. 65, §§ 1º e 2º, da Lei 8.666/1993, em razão de restrições orçamentárias, desde que observadas as mesmas condições e preços iniciais pactuados, não configura a compensação vedada pela jurisprudência do TCU, consubstanciada nos acórdãos 1.536/2016-Plenário e 2.554/2017-Plenário, visto que o objeto licitado fica inalterado, sendo possível, portanto, além do restabelecimento, novos acréscimos sobre o valor original do contrato, observados os limites estabelecidos no art. 65, § 1º, da Lei 8.666/1993.
 
 ## Boletim 340/2021
 
@@ -2916,7 +2912,7 @@ Temas: Controle, Auditoria e Fiscalização, Processo, Recursos e Sanções.
 
 (Prestação de Contas, Relator Ministro Walton Alencar Rodrigues)
 
-É irregular a prestação de garantia contratual na modalidade fiança bancária, prevista no art. 56, § 1º, inciso III, da Lei 8.666/1993, emitida por empresa que não seja instituição financeira autorizada a operar pelo Banco Central do Brasil. 
+É irregular a prestação de garantia contratual na modalidade fiança bancária, prevista no art. 56, § 1º, inciso III, da Lei 8.666/1993, emitida por empresa que não seja instituição financeira autorizada a operar pelo Banco Central do Brasil.
 
 ### Acórdão 10830/2020 — Primeira Câmara
 
@@ -3134,8 +3130,6 @@ Temas: Licitações.
 
 ### Acórdão 1409/2020 — Plenário
 
-(None, Relator None)
-
 A contratação direta de pessoa jurídica que tenha em seu quadro societário cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade até o terceiro grau de gestor responsável pela contração, independentemente do valor do contrato, do benefício à contratada ou da existência de prejuízo aos cofres públicos, caracteriza nepotismo e justifica a aplicação da multa prevista no art. 58, inciso II, da Lei 8.443/1992. Uma vez aperfeiçoada a contratação, nem mesmo a eventual restituição dos valores recebidos pela pessoa jurídica suprime a ilicitude da conduta do agente público.
 
 Temas: Processo, Recursos e Sanções.
@@ -3228,7 +3222,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Consulta, Relator Ministra Ana Arraes)
 
-A alienação de direitos minerários de empresas estatais, mediante contratos de parceria para execução de empreendimentos públicos de infraestrutura qualificados no Programa de Parcerias de Investimentos (PPI), configura espécie de desestatização, nos termos da Lei 13.334/2016, e é, portanto, alcançada pelo rito de fiscalização previsto na IN-TCU 81/2018. 
+A alienação de direitos minerários de empresas estatais, mediante contratos de parceria para execução de empreendimentos públicos de infraestrutura qualificados no Programa de Parcerias de Investimentos (PPI), configura espécie de desestatização, nos termos da Lei 13.334/2016, e é, portanto, alcançada pelo rito de fiscalização previsto na IN-TCU 81/2018.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -3238,7 +3232,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro Raimundo Carreiro)
 
-Compete ao TCU julgar as contas de pessoas físicas ou jurídicas de direito privado que causarem dano ao erário, independentemente da coparticipação de servidor, empregado ou agente público, desde que as ações do particular contrárias ao interesse público derivem de ato, contrato administrativo ou instrumento congênere sujeito ao controle externo (arts. 70, parágrafo único, e 71, inciso II, da Constituição Federal c/c os arts. 5º, inciso II, 16, § 2º, e 19 da Lei 8.443/1992 e o art. 209, § 6º, do Regimento Interno do TCU). 
+Compete ao TCU julgar as contas de pessoas físicas ou jurídicas de direito privado que causarem dano ao erário, independentemente da coparticipação de servidor, empregado ou agente público, desde que as ações do particular contrárias ao interesse público derivem de ato, contrato administrativo ou instrumento congênere sujeito ao controle externo (arts. 70, parágrafo único, e 71, inciso II, da Constituição Federal c/c os arts. 5º, inciso II, 16, § 2º, e 19 da Lei 8.443/1992 e o art. 209, § 6º, do Regimento Interno do TCU).
 
 Temas: Tomada de Contas e Responsabilidade, Pessoal e Remuneração, Controle, Auditoria e Fiscalização.
 
@@ -3251,8 +3245,6 @@ A oitiva prévia em medida cautelar (art. 276 do Regimento Interno do TCU), por 
 ## Boletim 298/2020
 
 ### Acórdão 304/2020 — Plenário
-
-(None, Relator None)
 
 Na análise de economicidade de contrato de obra pública, é preferível o uso de uma única fonte de referência. Contudo, não há vedação ao uso simultâneo de diferentes sistemas de custos, especialmente nos casos de fontes oficiais de consulta, como o Sicro e o Sinapi, bastando que a composição de referência seja compatível com as condições de execução da obra e as especificações de projeto.
 
@@ -3274,7 +3266,7 @@ Temas: Licitações, Processo, Recursos e Sanções.
 
 (Representação, Relator Ministro Raimundo Carreiro)
 
-Não se inclui entre as competências constitucionais do TCU a solução de controvérsias instaladas no âmbito de contratos firmados entre seus jurisdicionados e terceiros ou a prolação de provimentos jurisdicionais reclamados por particulares para a salvaguarda de seus direitos e interesses subjetivos, salvo se, de forma reflexa, esses litígios atingirem o patrimônio público ou causarem prejuízo ao erário. 
+Não se inclui entre as competências constitucionais do TCU a solução de controvérsias instaladas no âmbito de contratos firmados entre seus jurisdicionados e terceiros ou a prolação de provimentos jurisdicionais reclamados por particulares para a salvaguarda de seus direitos e interesses subjetivos, salvo se, de forma reflexa, esses litígios atingirem o patrimônio público ou causarem prejuízo ao erário.
 
 ## Boletim 293/2020
 
@@ -3374,7 +3366,7 @@ Temas: Pessoal e Remuneração.
 
 (Recurso de Reconsideração, Relator Ministro Bruno Dantas)
 
-Não há amparo legal na contratação de mão de obra por entidade interposta mediante a celebração de termo de parceria com Oscip ou de instrumentos congêneres, tais como convênios, termos de cooperação ou termos de fomento, firmados com entidades sem fins lucrativos. O termo de parceria é modalidade de ajuste destinada à promoção de mútua cooperação da entidade qualificada como Oscip com o Poder Público, para o fomento e a execução das atividades de interesse público previstas no art. 3º da Lei 9.790/1999, com natureza jurídica diversa da do contrato. 
+Não há amparo legal na contratação de mão de obra por entidade interposta mediante a celebração de termo de parceria com Oscip ou de instrumentos congêneres, tais como convênios, termos de cooperação ou termos de fomento, firmados com entidades sem fins lucrativos. O termo de parceria é modalidade de ajuste destinada à promoção de mútua cooperação da entidade qualificada como Oscip com o Poder Público, para o fomento e a execução das atividades de interesse público previstas no art. 3º da Lei 9.790/1999, com natureza jurídica diversa da do contrato.
 
 Temas: Orçamento, Finanças e Repasses, Obras e Engenharia.
 
@@ -3384,7 +3376,7 @@ Temas: Orçamento, Finanças e Repasses, Obras e Engenharia.
 
 (Auditoria, Relator Ministro-Substituto André de Carvalho)
 
-O fiscal de contrato, especialmente designado para o acompanhamento da obra, pode ser responsabilizado quando se omite na adoção de medidas necessárias à manutenção do ritmo de execução normal do empreendimento. 
+O fiscal de contrato, especialmente designado para o acompanhamento da obra, pode ser responsabilizado quando se omite na adoção de medidas necessárias à manutenção do ritmo de execução normal do empreendimento.
 
 Temas: Obras e Engenharia.
 
@@ -3425,8 +3417,6 @@ Temas: Licitações, Orçamento, Finanças e Repasses, Processo, Recursos e San�
 ## Boletim 279/2019
 
 ### Acórdão 1927/2019 — Plenário
-
-(None, Relator None)
 
 Deve ser imputado débito, de forma solidária, à empresa contratada para a realização de eventos no caso de o TCU não reconhecer a execução do objeto conveniado. É inerente às contratações celebradas sob o regime jurídico administrativo a necessidade de a contratada que recebe recursos federais manter, sob sua guarda, documentação comprobatória da execução avençada, considerando a possibilidade de vir a ser exigida pelo Tribunal.
 
@@ -3474,7 +3464,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Recurso de Reconsideração, Relator Ministro Aroldo Cedraz)
 
-Na contratação de profissional do setor artístico por inexigibilidade de licitação, a apresentação de atestado de exclusividade restrito aos dias e à localidade do evento, em vez do contrato de exclusividade entre o artista e o empresário contratado, caracteriza grave infração à norma legal e regulamentar, ensejando, ainda que não configurado dano ao erário, condenação em multa e julgamento pela irregularidade das contas, haja vista que o contrato de exclusividade é imprescindível para caracterizar a inviabilidade de competição de que trata o art. 25, inciso III, da Lei 8.666/1993. 
+Na contratação de profissional do setor artístico por inexigibilidade de licitação, a apresentação de atestado de exclusividade restrito aos dias e à localidade do evento, em vez do contrato de exclusividade entre o artista e o empresário contratado, caracteriza grave infração à norma legal e regulamentar, ensejando, ainda que não configurado dano ao erário, condenação em multa e julgamento pela irregularidade das contas, haja vista que o contrato de exclusividade é imprescindível para caracterizar a inviabilidade de competição de que trata o art. 25, inciso III, da Lei 8.666/1993.
 
 Temas: Licitações, Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -3518,7 +3508,7 @@ Temas: Licitações.
 
 (Denúncia, Relator Ministro-Substituto Augusto Sherman)
 
-Em licitações que tenham por objeto a prestação de serviço de fornecimento de vale-alimentação ou vale-refeição, não deve ser proibida a apresentação de proposta de preço com taxa de administração zero ou negativa, porquanto a remuneração das empresas prestadoras desse serviço não se limita ao recebimento da taxa de administração, mas decorre também da cobrança realizada aos estabelecimentos credenciados e dos rendimentos das aplicações financeiras sobre os repasses dos contratantes, a partir do seu recebimento até o efetivo pagamento à rede conveniada. 
+Em licitações que tenham por objeto a prestação de serviço de fornecimento de vale-alimentação ou vale-refeição, não deve ser proibida a apresentação de proposta de preço com taxa de administração zero ou negativa, porquanto a remuneração das empresas prestadoras desse serviço não se limita ao recebimento da taxa de administração, mas decorre também da cobrança realizada aos estabelecimentos credenciados e dos rendimentos das aplicações financeiras sobre os repasses dos contratantes, a partir do seu recebimento até o efetivo pagamento à rede conveniada.
 
 Temas: Pessoal e Remuneração, Orçamento, Finanças e Repasses.
 
@@ -3572,9 +3562,7 @@ Temas: Licitações.
 
 ### Acórdão 1175/2019 — Plenário
 
-(None, Relator None)
-
-A celebração de termo de parceria para execução de serviços de atividades-meio, passíveis de serem licitados e prestados mediante contrato administrativo, não se coaduna com as finalidades previstas nos arts. 3º e 9º da Lei 9.790/1999 e configura fuga à licitação. A lei estabelece como objetivo dos termos de parceria celebrados com Oscips a prestação de serviços públicos à sociedade, ou seja, a prestação de atividades finalísticas do Estado à população. 
+A celebração de termo de parceria para execução de serviços de atividades-meio, passíveis de serem licitados e prestados mediante contrato administrativo, não se coaduna com as finalidades previstas nos arts. 3º e 9º da Lei 9.790/1999 e configura fuga à licitação. A lei estabelece como objetivo dos termos de parceria celebrados com Oscips a prestação de serviços públicos à sociedade, ou seja, a prestação de atividades finalísticas do Estado à população.
 
 Temas: Licitações.
 
@@ -3582,7 +3570,7 @@ Temas: Licitações.
 
 (Admissão, Relator Ministro Raimundo Carreiro)
 
-A posse, a celebração do contrato de trabalho ou o efetivo exercício não precisam ocorrer dentro do prazo de validade do concurso público, mas apenas a convocação do aprovado, nos termos do art. 37, inciso IV, da Constituição Federal. 
+A posse, a celebração do contrato de trabalho ou o efetivo exercício não precisam ocorrer dentro do prazo de validade do concurso público, mas apenas a convocação do aprovado, nos termos do art. 37, inciso IV, da Constituição Federal.
 
 Temas: Pessoal e Remuneração.
 
@@ -3592,7 +3580,7 @@ Temas: Pessoal e Remuneração.
 
 (Auditoria, Relator Ministra Ana Arraes)
 
-Nas licitações para contratação de serviços de gerenciamento de manutenção de veículos, devem ser considerados nos cálculos da estimativa de custos, entre outros elementos intrínsecos às características do objeto, o tipo e a idade da frota, bem como a previsão de distância a ser percorrida pelos veículos, com vistas à alocação de recursos suficientes e necessários para prestação dos serviços durante todo o período contratual (art. 8º, caput, da Lei 8.666/1993). 
+Nas licitações para contratação de serviços de gerenciamento de manutenção de veículos, devem ser considerados nos cálculos da estimativa de custos, entre outros elementos intrínsecos às características do objeto, o tipo e a idade da frota, bem como a previsão de distância a ser percorrida pelos veículos, com vistas à alocação de recursos suficientes e necessários para prestação dos serviços durante todo o período contratual (art. 8º, caput, da Lei 8.666/1993).
 
 Temas: Processo, Recursos e Sanções.
 
@@ -3654,7 +3642,7 @@ Temas: Obras e Engenharia.
 
 (Representação, Relator Ministro Bruno Dantas)
 
-A pesquisa de preços para elaboração do orçamento estimativo da licitação não deve se restringir a cotações realizadas junto a potenciais fornecedores, devendo ser utilizadas outras fontes como parâmetro, a exemplo de contratações públicas similares, sistemas referenciais de preços disponíveis, pesquisas na internet em sítios especializados e contratos anteriores do próprio órgão. 
+A pesquisa de preços para elaboração do orçamento estimativo da licitação não deve se restringir a cotações realizadas junto a potenciais fornecedores, devendo ser utilizadas outras fontes como parâmetro, a exemplo de contratações públicas similares, sistemas referenciais de preços disponíveis, pesquisas na internet em sítios especializados e contratos anteriores do próprio órgão.
 
 Temas: Licitações, Orçamento, Finanças e Repasses.
 
