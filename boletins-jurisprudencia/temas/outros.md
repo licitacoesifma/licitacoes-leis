@@ -8,7 +8,7 @@
 
 (Tomada de Contas Especial, Relator Ministro Odair Cunha)
 
-A cobrança judicial deve substituir o desconto em folha de pagamento ou em benefício previdenciário quando o valor mensal passível de consignação, observados os limites legais, for insuficiente para quitar a dívida em prazo razoável, especialmente quando a quitação exigir mais de 36 parcelas mensais, conforme o parâmetro estabelecido na <ato_normativo_tcu tipo="Decisão Normativa" numero="189" ano="2020" >Decisão Normativa TCU 189/2020</ato_normativo_tcu>.
+A cobrança judicial deve substituir o desconto em folha de pagamento ou em benefício previdenciário quando o valor mensal passível de consignação, observados os limites legais, for insuficiente para quitar a dívida em prazo razoável, especialmente quando a quitação exigir mais de 36 parcelas mensais, conforme o parâmetro estabelecido na Decisão Normativa TCU 189/2020 .
 
 ## Boletim 607/2026
 
@@ -36,7 +36,7 @@ Nas indicações realizadas por empresas públicas e sociedades de economia mist
 
 (Agravo, Relator Ministro Antonio Anastasia)
 
-A edição do acórdão não afasta, por si só, a restrição de acesso a documentos sigilosos utilizados para o julgamento do processo, pois a garantia de vista aos elementos que fundamentaram o ato decisório (art. 4º, § 8º, da <ato_normativo_tcu tipo="Resolução" numero="249" ano="2012" >Resolução TCU 249/2012</ato_normativo_tcu>) não alcança informações classificadas como sigilosas por pessoa física ou jurídica externa ao TCU. Nessas situações, cabe ao Tribunal, na condição de custodiante, manter a classificação atribuída na origem e restringir o acesso a pessoas que tenham necessidade de conhecê-la (arts. 6º e 17 da <ato_normativo_tcu tipo="Resolução" numero="294" ano="2018" >Resolução TCU 294/2018</ato_normativo_tcu>), uma vez que não há previsão para que o TCU reclassifique informações produzidas por terceiros.
+A edição do acórdão não afasta, por si só, a restrição de acesso a documentos sigilosos utilizados para o julgamento do processo, pois a garantia de vista aos elementos que fundamentaram o ato decisório (art. 4º, § 8º, da Resolução TCU 249/2012 ) não alcança informações classificadas como sigilosas por pessoa física ou jurídica externa ao TCU. Nessas situações, cabe ao Tribunal, na condição de custodiante, manter a classificação atribuída na origem e restringir o acesso a pessoas que tenham necessidade de conhecê-la (arts. 6º e 17 da Resolução TCU 294/2018 ), uma vez que não há previsão para que o TCU reclassifique informações produzidas por terceiros.
 
 ## Boletim 602/2026
 
@@ -72,7 +72,7 @@ Na apreciação de ato de concessão, a existência de erro no cálculo do benef
 
 (Tomada de Contas Especial, Relator Ministro Antonio Anastasia)
 
-A comprovada contribuição para a pesquisa nacional, pela aplicação dos conhecimentos adquiridos no exterior em atividades que beneficiaram o Brasil, pode conduzir à regularidade com ressalvas das contas do bolsista, ainda que não cumprido o período de permanência no país exigido no termo de concessão da bolsa de estudos. 
+A comprovada contribuição para a pesquisa nacional, pela aplicação dos conhecimentos adquiridos no exterior em atividades que beneficiaram o Brasil, pode conduzir à regularidade com ressalvas das contas do bolsista, ainda que não cumprido o período de permanência no país exigido no termo de concessão da bolsa de estudos.
 
 ## Boletim 599/2026
 
@@ -94,7 +94,7 @@ Os efeitos de decisão judicial em ação coletiva ordinária movida por associa
 
 (Aposentadoria, Relator Ministro Augusto Nardes)
 
-A Gratificação de Atividade Judiciária (GAJ) não pode integrar a base de cálculo de rubricas remuneratórias geradas a partir da incidência de percentuais sobre o valor do vencimento básico, pois aquela parcela não tem natureza de vencimento, mas sim de gratificação (arts. 40 e 41 da Lei 8.112/1990). 
+A Gratificação de Atividade Judiciária (GAJ) não pode integrar a base de cálculo de rubricas remuneratórias geradas a partir da incidência de percentuais sobre o valor do vencimento básico, pois aquela parcela não tem natureza de vencimento, mas sim de gratificação (arts. 40 e 41 da Lei 8.112/1990).
 
 ## Boletim 597/2026
 
@@ -102,7 +102,7 @@ A Gratificação de Atividade Judiciária (GAJ) não pode integrar a base de cá
 
 (Aposentadoria, Relator Ministro Walton Alencar Rodrigues)
 
-O alcance de decisão judicial em mandado de segurança coletivo impetrado por associação civil sobre atos sujeitos a registro independe de autorização expressa dos associados para que a entidade os represente na demanda judicial, de relação nominal dos filiados na petição inicial ou de filiação anterior à data da impetração, pois, nessa situação, ocorre a substituição processual (Tema 1.119 da Repercussão Geral do STF). 
+O alcance de decisão judicial em mandado de segurança coletivo impetrado por associação civil sobre atos sujeitos a registro independe de autorização expressa dos associados para que a entidade os represente na demanda judicial, de relação nominal dos filiados na petição inicial ou de filiação anterior à data da impetração, pois, nessa situação, ocorre a substituição processual (Tema 1.119 da Repercussão Geral do STF).
 
 ## Boletim 595/2026
 
@@ -121,8 +121,6 @@ O plano de ações compensatórias previsto no art. 28 da LC 195/2022 (Lei Paulo
 ## Boletim 594/2026
 
 ### Acórdão 1869/2026 — Plenário
-
-(None, Relator None)
 
 Os sindicatos possuem legitimidade para representar ao TCU no exercício da prerrogativa de colaborar com o Estado e com órgãos técnicos e consultivos no estudo e na solução de problemas relacionados às suas áreas de atuação (art. 237, inciso VII, do Regimento Interno do TCU c/c art. 3º do Decreto-Lei 1.402/1939).
 
@@ -284,7 +282,7 @@ Na adoção dos critérios de julgamento melhor técnica ou técnica e preço, n
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-Não cabe aplicação de nova pena de inabilitação para o exercício de cargo ou função pública (art. 60 da Lei 8.443/1992) a quem já sofreu tal punição por ilícitos praticados em conjunto, a fim de se evitar que um mesmo contexto fático de prática de ilicitudes atraia a aplicação de penas distintas em consequência da forma ou da solução processual pela qual decorreu a apuração dos fatos, o que iria de encontro ao princípio constitucional da individualização da pena (art. 5º, inciso XLVI, da Constituição Federal). 
+Não cabe aplicação de nova pena de inabilitação para o exercício de cargo ou função pública (art. 60 da Lei 8.443/1992) a quem já sofreu tal punição por ilícitos praticados em conjunto, a fim de se evitar que um mesmo contexto fático de prática de ilicitudes atraia a aplicação de penas distintas em consequência da forma ou da solução processual pela qual decorreu a apuração dos fatos, o que iria de encontro ao princípio constitucional da individualização da pena (art. 5º, inciso XLVI, da Constituição Federal).
 
 ### Acórdão 2950/2025 — Plenário
 
@@ -320,7 +318,7 @@ Diante da ausência de detalhamento da formação de preços do objeto contratad
 
 (Aposentadoria, Relator Ministro Benjamin Zymler)
 
-É irregular a contagem de tempo de efetivo exercício de cargo ou função comissionada que considera o interstício de 360 dias para fins de incorporação de cada quinto ou décimo de função. A contagem do tempo de serviço é feita em dias e posteriormente convertida em anos, considerado cada ano como o intervalo de 365 dias (art. 101 da Lei 8.112/1990). 
+É irregular a contagem de tempo de efetivo exercício de cargo ou função comissionada que considera o interstício de 360 dias para fins de incorporação de cada quinto ou décimo de função. A contagem do tempo de serviço é feita em dias e posteriormente convertida em anos, considerado cada ano como o intervalo de 365 dias (art. 101 da Lei 8.112/1990).
 
 ## Boletim 565/2025
 
@@ -512,7 +510,7 @@ O instrumento recursal do agravo não se presta a provocar a antecipação do ju
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-A boa-fé, no âmbito dos processos do TCU, não decorre de presunção legal geral. Deve estar corroborada em contexto fático e de condutas propício ao reconhecimento dessa condição em favor dos responsáveis. 
+A boa-fé, no âmbito dos processos do TCU, não decorre de presunção legal geral. Deve estar corroborada em contexto fático e de condutas propício ao reconhecimento dessa condição em favor dos responsáveis.
 
 ## Boletim 547/2025
 
@@ -528,13 +526,11 @@ As empresas estatais devem divulgar, em seu sítio eletrônico, de forma clara, 
 
 (Tomada de Contas Especial, Relator Ministro Walton Alencar Rodrigues)
 
-A situação de "baixa" de empresa no Sistema CNPJ da Receita Federal não indica, necessariamente, o fim da personalidade jurídica, que somente ocorre após a liquidação da sociedade e o cancelamento de sua inscrição no órgão competente (art. 51 do Código Civil). Na ausência de provas de sua liquidação, a pessoa jurídica pode ser responsabilizada pelo TCU. 
+A situação de "baixa" de empresa no Sistema CNPJ da Receita Federal não indica, necessariamente, o fim da personalidade jurídica, que somente ocorre após a liquidação da sociedade e o cancelamento de sua inscrição no órgão competente (art. 51 do Código Civil). Na ausência de provas de sua liquidação, a pessoa jurídica pode ser responsabilizada pelo TCU.
 
 ## Boletim 545/2025
 
 ### Acórdão 1348/2025 — Plenário
-
-(None, Relator None)
 
 Havendo regramento especial que estabeleça, para determinada entidade ou contexto, mecanismo para solução consensual de conflitos entre a Administração e os interessados, a sua utilização deve ser privilegiada em detrimento da aplicação direta do art. 26 da Lindb (Decreto-Lei 4.657/1942), por esta se tratar de norma geral.
 
@@ -544,7 +540,7 @@ Havendo regramento especial que estabeleça, para determinada entidade ou contex
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-O instituto da desconsideração da personalidade jurídica deve incidir sobre os administradores e sócios que tenham algum poder de decisão na empresa, não alcançando, em regra, os sócios cotistas, exceto nas situações em que fica patente que estes também se valeram de forma abusiva da sociedade empresária para tomar parte nas práticas irregulares. 
+O instituto da desconsideração da personalidade jurídica deve incidir sobre os administradores e sócios que tenham algum poder de decisão na empresa, não alcançando, em regra, os sócios cotistas, exceto nas situações em que fica patente que estes também se valeram de forma abusiva da sociedade empresária para tomar parte nas práticas irregulares.
 
 ## Boletim 541/2025
 
@@ -608,7 +604,7 @@ A correção ou a retroação de referenciais de preços por longos períodos n�
 
 (Pedido de Reexame, Relator Ministro Antonio Anastasia)
 
-Não se conhece de pedido de reexame contra acórdão que, em face da existência de decisão judicial transitada em julgado, apenas ordena o registro de ato de pessoal, sem determinações corretivas, ainda que acompanhado de juízo formal de ilegalidade (art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="353" ano="2023" >Resolução TCU 353/2023</ato_normativo_tcu>), pois ausente o interesse de agir.
+Não se conhece de pedido de reexame contra acórdão que, em face da existência de decisão judicial transitada em julgado, apenas ordena o registro de ato de pessoal, sem determinações corretivas, ainda que acompanhado de juízo formal de ilegalidade (art. 7º, inciso II, da Resolução TCU 353/2023 ), pois ausente o interesse de agir.
 
 ## Boletim 535/2025
 
@@ -652,7 +648,7 @@ Na aplicação de sanções, o TCU deve considerar a natureza e a gravidade da i
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-Para fins do exercício do poder sancionatório do TCU, considera-se erro grosseiro (art. 28 do Decreto-lei 4.657/1942 - Lindb) aquele que pode ser percebido por pessoa com diligência abaixo do normal ou que pode ser evitado por pessoa com nível de atenção aquém do ordinário, decorrente de grave inobservância de dever de cuidado. 
+Para fins do exercício do poder sancionatório do TCU, considera-se erro grosseiro (art. 28 do Decreto-lei 4.657/1942 - Lindb) aquele que pode ser percebido por pessoa com diligência abaixo do normal ou que pode ser evitado por pessoa com nível de atenção aquém do ordinário, decorrente de grave inobservância de dever de cuidado.
 
 ## Boletim 531/2025
 
@@ -676,7 +672,7 @@ A comprovação da prestação de serviços constantes de atestado de capacidade
 
 (Embargos de Declaração, Relator Ministro Jorge Oliveira)
 
-O TCU é competente para fiscalizar, direta ou indiretamente, as entidades fechadas de previdência complementar patrocinadas pela União, pelas sociedades de economia mista e pelas empresas públicas federais. Essa competência, entretanto, não elimina nem se sobrepõe a outros controles previstos no ordenamento jurídico, como o realizado pelos entes patrocinadores e pela Superintendência Nacional de Previdência Complementar (Previc). 
+O TCU é competente para fiscalizar, direta ou indiretamente, as entidades fechadas de previdência complementar patrocinadas pela União, pelas sociedades de economia mista e pelas empresas públicas federais. Essa competência, entretanto, não elimina nem se sobrepõe a outros controles previstos no ordenamento jurídico, como o realizado pelos entes patrocinadores e pela Superintendência Nacional de Previdência Complementar (Previc).
 
 ### Acórdão 968/2025 — Segunda Câmara
 
@@ -814,7 +810,7 @@ Para concessão de anuênio, não se admite computar tempo de serviço prestado 
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Weder de Oliveira)
 
-Não compete ao TCU atuar em casos de inadimplência de particulares, pessoas físicas ou jurídicas, no pagamento de serviços a eles prestados por órgãos ou entidades da Administração Pública. A cobrança de dívidas oriundas de relações comerciais inadimplidas deve ser feita por meio dos instrumentos próprios disponíveis para os agentes públicos. 
+Não compete ao TCU atuar em casos de inadimplência de particulares, pessoas físicas ou jurídicas, no pagamento de serviços a eles prestados por órgãos ou entidades da Administração Pública. A cobrança de dívidas oriundas de relações comerciais inadimplidas deve ser feita por meio dos instrumentos próprios disponíveis para os agentes públicos.
 
 ### Acórdão 9011/2024 — Primeira Câmara
 
@@ -840,7 +836,7 @@ Não compete ao TCU atuar em casos de inadimplência de particulares, pessoas f�
 
 (Pedido de Reexame, Relator Ministro Vital do Rêgo)
 
-Os efeitos de decisão judicial em ação movida por sindicato sobre atos sujeitos a registro não alcançam o interessado que, embora pertença à categoria profissional defendida pela entidade, não conste de relação expressa de substituídos juntada à inicial da demanda. Não obstante possua legitimidade para atuar como substituto processual, representando judicialmente toda a respectiva classe trabalhadora (art. 8º, inciso III, da Constituição Federal), independentemente de autorização dos substituídos (Tema 823 da Repercussão Geral do STF), o sindicato pode optar pelo ajuizamento de ação em nome apenas de alguns integrantes da categoria. 
+Os efeitos de decisão judicial em ação movida por sindicato sobre atos sujeitos a registro não alcançam o interessado que, embora pertença à categoria profissional defendida pela entidade, não conste de relação expressa de substituídos juntada à inicial da demanda. Não obstante possua legitimidade para atuar como substituto processual, representando judicialmente toda a respectiva classe trabalhadora (art. 8º, inciso III, da Constituição Federal), independentemente de autorização dos substituídos (Tema 823 da Repercussão Geral do STF), o sindicato pode optar pelo ajuizamento de ação em nome apenas de alguns integrantes da categoria.
 
 ## Boletim 514/2024
 
@@ -924,7 +920,7 @@ A vedação a indicação para o conselho de administração e para a diretoria 
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A revelia do ente federado conduz ao julgamento do mérito de suas contas, afastando-se eventual possibilidade de concessão de novo e improrrogável prazo para que recolha o valor devido (art. 12, §§ 1º e 2º, da Lei 8.443/1992). 
+A revelia do ente federado conduz ao julgamento do mérito de suas contas, afastando-se eventual possibilidade de concessão de novo e improrrogável prazo para que recolha o valor devido (art. 12, §§ 1º e 2º, da Lei 8.443/1992).
 
 ## Boletim 507/2024
 
@@ -944,13 +940,9 @@ A empreitada por preço unitário (art. 6º, inciso XXVIII, da Lei 14.133/2021) 
 
 ### Acórdão 1584/2024 — Plenário
 
-(None, Relator None)
-
 A competência do TCU não alcança os atos de indicação e nomeação, pelo Presidente da República e sujeitos à aprovação pelo Senado Federal, de dirigentes de agências reguladoras, pois se trata de atos complexos de caráter essencialmente político, inseridos nas competências privativas do Presidente da República e do Senado Federal.
 
 ### Acórdão 1585/2024 — Plenário
-
-(None, Relator None)
 
 Não há fundamentação jurídica para caracterização de presentes recebidos por Presidentes da República no exercício do mandato como bens públicos, diante da ausência de lei específica que discipline a matéria, o que inviabiliza a expedição de determinação, pelo TCU, para sua incorporação ao patrimônio público.
 
@@ -964,7 +956,7 @@ Admite-se, nas contratações por postos de serviço regidas pela Lei 14.133/202
 
 (Aposentadoria, Relator Ministro Vital do Rêgo)
 
-Reconhecida pelo TCU irregularidade em ato tacitamente registrado com possibilidade de revisão de ofício, pode ser dispensada a realização desse procedimento nos casos em que houver decisão judicial apta a sustentar, em caráter permanente, os efeitos financeiros do ato irregular, pois, em tal situação, o desfecho da revisão de ofício será nos termos previstos no art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="353" ano="2023" >Resolução TCU 353/2023</ato_normativo_tcu>, - registro do ato, a despeito de considerá-lo ilegal -, cujo efeito prático é o mesmo do registro tácito.
+Reconhecida pelo TCU irregularidade em ato tacitamente registrado com possibilidade de revisão de ofício, pode ser dispensada a realização desse procedimento nos casos em que houver decisão judicial apta a sustentar, em caráter permanente, os efeitos financeiros do ato irregular, pois, em tal situação, o desfecho da revisão de ofício será nos termos previstos no art. 7º, inciso II, da Resolução TCU 353/2023 , - registro do ato, a despeito de considerá-lo ilegal -, cujo efeito prático é o mesmo do registro tácito.
 
 ## Boletim 505/2024
 
@@ -972,7 +964,7 @@ Reconhecida pelo TCU irregularidade em ato tacitamente registrado com possibilid
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-Cabe ao TCU, no julgamento de contas anuais, examinar a gestão como um todo, de forma a verificar se eventuais irregularidades não elididas, inclusive as apuradas no âmbito de processos conexos, analisadas em conjunto com o universo dos atos praticados pelo gestor ao longo do exercício, são graves o suficiente para macular as suas contas. 
+Cabe ao TCU, no julgamento de contas anuais, examinar a gestão como um todo, de forma a verificar se eventuais irregularidades não elididas, inclusive as apuradas no âmbito de processos conexos, analisadas em conjunto com o universo dos atos praticados pelo gestor ao longo do exercício, são graves o suficiente para macular as suas contas.
 
 ## Boletim 504/2024
 
@@ -1014,13 +1006,13 @@ Os efeitos de decisão judicial em ação coletiva ordinária movida por associa
 
 (Recurso de Reconsideração, Relator Ministro Jhonatan de Jesus)
 
-A absolvição penal por atipicidade de conduta (art. 386, III, do Código de Processo Penal) não afasta a responsabilidade administrativa do gestor perante o TCU, em face do princípio da independência de instâncias. Tal responsabilidade só é afastada quando a absolvição penal declara a inexistência do fato ou a negativa de autoria. 
+A absolvição penal por atipicidade de conduta (art. 386, III, do Código de Processo Penal) não afasta a responsabilidade administrativa do gestor perante o TCU, em face do princípio da independência de instâncias. Tal responsabilidade só é afastada quando a absolvição penal declara a inexistência do fato ou a negativa de autoria.
 
 ### Acórdão 3803/2024 — Segunda Câmara
 
 (Pedido de Reexame, Relator Ministro Augusto Nardes)
 
-A existência de decisão judicial não impede a livre apreciação dos atos de concessão pelo TCU, que pode promover a apreciação de mérito pela ilegalidade do ato, em posição contrária ao decidido no âmbito do Poder Judiciário, sem, contudo, determinar a suspensão do pagamento da verba tida por irregular, enquanto protegida por decisão judicial. 
+A existência de decisão judicial não impede a livre apreciação dos atos de concessão pelo TCU, que pode promover a apreciação de mérito pela ilegalidade do ato, em posição contrária ao decidido no âmbito do Poder Judiciário, sem, contudo, determinar a suspensão do pagamento da verba tida por irregular, enquanto protegida por decisão judicial.
 
 ### Acórdão 3804/2024 — Segunda Câmara
 
@@ -1058,7 +1050,7 @@ Parcelas decorrentes de planos econômicos, ainda que concedidas por meio de dec
 
 (Auditoria, Relator Ministro-Substituto Augusto Sherman)
 
-Nos termos de parceria firmados entre a União e Organizações da Sociedade Civil de Interesse Público (Oscips) envolvendo o Programa Cisternas (arts. 11 a 15 da Lei 12.873/2013), deve ser exigida a utilização de contas específicas destinadas à movimentação financeira, tanto por parte das entidades parceiras quanto das executoras (arts. 51 e 53 da Lei 13.019/2014 e art. 41, § 4º, da <ato_normativo_tcu tipo="Portaria" numero="424" ano="2016" >Portaria Interministerial MP/MF/CGU 424/2016</ato_normativo_tcu>).
+Nos termos de parceria firmados entre a União e Organizações da Sociedade Civil de Interesse Público (Oscips) envolvendo o Programa Cisternas (arts. 11 a 15 da Lei 12.873/2013), deve ser exigida a utilização de contas específicas destinadas à movimentação financeira, tanto por parte das entidades parceiras quanto das executoras (arts. 51 e 53 da Lei 13.019/2014 e art. 41, § 4º, da Portaria Interministerial MP/MF/CGU 424/2016 ).
 
 ## Boletim 492/2024
 
@@ -1074,7 +1066,7 @@ São passíveis de classificação no grau de sigilo as informações relativas 
 
 (Tomada de Contas Especial, Relator Ministro Antonio Anastasia)
 
-É nula a citação, bem como nulos são os atos subsequentes a ela relacionados, quando dirigida a empresa em momento posterior à decretação de sua falência. Em tal situação, a comunicação processual deve ser realizada em nome do administrador judicial da massa falida (arts. 22, inciso III, alínea c, e 76, parágrafo único, da Lei 11.101/2005). 
+É nula a citação, bem como nulos são os atos subsequentes a ela relacionados, quando dirigida a empresa em momento posterior à decretação de sua falência. Em tal situação, a comunicação processual deve ser realizada em nome do administrador judicial da massa falida (arts. 22, inciso III, alínea c, e 76, parágrafo único, da Lei 11.101/2005).
 
 ## Boletim 490/2024
 
@@ -1096,7 +1088,7 @@ Os pagamentos efetuados no âmbito de acordos de leniência e de colaboração p
 
 (Reforma, Relator Ministro Jorge Oliveira)
 
-A reforma de militar por incapacidade com proventos calculados com base no soldo correspondente ao grau hierárquico imediato ao que possuir ou que possuía na ativa (art. 110, § 1º, da Lei 6.880/1980) restringe-se aos militares da ativa ou da reserva remunerada, não sendo possível a concessão dessa vantagem aos militares já reformados. 
+A reforma de militar por incapacidade com proventos calculados com base no soldo correspondente ao grau hierárquico imediato ao que possuir ou que possuía na ativa (art. 110, § 1º, da Lei 6.880/1980) restringe-se aos militares da ativa ou da reserva remunerada, não sendo possível a concessão dessa vantagem aos militares já reformados.
 
 ## Boletim 486/2024
 
@@ -1118,19 +1110,19 @@ No âmbito das proposições legislativas, assim como na análise de medidas pro
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-A situação de "baixa" de empresa no Sistema CNPJ da Receita Federal não indica, necessariamente, o fim da personalidade jurídica, que somente ocorre após a liquidação da sociedade e o cancelamento de sua inscrição no órgão competente (art. 51 do Código Civil). Na ausência de provas de sua liquidação, a pessoa jurídica pode ser responsabilizada pelo TCU. 
+A situação de "baixa" de empresa no Sistema CNPJ da Receita Federal não indica, necessariamente, o fim da personalidade jurídica, que somente ocorre após a liquidação da sociedade e o cancelamento de sua inscrição no órgão competente (art. 51 do Código Civil). Na ausência de provas de sua liquidação, a pessoa jurídica pode ser responsabilizada pelo TCU.
 
 ### Acórdão 1565/2024 — Segunda Câmara
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-O erro grosseiro a que alude o art. 28 do Decreto-lei 4.657/1942 (Lei de Introdução às Normas do Direito Brasileiro), incluído pela Lei 13.655/2018, fica configurado quando a conduta do agente público se distancia daquela que seria esperada do administrador médio, avaliada no caso concreto. 
+O erro grosseiro a que alude o art. 28 do Decreto-lei 4.657/1942 (Lei de Introdução às Normas do Direito Brasileiro), incluído pela Lei 13.655/2018, fica configurado quando a conduta do agente público se distancia daquela que seria esperada do administrador médio, avaliada no caso concreto.
 
 ### Acórdão 1567/2024 — Segunda Câmara
 
 (Tomada de Contas Especial, Relator Ministro Antonio Anastasia)
 
-A revelia em processo do TCU não gera presunção de veracidade dos fatos imputados ao responsável, efeito típico do processo civil. Eventual condenação pelo Tribunal deve estar fundamentada em provas que caracterizem a conduta irregular do agente revel. 
+A revelia em processo do TCU não gera presunção de veracidade dos fatos imputados ao responsável, efeito típico do processo civil. Eventual condenação pelo Tribunal deve estar fundamentada em provas que caracterizem a conduta irregular do agente revel.
 
 ## Boletim 484/2024
 
@@ -1144,7 +1136,7 @@ Configura nepotismo a designação de familiar de autoridade de órgão ou entid
 
 (Pedido de Reexame, Relator Ministro Walton Alencar Rodrigues)
 
-É ilegal a inclusão do Adicional de Gestão Educacional (AGE) na base de cálculo de quintos, pois sua instituição pela Lei 9.640/1998 ocorreu após a transformação dos quintos em VPNI pela Lei 9.527/1997. 
+É ilegal a inclusão do Adicional de Gestão Educacional (AGE) na base de cálculo de quintos, pois sua instituição pela Lei 9.640/1998 ocorreu após a transformação dos quintos em VPNI pela Lei 9.527/1997.
 
 ## Boletim 483/2024
 
@@ -1152,7 +1144,7 @@ Configura nepotismo a designação de familiar de autoridade de órgão ou entid
 
 (Pedido de Reexame, Relator Ministro Antonio Anastasia)
 
-É legal a concessão de VPNI decorrente da incorporação de quintos ou décimos de função comissionada de executante de mandados (Analista Judiciário, especialidade Execução de Mandados - Oficial de Justiça Avaliador), assim como o seu pagamento cumulativo com a Gratificação de Atividade Externa (GAE) (art. 16, § 3º, da Lei 11.416/2006). 
+É legal a concessão de VPNI decorrente da incorporação de quintos ou décimos de função comissionada de executante de mandados (Analista Judiciário, especialidade Execução de Mandados - Oficial de Justiça Avaliador), assim como o seu pagamento cumulativo com a Gratificação de Atividade Externa (GAE) (art. 16, § 3º, da Lei 11.416/2006).
 
 ## Boletim 482/2024
 
@@ -1248,13 +1240,13 @@ Não cabe o afastamento nem a atenuação da responsabilidade de autoridade que 
 
 (Acompanhamento, Relator Ministro-Substituto Augusto Sherman)
 
-É vedada a nomeação, para o quadro de funções de confiança das entidades do Sistema S, de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, do presidente ou dos conselheiros, efetivos e suplentes, dos órgãos colegiados dessas entidades, bem como de dirigentes de entidades civis ou sindicais, patronais ou de empregados, vinculados ao sistema, em observância aos princípios administrativos, especialmente os da moralidade, da impessoalidade e da isonomia, aplicáveis aos entes do Sistema S. 
+É vedada a nomeação, para o quadro de funções de confiança das entidades do Sistema S, de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, do presidente ou dos conselheiros, efetivos e suplentes, dos órgãos colegiados dessas entidades, bem como de dirigentes de entidades civis ou sindicais, patronais ou de empregados, vinculados ao sistema, em observância aos princípios administrativos, especialmente os da moralidade, da impessoalidade e da isonomia, aplicáveis aos entes do Sistema S.
 
 ### Acórdão 11674/2023 — Primeira Câmara
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-Incorre no erro grosseiro a que alude o art. 28 do Decreto-lei 4.657/1942 (Lindb), entendido como grave inobservância do dever de cuidado e zelo com a coisa pública, o gestor que falha nas circunstâncias em que não falharia aquele que emprega nível de diligência normal no desempenho de suas funções, considerados os obstáculos e as dificuldades reais apresentados à época da prática do ato impugnado. 
+Incorre no erro grosseiro a que alude o art. 28 do Decreto-lei 4.657/1942 (Lindb), entendido como grave inobservância do dever de cuidado e zelo com a coisa pública, o gestor que falha nas circunstâncias em que não falharia aquele que emprega nível de diligência normal no desempenho de suas funções, considerados os obstáculos e as dificuldades reais apresentados à época da prática do ato impugnado.
 
 ### Acórdão 11692/2023 — Primeira Câmara
 
@@ -1290,7 +1282,7 @@ O dever de prestar contas é pessoal, cabendo ao responsável a obrigação de c
 
 (Solicitação do Congresso Nacional, Relator Ministro Walton Alencar Rodrigues)
 
-Não se conhece de solicitação do Congresso Nacional versando sobre a possibilidade de inclusão de matéria em <ato_normativo_tcu tipo="Instrução Normativa" numero="3" ano="1992" >instrução normativa a ser editada pelo TCU, pois a participação do parlamento no exercício do poder regulamentar conferido ao Tribunal pelo art. 3º da Lei 8.443/1992</ato_normativo_tcu> não foi diretamente prevista nas normas que regulam tais solicitações (arts. 71, inciso IV, e 72, § 1º, da Constituição Federal; arts. 1º, inciso II, e 38 da Lei 8.443/1992; art. 1º, incisos II, III, IV e V, do Regimento Interno do TCU; e art. 3º da <ato_normativo_tcu tipo="Resolução" numero="215" ano="2008" >Resolução TCU 215/2008</ato_normativo_tcu>).
+Não se conhece de solicitação do Congresso Nacional versando sobre a possibilidade de inclusão de matéria em instrução normativa a ser editada pelo TCU, pois a participação do parlamento no exercício do poder regulamentar conferido ao Tribunal pelo art. 3º da Lei 8.443/1992 não foi diretamente prevista nas normas que regulam tais solicitações (arts. 71, inciso IV, e 72, § 1º, da Constituição Federal; arts. 1º, inciso II, e 38 da Lei 8.443/1992; art. 1º, incisos II, III, IV e V, do Regimento Interno do TCU; e art. 3º da Resolução TCU 215/2008 ).
 
 ## Boletim 466/2023
 
@@ -1315,8 +1307,6 @@ Parcelas decorrentes de planos econômicos, ainda que concedidas por meio de dec
 ## Boletim 463/2023
 
 ### Acórdão 1797/2023 — Plenário
-
-(None, Relator None)
 
 No âmbito de acordo de solução consensual (IN TCU 91/2022) subscrito por jurisdicionados, o TCU atua como instância homologadora, subscrevendo o acordo e deliberando em juízo de juridicidade amplo, tanto ratificando a legalidade do objeto da negociação quanto a sua motivação, em termos de conveniência e oportunidade, visando ao atendimento do interesse público primário. Trata-se de controle concomitante excepcionalíssimo, pari passu com o ato controlado, necessário para conferir estabilidade à emanação de vontades, em direito material, amplificando a segurança jurídica do negócio.
 
@@ -1426,7 +1416,7 @@ O TCU não tem competência para fiscalizar atos relativos à organização e ao
 
 (Representação, Relator Ministro Benjamin Zymler)
 
-Os administradores da Eletrobras com poderes societários advindos da parcela de ações detidas pela União, ou os representantes da União da assembleia-geral, ou, ainda, aqueles que tenham o poder de indicar os interesses da União a serem levados em assembleia-geral podem ser sancionados pelo TCU, com base nos artigos 58 ou 60 da Lei 8.443/1992, em face de condutas omissivas ou comissivas irregulares praticadas em revelia aos seus deveres fiduciários estabelecidos na Lei 6.404/1976, redundando em ato de gestão ruinosa ou de liberalidade às custas da companhia, podendo, ademais, no caso de atos praticados anteriormente à privatização da empresa, terem suas contas julgadas irregulares. (ENTENDIMENTO ALTERADO PELO <acordao_decisao_tcu colegiado="Plenário" numero="2352" ano="2023" >ACÓRDÃO 2352/2023-PLENÁRIO</acordao_decisao_tcu>)
+Os administradores da Eletrobras com poderes societários advindos da parcela de ações detidas pela União, ou os representantes da União da assembleia-geral, ou, ainda, aqueles que tenham o poder de indicar os interesses da União a serem levados em assembleia-geral podem ser sancionados pelo TCU, com base nos artigos 58 ou 60 da Lei 8.443/1992, em face de condutas omissivas ou comissivas irregulares praticadas em revelia aos seus deveres fiduciários estabelecidos na Lei 6.404/1976, redundando em ato de gestão ruinosa ou de liberalidade às custas da companhia, podendo, ademais, no caso de atos praticados anteriormente à privatização da empresa, terem suas contas julgadas irregulares. (ENTENDIMENTO ALTERADO PELO ACÓRDÃO 2352/2023-PLENÁRIO )
 
 ## Boletim 450/2023
 
@@ -1454,7 +1444,7 @@ A recepção da correspondência por funcionário do condomínio onde se localiz
 
 (Representação, Relator Ministro-Substituto Marcos Bemquerer)
 
-O dever de observância à hierarquia militar não elide a responsabilidade do agente pela prática de irregularidades decorrentes do cumprimento de ordens manifestamente ilegais. 
+O dever de observância à hierarquia militar não elide a responsabilidade do agente pela prática de irregularidades decorrentes do cumprimento de ordens manifestamente ilegais.
 
 ## Boletim 448/2023
 
@@ -1462,7 +1452,7 @@ O dever de observância à hierarquia militar não elide a responsabilidade do a
 
 (Aposentadoria, Relator Ministro Jhonatan de Jesus)
 
-O alcance de decisão judicial em mandado de segurança coletivo impetrado por associação civil sobre atos sujeitos a registro, ao contrário do que ocorre com ações civis ordinárias, independe de autorização expressa dos associados para que a entidade os represente na demanda judicial, de relação nominal dos filiados na petição inicial ou de filiação anterior à data da impetração, pois, nessa situação, ocorre a substituição processual prevista no art. 5º, inciso LXX, alínea b, da Constituição Federal. 
+O alcance de decisão judicial em mandado de segurança coletivo impetrado por associação civil sobre atos sujeitos a registro, ao contrário do que ocorre com ações civis ordinárias, independe de autorização expressa dos associados para que a entidade os represente na demanda judicial, de relação nominal dos filiados na petição inicial ou de filiação anterior à data da impetração, pois, nessa situação, ocorre a substituição processual prevista no art. 5º, inciso LXX, alínea b, da Constituição Federal.
 
 ## Boletim 447/2023
 
@@ -1494,7 +1484,7 @@ Em licitações regidas pela Lei 12.462/2011 (RDC), é ilegal a exigência edita
 
 (Pedido de Reexame, Relator Ministro Benjamin Zymler)
 
-A existência de decisão judicial transitada em julgado, reconhecendo ao interessado o direito ao recebimento de parcela considerada indevida pelo TCU, não impede a apreciação pela ilegalidade do ato de concessão e, a despeito do princípio da independência das instâncias, o seu registro pelo Tribunal (art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="353" ano="2023" >Resolução TCU 353/2023</ato_normativo_tcu>).
+A existência de decisão judicial transitada em julgado, reconhecendo ao interessado o direito ao recebimento de parcela considerada indevida pelo TCU, não impede a apreciação pela ilegalidade do ato de concessão e, a despeito do princípio da independência das instâncias, o seu registro pelo Tribunal (art. 7º, inciso II, da Resolução TCU 353/2023 ).
 
 ## Boletim 441/2023
 
@@ -1532,7 +1522,7 @@ Em licitações para prestação de serviços de administração, intermediaçã
 
 (Representação, Relator Ministro Antonio Anastasia)
 
-O recebimento de presente de uso pessoal com elevado valor comercial por agente público em missão diplomática não se enquadra na exceção prevista no art. 9º do Código de Conduta da Alta Administração Federal e no item 2, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="3" ano="2000" >Resolução 3/2000 da Comissão de Ética Pública, e contraria o princípio da moralidade (art. 37, caput, da Constituição Federal), cabendo a entrega do bem nos termos do art. 18 do Decreto 10.889/2021</ato_normativo_tcu> c/c o item 3 da mencionada resolução.
+O recebimento de presente de uso pessoal com elevado valor comercial por agente público em missão diplomática não se enquadra na exceção prevista no art. 9º do Código de Conduta da Alta Administração Federal e no item 2, inciso II, da Resolução 3/2000 da Comissão de Ética Pública, e contraria o princípio da moralidade (art. 37, caput, da Constituição Federal), cabendo a entrega do bem nos termos do art. 18 do Decreto 10.889/2021 c/c o item 3 da mencionada resolução.
 
 ## Boletim 436/2023
 
@@ -1574,7 +1564,7 @@ A presença de deficiência, por si só, não deve ser requisito suficiente para
 
 (Representação, Relator Ministro Vital do Rêgo)
 
-O relator não precisa se pronunciar sobre elementos adicionais apresentados por representante que não integre a relação processual como parte interessada, podendo, entretanto, acolher tais elementos como contribuições ao deslinde dos fatos, caso pertinentes. 
+O relator não precisa se pronunciar sobre elementos adicionais apresentados por representante que não integre a relação processual como parte interessada, podendo, entretanto, acolher tais elementos como contribuições ao deslinde dos fatos, caso pertinentes.
 
 ### Acórdão 109/2023 — Plenário
 
@@ -1602,13 +1592,13 @@ As empresas estatais devem divulgar, por meio de suas páginas na Internet, info
 
 (Pensão Militar, Relator Ministro Jorge Oliveira)
 
-A reforma de militar por incapacidade com proventos calculados com base no soldo correspondente ao grau hierárquico imediato ao que possuir ou que possuía na ativa (art. 110, § 1º, da Lei 6.880/1980) restringe-se aos militares da ativa ou da reserva remunerada, não sendo possível a concessão dessa vantagem aos militares já reformados. 
+A reforma de militar por incapacidade com proventos calculados com base no soldo correspondente ao grau hierárquico imediato ao que possuir ou que possuía na ativa (art. 110, § 1º, da Lei 6.880/1980) restringe-se aos militares da ativa ou da reserva remunerada, não sendo possível a concessão dessa vantagem aos militares já reformados.
 
 ### Acórdão 2798/2022 — Plenário
 
 (Representação, Relator Ministro-Substituto Augusto Sherman)
 
-Não compete ao TCU reclassificar o nível de acesso a informações qualificadas como sigilosas por órgão jurisdicionado, tampouco atuar como instância recursal de pedidos de acesso à informação. Todavia, em caso de ilegalidade na prática do ato de classificação da informação ou de inobservância de procedimento prescrito em lei, pode o Tribunal assinar prazo para anulação do ato (art. 71, inciso IX, da Constituição Federal). 
+Não compete ao TCU reclassificar o nível de acesso a informações qualificadas como sigilosas por órgão jurisdicionado, tampouco atuar como instância recursal de pedidos de acesso à informação. Todavia, em caso de ilegalidade na prática do ato de classificação da informação ou de inobservância de procedimento prescrito em lei, pode o Tribunal assinar prazo para anulação do ato (art. 71, inciso IX, da Constituição Federal).
 
 ## Boletim 430/2023
 
@@ -1670,7 +1660,7 @@ O militar da reserva remunerada beneficiário de proventos calculados sobre o po
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A situação de "baixa" de empresa no Sistema CNPJ da Receita Federal não indica, necessariamente, o fim da personalidade jurídica, que somente ocorre após a liquidação da sociedade e o cancelamento de sua inscrição no órgão competente (art. 51 do Código Civil). Na ausência de provas de sua liquidação, a pessoa jurídica pode ser responsabilizada pelo TCU. 
+A situação de "baixa" de empresa no Sistema CNPJ da Receita Federal não indica, necessariamente, o fim da personalidade jurídica, que somente ocorre após a liquidação da sociedade e o cancelamento de sua inscrição no órgão competente (art. 51 do Código Civil). Na ausência de provas de sua liquidação, a pessoa jurídica pode ser responsabilizada pelo TCU.
 
 ## Boletim 423/2022
 
@@ -1678,7 +1668,7 @@ A situação de "baixa" de empresa no Sistema CNPJ da Receita Federal não indic
 
 (Pensão Militar, Relator Ministro Vital do Rêgo)
 
-O tempo laborado no serviço público civil pode ser computado pelo militar para fins de contagem de tempo para a reserva, mas não para a concessão de adicional por tempo de serviço, por força de disposição legal (art. 137, inciso I e § 1º, da Lei 6.880/1980). 
+O tempo laborado no serviço público civil pode ser computado pelo militar para fins de contagem de tempo para a reserva, mas não para a concessão de adicional por tempo de serviço, por força de disposição legal (art. 137, inciso I e § 1º, da Lei 6.880/1980).
 
 ## Boletim 422/2022
 
@@ -1694,7 +1684,7 @@ O tempo laborado no serviço público civil pode ser computado pelo militar para
 
 (Aposentadoria, Relator Ministro-Substituto Weder de Oliveira)
 
-Os efeitos de decisão judicial em ação ordinária movida por associação civil sobre atos sujeitos a registro somente alcançam os interessados que: i) se encontravam filiados à entidade na data de protocolo da ação; e ii) tenham apresentado autorização expressa para que a entidade os representasse na demanda judicial. 
+Os efeitos de decisão judicial em ação ordinária movida por associação civil sobre atos sujeitos a registro somente alcançam os interessados que: i) se encontravam filiados à entidade na data de protocolo da ação; e ii) tenham apresentado autorização expressa para que a entidade os representasse na demanda judicial.
 
 ## Boletim 420/2022
 
@@ -1768,8 +1758,6 @@ Configura má-fé do interessado a omissão de informação sabidamente relevant
 
 ### Acórdão 1735/2022 — Plenário
 
-(None, Relator None)
-
 Não compete ao TCU reclassificar o nível de acesso a informações qualificadas como sigilosas por órgão jurisdicionado, tampouco atuar como instância recursal de pedidos de acesso à informação. Todavia, em caso de ilegalidade na prática do ato de classificação da informação ou de inobservância de procedimento prescrito em lei, pode o Tribunal assinar prazo para anulação do ato (art. 71, inciso IX, da Constituição Federal).
 
 ### Acórdão 4166/2022 — Primeira Câmara
@@ -1800,7 +1788,7 @@ A incorporação nos proventos de gratificação de raios X é legal, com base n
 
 (Recurso de Revisão, Relator Ministro Antonio Anastasia)
 
-Considera-se inválida citação encaminhada ao endereço constante da base de dados do Sistema CPF, da Receita Federal, quando comprovada mudança de domicílio do responsável ocorrida antes da comunicação processual e da atualização anual obrigatória de endereço no referido sistema, quando da declaração de imposto de renda. 
+Considera-se inválida citação encaminhada ao endereço constante da base de dados do Sistema CPF, da Receita Federal, quando comprovada mudança de domicílio do responsável ocorrida antes da comunicação processual e da atualização anual obrigatória de endereço no referido sistema, quando da declaração de imposto de renda.
 
 ## Boletim 408/2022
 
@@ -1814,7 +1802,7 @@ Considera-se inválida citação encaminhada ao endereço constante da base de d
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A revelia do ente federado conduz ao julgamento do mérito de suas contas, afastando-se eventual possibilidade de concessão de novo e improrrogável prazo para que recolha o valor devido (art. 12, §§ 1º e 2º, da Lei 8.443/1992). 
+A revelia do ente federado conduz ao julgamento do mérito de suas contas, afastando-se eventual possibilidade de concessão de novo e improrrogável prazo para que recolha o valor devido (art. 12, §§ 1º e 2º, da Lei 8.443/1992).
 
 ## Boletim 406/2022
 
@@ -1822,7 +1810,7 @@ A revelia do ente federado conduz ao julgamento do mérito de suas contas, afast
 
 (Admissão, Relator Ministro Benjamin Zymler)
 
-Deve ser considerado ilegal, e negado o registro, o ato de admissão, ainda que expedido em cumprimento de decisão judicial, quando constatada a inexistência de vaga formalmente criada e a ausência de previsão orçamentária específica para a contratação. 
+Deve ser considerado ilegal, e negado o registro, o ato de admissão, ainda que expedido em cumprimento de decisão judicial, quando constatada a inexistência de vaga formalmente criada e a ausência de previsão orçamentária específica para a contratação.
 
 ### Acórdão 3074/2022 — Segunda Câmara
 
@@ -1866,7 +1854,7 @@ A vedação à aplicação retroativa de nova interpretação (art. 2º, parágr
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-Quando o Ministério Público junto ao TCU suscita apenas questão preliminar em seu parecer (art. 62, § 2º, do Regimento Interno do TCU), não se pode exigir dele que se manifeste quanto ao mérito processual, por ser órgão funcionalmente independente, nos termos constitucionais e legais. Caso a preliminar apresentada não seja acolhida, não é obrigatório o retorno dos autos ao órgão ministerial para manifestação de mérito. 
+Quando o Ministério Público junto ao TCU suscita apenas questão preliminar em seu parecer (art. 62, § 2º, do Regimento Interno do TCU), não se pode exigir dele que se manifeste quanto ao mérito processual, por ser órgão funcionalmente independente, nos termos constitucionais e legais. Caso a preliminar apresentada não seja acolhida, não é obrigatório o retorno dos autos ao órgão ministerial para manifestação de mérito.
 
 ## Boletim 400/2022
 
@@ -1882,13 +1870,13 @@ O erro grosseiro a que alude o art. 28 do Decreto-lei 4.657/1942 (Lei de Introdu
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-Os efeitos da desconsideração da personalidade jurídica alcançam não apenas os sócios de direito, mas também os sócios ocultos que exerçam de fato a gerência da pessoa jurídica. 
+Os efeitos da desconsideração da personalidade jurídica alcançam não apenas os sócios de direito, mas também os sócios ocultos que exerçam de fato a gerência da pessoa jurídica.
 
 ### Acórdão 2107/2022 — Primeira Câmara
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-A autorização para pagamento parcelado da importância devida (art. 217 do Regimento Interno do TCU) é uma faculdade do Tribunal, cujo deferimento depende de prévio e expresso requerimento formulado pelo responsável, a ser apreciado pelo relator ou pelo colegiado. 
+A autorização para pagamento parcelado da importância devida (art. 217 do Regimento Interno do TCU) é uma faculdade do Tribunal, cujo deferimento depende de prévio e expresso requerimento formulado pelo responsável, a ser apreciado pelo relator ou pelo colegiado.
 
 ## Boletim 397/2022
 
@@ -1910,7 +1898,7 @@ O dever de observância à hierarquia militar não elide a responsabilidade do a
 
 (Representação, Relator Ministro-Substituto Weder de Oliveira)
 
-É obrigatória a divulgação, em sítio eletrônico oficial, da lista de autoridades solicitantes, e respectivos acompanhantes, de transporte aéreo realizado pela Força Aérea Brasileira (FAB), por força dos arts. 5º e 8º da Lei 12.527/2011 (Lei de Acesso à Informação), art. 20, inciso III, da Lei 7.565/1986 e art. 6º do Decreto 10.267/2020. 
+É obrigatória a divulgação, em sítio eletrônico oficial, da lista de autoridades solicitantes, e respectivos acompanhantes, de transporte aéreo realizado pela Força Aérea Brasileira (FAB), por força dos arts. 5º e 8º da Lei 12.527/2011 (Lei de Acesso à Informação), art. 20, inciso III, da Lei 7.565/1986 e art. 6º do Decreto 10.267/2020.
 
 ### Acórdão 1537/2022 — Segunda Câmara
 
@@ -1922,13 +1910,9 @@ A citação ou, conforme o caso, a audiência realizada pelo TCU é o marco temp
 
 ### Acórdão 684/2022 — Plenário
 
-(None, Relator None)
-
 O Sistema de Proteção Social dos Militares das Forças Armadas (SPSMFA) enquadra-se como programa estatal de natureza atuarial, mas não é formalmente regime previdenciário, em virtude da alteração no art. 40, § 20, in fine, da Constituição Federal, introduzida pela EC 103/2019, e das modificações na Lei 6.880/1980 (Estatuto dos Militares) promovidas pela Lei 13.954/2019, em consonância com a exposição de motivos que fundamentou a referida alteração legislativa.
 
 ### Acórdão 684/2022 — Plenário
-
-(None, Relator None)
 
 Os encargos do Tesouro Nacional com o Sistema de Proteção Social dos Militares das Forças Armadas (SPSMFA), por possuírem natureza atuarial, enquadram-se no art. 4º, § 2º, inciso IV, alínea b, da LC 101/2000 (LRF), devendo, por consequência, atender aos princípios que norteiam o planejamento orçamentário de longo prazo e a gestão fiscal responsável, o que lhes impõe a necessária explicitação em demonstrativos que reflitam as projeções dos gastos mediante a utilização das melhores técnicas atuariais e de premissas biométricas e financeiras, sobre os fluxos de pagamento aos inativos e aos seus pensionistas.
 
@@ -1938,7 +1922,7 @@ Os encargos do Tesouro Nacional com o Sistema de Proteção Social dos Militares
 
 (Embargos de Declaração, Relator Ministro Vital do Rêgo)
 
-A contribuição do patrocinador estatal para plano de benefícios de previdência privada tem como limite a contribuição do participante, inclusive assistido (art. 6º, § 1º, da LC 108/2001), não abrangendo o segurado beneficiário (pensionista ou dependente), conforme conceitos definidos no art. 8º da LC 109/2001. 
+A contribuição do patrocinador estatal para plano de benefícios de previdência privada tem como limite a contribuição do participante, inclusive assistido (art. 6º, § 1º, da LC 108/2001), não abrangendo o segurado beneficiário (pensionista ou dependente), conforme conceitos definidos no art. 8º da LC 109/2001.
 
 ### Acórdão 607/2022 — Plenário
 
@@ -1952,7 +1936,7 @@ A contribuição do patrocinador estatal para plano de benefícios de previdênc
 
 (Recurso de Revisão, Relator Ministro Antonio Anastasia)
 
-A utilização do endereço constante na base de dados da Receita Federal é válida para fins de citação. Compete ao responsável manter seu domicílio atualizado perante os órgãos públicos. 
+A utilização do endereço constante na base de dados da Receita Federal é válida para fins de citação. Compete ao responsável manter seu domicílio atualizado perante os órgãos públicos.
 
 ### Acórdão 533/2022 — Plenário
 
@@ -1988,13 +1972,13 @@ Para fins do exercício do poder sancionatório do TCU, pode ser tipificada como
 
 (Consulta, Relator Ministro-Substituto Augusto Sherman)
 
-Quanto à prorrogação de prazos estipulada pelo art. 12 da Lei 14.017/2020 (Lei Aldir Blanc): a) os prazos que foram suspensos a partir de 16/3/2020 devem ser prorrogados seguindo duas lógicas: a.1) caso seu vencimento original tenha ocorrido no intervalo entre o prazo estabelecido pela <ato_normativo_tcu tipo="Portaria" numero="151" ano="2020" >Portaria-Ancine 151-E/2020</ato_normativo_tcu> (16/3/2020) e a publicação da Lei Aldir Blanc (30/6/2020), a prorrogação de dois anos conferida pela Lei Aldir Blanc deve começar a contar da data de publicação da lei, haja vista o fato de o prazo original já ter se exaurido anteriormente, mas ainda ser alcançado pelo benefício de prorrogação bianual previsto em lei; a.2) caso seu vencimento original tenha ocorrido após a publicação da Lei Aldir Blanc, prevalece a lógica geral da Lei 14.017/2020, de modo que a prorrogação legal de dois anos deve começar a contar da data do vencimento original, independentemente de ter havido suspensão de prazos automática, ou a pedido, em decorrência das medidas derivadas do Decreto Legislativo 6/2020, da <ato_normativo_tcu tipo="Portaria" numero="151" ano="2020" >Portaria Ancine 151-E/2020</ato_normativo_tcu> ou da <ato_normativo_tcu tipo="Resolução" numero="200" ano="2020" >Resolução do Comitê Gestor do Fundo Setorial do Audiovisual (FSA) 200/2020</ato_normativo_tcu>; b) a prorrogação de dois anos deve ser contada a partir do encerramento original de cada um dos prazos de cada um dos projetos, e não da efetiva publicação da Lei Aldir Blanc, com exceção dos casos em que: b.1) o vencimento original tenha ocorrido no intervalo entre o prazo estabelecido pela <ato_normativo_tcu tipo="Portaria" numero="151" ano="2020" >Portaria-Ancine 151-E/2020</ato_normativo_tcu> e a publicação da Lei Aldir Blanc; e b.2) o respectivo projeto tenha sido beneficiado pelas suspensões ou prorrogações decorrentes do Decreto Legislativo 6/2020, da <ato_normativo_tcu tipo="Portaria" numero="151" ano="2020" >Portaria Ancine 151-E/2020</ato_normativo_tcu> ou da <ato_normativo_tcu tipo="Resolução" numero="200" ano="2020" >Resolução do Comitê Gestor do FSA 200/2020</ato_normativo_tcu> (item a.1); c) nos casos indicados nos itens b.1 e b.2, haja vista o vencimento original do prazo ter ocorrido anteriormente à entrada em vigor da Lei Aldir Blanc, a prorrogação bianual prevista em lei começa a contar da própria data da publicação da Lei 14.017/2020.
+Quanto à prorrogação de prazos estipulada pelo art. 12 da Lei 14.017/2020 (Lei Aldir Blanc): a) os prazos que foram suspensos a partir de 16/3/2020 devem ser prorrogados seguindo duas lógicas: a.1) caso seu vencimento original tenha ocorrido no intervalo entre o prazo estabelecido pela Portaria-Ancine 151-E/2020 (16/3/2020) e a publicação da Lei Aldir Blanc (30/6/2020), a prorrogação de dois anos conferida pela Lei Aldir Blanc deve começar a contar da data de publicação da lei, haja vista o fato de o prazo original já ter se exaurido anteriormente, mas ainda ser alcançado pelo benefício de prorrogação bianual previsto em lei; a.2) caso seu vencimento original tenha ocorrido após a publicação da Lei Aldir Blanc, prevalece a lógica geral da Lei 14.017/2020, de modo que a prorrogação legal de dois anos deve começar a contar da data do vencimento original, independentemente de ter havido suspensão de prazos automática, ou a pedido, em decorrência das medidas derivadas do Decreto Legislativo 6/2020, da Portaria Ancine 151-E/2020 ou da Resolução do Comitê Gestor do Fundo Setorial do Audiovisual (FSA) 200/2020 ; b) a prorrogação de dois anos deve ser contada a partir do encerramento original de cada um dos prazos de cada um dos projetos, e não da efetiva publicação da Lei Aldir Blanc, com exceção dos casos em que: b.1) o vencimento original tenha ocorrido no intervalo entre o prazo estabelecido pela Portaria-Ancine 151-E/2020 e a publicação da Lei Aldir Blanc; e b.2) o respectivo projeto tenha sido beneficiado pelas suspensões ou prorrogações decorrentes do Decreto Legislativo 6/2020, da Portaria Ancine 151-E/2020 ou da Resolução do Comitê Gestor do FSA 200/2020 (item a.1); c) nos casos indicados nos itens b.1 e b.2, haja vista o vencimento original do prazo ter ocorrido anteriormente à entrada em vigor da Lei Aldir Blanc, a prorrogação bianual prevista em lei começa a contar da própria data da publicação da Lei 14.017/2020.
 
 ### Acórdão 475/2022 — Segunda Câmara
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-O dever de prestar de contas é pessoal, cabendo ao responsável a obrigação de certificar-se de seu cumprimento, mesmo na hipótese de ter delegado a tarefa a outrem. Eventual delegação de tarefas acessórias ao dever de prestar contas não abrange a responsabilidade pela prestação de contas, que, por princípio, é indelegável. 
+O dever de prestar de contas é pessoal, cabendo ao responsável a obrigação de certificar-se de seu cumprimento, mesmo na hipótese de ter delegado a tarefa a outrem. Eventual delegação de tarefas acessórias ao dever de prestar contas não abrange a responsabilidade pela prestação de contas, que, por princípio, é indelegável.
 
 ## Boletim 388/2022
 
@@ -2016,7 +2000,7 @@ Quando comprovado que o agente não teve responsabilidade efetiva pelas transaç
 
 (Aposentadoria, Relator Ministro Walton Alencar Rodrigues)
 
-Os efeitos de decisão judicial em ação promovida por sindicato sobre atos sujeitos a registro alcançam os integrantes da respectiva categoria, independentemente da existência de autorização expressa ou de juntada da relação nominal dos interessados na demanda judicial, pois os sindicatos possuem legitimidade para defender direitos e interesses da categoria na condição de substitutos processuais (art. 8º, inciso III, da Constituição Federal). 
+Os efeitos de decisão judicial em ação promovida por sindicato sobre atos sujeitos a registro alcançam os integrantes da respectiva categoria, independentemente da existência de autorização expressa ou de juntada da relação nominal dos interessados na demanda judicial, pois os sindicatos possuem legitimidade para defender direitos e interesses da categoria na condição de substitutos processuais (art. 8º, inciso III, da Constituição Federal).
 
 ### Acórdão 96/2022 — Segunda Câmara
 
@@ -2094,7 +2078,7 @@ A exigência de comprovante de qualificação técnica (art. 30 da Lei 8.666/199
 
 (Representação, Relator Ministro-Substituto Marcos Bemquerer)
 
-A participação de associações civis sem fins lucrativos em licitações somente é admitida quando o objeto da avença estiver em conformidade com os objetivos estatutários específicos da entidade. 
+A participação de associações civis sem fins lucrativos em licitações somente é admitida quando o objeto da avença estiver em conformidade com os objetivos estatutários específicos da entidade.
 
 ## Boletim 378/2021
 
@@ -2102,7 +2086,7 @@ A participação de associações civis sem fins lucrativos em licitações some
 
 (Pedido de Reexame, Relator Ministro Vital do Rêgo)
 
-Os pareceres da AGU não vinculam os julgamentos do TCU. Admitir essa vinculação seria afrontar os pilares da separação de poderes, em clara e indevida restrição ao exercício das competências constitucionais conferidas ao TCU e ao Congresso Nacional (arts. 70 e 71 da Constituição Federal), a macular o caráter externo do controle. 
+Os pareceres da AGU não vinculam os julgamentos do TCU. Admitir essa vinculação seria afrontar os pilares da separação de poderes, em clara e indevida restrição ao exercício das competências constitucionais conferidas ao TCU e ao Congresso Nacional (arts. 70 e 71 da Constituição Federal), a macular o caráter externo do controle.
 
 ## Boletim 377/2021
 
@@ -2144,7 +2128,7 @@ Todas as despesas com a realização de concursos públicos devem ser considerad
 
 (Auditoria, Relator Ministro Bruno Dantas)
 
-A vedação, sem justificativa técnica, ao somatório de atestados para comprovar os quantitativos mínimos exigidos na qualificação técnico-operacional contraria os princípios da motivação e da competitividade. 
+A vedação, sem justificativa técnica, ao somatório de atestados para comprovar os quantitativos mínimos exigidos na qualificação técnico-operacional contraria os princípios da motivação e da competitividade.
 
 ### Acórdão 15125/2021 — Primeira Câmara
 
@@ -2164,7 +2148,7 @@ Nos processos em que a Defensoria Pública da União atue como procuradora da pa
 
 (Representação, Relator Ministro Benjamin Zymler)
 
-É irregular a exigência de atendimento a normas técnicas da ABNT, declarações de qualidade, certificações, laudos técnicos e certificados de conformidade sem a demonstração da essencialidade dessas exigências para se garantir a qualidade e o desempenho suficientes do objeto a ser contratado. 
+É irregular a exigência de atendimento a normas técnicas da ABNT, declarações de qualidade, certificações, laudos técnicos e certificados de conformidade sem a demonstração da essencialidade dessas exigências para se garantir a qualidade e o desempenho suficientes do objeto a ser contratado.
 
 ### Acórdão 12342/2021 — Segunda Câmara
 
@@ -2175,8 +2159,6 @@ A ausência de atesto nos documentos fiscais constantes da prestação de contas
 ## Boletim 372/2021
 
 ### Acórdão 2061/2021 — Plenário
-
-(None, Relator None)
 
 O conteúdo de ato administrativo discricionário pode se submeter à apreciação do TCU quando o órgão ou a entidade jurisdicionada afasta-se dos princípios constitucionais implícitos e explícitos a que se submete, entre os quais os da motivação, da eficiência e da economicidade.
 
@@ -2206,7 +2188,7 @@ A revelia em processo do TCU não gera presunção de veracidade dos fatos imput
 
 (Aposentadoria, Relator Ministro Vital do Rêgo)
 
-Os efeitos de decisão judicial em mandado de segurança impetrado por associação civil sobre atos sujeitos a registro somente alcançam os interessados que: i) se encontravam filiados à entidade na data de protocolo do mandado de segurança; e ii) tenham apresentado autorização expressa para que a entidade os representasse na demanda judicial. 
+Os efeitos de decisão judicial em mandado de segurança impetrado por associação civil sobre atos sujeitos a registro somente alcançam os interessados que: i) se encontravam filiados à entidade na data de protocolo do mandado de segurança; e ii) tenham apresentado autorização expressa para que a entidade os representasse na demanda judicial.
 
 ### Acórdão 11018/2021 — Primeira Câmara
 
@@ -2312,7 +2294,7 @@ O alcance de decisão judicial em mandado de segurança coletivo impetrado por a
 
 (Tomada de Contas Especial, Relator Ministro Bruno Dantas)
 
-É licito ao julgador formar seu convencimento com base em prova indiciária quando os indícios são vários, fortes e convergentes, e o responsável não apresenta contraindícios de sua participação nas irregularidades. 
+É licito ao julgador formar seu convencimento com base em prova indiciária quando os indícios são vários, fortes e convergentes, e o responsável não apresenta contraindícios de sua participação nas irregularidades.
 
 ## Boletim 359/2021
 
@@ -2326,13 +2308,9 @@ Não cabe imputação de responsabilidade a agentes políticos quando não há a
 
 ### Acórdão 1208/2021 — Plenário
 
-(None, Relator None)
-
 Aplica-se a cláusula de reserva de plenário (art. 97 da Constituição Federal) a decisão do TCU que, embora não declare expressamente a inconstitucionalidade de lei ou ato normativo do Poder Público, afasta sua incidência, no todo ou em parte.
 
 ### Acórdão 1208/2021 — Plenário
-
-(None, Relator None)
 
 Os empregos criados em decorrência da autorização contida no art. 2º e parágrafos do Decreto 77.242/1976, antes da Constituição de 1998, ao abrigo da CLT, podem ser transformados em cargos efetivos, consoante permissivo do art. 243, § 1º, da Lei 8.112/1990.
 
@@ -2370,7 +2348,7 @@ A reforma por incapacidade definitiva em decorrência de moléstia prevista em l
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-Não comprovada a participação do beneficiário na concessão irregular de benefício previdenciário, fica afastada a responsabilidade do segurado perante o TCU, sem prejuízo da adoção, pelos órgãos competentes, de providências administrativas e/ou judiciais para reaver os valores indevidamente pagos. 
+Não comprovada a participação do beneficiário na concessão irregular de benefício previdenciário, fica afastada a responsabilidade do segurado perante o TCU, sem prejuízo da adoção, pelos órgãos competentes, de providências administrativas e/ou judiciais para reaver os valores indevidamente pagos.
 
 ## Boletim 354/2021
 
@@ -2392,7 +2370,7 @@ Não há óbice à acumulação de duas pensões civis por filho maior inválido
 
 (Pensão Civil, Relator Ministro-Substituto Marcos Bemquerer)
 
-A apresentação de informações falsas com a intenção de induzir a erro a Administração na concessão de benefício previdenciário afasta a boa-fé do interessado. Nesse caso, não se aplica a Súmula TCU 106, ensejando a obrigatoriedade de devolução ao erário de toda importância indevidamente recebida. 
+A apresentação de informações falsas com a intenção de induzir a erro a Administração na concessão de benefício previdenciário afasta a boa-fé do interessado. Nesse caso, não se aplica a Súmula TCU 106, ensejando a obrigatoriedade de devolução ao erário de toda importância indevidamente recebida.
 
 ## Boletim 352/2021
 
@@ -2428,7 +2406,7 @@ A presença de ilegalidade em ato já registrado e sem possibilidade de revisão
 
 (Pedido de Reexame, Relator Ministro Bruno Dantas)
 
-É obrigatória a divulgação da agenda de compromissos públicos dos cargos da alta administração das empresas estatais, em obediência ao art. 11 da Lei 12.813/2013 e conforme requisitos estipulados na <ato_normativo_tcu tipo="Resolução" numero="11" ano="2017" >Resolução 11/2017</ato_normativo_tcu> da Comissão de Ética Pública.
+É obrigatória a divulgação da agenda de compromissos públicos dos cargos da alta administração das empresas estatais, em obediência ao art. 11 da Lei 12.813/2013 e conforme requisitos estipulados na Resolução 11/2017 da Comissão de Ética Pública.
 
 ### Acórdão 724/2021 — Plenário
 
@@ -2442,7 +2420,7 @@ A existência de parecer jurídico não é suficiente para afastar a responsabil
 
 (Pedido de Reexame, Relator Ministro Vital do Rêgo)
 
-São válidas as comunicações processuais entregues, mediante carta registrada com aviso de recebimento, no endereço profissional do responsável, não havendo necessidade de que o recebimento seja feito por ele próprio. 
+São válidas as comunicações processuais entregues, mediante carta registrada com aviso de recebimento, no endereço profissional do responsável, não havendo necessidade de que o recebimento seja feito por ele próprio.
 
 ## Boletim 347/2021
 
@@ -2450,7 +2428,7 @@ São válidas as comunicações processuais entregues, mediante carta registrada
 
 (Aposentadoria, Relator Ministro Vital do Rêgo)
 
-Os efeitos de decisão judicial em ação coletiva movida por associação civil sobre atos sujeitos a registro somente alcançam os interessados que: i) se encontravam filiados à entidade na data de propositura da ação; e ii) tenham apresentado autorização expressa para que a entidade os representasse na demanda judicial. 
+Os efeitos de decisão judicial em ação coletiva movida por associação civil sobre atos sujeitos a registro somente alcançam os interessados que: i) se encontravam filiados à entidade na data de propositura da ação; e ii) tenham apresentado autorização expressa para que a entidade os representasse na demanda judicial.
 
 ## Boletim 346/2021
 
@@ -2486,7 +2464,7 @@ Não se exige que a revisão do ato de pessoal ocorra no prazo decadencial de ci
 
 (Agravo, Relator Ministro Augusto Nardes)
 
-O agravo contra medida cautelar deve se limitar à demonstração da ausência dos pressupostos que ensejaram a sua adoção (fumaça do bom direito e perigo na demora), não se prestando ao exame exaustivo de mérito, em face do caráter de cognição superficial das tutelas cautelares. 
+O agravo contra medida cautelar deve se limitar à demonstração da ausência dos pressupostos que ensejaram a sua adoção (fumaça do bom direito e perigo na demora), não se prestando ao exame exaustivo de mérito, em face do caráter de cognição superficial das tutelas cautelares.
 
 ### Acórdão 241/2021 — Plenário
 
@@ -2520,7 +2498,7 @@ A contagem do prazo de cumprimento das sanções de declaração de inidoneidade
 
 (Representação, Relator Ministro Bruno Dantas)
 
-Para fins de definição da receita corrente líquida (art. 2º, inciso IV, alínea a, da LC 101/2000 - Lei de Responsabilidade Fiscal), o teor do item 9.2.1.1 do <acordao_decisao_tcu colegiado="Plenário" numero="476" ano="2003" >Acórdão 476/2003-TCU-Plenário</acordao_decisao_tcu> deve se restringir aos valores transferidos ou repassados pela União a estados, ao Distrito Federal e a municípios decorrentes da repartição de receita corrente originária do produto da efetiva arrecadação de tributos federais ou de outros ingressos públicos, repartição essa resultante de determinação constitucional ou legal que estabeleça a distribuição de cota ou percentual incidente sobre a respectiva receita corrente.
+Para fins de definição da receita corrente líquida (art. 2º, inciso IV, alínea a, da LC 101/2000 - Lei de Responsabilidade Fiscal), o teor do item 9.2.1.1 do Acórdão 476/2003-TCU-Plenário deve se restringir aos valores transferidos ou repassados pela União a estados, ao Distrito Federal e a municípios decorrentes da repartição de receita corrente originária do produto da efetiva arrecadação de tributos federais ou de outros ingressos públicos, repartição essa resultante de determinação constitucional ou legal que estabeleça a distribuição de cota ou percentual incidente sobre a respectiva receita corrente.
 
 ## Boletim 339/2021
 
@@ -2598,7 +2576,7 @@ O deferimento de pedido de ingresso nos autos, na qualidade de interessado, some
 
 (Auditoria, Relator Ministro-Substituto Augusto Sherman)
 
-Não é possível afastar a responsabilidade do dirigente público em razão de sua área de formação acadêmica ser estranha às lides administrativas de sua alçada, uma vez que, ao aceitar o cargo, o gestor afirma tacitamente que se encontra apto a exercê-lo. 
+Não é possível afastar a responsabilidade do dirigente público em razão de sua área de formação acadêmica ser estranha às lides administrativas de sua alçada, uma vez que, ao aceitar o cargo, o gestor afirma tacitamente que se encontra apto a exercê-lo.
 
 ## Boletim 332/2020
 
@@ -2612,7 +2590,7 @@ A contratação direta de escritório de advocacia por empresa estatal encontra 
 
 (Embargos de Declaração, Relator Ministro-Substituto Weder de Oliveira)
 
-Não configura caso de força maior, para efeito de suspensão de prazo processual, a patologia do advogado que não impede sua atuação profissional de forma absoluta, em especial diante da possibilidade de substabelecimento do mandato que lhe fora outorgado. A patologia do advogado apta a configurar força maior deve observar as características de imprevisibilidade e da involuntariedade, de modo a obstar a prática de atos processuais. 
+Não configura caso de força maior, para efeito de suspensão de prazo processual, a patologia do advogado que não impede sua atuação profissional de forma absoluta, em especial diante da possibilidade de substabelecimento do mandato que lhe fora outorgado. A patologia do advogado apta a configurar força maior deve observar as características de imprevisibilidade e da involuntariedade, de modo a obstar a prática de atos processuais.
 
 ## Boletim 331/2020
 
@@ -2654,7 +2632,7 @@ O prazo de 48 horas entre a publicação da pauta e a realização da sessão no
 
 (Recurso de Reconsideração, Relator Ministra Ana Arraes)
 
-A boa-fé, no âmbito dos processos do TCU, não decorre de presunção legal geral. Deve estar corroborada em contexto fático e de condutas propício ao reconhecimento dessa condição em favor dos responsáveis. 
+A boa-fé, no âmbito dos processos do TCU, não decorre de presunção legal geral. Deve estar corroborada em contexto fático e de condutas propício ao reconhecimento dessa condição em favor dos responsáveis.
 
 ## Boletim 328/2020
 
@@ -2702,7 +2680,7 @@ O comparecimento espontâneo do responsável aos autos supre eventual vício na 
 
 (Aposentadoria, Relator Ministra Ana Arraes)
 
-A incorporação ou a atualização da vantagem de "quintos/décimos", transformada em Vantagem Pessoal Nominalmente Identificada - VPNI pelo art. 62-A da Lei 8.112/1990, somente são devidas até o dia 8/4/1998 (art. 3º da Lei 9.624/1998), devendo a regularização dos pagamentos efetuados em desacordo com essa regra observar, se for o caso, a modulação dada pelo STF no RE 638.115 (Tema 395 da Repercussão Geral). 
+A incorporação ou a atualização da vantagem de "quintos/décimos", transformada em Vantagem Pessoal Nominalmente Identificada - VPNI pelo art. 62-A da Lei 8.112/1990, somente são devidas até o dia 8/4/1998 (art. 3º da Lei 9.624/1998), devendo a regularização dos pagamentos efetuados em desacordo com essa regra observar, se for o caso, a modulação dada pelo STF no RE 638.115 (Tema 395 da Repercussão Geral).
 
 ## Boletim 324/2020
 
@@ -2724,7 +2702,7 @@ Não há direito adquirido a determinado entendimento ou à aplicação de deter
 
 (Pedido de Reexame, Relator Ministro Augusto Nardes)
 
-Admite-se, na contratação por postos de serviço, a fixação de salários em valores superiores aos pisos estabelecidos em convenções coletivas de trabalho, desde que observados os seguintes requisitos: i) justificativa técnica de que os serviços demandam, por suas características e particularidades, a execução por profissional com nível de qualificação acima da média; e ii) realização de pesquisa de preços demonstrando a compatibilidade com os valores de mercado para contratações similares, ou seja, comprovação de que no mercado existe tal distinção salarial em função da qualificação do trabalhador. 
+Admite-se, na contratação por postos de serviço, a fixação de salários em valores superiores aos pisos estabelecidos em convenções coletivas de trabalho, desde que observados os seguintes requisitos: i) justificativa técnica de que os serviços demandam, por suas características e particularidades, a execução por profissional com nível de qualificação acima da média; e ii) realização de pesquisa de preços demonstrando a compatibilidade com os valores de mercado para contratações similares, ou seja, comprovação de que no mercado existe tal distinção salarial em função da qualificação do trabalhador.
 
 ## Boletim 322/2020
 
@@ -2738,7 +2716,7 @@ O longo tempo decorrido entre a apresentação da prestação de contas ordinár
 
 (Auditoria, Relator Ministro-Substituto Augusto Sherman)
 
-Para fins do exercício do poder sancionatório do TCU, pode ser tipificado como erro grosseiro (art. 28 do Decreto-lei 4.657/1942 - Lindb) o descumprimento, sem a devida motivação, de determinação expedida pelo TCU, pois tal conduta revela grave inobservância do dever de cuidado, o que configura culpa grave. 
+Para fins do exercício do poder sancionatório do TCU, pode ser tipificado como erro grosseiro (art. 28 do Decreto-lei 4.657/1942 - Lindb) o descumprimento, sem a devida motivação, de determinação expedida pelo TCU, pois tal conduta revela grave inobservância do dever de cuidado, o que configura culpa grave.
 
 ## Boletim 321/2020
 
@@ -2768,7 +2746,7 @@ A morte não implica a extinção das obrigações do falecido, cabendo ao espó
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-Para que o responsável seja considerado inimputável perante o TCU, deve ser comprovado que, à época dos fatos tidos por irregulares, ele era incapaz de responder pelos seus atos. O reconhecimento da incapacidade civil do agente, em decorrência de enfermidade que o tenha privado do discernimento necessário para os atos da vida civil, dá-se por meio da interdição judicial. 
+Para que o responsável seja considerado inimputável perante o TCU, deve ser comprovado que, à época dos fatos tidos por irregulares, ele era incapaz de responder pelos seus atos. O reconhecimento da incapacidade civil do agente, em decorrência de enfermidade que o tenha privado do discernimento necessário para os atos da vida civil, dá-se por meio da interdição judicial.
 
 ### Acórdão 1846/2020 — Plenário
 
@@ -2780,7 +2758,7 @@ O instituto da desconsideração da personalidade jurídica deve incidir sobre o
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-Após o término da fase de instrução, documentação entregue pelos responsáveis tem natureza jurídica de memorial (art. 160, §§ 1º e 3º, do Regimento Interno do TCU) e, ainda que contenha argumentos inéditos aos autos, não vincula a formação de juízo do relator, podendo este até mesmo não autorizar sua juntada ao processo. Não existe na processualística do Tribunal etapa de contestação da instrução da unidade técnica e tampouco fase processual de réplica ao parecer do Ministério Público. 
+Após o término da fase de instrução, documentação entregue pelos responsáveis tem natureza jurídica de memorial (art. 160, §§ 1º e 3º, do Regimento Interno do TCU) e, ainda que contenha argumentos inéditos aos autos, não vincula a formação de juízo do relator, podendo este até mesmo não autorizar sua juntada ao processo. Não existe na processualística do Tribunal etapa de contestação da instrução da unidade técnica e tampouco fase processual de réplica ao parecer do Ministério Público.
 
 ## Boletim 318/2020
 
@@ -2788,7 +2766,7 @@ Após o término da fase de instrução, documentação entregue pelos responsá
 
 (Recurso de Revisão, Relator Ministro-Substituto Augusto Sherman)
 
-Quando não há a prática de atos administrativos de gestão, via de regra, não cabe imputação de responsabilidade a agentes políticos, salvo se as irregularidades tiverem caráter de tal amplitude e relevância que, no mínimo, fique caracterizada grave omissão no desempenho de suas atribuições de supervisão hierárquica. 
+Quando não há a prática de atos administrativos de gestão, via de regra, não cabe imputação de responsabilidade a agentes políticos, salvo se as irregularidades tiverem caráter de tal amplitude e relevância que, no mínimo, fique caracterizada grave omissão no desempenho de suas atribuições de supervisão hierárquica.
 
 ### Acórdão 7313/2020 — Primeira Câmara
 
@@ -2802,7 +2780,7 @@ Quando não há a prática de atos administrativos de gestão, via de regra, nã
 
 (Representação, Relator Ministro Bruno Dantas)
 
-A competência para tratar sobre as condições em que o transporte de mercadorias na cabotagem e a navegação interior podem ser feitos por embarcações estrangeiras é exclusiva do Congresso Nacional (art. 178, parágrafo único, da Constituição Federal), não podendo a Agência Nacional de Transportes Aquaviários (Antaq), por meio de <ato_normativo_tcu tipo="Resolução" numero="9.432" ano="1997" >resolução, exigir condições adicionais de afretamento dessas embarcações além daquelas previstas na Lei 9.432/1997</ato_normativo_tcu>.
+A competência para tratar sobre as condições em que o transporte de mercadorias na cabotagem e a navegação interior podem ser feitos por embarcações estrangeiras é exclusiva do Congresso Nacional (art. 178, parágrafo único, da Constituição Federal), não podendo a Agência Nacional de Transportes Aquaviários (Antaq), por meio de resolução, exigir condições adicionais de afretamento dessas embarcações além daquelas previstas na Lei 9.432/1997 .
 
 ### Acórdão 1701/2020 — Plenário
 
@@ -2822,7 +2800,7 @@ Não há amparo jurídico para as entidades delegatárias dos comitês de bacias
 
 (Monitoramento, Relator Ministro-Substituto Weder de Oliveira)
 
-Aplicam-se aos serviços sociais autônomos, em complemento às Normas Brasileiras de Contabilidade expedidas pelo Conselho Federal de Contabilidade, as normas de contabilidade pública emitidas pela Secretaria do Tesouro Nacional, na condição de órgão central do sistema de contabilidade federal. 
+Aplicam-se aos serviços sociais autônomos, em complemento às Normas Brasileiras de Contabilidade expedidas pelo Conselho Federal de Contabilidade, as normas de contabilidade pública emitidas pela Secretaria do Tesouro Nacional, na condição de órgão central do sistema de contabilidade federal.
 
 ## Boletim 312/2020
 
@@ -2864,7 +2842,7 @@ A existência prévia de registro sanitário do medicamento objeto de Parceria d
 
 (Representação, Relator Ministro Benjamin Zymler)
 
-A existência de pedido de registro de patente ou mesmo de patente já concedida não impede, por si só, a celebração de Parceria de Desenvolvimento Produtivo (PDP) com o objetivo de fabricar o produto patenteado, uma vez que a Lei da Propriedade Industrial permite a realização de atos relacionados à invenção protegida por patente destinados, exclusivamente, à produção de informações, dados e resultados de testes, visando à obtenção do registro de comercialização do produto objeto da patente após a expiração desta (art. 43, inciso VII, da Lei 9.279/1996). 
+A existência de pedido de registro de patente ou mesmo de patente já concedida não impede, por si só, a celebração de Parceria de Desenvolvimento Produtivo (PDP) com o objetivo de fabricar o produto patenteado, uma vez que a Lei da Propriedade Industrial permite a realização de atos relacionados à invenção protegida por patente destinados, exclusivamente, à produção de informações, dados e resultados de testes, visando à obtenção do registro de comercialização do produto objeto da patente após a expiração desta (art. 43, inciso VII, da Lei 9.279/1996).
 
 ### Acórdão 1182/2020 — Plenário
 
@@ -2886,7 +2864,7 @@ A correção monetária e a incidência de juros de mora não constituem sançõ
 
 (Representação, Relator Ministro Benjamin Zymler)
 
-O tempo de exercício de funções comissionadas no âmbito da Embratur anteriormente à edição da Lei 8.181/1991, quando a entidade detinha a natureza jurídica de empresa pública, não é computável para fins de incorporação de "quintos" (art. 62 da Lei 8.112/1990) ou pagamento da vantagem "opção" (art. 193 da Lei 8.112/1990), consoante disposto no art. 8º da Lei 8.911/1994. 
+O tempo de exercício de funções comissionadas no âmbito da Embratur anteriormente à edição da Lei 8.181/1991, quando a entidade detinha a natureza jurídica de empresa pública, não é computável para fins de incorporação de "quintos" (art. 62 da Lei 8.112/1990) ou pagamento da vantagem "opção" (art. 193 da Lei 8.112/1990), consoante disposto no art. 8º da Lei 8.911/1994.
 
 ### Acórdão 4485/2020 — Primeira Câmara
 
@@ -2948,7 +2926,7 @@ Para a validade da citação, não é necessário que a comunicação processual
 
 (Recurso de Reconsideração, Relator Ministra Ana Arraes)
 
-Os ocupantes de cargos da Advocacia Pública Federal, nos casos que abarquem a esfera de competência do TCU, podem ser responsabilizados pelo Tribunal, mesmo quando não tenham atuado com dolo ou fraude. 
+Os ocupantes de cargos da Advocacia Pública Federal, nos casos que abarquem a esfera de competência do TCU, podem ser responsabilizados pelo Tribunal, mesmo quando não tenham atuado com dolo ou fraude.
 
 ## Boletim 301/2020
 
@@ -3000,8 +2978,6 @@ Compete ao TCU apreciar, para fins de registro, ato de admissão emitido em estr
 
 ### Acórdão 347/2020 — Plenário
 
-(None, Relator None)
-
 Na hipótese de ser necessária a aposição de sigilo à identificação de responsáveis em relatórios produzidos pela CGU, por intermédio de tarjas ou outros meios, deve o órgão de controle interno disponibilizar ao TCU, juntamente com o relatório, documento anexo, contendo a identificação dos responsáveis.
 
 ### Acórdão 1232/2020 — Primeira Câmara
@@ -3016,7 +2992,7 @@ Transcorridos mais de cinco anos do registro do ato e na ausência de indícios 
 
 (Consulta, Relator Ministro José Mucio Monteiro)
 
-Não existe previsão legal para a extinção de direitos conferidos à União por meio de ações de classe especial (golden shares) criadas quando da desestatização de companhias federais, tampouco competência definida para quem poderá extinguir esses direitos, de modo que tal matéria deve ser tratada no âmbito do Poder Legislativo, inclusive com relação a eventual necessidade de compensação financeira à União. 
+Não existe previsão legal para a extinção de direitos conferidos à União por meio de ações de classe especial (golden shares) criadas quando da desestatização de companhias federais, tampouco competência definida para quem poderá extinguir esses direitos, de modo que tal matéria deve ser tratada no âmbito do Poder Legislativo, inclusive com relação a eventual necessidade de compensação financeira à União.
 
 ### Acórdão 300/2020 — Plenário
 
@@ -3064,7 +3040,7 @@ Na aplicação de sanções, o TCU deve considerar os obstáculos e as dificulda
 
 (Representação, Relator Ministro Bruno Dantas)
 
-A produção de efeitos de medidas legislativas que cuidem de concessão ou ampliação de incentivo ou benefício de natureza tributária da qual decorra renúncia de receita depende do atendimento prévio, pelo Poder Executivo, das condições estabelecidas no ordenamento jurídico, em especial na Lei de Responsabilidade Fiscal e na respectiva Lei de Diretrizes Orçamentárias. 
+A produção de efeitos de medidas legislativas que cuidem de concessão ou ampliação de incentivo ou benefício de natureza tributária da qual decorra renúncia de receita depende do atendimento prévio, pelo Poder Executivo, das condições estabelecidas no ordenamento jurídico, em especial na Lei de Responsabilidade Fiscal e na respectiva Lei de Diretrizes Orçamentárias.
 
 ## Boletim 294/2020
 
@@ -3102,7 +3078,7 @@ A participação de associações civis sem fins lucrativos em licitações some
 
 (Recurso de Reconsideração, Relator Ministro Vital do Rêgo)
 
-Quando comprovado que o agente não teve responsabilidade efetiva pelas transações irregulares praticadas em seu nome, tornando-se vítima do mentor das fraudes, é cabível sua exclusão da relação processual. 
+Quando comprovado que o agente não teve responsabilidade efetiva pelas transações irregulares praticadas em seu nome, tornando-se vítima do mentor das fraudes, é cabível sua exclusão da relação processual.
 
 ## Boletim 289/2019
 
@@ -3142,7 +3118,7 @@ O rateio das cotas dos fundos de participação dos municípios (FPM) e dos esta
 
 (Auditoria, Relator Ministro-Substituto Marcos Bemquerer)
 
-A exigência de quantitativo mínimo para fins de comprovação da capacidade técnico-profissional contraria o art. 30, § 1º, inciso I, da Lei 8.666/1993. 
+A exigência de quantitativo mínimo para fins de comprovação da capacidade técnico-profissional contraria o art. 30, § 1º, inciso I, da Lei 8.666/1993.
 
 ## Boletim 286/2019
 
@@ -3212,7 +3188,7 @@ Os órgãos e as entidades da Administração Pública Federal devem divulgar, e
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-Após o término da fase de instrução, documentação entregue pelos responsáveis tem natureza jurídica de memorial (art. 160, §§ 1º e 3º, do Regimento Interno do TCU) e, ainda que contenha argumentos inéditos aos autos, não vincula a formação de juízo do relator, podendo este até mesmo não autorizar sua juntada ao processo. Não existe na processualística do Tribunal etapa de contestação da instrução da unidade técnica e tampouco fase processual de réplica ao parecer do Ministério Público. 
+Após o término da fase de instrução, documentação entregue pelos responsáveis tem natureza jurídica de memorial (art. 160, §§ 1º e 3º, do Regimento Interno do TCU) e, ainda que contenha argumentos inéditos aos autos, não vincula a formação de juízo do relator, podendo este até mesmo não autorizar sua juntada ao processo. Não existe na processualística do Tribunal etapa de contestação da instrução da unidade técnica e tampouco fase processual de réplica ao parecer do Ministério Público.
 
 ## Boletim 279/2019
 
@@ -3258,7 +3234,7 @@ Medidas legislativas que forem aprovadas sem a devida adequação orçamentária
 
 (Tomada de Contas Especial, Relator Ministro Walton Alencar Rodrigues)
 
-Configura má-fé do interessado a omissão de informação sabidamente relevante com a intenção de induzir a erro a Administração na concessão de benefício pensional. Nesse caso, não se aplica a Súmula TCU 106, ensejando a obrigatoriedade de devolução ao erário de toda a importância indevidamente recebida. 
+Configura má-fé do interessado a omissão de informação sabidamente relevante com a intenção de induzir a erro a Administração na concessão de benefício pensional. Nesse caso, não se aplica a Súmula TCU 106, ensejando a obrigatoriedade de devolução ao erário de toda a importância indevidamente recebida.
 
 ## Boletim 276/2019
 
@@ -3272,7 +3248,7 @@ A despesa pode ser considerada regular mesmo na ausência de nota fiscal, se hou
 
 (Recurso de Reconsideração, Relator Ministra Ana Arraes)
 
-A sucessiva alternância na chefia do Poder Executivo municipal durante o mandato eletivo constitui obstáculo real à gestão pública, devendo ser considerada na avaliação da culpabilidade do responsável (art. 22, caput, do Decreto-lei 4.657/1942 - Lei de Introdução às Normas do Direito Brasileiro). 
+A sucessiva alternância na chefia do Poder Executivo municipal durante o mandato eletivo constitui obstáculo real à gestão pública, devendo ser considerada na avaliação da culpabilidade do responsável (art. 22, caput, do Decreto-lei 4.657/1942 - Lei de Introdução às Normas do Direito Brasileiro).
 
 ## Boletim 275/2019
 
@@ -3280,7 +3256,7 @@ A sucessiva alternância na chefia do Poder Executivo municipal durante o mandat
 
 (Pedido de Reexame, Relator Ministro Augusto Nardes)
 
-Para fins do exercício do poder sancionatório do TCU, erro grosseiro é o que decorreu de grave inobservância do dever de cuidado, isto é, que foi praticado com culpa grave. 
+Para fins do exercício do poder sancionatório do TCU, erro grosseiro é o que decorreu de grave inobservância do dever de cuidado, isto é, que foi praticado com culpa grave.
 
 ### Acórdão 1707/2019 — Plenário
 
@@ -3300,7 +3276,7 @@ Na acumulação de cargos públicos deve ser verificado, caso a caso, se há com
 
 (Tomada de Contas Especial, Relator Ministro Raimundo Carreiro)
 
-A revelia do ente federado conduz ao julgamento do mérito de suas contas, afastando-se eventual possibilidade de concessão de novo e improrrogável prazo para que recolha o valor devido (art. 12, §§ 1º e 2º, da Lei 8.443/1992). 
+A revelia do ente federado conduz ao julgamento do mérito de suas contas, afastando-se eventual possibilidade de concessão de novo e improrrogável prazo para que recolha o valor devido (art. 12, §§ 1º e 2º, da Lei 8.443/1992).
 
 ### Acórdão 5272/2019 — Segunda Câmara
 
@@ -3362,8 +3338,6 @@ Para o acolhimento da arguição de suspeição do relator, é indispensável qu
 
 ### Acórdão 3973/2019 — Primeira Câmara
 
-(None, Relator None)
-
 A aplicação do princípio da segurança jurídica para consolidar atos de pessoal ilegais, ante o transcurso de longo lapso temporal entre a edição dos atos e sua apreciação pelo TCU, deve cingir-se àquelas hipóteses em que for irreversível a situação fática do interessado ou insuportável o prejuízo a ele causado. Não contraria o mencionado princípio a aplicação da Súmula TCU 74.
 
 ## Boletim 266/2019
@@ -3392,7 +3366,7 @@ Em caso de conduta meramente protelatória por parte de advogado que atua em pro
 
 (Auditoria, Relator Ministro Aroldo Cedraz)
 
-O cartão de pagamentos do governo federal deve ser usado na modalidade saque somente em situações excepcionais em que, justificadamente, não seja possível utilizá-lo na função crédito, a exemplo de indisponibilidade de rede credenciada e pagamento de despesas sigilosas. 
+O cartão de pagamentos do governo federal deve ser usado na modalidade saque somente em situações excepcionais em que, justificadamente, não seja possível utilizá-lo na função crédito, a exemplo de indisponibilidade de rede credenciada e pagamento de despesas sigilosas.
 
 ### Acórdão 1097/2019 — Plenário
 
@@ -3414,7 +3388,7 @@ As faculdades de denunciar e de representar ao TCU não visam à tutela de inter
 
 (Pedido de Reexame, Relator Ministro Aroldo Cedraz)
 
-O TCU não tem competência para promover, em abstrato, o controle formal e material da legalidade e da constitucionalidade de atos normativos; porém, pode apreciar a constitucionalidade de normas jurídicas e atos do Poder Público, em controle difuso, de modo incidental, nos processos em que sejam analisadas matérias de sua competência (Súmula STF 347). 
+O TCU não tem competência para promover, em abstrato, o controle formal e material da legalidade e da constitucionalidade de atos normativos; porém, pode apreciar a constitucionalidade de normas jurídicas e atos do Poder Público, em controle difuso, de modo incidental, nos processos em que sejam analisadas matérias de sua competência (Súmula STF 347).
 
 ### Acórdão 2958/2019 — Segunda Câmara
 
@@ -3442,7 +3416,7 @@ Não é necessário aguardar o trânsito em julgado do acórdão para inscriçã
 
 (Consulta, Relator Ministro Raimundo Carreiro)
 
-Os atos administrativos a que faz referência o caput do art. 4º da Lei 11.419/2006 são os diretamente correlacionados ao apoio à função jurisdicional do Poder Judiciário, tais como os relacionados na <ato_normativo_tcu tipo="Resolução" numero="341" ano="2007" >Resolução STF 341/2007</ato_normativo_tcu>. A mencionada lei não se constitui em regra geral para as publicações dos atos administrativos editados por aquele poder, não derrogando, por isso mesmo, os artigos das leis gerais (a exemplo da Lei 9.784/1999) ou das leis especiais (a exemplo da Lei 8.112/1990 e Lei 8.666/1993) regentes de atos ou processos administrativos.
+Os atos administrativos a que faz referência o caput do art. 4º da Lei 11.419/2006 são os diretamente correlacionados ao apoio à função jurisdicional do Poder Judiciário, tais como os relacionados na Resolução STF 341/2007 . A mencionada lei não se constitui em regra geral para as publicações dos atos administrativos editados por aquele poder, não derrogando, por isso mesmo, os artigos das leis gerais (a exemplo da Lei 9.784/1999) ou das leis especiais (a exemplo da Lei 8.112/1990 e Lei 8.666/1993) regentes de atos ou processos administrativos.
 
 ### Acórdão 911/2019 — Plenário
 
@@ -3496,7 +3470,7 @@ Atividades concernentes à análise de prestações de contas podem ser executad
 
 (Pedido de Reexame, Relator Ministro Augusto Nardes)
 
-Medidas afetas à discricionariedade do gestor ou que impõem ao órgão público obrigações não previstas na legislação não podem ser objeto de determinação do TCU, e sim de recomendação. 
+Medidas afetas à discricionariedade do gestor ou que impõem ao órgão público obrigações não previstas na legislação não podem ser objeto de determinação do TCU, e sim de recomendação.
 
 ### Acórdão 2474/2019 — Primeira Câmara
 
@@ -3530,7 +3504,7 @@ Os sistemas oficiais de referência da Administração Pública reproduzem os pr
 
 (Embargos de Declaração, Relator Ministro-Substituto André de Carvalho)
 
-O denunciante não é considerado, automaticamente, parte processual, devendo, para obter essa condição, demonstrar de forma clara e objetiva razão legítima para intervir nos autos. 
+O denunciante não é considerado, automaticamente, parte processual, devendo, para obter essa condição, demonstrar de forma clara e objetiva razão legítima para intervir nos autos.
 
 ### Acórdão 1315/2019 — Segunda Câmara
 

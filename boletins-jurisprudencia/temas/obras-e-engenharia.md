@@ -138,7 +138,7 @@ Temas: Licitações.
 
 (Representação, Relator Ministro-Substituto Marcos Bemquerer)
 
-Nas licitações para contratação de serviços terceirizados com dedicação exclusiva de mão de obra, é lícito ao edital prever que somente serão aceitas propostas que adotarem na planilha de custos e formação de preços valor igual ou superior ao orçado pela Administração para a soma dos itens de salário e auxílio-alimentação, os quais devem ser estimados com base na convenção coletiva de trabalho paradigma, que é aquela que melhor se adequa à categoria profissional que executará os serviços terceirizados, considerando a base territorial de execução do objeto (art. 5º, caput e § 2º, do Decreto 12.174/2024). 
+Nas licitações para contratação de serviços terceirizados com dedicação exclusiva de mão de obra, é lícito ao edital prever que somente serão aceitas propostas que adotarem na planilha de custos e formação de preços valor igual ou superior ao orçado pela Administração para a soma dos itens de salário e auxílio-alimentação, os quais devem ser estimados com base na convenção coletiva de trabalho paradigma, que é aquela que melhor se adequa à categoria profissional que executará os serviços terceirizados, considerando a base territorial de execução do objeto (art. 5º, caput e § 2º, do Decreto 12.174/2024).
 
 Temas: Licitações.
 
@@ -168,7 +168,7 @@ Temas: Licitações, Contratos, Pessoal e Remuneração.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A responsabilidade do prefeito sucessor fica caracterizada quando, com recursos disponíveis e sem comprovação de inviabilidade, não der seguimento a obra iniciada e não acabada pelo seu antecessor, por implicar desperdício de recursos públicos e contrariar o princípio da continuidade administrativa. 
+A responsabilidade do prefeito sucessor fica caracterizada quando, com recursos disponíveis e sem comprovação de inviabilidade, não der seguimento a obra iniciada e não acabada pelo seu antecessor, por implicar desperdício de recursos públicos e contrariar o princípio da continuidade administrativa.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -232,7 +232,7 @@ Temas: Licitações, Contratos, Processo, Recursos e Sanções.
 
 (Auditoria, Relator Ministro Antonio Anastasia)
 
-A programação orçamentária para despesas com obras de grande porte e longa duração deve fundamentar-se, prioritariamente, em dotações regulares do orçamento fiscal da União (arts. 15 e 16 da LRF). Emendas parlamentares não constituem fonte de recursos suficiente e segura para garantir a continuidade das obras, diante do caráter discricionário e da variabilidade interanual dessas emendas. 
+A programação orçamentária para despesas com obras de grande porte e longa duração deve fundamentar-se, prioritariamente, em dotações regulares do orçamento fiscal da União (arts. 15 e 16 da LRF). Emendas parlamentares não constituem fonte de recursos suficiente e segura para garantir a continuidade das obras, diante do caráter discricionário e da variabilidade interanual dessas emendas.
 
 Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -438,7 +438,7 @@ Temas: Licitações.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-Para análise de superfaturamento por preços excessivos em obras de infraestrutura ferroviária, é válida a adoção dos valores informados no Sistema de Custos Rodoviários (Sicro) para o BDI e para os custos unitários de serviços e respectivos insumos, dada a similaridade dos empreendimentos. 
+Para análise de superfaturamento por preços excessivos em obras de infraestrutura ferroviária, é válida a adoção dos valores informados no Sistema de Custos Rodoviários (Sicro) para o BDI e para os custos unitários de serviços e respectivos insumos, dada a similaridade dos empreendimentos.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -546,7 +546,7 @@ Temas: Licitações.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-A ausência de comprovação da titularidade do terreno onde as obras conveniadas foram edificadas, por si só, não é irregularidade suficiente para justificar a imputação de débito ao responsável. 
+A ausência de comprovação da titularidade do terreno onde as obras conveniadas foram edificadas, por si só, não é irregularidade suficiente para justificar a imputação de débito ao responsável.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -666,7 +666,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A responsabilidade do prefeito sucessor fica caracterizada quando, com recursos garantidos para tal e sem justificativa de inviabilidade, não retomar obra iniciada e não acabada pelo seu antecessor, por implicar desperdício de recursos públicos e contrariar o princípio da continuidade administrativa. 
+A responsabilidade do prefeito sucessor fica caracterizada quando, com recursos garantidos para tal e sem justificativa de inviabilidade, não retomar obra iniciada e não acabada pelo seu antecessor, por implicar desperdício de recursos públicos e contrariar o princípio da continuidade administrativa.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -782,7 +782,7 @@ Temas: Contratos.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração. 
+No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração.
 
 Temas: Contratos, Pessoal e Remuneração, Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -942,7 +942,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Pedido de Reexame, Relator Ministro Augusto Nardes)
 
-A prestação de serviços de transporte de passageiros que envolva locação de automóveis com motorista não configura cessão ou locação de mão de obra, vedada pela LC 123/2006, e não impede o enquadramento das empresas que o prestam no regime tributário inerente ao Simples Nacional. 
+A prestação de serviços de transporte de passageiros que envolva locação de automóveis com motorista não configura cessão ou locação de mão de obra, vedada pela LC 123/2006, e não impede o enquadramento das empresas que o prestam no regime tributário inerente ao Simples Nacional.
 
 ## Boletim 438/2023
 
@@ -1126,7 +1126,7 @@ Temas: Licitações, Contratos.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A responsabilidade do prefeito sucessor fica caracterizada quando, com recursos garantidos para tal e sem justificativa de inviabilidade, não retomar obra iniciada e não acabada pelo seu antecessor, por implicar desperdício de recursos públicos e contrariar o princípio da continuidade administrativa. 
+A responsabilidade do prefeito sucessor fica caracterizada quando, com recursos garantidos para tal e sem justificativa de inviabilidade, não retomar obra iniciada e não acabada pelo seu antecessor, por implicar desperdício de recursos públicos e contrariar o princípio da continuidade administrativa.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1174,7 +1174,7 @@ Temas: Licitações.
 
 (Consulta, Relator Ministro-Substituto Marcos Bemquerer)
 
-Até o posicionamento definitivo do TCU sobre as conclusões da equipe multidisciplinar a que se refere o subitem 9.2 do <acordao_decisao_tcu colegiado="Plenário" numero="2628" ano="2021" >Acórdão 2.628/2021-Plenário</acordao_decisao_tcu>, é obrigação do Exército Brasileiro, quando da utilização de recursos da União para execução de obras em regime de cooperação com órgão federal, devolver os saldos financeiros remanescentes, inclusive os provenientes de receitas obtidas nas aplicações financeiras realizadas, ao repassador dos recursos, conforme entendimento constante do item 9.1.6.7 do <acordao_decisao_tcu colegiado="Plenário" numero="1399" ano="2010" >Acórdão 1.399/2010-Plenário</acordao_decisao_tcu>.
+Até o posicionamento definitivo do TCU sobre as conclusões da equipe multidisciplinar a que se refere o subitem 9.2 do Acórdão 2.628/2021-Plenário , é obrigação do Exército Brasileiro, quando da utilização de recursos da União para execução de obras em regime de cooperação com órgão federal, devolver os saldos financeiros remanescentes, inclusive os provenientes de receitas obtidas nas aplicações financeiras realizadas, ao repassador dos recursos, conforme entendimento constante do item 9.1.6.7 do Acórdão 1.399/2010-Plenário .
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1182,7 +1182,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Consulta, Relator Ministro-Substituto Marcos Bemquerer)
 
-Até o posicionamento definitivo do TCU sobre as conclusões da equipe multidisciplinar a que se refere o subitem 9.2 do <acordao_decisao_tcu colegiado="Plenário" numero="2628" ano="2021" >Acórdão 2.628/2021-Plenário</acordao_decisao_tcu>, constitui obrigação do Exército Brasileiro, nos orçamentos para obras em regime de cooperação com órgão federal, em que seja utilizada metodologia diferenciada, elaborar orçamento detalhado das atividades de mobilização e desmobilização, de canteiro de obras e acampamento e de administração local, efetuando seu registro como custo direto, sendo que, com relação a esta última atividade: i) caso o impacto do valor orçado em relação ao valor total do orçamento superar o percentual médio constante do item 9.2.2 do <acordao_decisao_tcu colegiado="Plenário" numero="2622" ano="2013" >Acórdão 2.622/2013-Plenário</acordao_decisao_tcu>, os quantitativos considerados na sua composição unitária devem ser devidamente justificados e demonstrados mediante memória de cálculo analítica; ii) deve ser adotado critério objetivo de medição e pagamento, estipulando pagamentos proporcionais à execução financeira da obra, abstendo-se de utilizar como critério o pagamento de valor fixo mensal.
+Até o posicionamento definitivo do TCU sobre as conclusões da equipe multidisciplinar a que se refere o subitem 9.2 do Acórdão 2.628/2021-Plenário , constitui obrigação do Exército Brasileiro, nos orçamentos para obras em regime de cooperação com órgão federal, em que seja utilizada metodologia diferenciada, elaborar orçamento detalhado das atividades de mobilização e desmobilização, de canteiro de obras e acampamento e de administração local, efetuando seu registro como custo direto, sendo que, com relação a esta última atividade: i) caso o impacto do valor orçado em relação ao valor total do orçamento superar o percentual médio constante do item 9.2.2 do Acórdão 2.622/2013-Plenário , os quantitativos considerados na sua composição unitária devem ser devidamente justificados e demonstrados mediante memória de cálculo analítica; ii) deve ser adotado critério objetivo de medição e pagamento, estipulando pagamentos proporcionais à execução financeira da obra, abstendo-se de utilizar como critério o pagamento de valor fixo mensal.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -1190,7 +1190,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Consulta, Relator Ministro-Substituto Marcos Bemquerer)
 
-Até o posicionamento definitivo do TCU sobre as conclusões da equipe multidisciplinar a que se refere o subitem 9.2 do <acordao_decisao_tcu colegiado="Plenário" numero="2628" ano="2021" >Acórdão 2.628/2021-Plenário</acordao_decisao_tcu>, é permitido ao Exército Brasileiro incluir no plano de trabalho de obras em regime de cooperação com órgão federal a aquisição de equipamentos e viaturas para serem utilizados na execução do empreendimento, desde que: i) autorizado pela unidade descentralizadora; ii) conste do plano de trabalho o detalhamento dos valores de depreciação registrados no orçamento, conforme previsto no item 9.3 do <acordao_decisao_tcu colegiado="Plenário" numero="1607" ano="2010" >Acórdão 1.607/2010-Plenário</acordao_decisao_tcu> e no item 9.6.1.3 do <acordao_decisao_tcu colegiado="Plenário" numero="1399" ano="2010" >Acórdão 1.399/2010-Plenário</acordao_decisao_tcu>, assim como a demonstração acerca da insuficiência, inexistência ou impossibilidade de utilização dos recursos do fundo de reequipamento criado pela Lei 4.617/1965, conforme previsto no item 9.1.2 do <acordao_decisao_tcu colegiado="Plenário" numero="1399" ano="2010" >Acordão 1.399/2010-Plenário</acordao_decisao_tcu>; iii) seja demonstrado que o valor final resultante do plano de trabalho não ultrapassa o valor do orçamento de referência da obra. 
+Até o posicionamento definitivo do TCU sobre as conclusões da equipe multidisciplinar a que se refere o subitem 9.2 do Acórdão 2.628/2021-Plenário , é permitido ao Exército Brasileiro incluir no plano de trabalho de obras em regime de cooperação com órgão federal a aquisição de equipamentos e viaturas para serem utilizados na execução do empreendimento, desde que: i) autorizado pela unidade descentralizadora; ii) conste do plano de trabalho o detalhamento dos valores de depreciação registrados no orçamento, conforme previsto no item 9.3 do Acórdão 1.607/2010-Plenário e no item 9.6.1.3 do Acórdão 1.399/2010-Plenário , assim como a demonstração acerca da insuficiência, inexistência ou impossibilidade de utilização dos recursos do fundo de reequipamento criado pela Lei 4.617/1965, conforme previsto no item 9.1.2 do Acordão 1.399/2010-Plenário ; iii) seja demonstrado que o valor final resultante do plano de trabalho não ultrapassa o valor do orçamento de referência da obra.
 
 Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -1216,7 +1216,7 @@ Temas: Contratos.
 
 (Pedido de Reexame, Relator Ministro Raimundo Carreiro)
 
-Em contratos de supervisão de obras celebrados sob a égide da Lei 8.666/1993 que tenham previsão de pagamento por homem-mês ou relacionado à mera permanência de mão de obra ou disponibilização de equipamentos, caso seja necessária a prorrogação de ajuste que se encontre aquém do limite legal de aditamento contratual, deve ser promovida alteração unilateral quantitativa do objeto com vistas a suprimir postos de trabalho, com base no art. 65, inciso I, alínea b, da Lei 8.666/1993 ou, ainda, repactuação da forma de pagamento avençada (art. 65, inciso II, alínea c, da referida lei), a fim de manter o equilíbrio econômico-financeiro do ajuste para diminuir ou suprimir a remuneração da contratada, de acordo com a mão de obra mínima necessária para prestação dos serviços. Se, ainda assim, tais providências se mostrarem infrutíferas para evitar aditamentos contratuais além do limite legal (art. 65, §§ 1º e 2º, da Lei 8.666/1993), deve ser realizado novo procedimento licitatório, ressalvada a inequívoca comprovação de sua desvantajosidade. 
+Em contratos de supervisão de obras celebrados sob a égide da Lei 8.666/1993 que tenham previsão de pagamento por homem-mês ou relacionado à mera permanência de mão de obra ou disponibilização de equipamentos, caso seja necessária a prorrogação de ajuste que se encontre aquém do limite legal de aditamento contratual, deve ser promovida alteração unilateral quantitativa do objeto com vistas a suprimir postos de trabalho, com base no art. 65, inciso I, alínea b, da Lei 8.666/1993 ou, ainda, repactuação da forma de pagamento avençada (art. 65, inciso II, alínea c, da referida lei), a fim de manter o equilíbrio econômico-financeiro do ajuste para diminuir ou suprimir a remuneração da contratada, de acordo com a mão de obra mínima necessária para prestação dos serviços. Se, ainda assim, tais providências se mostrarem infrutíferas para evitar aditamentos contratuais além do limite legal (art. 65, §§ 1º e 2º, da Lei 8.666/1993), deve ser realizado novo procedimento licitatório, ressalvada a inequívoca comprovação de sua desvantajosidade.
 
 Temas: Licitações, Contratos, Pessoal e Remuneração.
 
@@ -1250,7 +1250,7 @@ Temas: Contratos, Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração. 
+No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração.
 
 Temas: Contratos, Pessoal e Remuneração, Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -1270,7 +1270,7 @@ Temas: Licitações.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-Os valores informados no Sistema de Custos Rodoviários (Sicro) para o BDI e para os custos unitários de serviços e respectivos insumos aplicam-se, também, a obras ferroviárias, dada a similaridade dos empreendimentos. 
+Os valores informados no Sistema de Custos Rodoviários (Sicro) para o BDI e para os custos unitários de serviços e respectivos insumos aplicam-se, também, a obras ferroviárias, dada a similaridade dos empreendimentos.
 
 ## Boletim 367/2021
 
@@ -1288,7 +1288,7 @@ Temas: Licitações, Contratos.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A responsabilidade do prefeito sucessor fica caracterizada quando, com recursos garantidos para tal e sem fundamento técnico de inviabilidade, não retomar obra iniciada e não acabada pelo seu antecessor, por implicar desperdício de recursos públicos e contrariar o princípio da continuidade administrativa. 
+A responsabilidade do prefeito sucessor fica caracterizada quando, com recursos garantidos para tal e sem fundamento técnico de inviabilidade, não retomar obra iniciada e não acabada pelo seu antecessor, por implicar desperdício de recursos públicos e contrariar o princípio da continuidade administrativa.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1326,7 +1326,7 @@ Temas: Contratos, Processo, Recursos e Sanções.
 
 (Auditoria, Relator Ministro-Substituto Marcos Bemquerer)
 
-A ausência de justificativa para adoção de regime de execução de obras diverso da contratação semi-integrada em procedimento licitatório conduzido por empresa estatal contraria o art. 42, § 4º, da Lei 13.303/2016 (Lei das Estatais). 
+A ausência de justificativa para adoção de regime de execução de obras diverso da contratação semi-integrada em procedimento licitatório conduzido por empresa estatal contraria o art. 42, § 4º, da Lei 13.303/2016 (Lei das Estatais).
 
 Temas: Licitações.
 
@@ -1336,7 +1336,7 @@ Temas: Licitações.
 
 (Auditoria, Relator Ministro Walton Alencar Rodrigues)
 
-A extrapolação excepcionalíssima dos limites estabelecidos no art. 65, §§ 1º e 2º, da Lei 8.666/1993 para alterações consensuais qualitativas de contratos de obras e serviços somente é possível se satisfeitas cumulativamente as seguintes exigências estabelecidas na Decisão 215/1999-Plenário: a) não acarretar para a Administração encargos contratuais superiores àqueles oriundos de uma eventual rescisão contratual por razões de interesse público, acrescidos aos custos da elaboração de um novo procedimento licitatório; b) não possibilitar a inexecução contratual, à vista do nível de capacidade técnica e econômico-financeira do contratado; c) decorrer de fatos supervenientes que impliquem dificuldades não previstas ou imprevisíveis por ocasião da contratação inicial; d) não ocasionar a transfiguração do objeto originalmente contratado em outro de natureza e propósito diversos; e) ser necessária para a completa execução do objeto original do contrato, para a otimização do cronograma de execução e para a antecipação dos benefícios sociais e econômicos decorrentes; f) restar demonstrado, na motivação do ato de alteração do contrato, que as consequências da rescisão contratual, seguida de nova licitação e contratação, importariam sacrifício insuportável ao interesse público a ser atendido pela obra ou serviço, inclusive quanto à sua urgência e emergência. 
+A extrapolação excepcionalíssima dos limites estabelecidos no art. 65, §§ 1º e 2º, da Lei 8.666/1993 para alterações consensuais qualitativas de contratos de obras e serviços somente é possível se satisfeitas cumulativamente as seguintes exigências estabelecidas na Decisão 215/1999-Plenário: a) não acarretar para a Administração encargos contratuais superiores àqueles oriundos de uma eventual rescisão contratual por razões de interesse público, acrescidos aos custos da elaboração de um novo procedimento licitatório; b) não possibilitar a inexecução contratual, à vista do nível de capacidade técnica e econômico-financeira do contratado; c) decorrer de fatos supervenientes que impliquem dificuldades não previstas ou imprevisíveis por ocasião da contratação inicial; d) não ocasionar a transfiguração do objeto originalmente contratado em outro de natureza e propósito diversos; e) ser necessária para a completa execução do objeto original do contrato, para a otimização do cronograma de execução e para a antecipação dos benefícios sociais e econômicos decorrentes; f) restar demonstrado, na motivação do ato de alteração do contrato, que as consequências da rescisão contratual, seguida de nova licitação e contratação, importariam sacrifício insuportável ao interesse público a ser atendido pela obra ou serviço, inclusive quanto à sua urgência e emergência.
 
 Temas: Licitações, Contratos.
 
@@ -1364,7 +1364,7 @@ Temas: Contratos.
 
 (Representação, Relator Ministro-Substituto André de Carvalho)
 
-É vedada a fixação de remuneração mínima de mão de obra no edital quando os serviços prestados pelo contratado devam ser medidos e pagos por resultados. 
+É vedada a fixação de remuneração mínima de mão de obra no edital quando os serviços prestados pelo contratado devam ser medidos e pagos por resultados.
 
 Temas: Licitações, Pessoal e Remuneração.
 
@@ -1408,7 +1408,7 @@ O Sinapi e o Sicro representam fontes prioritárias para a orçamentação de ob
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-Não há amparo legal para a contratação de mão de obra mediante a celebração de termos de parceria com Oscip ou de instrumentos congêneres (convênios, termos de colaboração, termos de fomento) com entidades sem fins lucrativos. 
+Não há amparo legal para a contratação de mão de obra mediante a celebração de termos de parceria com Oscip ou de instrumentos congêneres (convênios, termos de colaboração, termos de fomento) com entidades sem fins lucrativos.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -1476,7 +1476,7 @@ Temas: Contratos, Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A omissão do prefeito sucessor em concluir obra paralisada em gestão anterior, havendo recursos financeiros do convênio disponíveis para tal finalidade, ou em adotar as medidas pertinentes para resguardar o erário enseja sua responsabilização solidária por eventual débito decorrente da não conclusão do objeto conveniado. 
+A omissão do prefeito sucessor em concluir obra paralisada em gestão anterior, havendo recursos financeiros do convênio disponíveis para tal finalidade, ou em adotar as medidas pertinentes para resguardar o erário enseja sua responsabilização solidária por eventual débito decorrente da não conclusão do objeto conveniado.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -1524,8 +1524,6 @@ Temas: Licitações.
 
 ### Acórdão 304/2020 — Plenário
 
-(None, Relator None)
-
 Na análise de economicidade de contrato de obra pública, é preferível o uso de uma única fonte de referência. Contudo, não há vedação ao uso simultâneo de diferentes sistemas de custos, especialmente nos casos de fontes oficiais de consulta, como o Sicro e o Sinapi, bastando que a composição de referência seja compatível com as condições de execução da obra e as especificações de projeto.
 
 Temas: Contratos, Controle, Auditoria e Fiscalização.
@@ -1536,7 +1534,7 @@ Temas: Contratos, Controle, Auditoria e Fiscalização.
 
 (Consulta, Relator Ministro Augusto Nardes)
 
-Não é mais possível aplicar, sob nenhuma hipótese, o entendimento exarado por meio do <acordao_decisao_tcu colegiado="Plenário" numero="25" ano="2003" >Acórdão 25/2003 - Plenário</acordao_decisao_tcu>, que autorizou a contagem do tempo de serviço público prestado às Forças Armadas, como aluno do Instituto Militar de Engenharia, para fins de aproveitamento no serviço público federal civil, sem o fator de ponderação previsto no estatuto dos militares. 
+Não é mais possível aplicar, sob nenhuma hipótese, o entendimento exarado por meio do Acórdão 25/2003 - Plenário , que autorizou a contagem do tempo de serviço público prestado às Forças Armadas, como aluno do Instituto Militar de Engenharia, para fins de aproveitamento no serviço público federal civil, sem o fator de ponderação previsto no estatuto dos militares.
 
 ## Boletim 290/2019
 
@@ -1572,7 +1570,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
 (Auditoria, Relator Ministro Vital do Rêgo)
 
-Os editais de licitação de obras públicas devem prever critério objetivo de medição para a administração local, com pagamentos proporcionais à execução financeira da obra, abstendo-se de prever o custeio desse item como um valor mensal fixo. 
+Os editais de licitação de obras públicas devem prever critério objetivo de medição para a administração local, com pagamentos proporcionais à execução financeira da obra, abstendo-se de prever o custeio desse item como um valor mensal fixo.
 
 Temas: Licitações.
 
@@ -1582,7 +1580,7 @@ Temas: Licitações.
 
 (Recurso de Reconsideração, Relator Ministro Bruno Dantas)
 
-Não há amparo legal na contratação de mão de obra por entidade interposta mediante a celebração de termo de parceria com Oscip ou de instrumentos congêneres, tais como convênios, termos de cooperação ou termos de fomento, firmados com entidades sem fins lucrativos. O termo de parceria é modalidade de ajuste destinada à promoção de mútua cooperação da entidade qualificada como Oscip com o Poder Público, para o fomento e a execução das atividades de interesse público previstas no art. 3º da Lei 9.790/1999, com natureza jurídica diversa da do contrato. 
+Não há amparo legal na contratação de mão de obra por entidade interposta mediante a celebração de termo de parceria com Oscip ou de instrumentos congêneres, tais como convênios, termos de cooperação ou termos de fomento, firmados com entidades sem fins lucrativos. O termo de parceria é modalidade de ajuste destinada à promoção de mútua cooperação da entidade qualificada como Oscip com o Poder Público, para o fomento e a execução das atividades de interesse público previstas no art. 3º da Lei 9.790/1999, com natureza jurídica diversa da do contrato.
 
 Temas: Contratos, Orçamento, Finanças e Repasses.
 
@@ -1600,7 +1598,7 @@ Temas: Licitações, Controle, Auditoria e Fiscalização.
 
 (Auditoria, Relator Ministro-Substituto André de Carvalho)
 
-O fiscal de contrato, especialmente designado para o acompanhamento da obra, pode ser responsabilizado quando se omite na adoção de medidas necessárias à manutenção do ritmo de execução normal do empreendimento. 
+O fiscal de contrato, especialmente designado para o acompanhamento da obra, pode ser responsabilizado quando se omite na adoção de medidas necessárias à manutenção do ritmo de execução normal do empreendimento.
 
 Temas: Contratos.
 
@@ -1640,7 +1638,7 @@ Temas: Licitações, Contratos.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A compensação de itens pagos com valores maiores do que os de referência da contratação com outros com valores inferiores, para fins de apuração de superfaturamento, aplica-se a obras e serviços, em que se desmembra o objeto para fins de orçamentação, sendo inaplicável nos casos de aquisição de bens. 
+A compensação de itens pagos com valores maiores do que os de referência da contratação com outros com valores inferiores, para fins de apuração de superfaturamento, aplica-se a obras e serviços, em que se desmembra o objeto para fins de orçamentação, sendo inaplicável nos casos de aquisição de bens.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -1660,7 +1658,7 @@ Temas: Licitações, Tomada de Contas e Responsabilidade, Orçamento, Finanças 
 
 (Representação, Relator Ministro Bruno Dantas)
 
-Os custos de administração local, canteiro de obras e mobilização e desmobilização devem estar discriminados na planilha orçamentária de custos diretos, por serem passíveis de identificação, mensuração e discriminação, bem como por estarem sujeitos a controle, medição e pagamento individualizados por parte da Administração Pública. 
+Os custos de administração local, canteiro de obras e mobilização e desmobilização devem estar discriminados na planilha orçamentária de custos diretos, por serem passíveis de identificação, mensuração e discriminação, bem como por estarem sujeitos a controle, medição e pagamento individualizados por parte da Administração Pública.
 
 ### Acórdão 1238/2019 — Plenário
 
@@ -1712,7 +1710,7 @@ Temas: Contratos.
 
 (Representação, Relator Ministro Bruno Dantas)
 
-São considerados serviços comuns, tornando obrigatória a utilização do pregão, preferencialmente em sua forma eletrônica, os serviços de engenharia consultiva com padrões de desempenho e qualidade que possam ser objetivamente definidos no edital de licitação, por meio de especificações usuais no mercado (art. 1º da Lei 10.520/2002 c/c art. 4º do Decreto 5.450/2005). 
+São considerados serviços comuns, tornando obrigatória a utilização do pregão, preferencialmente em sua forma eletrônica, os serviços de engenharia consultiva com padrões de desempenho e qualidade que possam ser objetivamente definidos no edital de licitação, por meio de especificações usuais no mercado (art. 1º da Lei 10.520/2002 c/c art. 4º do Decreto 5.450/2005).
 
 Temas: Licitações.
 
@@ -1722,7 +1720,7 @@ Temas: Licitações.
 
 (Representação, Relator Ministro-Substituto Augusto Sherman)
 
-É ilegal a exigência de prova de quitação com o Crea para fins de habilitação, pois art. 30, inciso I, da Lei 8.666/1993 exige apenas o registro na entidade. O disposto no art. 69 da Lei 5.194/1966, que regulamenta o exercício dos profissionais de engenharia, não pode prevalecer diante do art. 37, inciso XXI, da Constituição Federal, nem da própria Lei 8.666/1993 (norma geral). 
+É ilegal a exigência de prova de quitação com o Crea para fins de habilitação, pois art. 30, inciso I, da Lei 8.666/1993 exige apenas o registro na entidade. O disposto no art. 69 da Lei 5.194/1966, que regulamenta o exercício dos profissionais de engenharia, não pode prevalecer diante do art. 37, inciso XXI, da Constituição Federal, nem da própria Lei 8.666/1993 (norma geral).
 
 Temas: Licitações.
 

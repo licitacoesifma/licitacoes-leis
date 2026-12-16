@@ -1,6 +1,34 @@
 # Licitações — Boletins de Jurisprudência do TCU (2019–2026)
 
-653 enunciados.
+657 enunciados.
+
+## Boletim 613/2026
+
+### Acórdão 3138/2026 — Plenário
+
+(Representação, Relator Ministro Walton Alencar Rodrigues)
+
+É irregular a realização, por entidade do Sistema S, de chamamento público na forma presencial sem motivação específica que demonstre, diante das circunstâncias do caso concreto, a inadequação ou a inviabilidade da utilização da forma eletrônica, que deve ser preferencialmente adotada em procedimentos licitatórios.
+
+### Acórdão 3150/2026 — Plenário
+
+(Agravo, Relator Ministro Jorge Oliveira)
+
+A condição de atual prestadora dos serviços que se pretende contratar mediante licitação questionada perante o TCU não constitui, por si só, razão legítima para habilitação da representante como interessada no processo, quando a prestação dos serviços decorre de ajuste autônomo em relação ao certame impugnado, pois eventual repercussão da deliberação do Tribunal sobre esse ajuste alcança apenas interesse reflexo, insuficiente para demonstrar possibilidade de lesão a direito subjetivo próprio.
+
+### Acórdão 3156/2026 — Plenário
+
+(Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
+
+Não se conhece de recurso interposto em nome de responsável falecido quando o advogado subscritor da petição tem conhecimento do óbito e não há habilitação do espólio ou dos sucessores para regularizar a representação processual, pois a morte do outorgante extingue o mandato e a ciência do procurador afasta a ressalva legal relativa aos atos praticados pelo mandatário que desconhecia o falecimento (arts. 682, inciso II, e 689 do Código Civil).
+
+Temas: Controle, Auditoria e Fiscalização, Processo, Recursos e Sanções.
+
+### Acórdão 3161/2026 — Plenário
+
+(Agravo, Relator Ministro Rodrigo Pacheco)
+
+A apresentação de contribuições técnicas relevantes e a demonstração de vínculo institucional com a matéria examinada pelo TCU não são suficientes, por si sós, para justificar a habilitação de entidade como interessada, sendo necessária a demonstração clara e objetiva de razão legítima para intervir no processo (art. 146 do Regimento Interno do TCU c/c arts. 2º, § 2º, e 6º, § 1º, da Resolução TCU 36/1995 ).
 
 ## Boletim 610/2026
 
@@ -8,7 +36,7 @@
 
 (Denúncia, Relator Ministro Jorge Oliveira)
 
-Em licitações de serviços de manutenção e reparo de veículos, é irregular a fixação de distância máxima entre as instalações do órgão e a oficina da contratada sem demonstração, no estudo técnico preliminar, de sua compatibilidade com as necessidades da Administração, do critério a ser utilizado para sua avaliação e dos efeitos sobre a competitividade e a economicidade do certame, por violação ao disposto nos arts. 5º, 9º, inciso I, alínea a, 18, § 1º, e 47, § 2º, da Lei 14.133/2021. 
+Em licitações de serviços de manutenção e reparo de veículos, é irregular a fixação de distância máxima entre as instalações do órgão e a oficina da contratada sem demonstração, no estudo técnico preliminar, de sua compatibilidade com as necessidades da Administração, do critério a ser utilizado para sua avaliação e dos efeitos sobre a competitividade e a economicidade do certame, por violação ao disposto nos arts. 5º, 9º, inciso I, alínea a, 18, § 1º, e 47, § 2º, da Lei 14.133/2021.
 
 Temas: Contratos.
 
@@ -22,7 +50,7 @@ O caráter estimativo dos quantitativos nas licitações para registro de preço
 
 (Denúncia, Relator Ministro Jorge Oliveira)
 
-É irregular a exigência, como requisito de habilitação, de certificado de aprovação do corpo de bombeiros militar sem motivação circunstanciada, no estudo técnico preliminar, quanto à norma que a ampara, às peculiaridades de sua obtenção e à excepcionalidade que justifica a apresentação do documento antes da contratação, por afronta ao disposto nos arts. 18, incisos IX e X, e § 1º, inciso III, e 67, inciso IV, da Lei 14.133/2021 e à Súmula TCU 272. 
+É irregular a exigência, como requisito de habilitação, de certificado de aprovação do corpo de bombeiros militar sem motivação circunstanciada, no estudo técnico preliminar, quanto à norma que a ampara, às peculiaridades de sua obtenção e à excepcionalidade que justifica a apresentação do documento antes da contratação, por afronta ao disposto nos arts. 18, incisos IX e X, e § 1º, inciso III, e 67, inciso IV, da Lei 14.133/2021 e à Súmula TCU 272.
 
 ## Boletim 609/2026
 
@@ -58,7 +86,7 @@ O prazo mínimo previsto para apresentação de propostas em licitação (art. 5
 
 (Representação, Relator Ministro Rodrigo Pacheco)
 
-Embora o sistema recursal previsto no art. 165 da Lei 14.133/2021 se esgote com a decisão de quem praticou o ato ou da autoridade superior, não havendo previsão de recurso à instância seguinte, nada impede que esta, uma vez provocada, reconheça e corrija a irregularidade apontada, com fundamento no princípio da autotutela administrativa (art. 53 da Lei 9.784/1999 e Súmula STF 473). A nova deliberação, contudo, deve ser precedida do oferecimento de contraditório à licitante atingida (art. 71, § 3º, da Lei 14.133/2021 e art. 5º, inciso LV, da Constituição Federal). 
+Embora o sistema recursal previsto no art. 165 da Lei 14.133/2021 se esgote com a decisão de quem praticou o ato ou da autoridade superior, não havendo previsão de recurso à instância seguinte, nada impede que esta, uma vez provocada, reconheça e corrija a irregularidade apontada, com fundamento no princípio da autotutela administrativa (art. 53 da Lei 9.784/1999 e Súmula STF 473). A nova deliberação, contudo, deve ser precedida do oferecimento de contraditório à licitante atingida (art. 71, § 3º, da Lei 14.133/2021 e art. 5º, inciso LV, da Constituição Federal).
 
 Temas: Processo, Recursos e Sanções.
 
@@ -68,7 +96,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-É aplicável a declaração de inidoneidade (art. 46 da Lei 8.443/1992) a empresa que, embora não assuma a condição de licitante ou contratada, participe do processo de contratação com intuito de fraudá-lo, a exemplo do oferecimento de proposta em pesquisa de preços viciada a fim de dar aparência de vantajosidade à adesão a ata de registro de preços. 
+É aplicável a declaração de inidoneidade (art. 46 da Lei 8.443/1992) a empresa que, embora não assuma a condição de licitante ou contratada, participe do processo de contratação com intuito de fraudá-lo, a exemplo do oferecimento de proposta em pesquisa de preços viciada a fim de dar aparência de vantajosidade à adesão a ata de registro de preços.
 
 Temas: Contratos.
 
@@ -296,7 +324,7 @@ Temas: Contratos.
 
 (Representação, Relator Ministro Bruno Dantas)
 
-É irregular a alteração, por meio de simples aviso no Portal de Compras do Governo Federal, de requisitos de habilitação com o potencial de ampliar o universo de licitantes aptos a participar do certame e influenciar a formulação de propostas, pois esse tipo de alteração exige a republicação do edital e a reabertura de prazos (art. 55, § 1º, da Lei 14.133/2021). 
+É irregular a alteração, por meio de simples aviso no Portal de Compras do Governo Federal, de requisitos de habilitação com o potencial de ampliar o universo de licitantes aptos a participar do certame e influenciar a formulação de propostas, pois esse tipo de alteração exige a republicação do edital e a reabertura de prazos (art. 55, § 1º, da Lei 14.133/2021).
 
 ## Boletim 590/2026
 
@@ -304,7 +332,7 @@ Temas: Contratos.
 
 (Acompanhamento, Relator Ministro Benjamin Zymler)
 
-Não há imposição, na Lei 14.133/2021, para que o estudo técnico preliminar (ETP) seja anexado ao instrumento convocatório, nem para sua divulgação na internet como requisito prévio à publicação do edital de licitação, o que não impede a Administração, no exercício do poder discricionário e resguardados os sigilos legais, de disponibilizar o documento por razões de transparência e governança. Nesse sentido, o art. 28 da <ato_normativo_tcu tipo="Resolução" numero="468" ano="2022" >Resolução CNJ 468/2022</ato_normativo_tcu> e o art. 34 da IN SGD-ME 94/2022 devem ser interpretados em conformidade com o art. 54, § 3º, da Lei 14.133/2021, de modo que a disponibilização do ETP em sítio eletrônico de amplo acesso não se confunda com sua obrigatória integração ao edital como anexo do instrumento convocatório.
+Não há imposição, na Lei 14.133/2021, para que o estudo técnico preliminar (ETP) seja anexado ao instrumento convocatório, nem para sua divulgação na internet como requisito prévio à publicação do edital de licitação, o que não impede a Administração, no exercício do poder discricionário e resguardados os sigilos legais, de disponibilizar o documento por razões de transparência e governança. Nesse sentido, o art. 28 da Resolução CNJ 468/2022 e o art. 34 da IN SGD-ME 94/2022 devem ser interpretados em conformidade com o art. 54, § 3º, da Lei 14.133/2021, de modo que a disponibilização do ETP em sítio eletrônico de amplo acesso não se confunda com sua obrigatória integração ao edital como anexo do instrumento convocatório.
 
 ### Acórdão 1532/2026 — Plenário
 
@@ -384,7 +412,7 @@ Temas: Obras e Engenharia.
 
 (Representação, Relator Ministro-Substituto Marcos Bemquerer)
 
-Nas licitações para contratação de serviços terceirizados com dedicação exclusiva de mão de obra, é lícito ao edital prever que somente serão aceitas propostas que adotarem na planilha de custos e formação de preços valor igual ou superior ao orçado pela Administração para a soma dos itens de salário e auxílio-alimentação, os quais devem ser estimados com base na convenção coletiva de trabalho paradigma, que é aquela que melhor se adequa à categoria profissional que executará os serviços terceirizados, considerando a base territorial de execução do objeto (art. 5º, caput e § 2º, do Decreto 12.174/2024). 
+Nas licitações para contratação de serviços terceirizados com dedicação exclusiva de mão de obra, é lícito ao edital prever que somente serão aceitas propostas que adotarem na planilha de custos e formação de preços valor igual ou superior ao orçado pela Administração para a soma dos itens de salário e auxílio-alimentação, os quais devem ser estimados com base na convenção coletiva de trabalho paradigma, que é aquela que melhor se adequa à categoria profissional que executará os serviços terceirizados, considerando a base territorial de execução do objeto (art. 5º, caput e § 2º, do Decreto 12.174/2024).
 
 Temas: Obras e Engenharia.
 
@@ -400,13 +428,13 @@ Temas: Obras e Engenharia.
 
 (Representação, Relator Ministro Benjamin Zymler)
 
-É possível a exigência de apresentação prévia da garantia da proposta (art. 58 da Lei 14.133/2021) como condição para que os licitantes cadastrem suas propostas no sistema eletrônico em que a licitação será processada, a fim de assegurar a seriedade da oferta e evitar comportamentos oportunistas. 
+É possível a exigência de apresentação prévia da garantia da proposta (art. 58 da Lei 14.133/2021) como condição para que os licitantes cadastrem suas propostas no sistema eletrônico em que a licitação será processada, a fim de assegurar a seriedade da oferta e evitar comportamentos oportunistas.
 
 ### Acórdão 1148/2026 — Plenário
 
 (Representação, Relator Ministro Antonio Anastasia)
 
-É irregular a supressão, sem justificativa no processo licitatório, de cláusula padrão constante de modelo de minuta de termo de referência, edital, contrato padronizado ou outros documentos elaborados pela Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União, por violar o art. 19, § 2º, da Lei 14.133/2021. 
+É irregular a supressão, sem justificativa no processo licitatório, de cláusula padrão constante de modelo de minuta de termo de referência, edital, contrato padronizado ou outros documentos elaborados pela Câmara Nacional de Modelos de Licitações e Contratos da Consultoria-Geral da União, por violar o art. 19, § 2º, da Lei 14.133/2021.
 
 Temas: Contratos.
 
@@ -508,7 +536,7 @@ Em licitações por itens ou lotes, quando a fase de habilitação for posterior
 
 (Representação, Relator Ministro Antonio Anastasia)
 
-A exigência de registro ou inscrição na entidade profissional competente, para fins de comprovação de qualificação técnica (art. 67, inciso V, da Lei 14.133/2021), deve se limitar ao conselho que fiscalize a atividade básica ou o serviço preponderante da licitação, sob pena de restringir indevidamente a competitividade e impedir a escolha da proposta mais vantajosa para a Administração. 
+A exigência de registro ou inscrição na entidade profissional competente, para fins de comprovação de qualificação técnica (art. 67, inciso V, da Lei 14.133/2021), deve se limitar ao conselho que fiscalize a atividade básica ou o serviço preponderante da licitação, sob pena de restringir indevidamente a competitividade e impedir a escolha da proposta mais vantajosa para a Administração.
 
 ### Acórdão 799/2026 — Plenário
 
@@ -668,7 +696,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-É válida a citação por edital quando demonstrado que não foi possível localizar o responsável em nenhum dos endereços constantes das bases de dados disponíveis para consulta. 
+É válida a citação por edital quando demonstrado que não foi possível localizar o responsável em nenhum dos endereços constantes das bases de dados disponíveis para consulta.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -676,7 +704,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Solicitação do Congresso Nacional, Relator Ministro Aroldo Cedraz)
 
-Para a contratação de entidades executoras responsáveis pela operacionalização do Programa Nacional de Microcrédito Produtivo Orientado (PNMPO), como regra deve ser realizada licitação, pois a relação entre a estatal contratante e os operadores do programa é típica de contrato remunerado de prestação de serviços. 
+Para a contratação de entidades executoras responsáveis pela operacionalização do Programa Nacional de Microcrédito Produtivo Orientado (PNMPO), como regra deve ser realizada licitação, pois a relação entre a estatal contratante e os operadores do programa é típica de contrato remunerado de prestação de serviços.
 
 Temas: Contratos.
 
@@ -738,7 +766,7 @@ Temas: Pessoal e Remuneração.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A sanção de inabilitação para o exercício de cargo em comissão ou função de confiança (art. 60 da Lei 8.443/1992) não se restringe a atos de fraude à licitação ou desvio de dinheiro público, podendo ser aplicada em caso de grave descumprimento de responsabilidades inerentes ao desempenho de funções de alta gerência, inclusive decorrentes de atividades de planejamento e de supervisão que resultem no emprego temerário de recursos públicos, pois o mencionado dispositivo legal não estabeleceu rol taxativo de situações a serem consideradas para sua aplicação. 
+A sanção de inabilitação para o exercício de cargo em comissão ou função de confiança (art. 60 da Lei 8.443/1992) não se restringe a atos de fraude à licitação ou desvio de dinheiro público, podendo ser aplicada em caso de grave descumprimento de responsabilidades inerentes ao desempenho de funções de alta gerência, inclusive decorrentes de atividades de planejamento e de supervisão que resultem no emprego temerário de recursos públicos, pois o mencionado dispositivo legal não estabeleceu rol taxativo de situações a serem consideradas para sua aplicação.
 
 Temas: Pessoal e Remuneração, Processo, Recursos e Sanções.
 
@@ -842,7 +870,7 @@ A mera participação, em cota reservada a microempresa (ME) e a empresa de pequ
 
 (Pedido de Reexame, Relator Ministro Jhonatan de Jesus)
 
-A apresentação de declaração com conteúdo falso para fins de comprovação de qualificação técnica configura, por si só, prática de fraude à licitação e enseja declaração de inidoneidade da empresa fraudadora para participar de licitação na Administração Pública Federal, uma vez que o tipo administrativo previsto no art. 46 da Lei 8.443/1992 consiste em ilícito formal ou de mera conduta, cuja caracterização prescinde da ocorrência de dano ao erário. 
+A apresentação de declaração com conteúdo falso para fins de comprovação de qualificação técnica configura, por si só, prática de fraude à licitação e enseja declaração de inidoneidade da empresa fraudadora para participar de licitação na Administração Pública Federal, uma vez que o tipo administrativo previsto no art. 46 da Lei 8.443/1992 consiste em ilícito formal ou de mera conduta, cuja caracterização prescinde da ocorrência de dano ao erário.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -994,8 +1022,6 @@ Temas: Tomada de Contas e Responsabilidade.
 
 ### Acórdão 1466/2025 — Plenário
 
-(None, Relator None)
-
 A vedação ao somatório de atestados, para o fim de comprovação da capacidade técnico-operacional, deve estar restrita somente aos casos em que o aumento de quantitativos acarretarem, incontestavelmente, o aumento da complexidade técnica do objeto ou uma desproporção entre quantidades e prazos de execução, capazes de exigir maior capacidade operativa e gerencial da licitante e ensejar potencial comprometimento da qualidade ou da finalidade almejadas na contratação, devendo a restrição ser justificada técnica e detalhadamente no respectivo processo administrativo.
 
 ## Boletim 545/2025
@@ -1026,7 +1052,7 @@ Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-O agente público que, por imperícia, imprudência ou negligência, causar ou contribuir para a ocorrência de acidente com veículo da Administração, seja ao operá-lo diretamente ou ao autorizar sua operação por subordinados sem a devida habilitação, deve ser responsabilizado pelos prejuízos decorrentes, ficando sujeito à recomposição dos valores desembolsados pelo erário para a reparação dos danos causados, mediante tomada de contas especial. 
+O agente público que, por imperícia, imprudência ou negligência, causar ou contribuir para a ocorrência de acidente com veículo da Administração, seja ao operá-lo diretamente ou ao autorizar sua operação por subordinados sem a devida habilitação, deve ser responsabilizado pelos prejuízos decorrentes, ficando sujeito à recomposição dos valores desembolsados pelo erário para a reparação dos danos causados, mediante tomada de contas especial.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1052,7 +1078,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Denúncia, Relator Ministro Jhonatan de Jesus)
 
-No âmbito da nova Lei de Licitações e Contratos Administrativos, o silêncio do edital acerca da participação de consórcio de empresas em certame licitatório equivale à sua autorização, ao passo que a decisão quanto à vedação dessa participação, por ser discricionária, deve estar prevista no instrumento convocatório e devidamente motivada no processo administrativo (art. 15 da Lei 14.133/2021).
+No âmbito da nova Lei de Licitações e Contratos Administrativos, o silêncio do edital acerca da participação de consórcio de empresas em certame licitatório equivale à sua autorização, ao passo que a decisão quanto à vedação dessa participação, por ser discricionária, deve estar prevista no instrumento convocatório e devidamente motivada no processo administrativo (art. 15 da Lei 14.133/2021).
 
 Temas: Contratos.
 
@@ -1068,7 +1094,7 @@ Temas: Contratos, Processo, Recursos e Sanções.
 
 (Representação, Relator Ministro Jorge Oliveira)
 
-Em licitação de serviços de higienização de ambientes administrativos e médico-hospitalares, com fornecimento de saneantes hospitalares pela contratada, a ausência, no edital, da exigência de apresentação da Autorização de Funcionamento de Empresa (AFE), expedida pela Anvisa, e do Alvará Sanitário Estadual pela empresa vencedora do certame afronta o art. 3º da <ato_normativo_tcu tipo="Resolução" numero="16" ano="2014" >Resolução-RDC Anvisa 16/2014</ato_normativo_tcu> e o art. 2º da Lei 6.360/1976.
+Em licitação de serviços de higienização de ambientes administrativos e médico-hospitalares, com fornecimento de saneantes hospitalares pela contratada, a ausência, no edital, da exigência de apresentação da Autorização de Funcionamento de Empresa (AFE), expedida pela Anvisa, e do Alvará Sanitário Estadual pela empresa vencedora do certame afronta o art. 3º da Resolução-RDC Anvisa 16/2014 e o art. 2º da Lei 6.360/1976.
 
 Temas: Contratos.
 
@@ -1122,8 +1148,6 @@ Temas: Contratos.
 
 ### Acórdão 886/2025 — Plenário
 
-(None, Relator None)
-
 O TCU deve, diante de circunstâncias excepcionais devidamente demonstradas, afastar a responsabilização de agente público cuja conduta, embora em desconformidade com a norma, tenha se dado num contexto de inexigibilidade de conduta diversa (art. 22 da Lindb), removendo-se, assim, o pressuposto da culpabilidade, necessário à imposição de sanção.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
@@ -1174,7 +1198,7 @@ Temas: Controle, Auditoria e Fiscalização, Processo, Recursos e Sanções.
 
 (Representação, Relator Ministro Jorge Oliveira)
 
-É irregular a inabilitação de licitante exclusivamente em razão de ter sido declarada inidônea pelo TCU (art. 46 da Lei 8.443/1992), caso ainda não tenha havido o trânsito em julgado da deliberação sancionatória, pois é a partir desse marco que se inicia a contagem do prazo para o cumprimento da penalidade. 
+É irregular a inabilitação de licitante exclusivamente em razão de ter sido declarada inidônea pelo TCU (art. 46 da Lei 8.443/1992), caso ainda não tenha havido o trânsito em julgado da deliberação sancionatória, pois é a partir desse marco que se inicia a contagem do prazo para o cumprimento da penalidade.
 
 ### Acórdão 2251/2025 — Primeira Câmara
 
@@ -1220,7 +1244,7 @@ Temas: Contratos, Controle, Auditoria e Fiscalização.
 
 (Representação, Relator Ministro Antonio Anastasia)
 
-É lícita a admissão da juntada de documentos, em atendimento a diligência, durante as fases de classificação ou de habilitação, que venham a atestar condição pré-existente à abertura da sessão pública do certame (art. 64, inciso I, da Lei 14.133/2021), sem que isso represente afronta aos princípios da isonomia e da igualdade entre as licitantes. 
+É lícita a admissão da juntada de documentos, em atendimento a diligência, durante as fases de classificação ou de habilitação, que venham a atestar condição pré-existente à abertura da sessão pública do certame (art. 64, inciso I, da Lei 14.133/2021), sem que isso represente afronta aos princípios da isonomia e da igualdade entre as licitantes.
 
 ### Acórdão 610/2025 — Plenário
 
@@ -1334,7 +1358,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses, Sa
 
 (Representação, Relator Ministro-Substituto Marcos Bemquerer)
 
-A adesão a ata de registro de preços deve ser justificada pelo órgão não participante mediante detalhamento das necessidades que pretende suprir por meio do contrato e demonstração da sua compatibilidade com o objeto discriminado na ata, não servindo a esse propósito a mera reprodução, parcial ou integral, do plano de trabalho do órgão gerenciador. A comprovação da vantagem da adesão deve estar evidenciada pelo confronto entre os preços unitários dos bens e serviços constantes da ata de registro de preços e referenciais válidos de mercado, a serem obtidos nos termos do art. 23 da Lei 14.133/2021 e do art. 5º da IN Seges/ME 65/2021, que estabelecem, prioritariamente, a realização de consultas a painel de preços da Administração Pública e a contratações similares de outros entes públicos. 
+A adesão a ata de registro de preços deve ser justificada pelo órgão não participante mediante detalhamento das necessidades que pretende suprir por meio do contrato e demonstração da sua compatibilidade com o objeto discriminado na ata, não servindo a esse propósito a mera reprodução, parcial ou integral, do plano de trabalho do órgão gerenciador. A comprovação da vantagem da adesão deve estar evidenciada pelo confronto entre os preços unitários dos bens e serviços constantes da ata de registro de preços e referenciais válidos de mercado, a serem obtidos nos termos do art. 23 da Lei 14.133/2021 e do art. 5º da IN Seges/ME 65/2021, que estabelecem, prioritariamente, a realização de consultas a painel de preços da Administração Pública e a contratações similares de outros entes públicos.
 
 Temas: Contratos, Controle, Auditoria e Fiscalização.
 
@@ -1344,7 +1368,7 @@ Temas: Contratos, Controle, Auditoria e Fiscalização.
 
 (Pedido de Reexame, Relator Ministro Walton Alencar Rodrigues)
 
-Considera-se ilegal ato de admissão efetuado posteriormente ao prazo de validade do concurso público estabelecido no edital, ainda que em obediência a decisão judicial, cabendo ao TCU, excepcionalmente, conceder o registro, caso a decisão judicial esteja protegida pelo trânsito em julgado (art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="353" ano="2023" >Resolução TCU 353/2023</ato_normativo_tcu>).
+Considera-se ilegal ato de admissão efetuado posteriormente ao prazo de validade do concurso público estabelecido no edital, ainda que em obediência a decisão judicial, cabendo ao TCU, excepcionalmente, conceder o registro, caso a decisão judicial esteja protegida pelo trânsito em julgado (art. 7º, inciso II, da Resolução TCU 353/2023 ).
 
 Temas: Pessoal e Remuneração.
 
@@ -1370,7 +1394,7 @@ A adesão a ata de registro de preços (carona) está condicionada à comprovaç
 
 (Representação, Relator Ministro Benjamin Zymler)
 
-O critério definido no art. 59, § 4º, da Lei 14.133/2021 conduz a uma presunção relativa de inexequibilidade de preços, devendo a Administração, nos termos do art. 59, § 2º, da referida lei, dar à licitante a oportunidade de demonstrar a exequibilidade de sua proposta. 
+O critério definido no art. 59, § 4º, da Lei 14.133/2021 conduz a uma presunção relativa de inexequibilidade de preços, devendo a Administração, nos termos do art. 59, § 2º, da referida lei, dar à licitante a oportunidade de demonstrar a exequibilidade de sua proposta.
 
 ## Boletim 518/2024
 
@@ -1454,7 +1478,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Representação, Relator Ministro Walton Alencar Rodrigues)
 
-A ausência de parâmetros objetivos no edital acerca da qualificação técnico-operacional, para análise da comprovação da prestação de serviços pertinentes e compatíveis com o objeto licitado, contraria os princípios da transparência, da impessoalidade e do julgamento objetivo. 
+A ausência de parâmetros objetivos no edital acerca da qualificação técnico-operacional, para análise da comprovação da prestação de serviços pertinentes e compatíveis com o objeto licitado, contraria os princípios da transparência, da impessoalidade e do julgamento objetivo.
 
 ## Boletim 512/2024
 
@@ -1486,7 +1510,7 @@ Temas: Obras e Engenharia.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-A apresentação de autorização, atesto ou carta que confere exclusividade ao empresário do artista consagrado para dias e eventos específicos, em vez do necessário contrato de exclusividade registrado em cartório, para fins de contratação por inexigibilidade de licitação, representa impropriedade na execução do convênio e, por si só, não implica o julgamento pela irregularidade das contas, tampouco condenação em débito. 
+A apresentação de autorização, atesto ou carta que confere exclusividade ao empresário do artista consagrado para dias e eventos específicos, em vez do necessário contrato de exclusividade registrado em cartório, para fins de contratação por inexigibilidade de licitação, representa impropriedade na execução do convênio e, por si só, não implica o julgamento pela irregularidade das contas, tampouco condenação em débito.
 
 Temas: Contratos, Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
@@ -1612,7 +1636,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Representação, Relator Ministro-Substituto Weder de Oliveira)
 
-A mera participação de licitante como microempresa ou empresa de pequeno porte, amparada por declaração com conteúdo falso, configura fraude à licitação, ensejando, por consequência, aplicação da penalidade do art. 46 da Lei 8.443/1992, não sendo necessário, para a configuração do ilícito, que a autora da fraude obtenha a vantagem esperada. 
+A mera participação de licitante como microempresa ou empresa de pequeno porte, amparada por declaração com conteúdo falso, configura fraude à licitação, ensejando, por consequência, aplicação da penalidade do art. 46 da Lei 8.443/1992, não sendo necessário, para a configuração do ilícito, que a autora da fraude obtenha a vantagem esperada.
 
 ## Boletim 503/2024
 
@@ -1718,7 +1742,7 @@ A vedação ao somatório de atestados, para o fim de comprovação da capacidad
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Weder de Oliveira)
 
-A declaração de inidoneidade com base no art. 46 da Lei 8.443/1992 somente é cabível quando há comprovação de fraude à licitação, não sendo aplicável quando a irregularidade está relacionada à execução do contrato. 
+A declaração de inidoneidade com base no art. 46 da Lei 8.443/1992 somente é cabível quando há comprovação de fraude à licitação, não sendo aplicável quando a irregularidade está relacionada à execução do contrato.
 
 Temas: Contratos.
 
@@ -1808,7 +1832,7 @@ Constatado que lance manifestamente inexequível possa, durante a disputa, compr
 
 (Embargos de Declaração, Relator Ministro Jorge Oliveira)
 
-É nula a citação realizada por edital sem que tenham sido previamente esgotadas as possibilidades de localização do responsável, impondo-se a anulação do acórdão que o condenou e o retorno dos autos ao relator a quo, em respeito aos princípios da garantia à ampla defesa e ao contraditório. 
+É nula a citação realizada por edital sem que tenham sido previamente esgotadas as possibilidades de localização do responsável, impondo-se a anulação do acórdão que o condenou e o retorno dos autos ao relator a quo, em respeito aos princípios da garantia à ampla defesa e ao contraditório.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1890,7 +1914,7 @@ A conclusão pela inexequibilidade de proposta apresentada por licitante demanda
 
 (Pedido de Reexame, Relator Ministro Benjamin Zymler)
 
-Na contratação de serviços advocatícios por inexigibilidade de licitação, é necessário que a Administração demonstre, previamente, que os honorários ajustados se encontram dentro de faixa de razoabilidade, segundo os padrões do mercado. Essa justificativa do preço deve ser lastreada em elementos que confiram objetividade à análise, a exemplo da comparação da proposta apresentada pelo profissional que se pretende contratar com os preços praticados em outros contratos com objeto análogo. 
+Na contratação de serviços advocatícios por inexigibilidade de licitação, é necessário que a Administração demonstre, previamente, que os honorários ajustados se encontram dentro de faixa de razoabilidade, segundo os padrões do mercado. Essa justificativa do preço deve ser lastreada em elementos que confiram objetividade à análise, a exemplo da comparação da proposta apresentada pelo profissional que se pretende contratar com os preços praticados em outros contratos com objeto análogo.
 
 Temas: Contratos.
 
@@ -1898,7 +1922,7 @@ Temas: Contratos.
 
 (Auditoria, Relator Ministro Antonio Anastasia)
 
-A inabilitação para o exercício de cargo em comissão ou função de confiança é reservada para condutas cuja gravidade é considerada extrema, como as que envolvam fraude à licitação, atos dolosos ou de corrupção que causem prejuízo ao erário ou infringência aos princípios constitucionais, ou atos culposos de consequências extremamente gravosas. 
+A inabilitação para o exercício de cargo em comissão ou função de confiança é reservada para condutas cuja gravidade é considerada extrema, como as que envolvam fraude à licitação, atos dolosos ou de corrupção que causem prejuízo ao erário ou infringência aos princípios constitucionais, ou atos culposos de consequências extremamente gravosas.
 
 Temas: Pessoal e Remuneração.
 
@@ -1982,7 +2006,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Representação, Relator Ministro Walton Alencar Rodrigues)
 
-A apresentação de atestado de capacidade técnica com conteúdo falso, à evidência de conluio entre as empresas envolvidas, fere os princípios da moralidade, da isonomia e da competitividade e conduz à declaração de inidoneidade, tanto da empresa que emitiu o atestado quanto da que o apresentou, para participar de licitação na Administração Pública Federal (art. 46 da Lei 8.443/1992). 
+A apresentação de atestado de capacidade técnica com conteúdo falso, à evidência de conluio entre as empresas envolvidas, fere os princípios da moralidade, da isonomia e da competitividade e conduz à declaração de inidoneidade, tanto da empresa que emitiu o atestado quanto da que o apresentou, para participar de licitação na Administração Pública Federal (art. 46 da Lei 8.443/1992).
 
 ## Boletim 477/2024
 
@@ -1997,8 +2021,6 @@ Temas: Processo, Recursos e Sanções.
 ## Boletim 476/2024
 
 ### Acórdão 2445/2023 — Plenário
-
-(None, Relator None)
 
 É regular a alteração unilateral, mediante redução de escopo da concessão, com a finalidade de outorgar a parcela suprimida a terceiro, em nova licitação, desde que haja motivada vantagem, especialmente quanto à modicidade tarifária, guardado o equilíbrio econômico-financeiro do contrato vigente e preservados, de forma razoável, o seu vulto e a sua natureza, para não caracterizar encampação.
 
@@ -2134,7 +2156,7 @@ Temas: Obras e Engenharia.
 
 (Representação, Relator Ministro Benjamin Zymler)
 
-É cabível a aplicação da sanção de declaração de inidoneidade quando verificada fraude em procedimentos de contratação direta, uma vez que o termo "licitação" a que se refere o art. 46 da Lei 8.443/1992 não se restringe aos procedimentos licitatórios em sentido estrito, abarcando também as contratações diretas. 
+É cabível a aplicação da sanção de declaração de inidoneidade quando verificada fraude em procedimentos de contratação direta, uma vez que o termo "licitação" a que se refere o art. 46 da Lei 8.443/1992 não se restringe aos procedimentos licitatórios em sentido estrito, abarcando também as contratações diretas.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -2150,7 +2172,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Admissão, Relator Ministro Benjamin Zymler)
 
-Considera-se ilegal ato de admissão efetuado posteriormente ao prazo de validade do concurso público estabelecido no edital, ainda que em obediência a decisão judicial, cabendo ao TCU: i) negar o respectivo registro, assegurando-se, contudo, a produção dos efeitos da admissão enquanto subsistir a sentença favorável ao interessado; ou ii) conceder o registro, caso a decisão judicial esteja protegida pelo trânsito em julgado (art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="353" ano="2023" >Resolução TCU 353/2023</ato_normativo_tcu>). 
+Considera-se ilegal ato de admissão efetuado posteriormente ao prazo de validade do concurso público estabelecido no edital, ainda que em obediência a decisão judicial, cabendo ao TCU: i) negar o respectivo registro, assegurando-se, contudo, a produção dos efeitos da admissão enquanto subsistir a sentença favorável ao interessado; ou ii) conceder o registro, caso a decisão judicial esteja protegida pelo trânsito em julgado (art. 7º, inciso II, da Resolução TCU 353/2023 ).
 
 Temas: Pessoal e Remuneração.
 
@@ -2196,7 +2218,7 @@ Temas: Contratos, Obras e Engenharia.
 
 (Pedido de Reexame, Relator Ministro Vital do Rêgo)
 
-Constitui fraude à licitação, ensejando a declaração de inidoneidade do fraudador, a mera participação em certames licitatórios de pessoa jurídica autodeclarada como microempresa ou empresa de pequeno porte, visando os benefícios concedidos pela LC 123/2006, cujo sócio participe com mais de 10% do capital de outra empresa não beneficiada, fato que contraria o art. 3º, § 4º, inciso IV, dessa lei, bem como sua finalidade, não sendo necessário, para a configuração do ilícito, que a autora da fraude obtenha a vantagem esperada. 
+Constitui fraude à licitação, ensejando a declaração de inidoneidade do fraudador, a mera participação em certames licitatórios de pessoa jurídica autodeclarada como microempresa ou empresa de pequeno porte, visando os benefícios concedidos pela LC 123/2006, cujo sócio participe com mais de 10% do capital de outra empresa não beneficiada, fato que contraria o art. 3º, § 4º, inciso IV, dessa lei, bem como sua finalidade, não sendo necessário, para a configuração do ilícito, que a autora da fraude obtenha a vantagem esperada.
 
 ### Acórdão 1616/2023 — Plenário
 
@@ -2230,7 +2252,7 @@ Temas: Contratos, Orçamento, Finanças e Repasses.
 
 (Embargos de Declaração, Relator Ministro Jorge Oliveira)
 
-Em caso de relicitação, deve ser incluído no edital da futura concessão dispositivo prevendo que os valores a serem ressarcidos à concessionária anterior estarão restritos àqueles para os quais tenha sido comprovado o atendimento dos parâmetros de desempenho exigíveis no marco contratual que estiver em vigor na extinção antecipada do contrato, conforme aferido em medições tão próximas quanto possível da transição para a nova concessão (art. 17, § 1º, inciso VII, da Lei 13.448/2017 e art. 2º, inciso IX, da <ato_normativo_tcu tipo="Resolução" numero="5.860" ano="2019" >Resolução-ANTT 5.860/2019</ato_normativo_tcu>).
+Em caso de relicitação, deve ser incluído no edital da futura concessão dispositivo prevendo que os valores a serem ressarcidos à concessionária anterior estarão restritos àqueles para os quais tenha sido comprovado o atendimento dos parâmetros de desempenho exigíveis no marco contratual que estiver em vigor na extinção antecipada do contrato, conforme aferido em medições tão próximas quanto possível da transição para a nova concessão (art. 17, § 1º, inciso VII, da Lei 13.448/2017 e art. 2º, inciso IX, da Resolução-ANTT 5.860/2019 ).
 
 Temas: Contratos.
 
@@ -2238,7 +2260,7 @@ Temas: Contratos.
 
 (Representação, Relator Ministro Vital do Rêgo)
 
-A anulação ou a revogação da licitação não conduz, necessariamente, à perda de objeto da representação, podendo o exame de mérito se fazer cogente com vistas a orientar pedagogicamente o órgão licitante, de modo a evitar a repetição das ocorrências examinadas, e a responsabilizar, se for o caso, o gestor pelos atos irregulares praticados. 
+A anulação ou a revogação da licitação não conduz, necessariamente, à perda de objeto da representação, podendo o exame de mérito se fazer cogente com vistas a orientar pedagogicamente o órgão licitante, de modo a evitar a repetição das ocorrências examinadas, e a responsabilizar, se for o caso, o gestor pelos atos irregulares praticados.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -2338,7 +2360,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Pedido de Reexame, Relator Ministro Antonio Anastasia)
 
-A autoridade que homologa o pregão deve, sob pena de responsabilização, verificar a existência de fundamentos na manifestação do pregoeiro pelo não provimento de recurso interposto por licitante, especialmente se houve contraposição às razões recursais apresentadas, em observância ao princípio da motivação (art. 2º da Lei 9.784/1999). 
+A autoridade que homologa o pregão deve, sob pena de responsabilização, verificar a existência de fundamentos na manifestação do pregoeiro pelo não provimento de recurso interposto por licitante, especialmente se houve contraposição às razões recursais apresentadas, em observância ao princípio da motivação (art. 2º da Lei 9.784/1999).
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -2346,7 +2368,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-Na contratação direta, por inexigibilidade de licitação, de profissional do setor artístico por meio de empresário exclusivo, a apresentação de autorização, atesto ou carta de exclusividade restrita aos dias e à localidade do evento não atende aos pressupostos do art. 25, inciso III, da Lei 8.666/1993. Para tanto, é necessária a apresentação do contrato de representação exclusiva do artista consagrado com o empresário contratado, registrado em cartório. 
+Na contratação direta, por inexigibilidade de licitação, de profissional do setor artístico por meio de empresário exclusivo, a apresentação de autorização, atesto ou carta de exclusividade restrita aos dias e à localidade do evento não atende aos pressupostos do art. 25, inciso III, da Lei 8.666/1993. Para tanto, é necessária a apresentação do contrato de representação exclusiva do artista consagrado com o empresário contratado, registrado em cartório.
 
 Temas: Contratos, Controle, Auditoria e Fiscalização.
 
@@ -2416,13 +2438,13 @@ Temas: Processo, Recursos e Sanções.
 
 (Auditoria, Relator Ministro Benjamin Zymler)
 
-É irregular a exigência, para fins de habilitação, de que a licitante comprove possuir inscrição ou visto no conselho regional profissional da unidade federativa em que será executado o objeto (art. 37, inciso XXI, da Constituição Federal e art. 30, inciso I, da Lei 8.666/1993). O instante apropriado para atendimento de tal requisito é o momento de início do exercício da atividade, que se dá com a contratação, e não a fase de habilitação, sob pena de comprometimento da competitividade do certame. 
+É irregular a exigência, para fins de habilitação, de que a licitante comprove possuir inscrição ou visto no conselho regional profissional da unidade federativa em que será executado o objeto (art. 37, inciso XXI, da Constituição Federal e art. 30, inciso I, da Lei 8.666/1993). O instante apropriado para atendimento de tal requisito é o momento de início do exercício da atividade, que se dá com a contratação, e não a fase de habilitação, sob pena de comprometimento da competitividade do certame.
 
 ### Acórdão 831/2023 — Plenário
 
 (Acompanhamento, Relator Ministro Benjamin Zymler)
 
-Na execução de contratos, eventuais alterações do projeto licitado devem ser precedidas de procedimento administrativo no qual fiquem adequadamente consignadas as justificativas das alterações tidas por necessárias, que devem ser embasadas em pareceres e estudos técnicos pertinentes, bem como deve estar caracterizada a natureza superveniente, em relação ao momento da licitação, dos fatos ensejadores das alterações, vedada a utilização de quaisquer justificativas genéricas. 
+Na execução de contratos, eventuais alterações do projeto licitado devem ser precedidas de procedimento administrativo no qual fiquem adequadamente consignadas as justificativas das alterações tidas por necessárias, que devem ser embasadas em pareceres e estudos técnicos pertinentes, bem como deve estar caracterizada a natureza superveniente, em relação ao momento da licitação, dos fatos ensejadores das alterações, vedada a utilização de quaisquer justificativas genéricas.
 
 Temas: Contratos.
 
@@ -2440,7 +2462,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Consulta, Relator Ministro Antonio Anastasia)
 
-Existe amparo legal à utilização do modelo de locação sob medida, built to suit, em terrenos da União, sendo obrigatória a reversão do bem à Administração Pública ao final do contrato, hipótese em que se fazem necessários o procedimento licitatório, a concessão do direito de superfície ao eventual vencedor do certame e o atendimento às demais exigências dispostas no <acordao_decisao_tcu colegiado="Plenário" numero="1301" ano="2013" >Acórdão 1301/2013-TCU-Plenário</acordao_decisao_tcu>.
+Existe amparo legal à utilização do modelo de locação sob medida, built to suit, em terrenos da União, sendo obrigatória a reversão do bem à Administração Pública ao final do contrato, hipótese em que se fazem necessários o procedimento licitatório, a concessão do direito de superfície ao eventual vencedor do certame e o atendimento às demais exigências dispostas no Acórdão 1301/2013-TCU-Plenário .
 
 Temas: Contratos.
 
@@ -2504,7 +2526,7 @@ Temas: Contratos, Obras e Engenharia.
 
 (Representação, Relator Ministro-Substituto Augusto Sherman)
 
-A inserção, no Portal de Compras do Governo Federal, de documento de licitação em formato não editável, que não permite a pesquisa de conteúdo nos arquivos, infringe, além do princípio da transparência, a regra estabelecida no art. 8º, § 3º, inciso III, da Lei 12.527/2011 (Lei de Acesso à Informação). 
+A inserção, no Portal de Compras do Governo Federal, de documento de licitação em formato não editável, que não permite a pesquisa de conteúdo nos arquivos, infringe, além do princípio da transparência, a regra estabelecida no art. 8º, § 3º, inciso III, da Lei 12.527/2011 (Lei de Acesso à Informação).
 
 ## Boletim 436/2023
 
@@ -2536,7 +2558,7 @@ Temas: Obras e Engenharia.
 
 (Representação, Relator Ministro Walton Alencar Rodrigues)
 
-No pregão, eletrônico ou presencial, o juízo de admissibilidade das intenções de recurso deve avaliar tão somente a presença dos pressupostos recursais (sucumbência, tempestividade, legitimidade, interesse e motivação), constituindo irregularidade a denegação fundada em exame prévio do mérito do pedido. 
+No pregão, eletrônico ou presencial, o juízo de admissibilidade das intenções de recurso deve avaliar tão somente a presença dos pressupostos recursais (sucumbência, tempestividade, legitimidade, interesse e motivação), constituindo irregularidade a denegação fundada em exame prévio do mérito do pedido.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -2554,7 +2576,7 @@ Temas: Contratos.
 
 (Desestatização, Relator Ministro Antonio Anastasia)
 
-Não há amparo jurídico para alteração unilateral, mediante redução de escopo da concessão, com a finalidade de outorgar a parcela suprimida a terceiro, em nova licitação, sem que tenha havido falha na prestação do serviço e sem que tenha sido provada a existência de interesse público nesse procedimento. 
+Não há amparo jurídico para alteração unilateral, mediante redução de escopo da concessão, com a finalidade de outorgar a parcela suprimida a terceiro, em nova licitação, sem que tenha havido falha na prestação do serviço e sem que tenha sido provada a existência de interesse público nesse procedimento.
 
 ## Boletim 431/2023
 
@@ -2658,7 +2680,7 @@ Temas: Contratos, Controle, Auditoria e Fiscalização.
 
 (Representação, Relator Ministro Jorge Oliveira)
 
-A exigência de que os produtos ofertados pelos licitantes sejam exclusivamente de fabricação nacional afronta o art. 3º, § 1º, inciso I, da Lei 8.666/1993. 
+A exigência de que os produtos ofertados pelos licitantes sejam exclusivamente de fabricação nacional afronta o art. 3º, § 1º, inciso I, da Lei 8.666/1993.
 
 ## Boletim 423/2022
 
@@ -2690,7 +2712,7 @@ Temas: Saúde.
 
 (Representação, Relator Ministro-Substituto Augusto Sherman)
 
-É aplicável a declaração de inidoneidade (art. 46 da Lei 8.443/1992) a empresa que, embora não assuma a condição de licitante ou não seja contratada, participe do processo licitatório com intuito de fraudá-lo, a exemplo do oferecimento de proposta para subsidiar pesquisa de preços viciada. 
+É aplicável a declaração de inidoneidade (art. 46 da Lei 8.443/1992) a empresa que, embora não assuma a condição de licitante ou não seja contratada, participe do processo licitatório com intuito de fraudá-lo, a exemplo do oferecimento de proposta para subsidiar pesquisa de preços viciada.
 
 Temas: Contratos.
 
@@ -2894,13 +2916,13 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses, Pr
 
 (Representação, Relator Ministro-Substituto Augusto Sherman)
 
-Na aquisição de veículos novos (zero quilômetro), é irregular a aplicação do art. 12 da Lei 6.729/1979 para restringir o fornecimento de veículos apenas por concessionárias, impedindo a participação de revendedoras nos procedimentos licitatórios, pois contraria os princípios do desenvolvimento nacional sustentável, da isonomia e da impessoalidade, e a livre concorrência (arts. 3º, inciso II, e 170, inciso IV, da Constituição Federal e art. 3º, caput, da Lei 8.666/1993). 
+Na aquisição de veículos novos (zero quilômetro), é irregular a aplicação do art. 12 da Lei 6.729/1979 para restringir o fornecimento de veículos apenas por concessionárias, impedindo a participação de revendedoras nos procedimentos licitatórios, pois contraria os princípios do desenvolvimento nacional sustentável, da isonomia e da impessoalidade, e a livre concorrência (arts. 3º, inciso II, e 170, inciso IV, da Constituição Federal e art. 3º, caput, da Lei 8.666/1993).
 
 ### Acórdão 3191/2022 — Segunda Câmara
 
 (Embargos de Declaração, Relator Ministro Antonio Anastasia)
 
-Antes de promover a citação por edital, o TCU, para assegurar a ampla defesa, deve buscar ao máximo outros meios possíveis para localizar e citar o responsável, nos limites da razoabilidade, a exemplo das medidas previstas no art. 6º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="170" ano="2004" >Resolução TCU 170/2004</ato_normativo_tcu>, fazendo juntar aos autos documentação ou informação comprobatória dos diferentes meios experimentados que restaram frustrados, como também da impossibilidade em localizá-lo, demonstrando, quando for o caso, que ele está em lugar ignorado, incerto ou inacessível, procedimento que deve ser adotado mesmo quando for lançada pelos Correios a informação "não procurado" no cartão de aviso de recebimento da comunicação processual remetida ao responsável.
+Antes de promover a citação por edital, o TCU, para assegurar a ampla defesa, deve buscar ao máximo outros meios possíveis para localizar e citar o responsável, nos limites da razoabilidade, a exemplo das medidas previstas no art. 6º, inciso II, da Resolução TCU 170/2004 , fazendo juntar aos autos documentação ou informação comprobatória dos diferentes meios experimentados que restaram frustrados, como também da impossibilidade em localizá-lo, demonstrando, quando for o caso, que ele está em lugar ignorado, incerto ou inacessível, procedimento que deve ser adotado mesmo quando for lançada pelos Correios a informação "não procurado" no cartão de aviso de recebimento da comunicação processual remetida ao responsável.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -3034,7 +3056,7 @@ Temas: Contratos, Obras e Engenharia.
 
 (Representação, Relator Ministro Antonio Anastasia)
 
-O risco de prejuízos para a Administração pode excepcionalmente justificar a convalidação de atos irregulares ocorridos na licitação e a continuidade da execução do contrato, em razão da prevalência do interesse público. 
+O risco de prejuízos para a Administração pode excepcionalmente justificar a convalidação de atos irregulares ocorridos na licitação e a continuidade da execução do contrato, em razão da prevalência do interesse público.
 
 Temas: Contratos.
 
@@ -3108,7 +3130,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Na contratação de profissional do setor artístico por inexigibilidade de licitação, a apresentação de atestado de exclusividade restrito ao dia e à localidade do evento, em vez do contrato de exclusividade entre o artista e o empresário contratado, caracteriza grave infração à norma legal, ensejando, ainda que não configurado dano ao erário, aplicação de multa e julgamento pela irregularidade das contas, haja vista que o contrato de exclusividade é imprescindível para caracterizar a inviabilidade de competição de que trata o art. 25, inciso III, da Lei 8.666/1993. 
+Na contratação de profissional do setor artístico por inexigibilidade de licitação, a apresentação de atestado de exclusividade restrito ao dia e à localidade do evento, em vez do contrato de exclusividade entre o artista e o empresário contratado, caracteriza grave infração à norma legal, ensejando, ainda que não configurado dano ao erário, aplicação de multa e julgamento pela irregularidade das contas, haja vista que o contrato de exclusividade é imprescindível para caracterizar a inviabilidade de competição de que trata o art. 25, inciso III, da Lei 8.666/1993.
 
 Temas: Contratos, Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -3136,7 +3158,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Representação, Relator Ministro Vital do Rêgo)
 
-É irregular a exigência de que a atestação de capacidade técnico-operacional de empresa participante de certame licitatório seja registrada ou averbada junto ao Crea, uma vez que o art. 55 da <ato_normativo_tcu tipo="Resolução" numero="1.025" ano="2009" >Resolução-Confea 1.025/2009</ato_normativo_tcu> veda a emissão de Certidão de Acervo Técnico (CAT) em nome de pessoa jurídica. A exigência de atestados registrados nas entidades profissionais competentes deve ser limitada à capacitação técnico-profissional, que diz respeito às pessoas físicas indicadas pelas empresas licitantes.
+É irregular a exigência de que a atestação de capacidade técnico-operacional de empresa participante de certame licitatório seja registrada ou averbada junto ao Crea, uma vez que o art. 55 da Resolução-Confea 1.025/2009 veda a emissão de Certidão de Acervo Técnico (CAT) em nome de pessoa jurídica. A exigência de atestados registrados nas entidades profissionais competentes deve ser limitada à capacitação técnico-profissional, que diz respeito às pessoas físicas indicadas pelas empresas licitantes.
 
 ## Boletim 391/2022
 
@@ -3170,13 +3192,13 @@ Não há ilegalidade por parte do TCU na requisição, obtenção e utilização
 
 (Consulta, Relator Ministro-Substituto Augusto Sherman)
 
-Não cabe a exigência de reconhecimento de documentos em cartório para fins de habilitação com vistas à participação em certames com base no art. 2°, incisos II e III, da Lei 14.017/2020 (Lei Aldir Blanc), devendo ser observado, no que couber, o disposto nos arts. 3º, inciso I, da Lei 13.726/2018; 5º, inciso IX, da Lei 13.460/2017; 32 da Lei 8.666/1993; 12, incisos IV e V, e 70, inciso I, da Lei 14.133/2021; e no Decreto 9.094/2017. 
+Não cabe a exigência de reconhecimento de documentos em cartório para fins de habilitação com vistas à participação em certames com base no art. 2°, incisos II e III, da Lei 14.017/2020 (Lei Aldir Blanc), devendo ser observado, no que couber, o disposto nos arts. 3º, inciso I, da Lei 13.726/2018; 5º, inciso IX, da Lei 13.460/2017; 32 da Lei 8.666/1993; 12, incisos IV e V, e 70, inciso I, da Lei 14.133/2021; e no Decreto 9.094/2017.
 
 ### Acórdão 252/2022 — Plenário
 
 (Consulta, Relator Ministro-Substituto Augusto Sherman)
 
-Cabe aos estados, Distrito Federal e municípios, na publicação de seus editais, que devem conter preceitos mínimos a serem observados, realizar o procedimento seletivo aplicável à Lei 14.017/2020 (Lei Aldir Blanc) utilizando-se de critérios de seleção ou de avaliação com a observância dos princípios da transparência, da moralidade e da impessoalidade e vedada a aplicação da inexigibilidade de licitação de que trata o art. 25, inciso III, da Lei 8.666/1993, bem como evitando-se situações irregulares de direcionamento ou de concentração de recursos nos mesmos beneficiários, na mesma região geográfica ou em número restrito de trabalhadores da cultura ou de instituições culturais (art. 9º, § 1º, do Decreto 10.464/2020). 
+Cabe aos estados, Distrito Federal e municípios, na publicação de seus editais, que devem conter preceitos mínimos a serem observados, realizar o procedimento seletivo aplicável à Lei 14.017/2020 (Lei Aldir Blanc) utilizando-se de critérios de seleção ou de avaliação com a observância dos princípios da transparência, da moralidade e da impessoalidade e vedada a aplicação da inexigibilidade de licitação de que trata o art. 25, inciso III, da Lei 8.666/1993, bem como evitando-se situações irregulares de direcionamento ou de concentração de recursos nos mesmos beneficiários, na mesma região geográfica ou em número restrito de trabalhadores da cultura ou de instituições culturais (art. 9º, § 1º, do Decreto 10.464/2020).
 
 Temas: Processo, Recursos e Sanções.
 
@@ -3322,7 +3344,7 @@ A exigência, na fase de habilitação, de certificações relativas ao objeto d
 
 (Pedido de Reexame, Relator Ministro Raimundo Carreiro)
 
-Em contratos de supervisão de obras celebrados sob a égide da Lei 8.666/1993 que tenham previsão de pagamento por homem-mês ou relacionado à mera permanência de mão de obra ou disponibilização de equipamentos, caso seja necessária a prorrogação de ajuste que se encontre aquém do limite legal de aditamento contratual, deve ser promovida alteração unilateral quantitativa do objeto com vistas a suprimir postos de trabalho, com base no art. 65, inciso I, alínea b, da Lei 8.666/1993 ou, ainda, repactuação da forma de pagamento avençada (art. 65, inciso II, alínea c, da referida lei), a fim de manter o equilíbrio econômico-financeiro do ajuste para diminuir ou suprimir a remuneração da contratada, de acordo com a mão de obra mínima necessária para prestação dos serviços. Se, ainda assim, tais providências se mostrarem infrutíferas para evitar aditamentos contratuais além do limite legal (art. 65, §§ 1º e 2º, da Lei 8.666/1993), deve ser realizado novo procedimento licitatório, ressalvada a inequívoca comprovação de sua desvantajosidade. 
+Em contratos de supervisão de obras celebrados sob a égide da Lei 8.666/1993 que tenham previsão de pagamento por homem-mês ou relacionado à mera permanência de mão de obra ou disponibilização de equipamentos, caso seja necessária a prorrogação de ajuste que se encontre aquém do limite legal de aditamento contratual, deve ser promovida alteração unilateral quantitativa do objeto com vistas a suprimir postos de trabalho, com base no art. 65, inciso I, alínea b, da Lei 8.666/1993 ou, ainda, repactuação da forma de pagamento avençada (art. 65, inciso II, alínea c, da referida lei), a fim de manter o equilíbrio econômico-financeiro do ajuste para diminuir ou suprimir a remuneração da contratada, de acordo com a mão de obra mínima necessária para prestação dos serviços. Se, ainda assim, tais providências se mostrarem infrutíferas para evitar aditamentos contratuais além do limite legal (art. 65, §§ 1º e 2º, da Lei 8.666/1993), deve ser realizado novo procedimento licitatório, ressalvada a inequívoca comprovação de sua desvantajosidade.
 
 Temas: Contratos, Pessoal e Remuneração, Obras e Engenharia.
 
@@ -3362,7 +3384,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Representação, Relator Ministro Raimundo Carreiro)
 
-É ilegal a exigência de que atestados de capacidade técnica estejam acompanhados de cópias de notas fiscais ou contratos que os lastreiem, uma vez que a relação de documentos de habilitação constante dos artigos 27 a 31 da Lei 8.666/1993 é taxativa. 
+É ilegal a exigência de que atestados de capacidade técnica estejam acompanhados de cópias de notas fiscais ou contratos que os lastreiem, uma vez que a relação de documentos de habilitação constante dos artigos 27 a 31 da Lei 8.666/1993 é taxativa.
 
 Temas: Contratos.
 
@@ -3460,7 +3482,7 @@ A alteração de cláusula editalícia capaz de afetar a formulação das propos
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-A partir da edição do Decreto 6.170/2007, afastou-se a obrigatoriedade, por parte das entidades privadas que gerem recursos públicos mediante convênio, contrato de repasse ou termo de execução descentralizada, da observância dos procedimentos licitatórios exigíveis para a Administração Pública direta e indireta. Nas contratações com recursos da União, exige-se-lhes a observância dos princípios da impessoalidade, da moralidade e da economicidade, sendo necessária, no mínimo, a realização de cotação prévia de preços no mercado antes da celebração de contrato (art. 11 do Decreto 6.170/2007). 
+A partir da edição do Decreto 6.170/2007, afastou-se a obrigatoriedade, por parte das entidades privadas que gerem recursos públicos mediante convênio, contrato de repasse ou termo de execução descentralizada, da observância dos procedimentos licitatórios exigíveis para a Administração Pública direta e indireta. Nas contratações com recursos da União, exige-se-lhes a observância dos princípios da impessoalidade, da moralidade e da economicidade, sendo necessária, no mínimo, a realização de cotação prévia de preços no mercado antes da celebração de contrato (art. 11 do Decreto 6.170/2007).
 
 Temas: Contratos, Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -3504,7 +3526,7 @@ Temas: Contratos.
 
 (Representação, Relator Ministro Raimundo Carreiro)
 
-As pesquisas de preços para aquisição de bens e contratação de serviços em geral devem ser baseadas em uma "cesta de preços", devendo-se dar preferência para preços praticados no âmbito da Administração Pública, oriundos de outros certames. A pesquisa de preços feita exclusivamente junto a fornecedores deve ser utilizada em último caso, na ausência de preços obtidos em contratações públicas anteriores ou cestas de preços referenciais (<ato_normativo_tcu tipo="Instrução Normativa" numero="73" ano="2020" >Instrução Normativa Seges-ME 73/2020</ato_normativo_tcu>).
+As pesquisas de preços para aquisição de bens e contratação de serviços em geral devem ser baseadas em uma "cesta de preços", devendo-se dar preferência para preços praticados no âmbito da Administração Pública, oriundos de outros certames. A pesquisa de preços feita exclusivamente junto a fornecedores deve ser utilizada em último caso, na ausência de preços obtidos em contratações públicas anteriores ou cestas de preços referenciais ( Instrução Normativa Seges-ME 73/2020 ).
 
 ### Acórdão 1895/2021 — Plenário
 
@@ -3534,7 +3556,7 @@ Temas: Contratos, Obras e Engenharia.
 
 (Representação, Relator Ministro-Substituto Weder de Oliveira)
 
-A vistoria ao local da prestação dos serviços somente deve ser exigida quando imprescindível, devendo, mesmo nesses casos, o edital prever a possibilidade de substituição do atestado de visita técnica por declaração do responsável técnico da licitante de que possui pleno conhecimento do objeto, das condições e das peculiaridades inerentes à natureza dos trabalhos. 
+A vistoria ao local da prestação dos serviços somente deve ser exigida quando imprescindível, devendo, mesmo nesses casos, o edital prever a possibilidade de substituição do atestado de visita técnica por declaração do responsável técnico da licitante de que possui pleno conhecimento do objeto, das condições e das peculiaridades inerentes à natureza dos trabalhos.
 
 ### Acórdão 1737/2021 — Plenário
 
@@ -3596,7 +3618,7 @@ Nas licitações realizadas por empresas estatais, é irregular a exigência de 
 
 (Denúncia, Relator Ministro-Substituto Marcos Bemquerer)
 
-É irregular a exigência de que a atestação de capacidade técnico-operacional de empresa participante de certame licitatório seja registrada ou averbada junto ao Crea, uma vez que o art. 55 da <ato_normativo_tcu tipo="Resolução" numero="1.025" ano="2009" >Resolução-Confea 1.025/2009</ato_normativo_tcu> veda a emissão de Certidão de Acervo Técnico (CAT) em nome de pessoa jurídica. A exigência de atestados registrados nas entidades profissionais competentes deve ser limitada à capacitação técnico-profissional, que diz respeito às pessoas físicas indicadas pelas empresas licitantes.
+É irregular a exigência de que a atestação de capacidade técnico-operacional de empresa participante de certame licitatório seja registrada ou averbada junto ao Crea, uma vez que o art. 55 da Resolução-Confea 1.025/2009 veda a emissão de Certidão de Acervo Técnico (CAT) em nome de pessoa jurídica. A exigência de atestados registrados nas entidades profissionais competentes deve ser limitada à capacitação técnico-profissional, que diz respeito às pessoas físicas indicadas pelas empresas licitantes.
 
 ### Acórdão 8493/2021 — Segunda Câmara
 
@@ -3612,7 +3634,7 @@ Temas: Contratos, Tomada de Contas e Responsabilidade, Processo, Recursos e San�
 
 (Recurso de Reconsideração, Relator Ministro Vital do Rêgo)
 
-É ilegal a contratação, mediante a dispensa de licitação prevista no art. 24, inciso XI, da Lei 8.666/1993, de remanescente de contrato com base em condições diversas daquelas oferecidas pelo licitante vencedor. 
+É ilegal a contratação, mediante a dispensa de licitação prevista no art. 24, inciso XI, da Lei 8.666/1993, de remanescente de contrato com base em condições diversas daquelas oferecidas pelo licitante vencedor.
 
 Temas: Contratos.
 
@@ -3644,7 +3666,7 @@ As entidades do Sistema S devem adotar preferencialmente o pregão para a contra
 
 (Admissão, Relator Ministro Raimundo Carreiro)
 
-Admite-se, diante de circunstâncias excepcionais devidamente motivadas e em atenção aos princípios da segurança jurídica, da boa-fé e da proporcionalidade, a nomeação, ainda que sem previsão no edital do certame, de candidato aprovado em concurso público realizado por outro órgão ou entidade, desde que observados os demais requisitos de aproveitamento estabelecidos no <acordao_decisao_tcu colegiado="Plenário" numero="1618" ano="2018" >Acórdão 1618/2018-Plenário</acordao_decisao_tcu>.
+Admite-se, diante de circunstâncias excepcionais devidamente motivadas e em atenção aos princípios da segurança jurídica, da boa-fé e da proporcionalidade, a nomeação, ainda que sem previsão no edital do certame, de candidato aprovado em concurso público realizado por outro órgão ou entidade, desde que observados os demais requisitos de aproveitamento estabelecidos no Acórdão 1618/2018-Plenário .
 
 Temas: Pessoal e Remuneração.
 
@@ -3670,7 +3692,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Auditoria, Relator Ministro-Substituto Marcos Bemquerer)
 
-A ausência de justificativa para adoção de regime de execução de obras diverso da contratação semi-integrada em procedimento licitatório conduzido por empresa estatal contraria o art. 42, § 4º, da Lei 13.303/2016 (Lei das Estatais). 
+A ausência de justificativa para adoção de regime de execução de obras diverso da contratação semi-integrada em procedimento licitatório conduzido por empresa estatal contraria o art. 42, § 4º, da Lei 13.303/2016 (Lei das Estatais).
 
 Temas: Obras e Engenharia.
 
@@ -3764,7 +3786,7 @@ A exigência de declaração de garantia formulada de modo a permitir que partic
 
 (Auditoria, Relator Ministro Walton Alencar Rodrigues)
 
-A extrapolação excepcionalíssima dos limites estabelecidos no art. 65, §§ 1º e 2º, da Lei 8.666/1993 para alterações consensuais qualitativas de contratos de obras e serviços somente é possível se satisfeitas cumulativamente as seguintes exigências estabelecidas na Decisão 215/1999-Plenário: a) não acarretar para a Administração encargos contratuais superiores àqueles oriundos de uma eventual rescisão contratual por razões de interesse público, acrescidos aos custos da elaboração de um novo procedimento licitatório; b) não possibilitar a inexecução contratual, à vista do nível de capacidade técnica e econômico-financeira do contratado; c) decorrer de fatos supervenientes que impliquem dificuldades não previstas ou imprevisíveis por ocasião da contratação inicial; d) não ocasionar a transfiguração do objeto originalmente contratado em outro de natureza e propósito diversos; e) ser necessária para a completa execução do objeto original do contrato, para a otimização do cronograma de execução e para a antecipação dos benefícios sociais e econômicos decorrentes; f) restar demonstrado, na motivação do ato de alteração do contrato, que as consequências da rescisão contratual, seguida de nova licitação e contratação, importariam sacrifício insuportável ao interesse público a ser atendido pela obra ou serviço, inclusive quanto à sua urgência e emergência. 
+A extrapolação excepcionalíssima dos limites estabelecidos no art. 65, §§ 1º e 2º, da Lei 8.666/1993 para alterações consensuais qualitativas de contratos de obras e serviços somente é possível se satisfeitas cumulativamente as seguintes exigências estabelecidas na Decisão 215/1999-Plenário: a) não acarretar para a Administração encargos contratuais superiores àqueles oriundos de uma eventual rescisão contratual por razões de interesse público, acrescidos aos custos da elaboração de um novo procedimento licitatório; b) não possibilitar a inexecução contratual, à vista do nível de capacidade técnica e econômico-financeira do contratado; c) decorrer de fatos supervenientes que impliquem dificuldades não previstas ou imprevisíveis por ocasião da contratação inicial; d) não ocasionar a transfiguração do objeto originalmente contratado em outro de natureza e propósito diversos; e) ser necessária para a completa execução do objeto original do contrato, para a otimização do cronograma de execução e para a antecipação dos benefícios sociais e econômicos decorrentes; f) restar demonstrado, na motivação do ato de alteração do contrato, que as consequências da rescisão contratual, seguida de nova licitação e contratação, importariam sacrifício insuportável ao interesse público a ser atendido pela obra ou serviço, inclusive quanto à sua urgência e emergência.
 
 Temas: Contratos, Obras e Engenharia.
 
@@ -3834,7 +3856,7 @@ Temas: Contratos.
 
 (Embargos de Declaração, Relator Ministro-Substituto Marcos Bemquerer)
 
-Antes de promover a citação por edital, o TCU, para assegurar a ampla defesa, deve buscar ao máximo outros meios possíveis para localizar e citar o responsável, nos limites da razoabilidade, a exemplo das medidas previstas no art. 6.º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="170" ano="2004" >Resolução-TCU 170/2004</ato_normativo_tcu>, fazendo juntar aos autos documentação ou informação comprobatória dos diferentes meios experimentados que restaram frustrados, como também da impossibilidade em localizá-lo, demonstrando, quando for o caso, que ele está em lugar ignorado, incerto ou inacessível, procedimento que deve ser adotado mesmo quando for lançada pelos Correios a informação "não procurado" no cartão de aviso de recebimento da comunicação processual remetida ao responsável.
+Antes de promover a citação por edital, o TCU, para assegurar a ampla defesa, deve buscar ao máximo outros meios possíveis para localizar e citar o responsável, nos limites da razoabilidade, a exemplo das medidas previstas no art. 6.º, inciso II, da Resolução-TCU 170/2004 , fazendo juntar aos autos documentação ou informação comprobatória dos diferentes meios experimentados que restaram frustrados, como também da impossibilidade em localizá-lo, demonstrando, quando for o caso, que ele está em lugar ignorado, incerto ou inacessível, procedimento que deve ser adotado mesmo quando for lançada pelos Correios a informação "não procurado" no cartão de aviso de recebimento da comunicação processual remetida ao responsável.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -3850,7 +3872,7 @@ A apresentação de atestado com conteúdo falso configura, por si só, prática
 
 (Pedido de Reexame, Relator Ministro-Substituto Weder de Oliveira)
 
-Para fim de enquadramento como microempresa ou empresa de pequeno porte de acordo com os parâmetros de receita bruta definidos pelo art. 3º da LC 123/2006, considera-se o período de apuração das receitas auferidas pela empresa como sendo de janeiro a dezembro do ano-calendário anterior à licitação, e não os doze meses anteriores ao certame. 
+Para fim de enquadramento como microempresa ou empresa de pequeno porte de acordo com os parâmetros de receita bruta definidos pelo art. 3º da LC 123/2006, considera-se o período de apuração das receitas auferidas pela empresa como sendo de janeiro a dezembro do ano-calendário anterior à licitação, e não os doze meses anteriores ao certame.
 
 ## Boletim 343/2021
 
@@ -3864,7 +3886,7 @@ O cálculo da garantia adicional disciplinado no art. 48, § 2º, da Lei 8.666/1
 
 (Representação, Relator Ministro Raimundo Carreiro)
 
-Os esclarecimentos prestados pela Administração ao longo do certame licitatório possuem natureza vinculante, não sendo possível admitir, quando da análise das propostas, interpretação distinta, sob pena de violação ao instrumento convocatório. 
+Os esclarecimentos prestados pela Administração ao longo do certame licitatório possuem natureza vinculante, não sendo possível admitir, quando da análise das propostas, interpretação distinta, sob pena de violação ao instrumento convocatório.
 
 ### Acórdão 180/2021 — Plenário
 
@@ -3920,7 +3942,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Representação, Relator Ministro-Substituto André de Carvalho)
 
-É vedada a fixação de remuneração mínima de mão de obra no edital quando os serviços prestados pelo contratado devam ser medidos e pagos por resultados. 
+É vedada a fixação de remuneração mínima de mão de obra no edital quando os serviços prestados pelo contratado devam ser medidos e pagos por resultados.
 
 Temas: Pessoal e Remuneração, Obras e Engenharia.
 
@@ -3952,7 +3974,7 @@ A aquisição de imóvel por dispensa de licitação (art. 24, inciso X, da Lei 
 
 (Representação, Relator Ministro-Substituto Augusto Sherman)
 
-É irregular a exigência de que o atestado de capacidade técnico-operacional de empresa participante de licitação seja registrado ou averbado no Crea (art. 55 da <ato_normativo_tcu tipo="Resolução" numero="1.025" ano="2009" >Resolução-Confea 1.025/2009</ato_normativo_tcu>), cabendo tal exigência apenas para fins de qualificação técnico-profissional. Podem, no entanto, ser solicitadas as certidões de acervo técnico (CAT) ou as anotações e registros de responsabilidade técnica (ART/RRT) emitidas pelo conselho de fiscalização em nome dos profissionais vinculados aos atestados, como forma de conferir autenticidade e veracidade às informações constantes nos documentos emitidos em nome das licitantes.
+É irregular a exigência de que o atestado de capacidade técnico-operacional de empresa participante de licitação seja registrado ou averbado no Crea (art. 55 da Resolução-Confea 1.025/2009 ), cabendo tal exigência apenas para fins de qualificação técnico-profissional. Podem, no entanto, ser solicitadas as certidões de acervo técnico (CAT) ou as anotações e registros de responsabilidade técnica (ART/RRT) emitidas pelo conselho de fiscalização em nome dos profissionais vinculados aos atestados, como forma de conferir autenticidade e veracidade às informações constantes nos documentos emitidos em nome das licitantes.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -4002,7 +4024,7 @@ No modo de disputa aberto e fechado (art. 31, inciso II, do Decreto 10.024/2019)
 
 (Admissão, Relator Ministro Bruno Dantas)
 
-O aproveitamento de candidatos aprovados em concursos púbicos por outros órgãos e entidades: (i) requer previsão expressa no edital do concurso de onde serão aproveitados os candidatos; (ii) deve observar a ordem de classificação, a finalidade ou a destinação prevista no edital; (iii) deve ser devidamente motivado; (iv) deve se restringir a órgãos/entidades do mesmo Poder; (v) deve ser voltado ao provimento de cargo idêntico àquele para o qual foi realizado o concurso (mesma denominação e mesmos requisitos de habilitação acadêmica e profissional, atribuições, competências, direitos e deveres) ; (vi) somente poderá alcançar cargos que tenham seu exercício previsto para as mesmas localidades em que tenham exercício os servidores do órgão/entidade promotor do certame. 
+O aproveitamento de candidatos aprovados em concursos púbicos por outros órgãos e entidades: (i) requer previsão expressa no edital do concurso de onde serão aproveitados os candidatos; (ii) deve observar a ordem de classificação, a finalidade ou a destinação prevista no edital; (iii) deve ser devidamente motivado; (iv) deve se restringir a órgãos/entidades do mesmo Poder; (v) deve ser voltado ao provimento de cargo idêntico àquele para o qual foi realizado o concurso (mesma denominação e mesmos requisitos de habilitação acadêmica e profissional, atribuições, competências, direitos e deveres) ; (vi) somente poderá alcançar cargos que tenham seu exercício previsto para as mesmas localidades em que tenham exercício os servidores do órgão/entidade promotor do certame.
 
 Temas: Pessoal e Remuneração.
 
@@ -4018,7 +4040,7 @@ Temas: Pessoal e Remuneração.
 
 (Solicitação do Congresso Nacional, Relator Ministro Bruno Dantas)
 
-Não compete ao TCU fiscalizar atos relacionados diretamente a infrações contra a livre concorrência. Nesses casos, a atuação do TCU é de segunda ordem, incidindo sobre a regularidade dos atos do Conselho Administrativo de Defesa Econômica. 
+Não compete ao TCU fiscalizar atos relacionados diretamente a infrações contra a livre concorrência. Nesses casos, a atuação do TCU é de segunda ordem, incidindo sobre a regularidade dos atos do Conselho Administrativo de Defesa Econômica.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -4026,7 +4048,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Representação, Relator Ministro Vital do Rêgo)
 
-Na dosimetria para aplicação da penalidade de declaração de inidoneidade (art. 46 da Lei 8.443/1992) no caso de conluio entre empresas com a finalidade de fraudar licitação, a punição à empresa vencedora do certame deve ser mais severa, em razão da maior vantagem obtida com a irregularidade. 
+Na dosimetria para aplicação da penalidade de declaração de inidoneidade (art. 46 da Lei 8.443/1992) no caso de conluio entre empresas com a finalidade de fraudar licitação, a punição à empresa vencedora do certame deve ser mais severa, em razão da maior vantagem obtida com a irregularidade.
 
 ## Boletim 330/2020
 
@@ -4082,7 +4104,7 @@ Temas: Contratos, Obras e Engenharia.
 
 (Admissão, Relator Ministro Walton Alencar Rodrigues)
 
-Admite-se, diante de circunstâncias excepcionais devidamente motivadas, a nomeação de candidato aprovado em concurso público realizado por outro órgão ou entidade para exercício em localidade distinta daquela em que tenham exercício os servidores do promotor do certame, desde que observados os demais requisitos de aproveitamento estabelecidos no <acordao_decisao_tcu colegiado="Plenário" numero="1618" ano="2018" >Acórdão 1618/2018-Plenário</acordao_decisao_tcu>.
+Admite-se, diante de circunstâncias excepcionais devidamente motivadas, a nomeação de candidato aprovado em concurso público realizado por outro órgão ou entidade para exercício em localidade distinta daquela em que tenham exercício os servidores do promotor do certame, desde que observados os demais requisitos de aproveitamento estabelecidos no Acórdão 1618/2018-Plenário .
 
 Temas: Pessoal e Remuneração.
 
@@ -4204,7 +4226,7 @@ O juízo sobre a inexequibilidade, em regra, tem como parâmetro o valor global 
 
 (Pedido de Reexame, Relator Ministro Benjamin Zymler)
 
-É irregular a acumulação de cargo de professor com de técnico de nível médio para o qual não se exige qualquer formação específica. O cargo técnico ou científico (art. 37, inciso XVI, alínea b, da Constituição Federal) é aquele cujas atribuições não possuem natureza eminentemente burocrática ou repetitiva e para cujo exercício são exigidos conhecimentos técnicos específicos e habilitação legal, não necessariamente em nível superior. A expressão "técnico" em nome de cargo não é suficiente, por si só, para classificá-lo na categoria de cargo técnico ou científico a que se refere aquele dispositivo constitucional. 
+É irregular a acumulação de cargo de professor com de técnico de nível médio para o qual não se exige qualquer formação específica. O cargo técnico ou científico (art. 37, inciso XVI, alínea b, da Constituição Federal) é aquele cujas atribuições não possuem natureza eminentemente burocrática ou repetitiva e para cujo exercício são exigidos conhecimentos técnicos específicos e habilitação legal, não necessariamente em nível superior. A expressão "técnico" em nome de cargo não é suficiente, por si só, para classificá-lo na categoria de cargo técnico ou científico a que se refere aquele dispositivo constitucional.
 
 ## Boletim 318/2020
 
@@ -4284,7 +4306,7 @@ A fixação, para fins de habilitação, de percentual de patrimônio líquido m
 
 (Representação, Relator Ministro Benjamin Zymler)
 
-É indevida a utilização do sistema de registro de preços para contratação de serviço que não seja padronizável e replicável, por ser incompatível com o art. 3º, inciso III, do Decreto 7.892/2013. 
+É indevida a utilização do sistema de registro de preços para contratação de serviço que não seja padronizável e replicável, por ser incompatível com o art. 3º, inciso III, do Decreto 7.892/2013.
 
 ## Boletim 311/2020
 
@@ -4310,7 +4332,7 @@ Admite-se a participação, em licitações, de empresas em recuperação judici
 
 (Auditoria, Relator Ministro Vital do Rêgo)
 
-É ilegal a exigência, como condição de habilitação em licitação, de capital social integralizado mínimo. Tal exigência extrapola o comando contido no art. 31, §§ 2º e 3º, da Lei 8.666/1993, que prevê tão somente a comprovação de capital social mínimo como alternativa para a qualificação econômico-financeira dos licitantes. 
+É ilegal a exigência, como condição de habilitação em licitação, de capital social integralizado mínimo. Tal exigência extrapola o comando contido no art. 31, §§ 2º e 3º, da Lei 8.666/1993, que prevê tão somente a comprovação de capital social mínimo como alternativa para a qualificação econômico-financeira dos licitantes.
 
 ### Acórdão 5279/2020 — Primeira Câmara
 
@@ -4534,7 +4556,7 @@ Temas: Contratos.
 
 (Representação, Relator Ministro-Substituto André de Carvalho)
 
-Constitui fraude à licitação, ensejando a declaração de inidoneidade do fraudador, a mera participação em certames licitatórios de pessoa jurídica autodeclarada como microempresa ou empresa de pequeno porte, visando os benefícios concedidos pela LC 123/2006, que tenha participação societária em outra pessoa jurídica, fato que contraria o art. 3º, § 4º, inciso VII, dessa lei, bem como sua finalidade. 
+Constitui fraude à licitação, ensejando a declaração de inidoneidade do fraudador, a mera participação em certames licitatórios de pessoa jurídica autodeclarada como microempresa ou empresa de pequeno porte, visando os benefícios concedidos pela LC 123/2006, que tenha participação societária em outra pessoa jurídica, fato que contraria o art. 3º, § 4º, inciso VII, dessa lei, bem como sua finalidade.
 
 ## Boletim 291/2019
 
@@ -4592,7 +4614,7 @@ A mera participação de licitante como microempresa ou empresa de pequeno porte
 
 (Auditoria, Relator Ministro Vital do Rêgo)
 
-Os editais de licitação de obras públicas devem prever critério objetivo de medição para a administração local, com pagamentos proporcionais à execução financeira da obra, abstendo-se de prever o custeio desse item como um valor mensal fixo. 
+Os editais de licitação de obras públicas devem prever critério objetivo de medição para a administração local, com pagamentos proporcionais à execução financeira da obra, abstendo-se de prever o custeio desse item como um valor mensal fixo.
 
 Temas: Obras e Engenharia.
 
@@ -4660,7 +4682,7 @@ Temas: Contratos, Orçamento, Finanças e Repasses, Processo, Recursos e Sançõ
 
 (Representação, Relator Ministro Bruno Dantas)
 
-A vistoria ao local da prestação dos serviços somente deve ser exigida quando imprescindível, devendo, mesmo nesses casos, o edital prever a possibilidade de substituição do atestado de visita técnica por declaração do responsável técnico da licitante de que possui pleno conhecimento do objeto, das condições e das peculiaridades inerentes à natureza dos trabalhos. 
+A vistoria ao local da prestação dos serviços somente deve ser exigida quando imprescindível, devendo, mesmo nesses casos, o edital prever a possibilidade de substituição do atestado de visita técnica por declaração do responsável técnico da licitante de que possui pleno conhecimento do objeto, das condições e das peculiaridades inerentes à natureza dos trabalhos.
 
 ### Acórdão 2102/2019 — Plenário
 
@@ -4716,7 +4738,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Representação, Relator Ministro Raimundo Carreiro)
 
-É irregular a exigência de que a atestação de capacidade técnico-operacional de empresa participante de certame licitatório seja registrada ou averbada junto ao Crea, uma vez que o art. 55 da <ato_normativo_tcu tipo="Resolução" numero="1.025" ano="2009" >Resolução-Confea 1.025/2009</ato_normativo_tcu> veda a emissão de Certidão de Acervo Técnico (CAT) em nome de pessoa jurídica. A exigência de atestados registrados nas entidades profissionais competentes deve ser limitada à capacitação técnico-profissional, que diz respeito às pessoas físicas indicadas pelas empresas licitantes.
+É irregular a exigência de que a atestação de capacidade técnico-operacional de empresa participante de certame licitatório seja registrada ou averbada junto ao Crea, uma vez que o art. 55 da Resolução-Confea 1.025/2009 veda a emissão de Certidão de Acervo Técnico (CAT) em nome de pessoa jurídica. A exigência de atestados registrados nas entidades profissionais competentes deve ser limitada à capacitação técnico-profissional, que diz respeito às pessoas físicas indicadas pelas empresas licitantes.
 
 ## Boletim 276/2019
 
@@ -4776,15 +4798,13 @@ A exigência de comprovação da certificação florestal válida (referência: 
 
 (Recurso de Reconsideração, Relator Ministro Aroldo Cedraz)
 
-Na contratação de profissional do setor artístico por inexigibilidade de licitação, a apresentação de atestado de exclusividade restrito aos dias e à localidade do evento, em vez do contrato de exclusividade entre o artista e o empresário contratado, caracteriza grave infração à norma legal e regulamentar, ensejando, ainda que não configurado dano ao erário, condenação em multa e julgamento pela irregularidade das contas, haja vista que o contrato de exclusividade é imprescindível para caracterizar a inviabilidade de competição de que trata o art. 25, inciso III, da Lei 8.666/1993. 
+Na contratação de profissional do setor artístico por inexigibilidade de licitação, a apresentação de atestado de exclusividade restrito aos dias e à localidade do evento, em vez do contrato de exclusividade entre o artista e o empresário contratado, caracteriza grave infração à norma legal e regulamentar, ensejando, ainda que não configurado dano ao erário, condenação em multa e julgamento pela irregularidade das contas, haja vista que o contrato de exclusividade é imprescindível para caracterizar a inviabilidade de competição de que trata o art. 25, inciso III, da Lei 8.666/1993.
 
 Temas: Contratos, Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 ## Boletim 273/2019
 
 ### Acórdão 1592/2019 — Plenário
-
-(None, Relator None)
 
 A declaração de inidoneidade para participar de licitação na Administração Pública Federal (art. 46 da Lei 8.443/1992) não pode ser aplicada a sócios e administradores de empresas licitantes, por falta de previsão legal, sendo recomendável, entretanto, que, caso nova sociedade empresária tenha sido constituída, com o mesmo objeto, por qualquer um dos sócios ou administradores de empresas declaradas inidôneas, após a aplicação da sanção e no prazo de sua vigência, a Administração adote as providências necessárias à inibição de participação dessa empresa em licitações, em processo administrativo específico, assegurando o contraditório e a ampla defesa a todos os interessados.
 
@@ -4916,9 +4936,7 @@ Temas: Obras e Engenharia.
 
 ### Acórdão 1175/2019 — Plenário
 
-(None, Relator None)
-
-A celebração de termo de parceria para execução de serviços de atividades-meio, passíveis de serem licitados e prestados mediante contrato administrativo, não se coaduna com as finalidades previstas nos arts. 3º e 9º da Lei 9.790/1999 e configura fuga à licitação. A lei estabelece como objetivo dos termos de parceria celebrados com Oscips a prestação de serviços públicos à sociedade, ou seja, a prestação de atividades finalísticas do Estado à população. 
+A celebração de termo de parceria para execução de serviços de atividades-meio, passíveis de serem licitados e prestados mediante contrato administrativo, não se coaduna com as finalidades previstas nos arts. 3º e 9º da Lei 9.790/1999 e configura fuga à licitação. A lei estabelece como objetivo dos termos de parceria celebrados com Oscips a prestação de serviços públicos à sociedade, ou seja, a prestação de atividades finalísticas do Estado à população.
 
 Temas: Contratos.
 
@@ -4988,7 +5006,7 @@ A premissa para que seja constatada a economicidade de processo de incentivo à 
 
 (Representação, Relator Ministro Benjamin Zymler)
 
-Erros no preenchimento da planilha de preços unitários não são motivos para a desclassificação de licitante, quando a planilha puder ser ajustada sem majoração do preço global ofertado. 
+Erros no preenchimento da planilha de preços unitários não são motivos para a desclassificação de licitante, quando a planilha puder ser ajustada sem majoração do preço global ofertado.
 
 ### Acórdão 908/2019 — Plenário
 
@@ -5060,7 +5078,7 @@ São requisitos para a realização de pagamentos antecipados: i) previsão no a
 
 (Representação, Relator Ministro Bruno Dantas)
 
-A pesquisa de preços para elaboração do orçamento estimativo da licitação não deve se restringir a cotações realizadas junto a potenciais fornecedores, devendo ser utilizadas outras fontes como parâmetro, a exemplo de contratações públicas similares, sistemas referenciais de preços disponíveis, pesquisas na internet em sítios especializados e contratos anteriores do próprio órgão. 
+A pesquisa de preços para elaboração do orçamento estimativo da licitação não deve se restringir a cotações realizadas junto a potenciais fornecedores, devendo ser utilizadas outras fontes como parâmetro, a exemplo de contratações públicas similares, sistemas referenciais de preços disponíveis, pesquisas na internet em sítios especializados e contratos anteriores do próprio órgão.
 
 Temas: Contratos, Orçamento, Finanças e Repasses.
 
@@ -5068,7 +5086,7 @@ Temas: Contratos, Orçamento, Finanças e Repasses.
 
 (Representação, Relator Ministro Bruno Dantas)
 
-São considerados serviços comuns, tornando obrigatória a utilização do pregão, preferencialmente em sua forma eletrônica, os serviços de engenharia consultiva com padrões de desempenho e qualidade que possam ser objetivamente definidos no edital de licitação, por meio de especificações usuais no mercado (art. 1º da Lei 10.520/2002 c/c art. 4º do Decreto 5.450/2005). 
+São considerados serviços comuns, tornando obrigatória a utilização do pregão, preferencialmente em sua forma eletrônica, os serviços de engenharia consultiva com padrões de desempenho e qualidade que possam ser objetivamente definidos no edital de licitação, por meio de especificações usuais no mercado (art. 1º da Lei 10.520/2002 c/c art. 4º do Decreto 5.450/2005).
 
 Temas: Obras e Engenharia.
 
@@ -5098,7 +5116,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Representação, Relator Ministro-Substituto Augusto Sherman)
 
-É ilegal a exigência de prova de quitação com o Crea para fins de habilitação, pois art. 30, inciso I, da Lei 8.666/1993 exige apenas o registro na entidade. O disposto no art. 69 da Lei 5.194/1966, que regulamenta o exercício dos profissionais de engenharia, não pode prevalecer diante do art. 37, inciso XXI, da Constituição Federal, nem da própria Lei 8.666/1993 (norma geral). 
+É ilegal a exigência de prova de quitação com o Crea para fins de habilitação, pois art. 30, inciso I, da Lei 8.666/1993 exige apenas o registro na entidade. O disposto no art. 69 da Lei 5.194/1966, que regulamenta o exercício dos profissionais de engenharia, não pode prevalecer diante do art. 37, inciso XXI, da Constituição Federal, nem da própria Lei 8.666/1993 (norma geral).
 
 Temas: Obras e Engenharia.
 
@@ -5106,7 +5124,7 @@ Temas: Obras e Engenharia.
 
 (Representação, Relator Ministro-Substituto André de Carvalho)
 
-A aplicação da sanção de suspensão temporária de participação em licitação e impedimento de contratar com a Administração (art. 87, inciso III, da Lei 8.666/1993) por um dos Comandos das Forças Armadas (Marinha, Exército ou Aeronáutica) produz efeitos nos certames licitatórios conduzidos pelos demais, em observância ao princípio da unidade administrativa no âmbito do Ministério da Defesa (art. 20 da LC 97/1999 c/c art. 142 da Constituição Federal) 
+A aplicação da sanção de suspensão temporária de participação em licitação e impedimento de contratar com a Administração (art. 87, inciso III, da Lei 8.666/1993) por um dos Comandos das Forças Armadas (Marinha, Exército ou Aeronáutica) produz efeitos nos certames licitatórios conduzidos pelos demais, em observância ao princípio da unidade administrativa no âmbito do Ministério da Defesa (art. 20 da LC 97/1999 c/c art. 142 da Constituição Federal)
 
 Temas: Processo, Recursos e Sanções.
 
@@ -5174,13 +5192,13 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Representação, Relator Ministro Bruno Dantas)
 
-Nas contratações diretas fundadas em emergência (art. 24, inciso IV, da Lei 8.666/1993), cabe ao gestor demonstrar a impossibilidade de esperar o tempo necessário à realização de procedimento licitatório, em face de risco de prejuízo ou comprometimento da segurança de pessoas e de bens públicos ou particulares, além de justificar a escolha do fornecedor e o preço pactuado. 
+Nas contratações diretas fundadas em emergência (art. 24, inciso IV, da Lei 8.666/1993), cabe ao gestor demonstrar a impossibilidade de esperar o tempo necessário à realização de procedimento licitatório, em face de risco de prejuízo ou comprometimento da segurança de pessoas e de bens públicos ou particulares, além de justificar a escolha do fornecedor e o preço pactuado.
 
 ### Acórdão 596/2019 — Segunda Câmara
 
 (Embargos de Declaração, Relator Ministro-Substituto Marcos Bemquerer)
 
-Não existe ordem de preferência entre as modalidades de comunicações processuais previstas no art. 3º da <ato_normativo_tcu tipo="Resolução" numero="170" ano="2004" >Resolução-TCU 170/2004</ato_normativo_tcu>, nem a exigência de uso de mais de um dos meios lá relacionados. Somente para o caso de citação por edital é exigida, como condição para a sua realização, a não localização do destinatário por uma das demais formas listadas no dispositivo.
+Não existe ordem de preferência entre as modalidades de comunicações processuais previstas no art. 3º da Resolução-TCU 170/2004 , nem a exigência de uso de mais de um dos meios lá relacionados. Somente para o caso de citação por edital é exigida, como condição para a sua realização, a não localização do destinatário por uma das demais formas listadas no dispositivo.
 
 ## Boletim 250/2019
 

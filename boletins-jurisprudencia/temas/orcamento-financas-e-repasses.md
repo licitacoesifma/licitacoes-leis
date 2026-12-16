@@ -116,7 +116,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-Em convênio ou instrumento congênere celebrado para a construção de unidades habitacionais, a não comprovação da titularidade dos imóveis em favor dos destinatários, desacompanhada de dano ao erário ou de comprometimento da finalidade pública do objeto, não justifica a imposição de sanção ao responsável, cabendo, caso constituída validamente a relação processual, o julgamento de suas contas pela regularidade com ressalva, com a correspondente quitação, sem prejuízo de o TCU determinar ao convenente que proceda à regularização fundiária dos imóveis. 
+Em convênio ou instrumento congênere celebrado para a construção de unidades habitacionais, a não comprovação da titularidade dos imóveis em favor dos destinatários, desacompanhada de dano ao erário ou de comprometimento da finalidade pública do objeto, não justifica a imposição de sanção ao responsável, cabendo, caso constituída validamente a relação processual, o julgamento de suas contas pela regularidade com ressalva, com a correspondente quitação, sem prejuízo de o TCU determinar ao convenente que proceda à regularização fundiária dos imóveis.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -204,7 +204,7 @@ A adoção, pela entidade privada recebedora de transferências voluntárias, de
 
 (Representação, Relator Ministro-Substituto Weder de Oliveira)
 
-O modelo de prestação de contas por objeto previsto na Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil - MROSC) exige, por parte do concedente, avaliação prévia criteriosa da conformidade dos orçamentos apresentados pelas entidades parceiras, especialmente quanto à compatibilidade dos preços, quantitativos e especificações com o objeto pactuado, sob pena de comprometimento da efetividade dos controles preventivos da parceria, ainda que os recursos transferidos sejam oriundos de emendas parlamentares. 
+O modelo de prestação de contas por objeto previsto na Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil - MROSC) exige, por parte do concedente, avaliação prévia criteriosa da conformidade dos orçamentos apresentados pelas entidades parceiras, especialmente quanto à compatibilidade dos preços, quantitativos e especificações com o objeto pactuado, sob pena de comprometimento da efetividade dos controles preventivos da parceria, ainda que os recursos transferidos sejam oriundos de emendas parlamentares.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -310,7 +310,7 @@ Temas: Licitações, Obras e Engenharia.
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Em convênio ou instrumento congênere celebrado para a construção de unidades habitacionais, ainda que demonstradas a execução do objeto e a entrega aos beneficiários, o que afasta a imputação de débito, a não comprovação da titularidade dos imóveis em favor dos destinatários enseja o julgamento pela irregularidade das contas do responsável, com aplicação da multa do art. 58, inciso I, da Lei 8.443/1992, pois a ausência de regularização fundiária configura grave inobservância do dever de cuidado na gestão de recursos públicos, por frustrar parcialmente os objetivos do ajuste e comprometer a efetividade da política pública habitacional. 
+Em convênio ou instrumento congênere celebrado para a construção de unidades habitacionais, ainda que demonstradas a execução do objeto e a entrega aos beneficiários, o que afasta a imputação de débito, a não comprovação da titularidade dos imóveis em favor dos destinatários enseja o julgamento pela irregularidade das contas do responsável, com aplicação da multa do art. 58, inciso I, da Lei 8.443/1992, pois a ausência de regularização fundiária configura grave inobservância do dever de cuidado na gestão de recursos públicos, por frustrar parcialmente os objetivos do ajuste e comprometer a efetividade da política pública habitacional.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -330,7 +330,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Auditoria, Relator Ministro Antonio Anastasia)
 
-A programação orçamentária para despesas com obras de grande porte e longa duração deve fundamentar-se, prioritariamente, em dotações regulares do orçamento fiscal da União (arts. 15 e 16 da LRF). Emendas parlamentares não constituem fonte de recursos suficiente e segura para garantir a continuidade das obras, diante do caráter discricionário e da variabilidade interanual dessas emendas. 
+A programação orçamentária para despesas com obras de grande porte e longa duração deve fundamentar-se, prioritariamente, em dotações regulares do orçamento fiscal da União (arts. 15 e 16 da LRF). Emendas parlamentares não constituem fonte de recursos suficiente e segura para garantir a continuidade das obras, diante do caráter discricionário e da variabilidade interanual dessas emendas.
 
 Temas: Obras e Engenharia, Processo, Recursos e Sanções.
 
@@ -348,7 +348,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Consulta, Relator Ministro Benjamin Zymler)
 
-Toda e qualquer transferência de recursos da União destinados à saúde, incluindo as voluntárias e as realizadas na modalidade fundo a fundo, deve ser executada por meio de contas bancárias mantidas em instituições financeiras oficiais federais, nos termos do art. 13, § 2º, da LC 141/2012 e do art. 3º-A da <ato_normativo_tcu tipo="Portaria" numero="6" ano="2017" >Portaria de Consolidação 6/2017</ato_normativo_tcu> do Ministério da Saúde, com redação atualizada pela <ato_normativo_tcu tipo="Portaria" numero="1.063" ano="2023" >Portaria GM/MS 1.063/2023</ato_normativo_tcu>. 
+Toda e qualquer transferência de recursos da União destinados à saúde, incluindo as voluntárias e as realizadas na modalidade fundo a fundo, deve ser executada por meio de contas bancárias mantidas em instituições financeiras oficiais federais, nos termos do art. 13, § 2º, da LC 141/2012 e do art. 3º-A da Portaria de Consolidação 6/2017 do Ministério da Saúde, com redação atualizada pela Portaria GM/MS 1.063/2023 .
 
 Temas: Saúde, Processo, Recursos e Sanções.
 
@@ -374,7 +374,7 @@ Temas: Tomada de Contas e Responsabilidade, Obras e Engenharia, Processo, Recurs
 
 (Consulta, Relator Ministro Benjamin Zymler)
 
-Para operacionalização e divulgação, em sistema centralizado, dos dados de transparência relativos aos recursos federais destinados a ações e serviços de saúde, inclusive quando sub-repassados a organizações sociais e entidades congêneres (<acordao_decisao_tcu colegiado="Plenário" numero="2179" ano="2021" >Acórdão 2.179/2021-Plenário</acordao_decisao_tcu>), os entes federativos podem editar regulamentos próprios e devem respeitar as normas gerais de direito financeiro editadas sobre o tema, além de outros procedimentos de transparência que vierem a ser estabelecidos pela plataforma centralizada de gerenciamento de transferências de recursos públicos e de acesso público, a exemplo do Transferegov.br.
+Para operacionalização e divulgação, em sistema centralizado, dos dados de transparência relativos aos recursos federais destinados a ações e serviços de saúde, inclusive quando sub-repassados a organizações sociais e entidades congêneres ( Acórdão 2.179/2021-Plenário ), os entes federativos podem editar regulamentos próprios e devem respeitar as normas gerais de direito financeiro editadas sobre o tema, além de outros procedimentos de transparência que vierem a ser estabelecidos pela plataforma centralizada de gerenciamento de transferências de recursos públicos e de acesso público, a exemplo do Transferegov.br.
 
 Temas: Saúde, Processo, Recursos e Sanções.
 
@@ -406,7 +406,7 @@ Temas: Licitações, Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Aroldo Cedraz)
 
-Considera-se como prejuízo em valores integrais a aplicação dos recursos do convênio em objeto que se revela inservível ou sem funcionalidade após a sua execução, completa ou parcial. 
+Considera-se como prejuízo em valores integrais a aplicação dos recursos do convênio em objeto que se revela inservível ou sem funcionalidade após a sua execução, completa ou parcial.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -434,7 +434,7 @@ Temas: Pessoal e Remuneração.
 
 (Recurso de Revisão, Relator Ministro Benjamin Zymler)
 
-Em convênio para a realização de evento, celebrado antes da edição da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-MTur 153/2009</ato_normativo_tcu>, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, podendo essa comprovação ser feita mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente, pois somente após a alteração do mencionado normativo, pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, os documentos comprobatórios do efetivo recebimento do cachê pelo artista passaram a ser exigidos na prestação de contas.
+Em convênio para a realização de evento, celebrado antes da edição da Portaria-MTur 153/2009 , envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, podendo essa comprovação ser feita mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente, pois somente após a alteração do mencionado normativo, pela Portaria-MTur 73/2010 , os documentos comprobatórios do efetivo recebimento do cachê pelo artista passaram a ser exigidos na prestação de contas.
 
 Temas: Contratos, Processo, Recursos e Sanções.
 
@@ -482,7 +482,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-O TCU tem competência para determinar a instituição financeira oficial a devolução de saldo remanescente em conta corrente vinculada a convênio, não representando tal determinação afronta às regras de direito civil que regem o contrato de depósito. 
+O TCU tem competência para determinar a instituição financeira oficial a devolução de saldo remanescente em conta corrente vinculada a convênio, não representando tal determinação afronta às regras de direito civil que regem o contrato de depósito.
 
 Temas: Contratos.
 
@@ -602,7 +602,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Jhonatan de Jesus)
 
-A utilização de empresa de fachada para a realização do objeto do convênio não permite o estabelecimento do necessário nexo entre os recursos repassados e o objeto avençado, ainda que este esteja, comprovadamente, executado. 
+A utilização de empresa de fachada para a realização do objeto do convênio não permite o estabelecimento do necessário nexo entre os recursos repassados e o objeto avençado, ainda que este esteja, comprovadamente, executado.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -622,7 +622,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Recurso de Revisão, Relator Ministro Jorge Oliveira)
 
-Somente ocorre a responsabilização do ente federado beneficiário de transferência de recursos da União caso haja a comprovação de que ele auferiu benefício decorrente da irregularidade apurada; caso contrário, a responsabilidade pelo dano é exclusiva do agente público. A realização de transferências da conta específica do convênio para contas bancárias de titularidade da prefeitura não é suficiente para demonstrar que houve benefício por parte do ente federado. 
+Somente ocorre a responsabilização do ente federado beneficiário de transferência de recursos da União caso haja a comprovação de que ele auferiu benefício decorrente da irregularidade apurada; caso contrário, a responsabilidade pelo dano é exclusiva do agente público. A realização de transferências da conta específica do convênio para contas bancárias de titularidade da prefeitura não é suficiente para demonstrar que houve benefício por parte do ente federado.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -666,7 +666,7 @@ Temas: Contratos.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-Para análise de superfaturamento por preços excessivos em obras de infraestrutura ferroviária, é válida a adoção dos valores informados no Sistema de Custos Rodoviários (Sicro) para o BDI e para os custos unitários de serviços e respectivos insumos, dada a similaridade dos empreendimentos. 
+Para análise de superfaturamento por preços excessivos em obras de infraestrutura ferroviária, é válida a adoção dos valores informados no Sistema de Custos Rodoviários (Sicro) para o BDI e para os custos unitários de serviços e respectivos insumos, dada a similaridade dos empreendimentos.
 
 Temas: Obras e Engenharia.
 
@@ -684,7 +684,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-O bloqueio judicial de recursos de convênio para pagamento de dívidas alheias ao objeto pactuado configura débito decorrente de desvio de finalidade e, portanto, não afasta a responsabilidade de o ente beneficiado restituir os respectivos valores aos cofres do concedente. 
+O bloqueio judicial de recursos de convênio para pagamento de dívidas alheias ao objeto pactuado configura débito decorrente de desvio de finalidade e, portanto, não afasta a responsabilidade de o ente beneficiado restituir os respectivos valores aos cofres do concedente.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -720,7 +720,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Revisão, Relator Ministro Antonio Anastasia)
 
-O fato de o prefeito ter assinado, na condição de agente político, o instrumento do convênio e o encaminhamento da prestação de contas, por si só, não implica sua responsabilização por eventuais irregularidades na execução do ajuste, se houver lei municipal delegando a secretário a função de ordenador de despesas em sua respectiva unidade administrativa. Nesse caso, não é cabível analisar culpa in vigilando ou culpa in eligendo, uma vez que não há propriamente delegação de competência em sentido estrito, mas atribuição legal de responsabilidade ao secretário municipal pelo próprio ente federativo, não pelo prefeito. 
+O fato de o prefeito ter assinado, na condição de agente político, o instrumento do convênio e o encaminhamento da prestação de contas, por si só, não implica sua responsabilização por eventuais irregularidades na execução do ajuste, se houver lei municipal delegando a secretário a função de ordenador de despesas em sua respectiva unidade administrativa. Nesse caso, não é cabível analisar culpa in vigilando ou culpa in eligendo, uma vez que não há propriamente delegação de competência em sentido estrito, mas atribuição legal de responsabilidade ao secretário municipal pelo próprio ente federativo, não pelo prefeito.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -746,7 +746,7 @@ Temas: Saúde, Controle, Auditoria e Fiscalização, Processo, Recursos e Sanç�
 
 (Recurso de Revisão, Relator Ministro Jorge Oliveira)
 
-Em convênio para a realização de evento, celebrado antes da alteração da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-Mtur 153/2009</ato_normativo_tcu> pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente. 
+Em convênio para a realização de evento, celebrado antes da alteração da Portaria-Mtur 153/2009 pela Portaria-MTur 73/2010 , de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Contratos, Processo, Recursos e Sanções.
 
@@ -830,7 +830,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-A apresentação de autorização, atesto ou carta que confere exclusividade ao empresário do artista consagrado para dias e eventos específicos, em vez do necessário contrato de exclusividade registrado em cartório, para fins de contratação por inexigibilidade de licitação, representa impropriedade na execução do convênio e, por si só, não implica o julgamento pela irregularidade das contas, tampouco condenação em débito. 
+A apresentação de autorização, atesto ou carta que confere exclusividade ao empresário do artista consagrado para dias e eventos específicos, em vez do necessário contrato de exclusividade registrado em cartório, para fins de contratação por inexigibilidade de licitação, representa impropriedade na execução do convênio e, por si só, não implica o julgamento pela irregularidade das contas, tampouco condenação em débito.
 
 Temas: Licitações, Contratos, Tomada de Contas e Responsabilidade.
 
@@ -886,7 +886,7 @@ Temas: Contratos.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-A pessoa jurídica de direito privado e seus administradores respondem solidariamente pelos danos causados ao erário na aplicação de recursos oriundos de subvenção econômica, uma vez que esta configura transferência voluntária de recursos federais de ente público para pessoa jurídica, pública ou privada, visando ao atingimento de interesse comum (Súmula TCU 286). 
+A pessoa jurídica de direito privado e seus administradores respondem solidariamente pelos danos causados ao erário na aplicação de recursos oriundos de subvenção econômica, uma vez que esta configura transferência voluntária de recursos federais de ente público para pessoa jurídica, pública ou privada, visando ao atingimento de interesse comum (Súmula TCU 286).
 
 Temas: Processo, Recursos e Sanções.
 
@@ -996,7 +996,7 @@ Temas: Contratos, Processo, Recursos e Sanções.
 
 (Auditoria, Relator Ministro-Substituto Augusto Sherman)
 
-Nos termos de parceria firmados entre a União e Organizações da Sociedade Civil de Interesse Público (Oscips) envolvendo o Programa Cisternas (arts. 11 a 15 da Lei 12.873/2013), devem as Oscips fazer constar do Sinconv, na execução de despesas com o uso de Ordem Bancária de Transferências Voluntárias (OBTV) ao Convenente, as informações relacionadas aos fornecedores destinatários dos pagamentos (art. 52, § 3º, da <ato_normativo_tcu tipo="Portaria" numero="424" ano="2016" >Portaria Interministerial MP/MF/CGU 424/2016</ato_normativo_tcu>), bem como as justificativas para a não utilização da conta específica para realização desses pagamentos.
+Nos termos de parceria firmados entre a União e Organizações da Sociedade Civil de Interesse Público (Oscips) envolvendo o Programa Cisternas (arts. 11 a 15 da Lei 12.873/2013), devem as Oscips fazer constar do Sinconv, na execução de despesas com o uso de Ordem Bancária de Transferências Voluntárias (OBTV) ao Convenente, as informações relacionadas aos fornecedores destinatários dos pagamentos (art. 52, § 3º, da Portaria Interministerial MP/MF/CGU 424/2016 ), bem como as justificativas para a não utilização da conta específica para realização desses pagamentos.
 
 ### Acórdão 3479/2024 — Primeira Câmara
 
@@ -1010,7 +1010,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Walton Alencar Rodrigues)
 
-A realização de transferências da conta específica do convênio para contas bancárias de titularidade da prefeitura não é suficiente para demonstrar que o município ou a coletividade se beneficiaram dos recursos federais repassados, e, consequentemente, para ensejar a responsabilidade do ente federado convenente pela não aplicação dos recursos na finalidade pactuada. 
+A realização de transferências da conta específica do convênio para contas bancárias de titularidade da prefeitura não é suficiente para demonstrar que o município ou a coletividade se beneficiaram dos recursos federais repassados, e, consequentemente, para ensejar a responsabilidade do ente federado convenente pela não aplicação dos recursos na finalidade pactuada.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1052,8 +1052,6 @@ Temas: Processo, Recursos e Sanções.
 
 ### Acórdão 812/2024 — Plenário
 
-(None, Relator None)
-
 Não cabe a imputação de débito ao prefeito antecessor, em razão da inexecução parcial do objeto do convênio, quando demonstrado que adotou medidas necessárias para que o prefeito sucessor dispusesse de tempo e recursos suficientes para a conclusão do empreendimento, em observância ao princípio da continuidade administrativa.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
@@ -1072,7 +1070,7 @@ Temas: Licitações, Contratos, Obras e Engenharia.
 
 (Representação, Relator Ministro-Substituto Marcos Bemquerer)
 
-As confederações e federações patronais sindicais não estão obrigadas a prestar contas aos serviços sociais autônomos quanto aos repasses de recursos oriundos de contribuições compulsórias dos empregadores sobre a folha de salários (art. 240 da Constituição Federal), tendo em vista a inexistência de lei específica sobre tal obrigatoriedade, não constituindo tal fato, entretanto, óbice à atuação do TCU no exercício do controle externo sobre recursos de natureza parafiscal, bem como na avaliação das exigências de transparência e de cumprimento dos limites legais para tais repasses. 
+As confederações e federações patronais sindicais não estão obrigadas a prestar contas aos serviços sociais autônomos quanto aos repasses de recursos oriundos de contribuições compulsórias dos empregadores sobre a folha de salários (art. 240 da Constituição Federal), tendo em vista a inexistência de lei específica sobre tal obrigatoriedade, não constituindo tal fato, entretanto, óbice à atuação do TCU no exercício do controle externo sobre recursos de natureza parafiscal, bem como na avaliação das exigências de transparência e de cumprimento dos limites legais para tais repasses.
 
 Temas: Controle, Auditoria e Fiscalização, Processo, Recursos e Sanções.
 
@@ -1130,7 +1128,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-Em convênio para a realização de evento, celebrado antes da alteração da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-Mtur 153/2009</ato_normativo_tcu> pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
+Em convênio para a realização de evento, celebrado antes da alteração da Portaria-Mtur 153/2009 pela Portaria-MTur 73/2010 , de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Contratos, Processo, Recursos e Sanções.
 
@@ -1166,7 +1164,7 @@ Temas: Licitações.
 
 (Pedido de Reexame, Relator Ministro Jorge Oliveira)
 
-A declaração de inconstitucionalidade, pelo STF na ADPF 854, das emendas de relator-geral do orçamento (RP-9) - mecanismo popularmente designado "orçamento secreto" - não conduz, por si só, à nulidade dos contratos custeados com recursos oriundos daquelas emendas, devendo ser avaliada em cada caso concreto a ocorrência de outras eventuais irregularidades aptas a ensejar determinação para anulação. 
+A declaração de inconstitucionalidade, pelo STF na ADPF 854, das emendas de relator-geral do orçamento (RP-9) - mecanismo popularmente designado "orçamento secreto" - não conduz, por si só, à nulidade dos contratos custeados com recursos oriundos daquelas emendas, devendo ser avaliada em cada caso concreto a ocorrência de outras eventuais irregularidades aptas a ensejar determinação para anulação.
 
 Temas: Contratos, Processo, Recursos e Sanções.
 
@@ -1176,7 +1174,7 @@ Temas: Contratos, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-Despacho que encaminha o processo de prestação de contas de convênio para análise do setor técnico responsável não constitui ato inequívoco de apuração do fato, e sim ato de instrução processual de mero seguimento do curso das apurações, não interrompendo, portanto, a prescrição das pretensões punitiva e ressarcitória do TCU (art. 5º, § 3º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Despacho que encaminha o processo de prestação de contas de convênio para análise do setor técnico responsável não constitui ato inequívoco de apuração do fato, e sim ato de instrução processual de mero seguimento do curso das apurações, não interrompendo, portanto, a prescrição das pretensões punitiva e ressarcitória do TCU (art. 5º, § 3º, da Resolução TCU 344/2022 ).
 
 Temas: Prescrição e Prazos.
 
@@ -1186,7 +1184,7 @@ Temas: Prescrição e Prazos.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração. 
+No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração.
 
 Temas: Contratos, Pessoal e Remuneração, Obras e Engenharia, Processo, Recursos e Sanções.
 
@@ -1240,7 +1238,7 @@ Temas: Contratos.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-O descumprimento da previsão legal de demonstrar a regular aplicação de recursos federais recebidos por meio de transferência voluntária constitui grave inobservância do dever de cuidado no trato com a coisa pública, revelando a existência de culpa grave, uma vez que se distancia do que seria esperado de um administrador minimamente diligente, o que caracteriza erro grosseiro a que alude o art. 28 do Decreto-lei 4.657/1942 (Lindb). 
+O descumprimento da previsão legal de demonstrar a regular aplicação de recursos federais recebidos por meio de transferência voluntária constitui grave inobservância do dever de cuidado no trato com a coisa pública, revelando a existência de culpa grave, uma vez que se distancia do que seria esperado de um administrador minimamente diligente, o que caracteriza erro grosseiro a que alude o art. 28 do Decreto-lei 4.657/1942 (Lindb).
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1290,7 +1288,7 @@ Temas: Licitações, Contratos.
 
 (Consulta, Relator Ministro-Substituto Augusto Sherman)
 
-Os recursos repassados por força da LC 195/2022 (Lei Paulo Gustavo), por se tratar de transferência obrigatória da União, podem ser utilizados até 31/12/2023, mesmo que não tenham sido empenhados e inscritos em restos a pagar em 2022 (art. 8º, parágrafo único, da LC 101/2000 - LRF). 
+Os recursos repassados por força da LC 195/2022 (Lei Paulo Gustavo), por se tratar de transferência obrigatória da União, podem ser utilizados até 31/12/2023, mesmo que não tenham sido empenhados e inscritos em restos a pagar em 2022 (art. 8º, parágrafo único, da LC 101/2000 - LRF).
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1328,7 +1326,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Os valores arrecadados com a cobrança de ingressos em shows e eventos ou com a venda de bens e serviços produzidos ou fornecidos em razão de projetos beneficiados com recursos de convênios devem ser revertidos para a consecução do objeto conveniado ou recolhidos ao erário e, adicionalmente, integrar a prestação de contas do ajuste. A ausência de prestação de contas dessas receitas quebra o nexo de causalidade entre os recursos federais e aqueles necessários para o custeio do objeto, acarretando débito no valor total dos recursos transferidos. 
+Os valores arrecadados com a cobrança de ingressos em shows e eventos ou com a venda de bens e serviços produzidos ou fornecidos em razão de projetos beneficiados com recursos de convênios devem ser revertidos para a consecução do objeto conveniado ou recolhidos ao erário e, adicionalmente, integrar a prestação de contas do ajuste. A ausência de prestação de contas dessas receitas quebra o nexo de causalidade entre os recursos federais e aqueles necessários para o custeio do objeto, acarretando débito no valor total dos recursos transferidos.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -1366,7 +1364,7 @@ Temas: Licitações.
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-Em convênio para a realização de evento, celebrado antes da alteração da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-Mtur 153/2009</ato_normativo_tcu> pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente. 
+Em convênio para a realização de evento, celebrado antes da alteração da Portaria-Mtur 153/2009 pela Portaria-MTur 73/2010 , de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Contratos, Processo, Recursos e Sanções.
 
@@ -1438,7 +1436,7 @@ Temas: Contratos, Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-É possível considerar como falha formal a execução de despesas fora da vigência do convênio, em situações em que reste comprovado que os dispêndios contribuíram para o atingimento dos objetivos pactuados. 
+É possível considerar como falha formal a execução de despesas fora da vigência do convênio, em situações em que reste comprovado que os dispêndios contribuíram para o atingimento dos objetivos pactuados.
 
 ## Boletim 431/2023
 
@@ -1472,7 +1470,7 @@ Temas: Contratos, Tomada de Contas e Responsabilidade.
 
 (Auditoria, Relator Ministro-Substituto Augusto Sherman)
 
-A confirmação de superfaturamento em montante inferior ao que foi cautelarmente retido enseja a devolução dos valores elididos com a incidência de correção monetária, tendo em vista que esta objetiva a preservação do poder aquisitivo da moeda ao longo do tempo. Contudo, é indevida a incidência de juros de mora, uma vez que não se trata de inadimplemento de obrigações por parte da Administração, e sim de culpa da contratada por apresentar fatura com valores indevidos, que deu causa ao atraso no pagamento a que tinha direito. 
+A confirmação de superfaturamento em montante inferior ao que foi cautelarmente retido enseja a devolução dos valores elididos com a incidência de correção monetária, tendo em vista que esta objetiva a preservação do poder aquisitivo da moeda ao longo do tempo. Contudo, é indevida a incidência de juros de mora, uma vez que não se trata de inadimplemento de obrigações por parte da Administração, e sim de culpa da contratada por apresentar fatura com valores indevidos, que deu causa ao atraso no pagamento a que tinha direito.
 
 Temas: Contratos.
 
@@ -1502,7 +1500,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Bruno Dantas)
 
-No caso de débito relativo a não aplicação de contrapartida, a atualização monetária e os juros de mora devem ser calculados a partir do fim da vigência do convênio, uma vez que a contrapartida pode ser aplicada ao longo da execução do ajuste. 
+No caso de débito relativo a não aplicação de contrapartida, a atualização monetária e os juros de mora devem ser calculados a partir do fim da vigência do convênio, uma vez que a contrapartida pode ser aplicada ao longo da execução do ajuste.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1522,7 +1520,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Administrativo, Relator Ministro-Substituto Marcos Bemquerer)
 
-Compete ao TCU fiscalizar a aplicação dos recursos de fomento ao desporto, oriundos do produto da arrecadação da loteria de prognósticos numéricos e transferidos, com base nos arts. 6º e 7º da Lei 9.615/1998 c/c o art. 16, § 2º, inciso I, alínea "b"; e inciso II, alínea "b", da Lei 13.756/2018, às secretarias de esporte ou órgãos equivalentes dos estados e do Distrito Federal, tendo em vista que tais recursos têm a função de suprir os repasses sociais para implementação de políticas públicas e são destinados por lei ao Ministério do Esporte. O fato de a transferência aos órgãos subnacionais ocorrer de forma automática não altera a origem federal dos recursos. 
+Compete ao TCU fiscalizar a aplicação dos recursos de fomento ao desporto, oriundos do produto da arrecadação da loteria de prognósticos numéricos e transferidos, com base nos arts. 6º e 7º da Lei 9.615/1998 c/c o art. 16, § 2º, inciso I, alínea "b"; e inciso II, alínea "b", da Lei 13.756/2018, às secretarias de esporte ou órgãos equivalentes dos estados e do Distrito Federal, tendo em vista que tais recursos têm a função de suprir os repasses sociais para implementação de políticas públicas e são destinados por lei ao Ministério do Esporte. O fato de a transferência aos órgãos subnacionais ocorrer de forma automática não altera a origem federal dos recursos.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1564,7 +1562,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A ocorrência de grave enchente no município, não havendo prova acerca da destruição da documentação arquivada na prefeitura, não comprova, por si só, a impossibilidade ou a dificuldade na prestação de contas dos recursos do convênio, e, portanto, a existência de prejuízo à ampla defesa que justifique que as contas sejam consideradas iliquidáveis. 
+A ocorrência de grave enchente no município, não havendo prova acerca da destruição da documentação arquivada na prefeitura, não comprova, por si só, a impossibilidade ou a dificuldade na prestação de contas dos recursos do convênio, e, portanto, a existência de prejuízo à ampla defesa que justifique que as contas sejam consideradas iliquidáveis.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1582,7 +1580,7 @@ Temas: Contratos, Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-O desvio de finalidade em convênio, com benefício à comunidade, conduz à imputação de débito ao município convenente e ao julgamento pela irregularidade das contas e aplicação de multa ao gestor. 
+O desvio de finalidade em convênio, com benefício à comunidade, conduz à imputação de débito ao município convenente e ao julgamento pela irregularidade das contas e aplicação de multa ao gestor.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -1632,15 +1630,13 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-Em convênio para a realização de evento, celebrado antes da alteração da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-Mtur 153/2009</ato_normativo_tcu> pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
+Em convênio para a realização de evento, celebrado antes da alteração da Portaria-Mtur 153/2009 pela Portaria-MTur 73/2010 , de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Contratos, Processo, Recursos e Sanções.
 
 ## Boletim 405/2022
 
 ### Acórdão 3115/2022 — Segunda Câmara
-
-(None, Relator None)
 
 A imunidade de jurisdição, garantida por acordo internacional incorporado à ordem jurídica brasileira, de organismo internacional que firma convênio ou instrumento congênere com a União afasta a competência do TCU para responsabilizar a entidade e seus prepostos por eventuais irregularidades praticadas no âmbito destes ajustes.
 
@@ -1658,7 +1654,7 @@ Temas: Contratos, Obras e Engenharia.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-A aplicação do disposto no subitem 9.2.1.1 do <acordao_decisao_tcu colegiado="Plenário" numero="205" ano="2018" >Acórdão 205/2018 - Plenário</acordao_decisao_tcu> - segundo o qual, para contratos firmados até a publicação do <acordao_decisao_tcu colegiado="Plenário" numero="950" ano="2007" >Acórdão 950/2007-Plenário</acordao_decisao_tcu>, não há necessidade de serem cobrados do contratado quaisquer ressarcimentos pela inclusão do IRPJ e da CSLL nas planilhas de preços, como item específico (custo direto) ou no BDI - não é automática, devendo-se investigar se há ou não ocorrência de superfaturamento por preço excessivo, por meio da comparação do preço contratado com o preço de referência, sendo este último composto pelo custo de referência e pelo percentual de BDI de referência.
+A aplicação do disposto no subitem 9.2.1.1 do Acórdão 205/2018 - Plenário - segundo o qual, para contratos firmados até a publicação do Acórdão 950/2007-Plenário , não há necessidade de serem cobrados do contratado quaisquer ressarcimentos pela inclusão do IRPJ e da CSLL nas planilhas de preços, como item específico (custo direto) ou no BDI - não é automática, devendo-se investigar se há ou não ocorrência de superfaturamento por preço excessivo, por meio da comparação do preço contratado com o preço de referência, sendo este último composto pelo custo de referência e pelo percentual de BDI de referência.
 
 Temas: Contratos, Tomada de Contas e Responsabilidade.
 
@@ -1850,7 +1846,7 @@ O dever de resguardo de informações sigilosas, previsto no art. 25, § 2º, da
 
 (Tomada de Contas Especial, Relator Ministro Raimundo Carreiro)
 
-É possível considerar como falha formal a execução de despesas fora da vigência do convênio, em situações em que reste comprovado que os dispêndios contribuíram para o atingimento dos objetivos pactuados. 
+É possível considerar como falha formal a execução de despesas fora da vigência do convênio, em situações em que reste comprovado que os dispêndios contribuíram para o atingimento dos objetivos pactuados.
 
 ## Boletim 380/2021
 
@@ -1866,7 +1862,7 @@ Temas: Contratos.
 
 (Consulta, Relator Ministro-Substituto Marcos Bemquerer)
 
-Até o posicionamento definitivo do TCU sobre as conclusões da equipe multidisciplinar a que se refere o subitem 9.2 do <acordao_decisao_tcu colegiado="Plenário" numero="2628" ano="2021" >Acórdão 2.628/2021-Plenário</acordao_decisao_tcu>, constitui obrigação do Exército Brasileiro, nos orçamentos para obras em regime de cooperação com órgão federal, em que seja utilizada metodologia diferenciada, elaborar orçamento detalhado das atividades de mobilização e desmobilização, de canteiro de obras e acampamento e de administração local, efetuando seu registro como custo direto, sendo que, com relação a esta última atividade: i) caso o impacto do valor orçado em relação ao valor total do orçamento superar o percentual médio constante do item 9.2.2 do <acordao_decisao_tcu colegiado="Plenário" numero="2622" ano="2013" >Acórdão 2.622/2013-Plenário</acordao_decisao_tcu>, os quantitativos considerados na sua composição unitária devem ser devidamente justificados e demonstrados mediante memória de cálculo analítica; ii) deve ser adotado critério objetivo de medição e pagamento, estipulando pagamentos proporcionais à execução financeira da obra, abstendo-se de utilizar como critério o pagamento de valor fixo mensal.
+Até o posicionamento definitivo do TCU sobre as conclusões da equipe multidisciplinar a que se refere o subitem 9.2 do Acórdão 2.628/2021-Plenário , constitui obrigação do Exército Brasileiro, nos orçamentos para obras em regime de cooperação com órgão federal, em que seja utilizada metodologia diferenciada, elaborar orçamento detalhado das atividades de mobilização e desmobilização, de canteiro de obras e acampamento e de administração local, efetuando seu registro como custo direto, sendo que, com relação a esta última atividade: i) caso o impacto do valor orçado em relação ao valor total do orçamento superar o percentual médio constante do item 9.2.2 do Acórdão 2.622/2013-Plenário , os quantitativos considerados na sua composição unitária devem ser devidamente justificados e demonstrados mediante memória de cálculo analítica; ii) deve ser adotado critério objetivo de medição e pagamento, estipulando pagamentos proporcionais à execução financeira da obra, abstendo-se de utilizar como critério o pagamento de valor fixo mensal.
 
 Temas: Obras e Engenharia.
 
@@ -1874,7 +1870,7 @@ Temas: Obras e Engenharia.
 
 (Consulta, Relator Ministro-Substituto Marcos Bemquerer)
 
-Até o posicionamento definitivo do TCU sobre as conclusões da equipe multidisciplinar a que se refere o subitem 9.2 do <acordao_decisao_tcu colegiado="Plenário" numero="2628" ano="2021" >Acórdão 2.628/2021-Plenário</acordao_decisao_tcu>, é permitido ao Exército Brasileiro incluir no plano de trabalho de obras em regime de cooperação com órgão federal a aquisição de equipamentos e viaturas para serem utilizados na execução do empreendimento, desde que: i) autorizado pela unidade descentralizadora; ii) conste do plano de trabalho o detalhamento dos valores de depreciação registrados no orçamento, conforme previsto no item 9.3 do <acordao_decisao_tcu colegiado="Plenário" numero="1607" ano="2010" >Acórdão 1.607/2010-Plenário</acordao_decisao_tcu> e no item 9.6.1.3 do <acordao_decisao_tcu colegiado="Plenário" numero="1399" ano="2010" >Acórdão 1.399/2010-Plenário</acordao_decisao_tcu>, assim como a demonstração acerca da insuficiência, inexistência ou impossibilidade de utilização dos recursos do fundo de reequipamento criado pela Lei 4.617/1965, conforme previsto no item 9.1.2 do <acordao_decisao_tcu colegiado="Plenário" numero="1399" ano="2010" >Acordão 1.399/2010-Plenário</acordao_decisao_tcu>; iii) seja demonstrado que o valor final resultante do plano de trabalho não ultrapassa o valor do orçamento de referência da obra. 
+Até o posicionamento definitivo do TCU sobre as conclusões da equipe multidisciplinar a que se refere o subitem 9.2 do Acórdão 2.628/2021-Plenário , é permitido ao Exército Brasileiro incluir no plano de trabalho de obras em regime de cooperação com órgão federal a aquisição de equipamentos e viaturas para serem utilizados na execução do empreendimento, desde que: i) autorizado pela unidade descentralizadora; ii) conste do plano de trabalho o detalhamento dos valores de depreciação registrados no orçamento, conforme previsto no item 9.3 do Acórdão 1.607/2010-Plenário e no item 9.6.1.3 do Acórdão 1.399/2010-Plenário , assim como a demonstração acerca da insuficiência, inexistência ou impossibilidade de utilização dos recursos do fundo de reequipamento criado pela Lei 4.617/1965, conforme previsto no item 9.1.2 do Acordão 1.399/2010-Plenário ; iii) seja demonstrado que o valor final resultante do plano de trabalho não ultrapassa o valor do orçamento de referência da obra.
 
 Temas: Obras e Engenharia, Processo, Recursos e Sanções.
 
@@ -1904,7 +1900,7 @@ Temas: Contratos, Obras e Engenharia.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração. 
+No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração.
 
 Temas: Contratos, Pessoal e Remuneração, Obras e Engenharia, Processo, Recursos e Sanções.
 
@@ -1914,7 +1910,7 @@ Temas: Contratos, Pessoal e Remuneração, Obras e Engenharia, Processo, Recurso
 
 (Recurso de Reconsideração, Relator Ministro Bruno Dantas)
 
-Em convênio para a realização de evento, celebrado antes da alteração da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-Mtur 153/2009</ato_normativo_tcu> pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
+Em convênio para a realização de evento, celebrado antes da alteração da Portaria-Mtur 153/2009 pela Portaria-MTur 73/2010 , de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Contratos, Processo, Recursos e Sanções.
 
@@ -1932,7 +1928,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-A partir da edição do Decreto 6.170/2007, afastou-se a obrigatoriedade, por parte das entidades privadas que gerem recursos públicos mediante convênio, contrato de repasse ou termo de execução descentralizada, da observância dos procedimentos licitatórios exigíveis para a Administração Pública direta e indireta. Nas contratações com recursos da União, exige-se-lhes a observância dos princípios da impessoalidade, da moralidade e da economicidade, sendo necessária, no mínimo, a realização de cotação prévia de preços no mercado antes da celebração de contrato (art. 11 do Decreto 6.170/2007). 
+A partir da edição do Decreto 6.170/2007, afastou-se a obrigatoriedade, por parte das entidades privadas que gerem recursos públicos mediante convênio, contrato de repasse ou termo de execução descentralizada, da observância dos procedimentos licitatórios exigíveis para a Administração Pública direta e indireta. Nas contratações com recursos da União, exige-se-lhes a observância dos princípios da impessoalidade, da moralidade e da economicidade, sendo necessária, no mínimo, a realização de cotação prévia de preços no mercado antes da celebração de contrato (art. 11 do Decreto 6.170/2007).
 
 Temas: Licitações, Contratos, Processo, Recursos e Sanções.
 
@@ -1974,7 +1970,7 @@ Temas: Licitações.
 
 (Representação, Relator Ministro Aroldo Cedraz)
 
-A formalização de contratação de fornecimento de bens para entrega imediata e integral (art. 62, § 4º, da Lei 8.666/1993) não pode ser realizada por meio de nota de empenho quando forem necessários serviços de garantia e de suporte técnico, que caracterizam obrigação futura para a contratada. 
+A formalização de contratação de fornecimento de bens para entrega imediata e integral (art. 62, § 4º, da Lei 8.666/1993) não pode ser realizada por meio de nota de empenho quando forem necessários serviços de garantia e de suporte técnico, que caracterizam obrigação futura para a contratada.
 
 Temas: Contratos.
 
@@ -1982,9 +1978,7 @@ Temas: Contratos.
 
 ### Acórdão 8674/2021 — Segunda Câmara
 
-(None, Relator None)
-
-A comprovação de que os atos de gestão do convênio foram praticados por secretário municipal, conforme competência prevista em lei municipal, afasta a responsabilidade do prefeito pela utilização dos recursos transferidos, mesmo que, na condição de agente político, figure como signatário do ajuste. 
+A comprovação de que os atos de gestão do convênio foram praticados por secretário municipal, conforme competência prevista em lei municipal, afasta a responsabilidade do prefeito pela utilização dos recursos transferidos, mesmo que, na condição de agente político, figure como signatário do ajuste.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -2104,7 +2098,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Acompanhamento, Relator Ministro-Substituto Marcos Bemquerer)
 
-Os recursos repassados para enfrentamento dos efeitos da pandemia na área cultural pela Lei 14.017/2020 (Lei Aldir Blanc), por se tratar de transferências obrigatórias da União, podem ser utilizados até o final de 2021, mesmo que não tenham sido empenhados e inscritos em restos a pagar em 2020 (art. 8º, parágrafo único da LC 101/2000 - LRF e <acordao_decisao_tcu colegiado="Plenário" numero="4074" ano="2020" >Acórdão 4.074/2020 - Plenário</acordao_decisao_tcu>).
+Os recursos repassados para enfrentamento dos efeitos da pandemia na área cultural pela Lei 14.017/2020 (Lei Aldir Blanc), por se tratar de transferências obrigatórias da União, podem ser utilizados até o final de 2021, mesmo que não tenham sido empenhados e inscritos em restos a pagar em 2020 (art. 8º, parágrafo único da LC 101/2000 - LRF e Acórdão 4.074/2020 - Plenário ).
 
 Temas: Processo, Recursos e Sanções.
 
@@ -2114,7 +2108,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Walton Alencar Rodrigues)
 
-A realização de saques em espécie diretamente da conta bancária específica não constitui óbice intransponível à comprovação do nexo de causalidade entre as receitas e as despesas realizadas no convênio. Contudo, nessa situação, torna-se necessária a apresentação de provas que permitam, ainda que indiretamente, demonstrar que o destino dos recursos foi realmente aquele previsto na norma ou no ajuste firmado. 
+A realização de saques em espécie diretamente da conta bancária específica não constitui óbice intransponível à comprovação do nexo de causalidade entre as receitas e as despesas realizadas no convênio. Contudo, nessa situação, torna-se necessária a apresentação de provas que permitam, ainda que indiretamente, demonstrar que o destino dos recursos foi realmente aquele previsto na norma ou no ajuste firmado.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -2124,7 +2118,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Representação, Relator Ministro Augusto Nardes)
 
-Não se admite a transferência do acervo técnico da pessoa física para a pessoa jurídica, para fins de comprovação de qualificação técnica em licitações públicas, pois a capacidade técnico-operacional (art. 30, inciso II, da Lei 8.666/1993) não se confunde com a capacidade técnico-profissional (art. 30, § 1º, inciso I, da Lei 8.666/1993) , uma vez que a primeira considera aspectos típicos da pessoa jurídica, como instalações, equipamentos e equipe, enquanto a segunda relaciona-se ao profissional que atua na empresa. 
+Não se admite a transferência do acervo técnico da pessoa física para a pessoa jurídica, para fins de comprovação de qualificação técnica em licitações públicas, pois a capacidade técnico-operacional (art. 30, inciso II, da Lei 8.666/1993) não se confunde com a capacidade técnico-profissional (art. 30, § 1º, inciso I, da Lei 8.666/1993) , uma vez que a primeira considera aspectos típicos da pessoa jurídica, como instalações, equipamentos e equipe, enquanto a segunda relaciona-se ao profissional que atua na empresa.
 
 ## Boletim 353/2021
 
@@ -2132,7 +2126,7 @@ Não se admite a transferência do acervo técnico da pessoa física para a pess
 
 (Embargos de Declaração, Relator Ministro-Substituto Augusto Sherman)
 
-As sanções de declaração de inidoneidade impostas pelo TCU (art. 46 da Lei 8.443/1992) alcançam as licitações e contratações diretas promovidas por estados e municípios cujos objetos sejam custeados por recursos de transferências voluntárias da União. 
+As sanções de declaração de inidoneidade impostas pelo TCU (art. 46 da Lei 8.443/1992) alcançam as licitações e contratações diretas promovidas por estados e municípios cujos objetos sejam custeados por recursos de transferências voluntárias da União.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -2152,7 +2146,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-Em convênio para a realização de evento, celebrado antes da edição da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-MTur 153/2009</ato_normativo_tcu>, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
+Em convênio para a realização de evento, celebrado antes da edição da Portaria-MTur 153/2009 , envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Contratos, Processo, Recursos e Sanções.
 
@@ -2172,7 +2166,7 @@ Temas: Licitações, Contratos, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-A regularização fundiária do terreno a ser afetado pelo objeto do convênio pode se dar por meio da imposição de servidão administrativa ou da celebração de comodato com a cessão da posse ao município. 
+A regularização fundiária do terreno a ser afetado pelo objeto do convênio pode se dar por meio da imposição de servidão administrativa ou da celebração de comodato com a cessão da posse ao município.
 
 ## Boletim 347/2021
 
@@ -2180,7 +2174,7 @@ A regularização fundiária do terreno a ser afetado pelo objeto do convênio p
 
 (Consulta, Relator Ministro Bruno Dantas)
 
-Aos estados, ao Distrito Federal e aos municípios, em relação aos recursos recebidos da União por meio do Fundo Nacional de Assistência Social (FNAS), via transferência fundo a fundo, destinados ao enfrentamento da Emergência de Saúde Pública decorrente da covid-19: a) é permitido realizar transferência direta a pessoas físicas na modalidade cartão magnético para aquisição restrita de bens alimentícios, sujeitando-se às normas de execução orçamentária e financeira do FNAS, tais como as definidas pelo Decreto 7.788/2012 e pela <ato_normativo_tcu tipo="Portaria" numero="124" ano="2017" >Portaria-SNAS 124/2017</ato_normativo_tcu>, atentando-se, especialmente, para as atribuições do respectivo Conselho de Assistência Social quanto à fiscalização da execução da política de assistência social; e b) é vedado utilizar esse recurso federal para benefício eventual, no sentido de complementação dos recursos para aquisição de cestas de alimentos, nos termos dos arts. 13, inciso I, 14, inciso I, 15, inciso I, e 22 da Lei 8.742/1993.
+Aos estados, ao Distrito Federal e aos municípios, em relação aos recursos recebidos da União por meio do Fundo Nacional de Assistência Social (FNAS), via transferência fundo a fundo, destinados ao enfrentamento da Emergência de Saúde Pública decorrente da covid-19: a) é permitido realizar transferência direta a pessoas físicas na modalidade cartão magnético para aquisição restrita de bens alimentícios, sujeitando-se às normas de execução orçamentária e financeira do FNAS, tais como as definidas pelo Decreto 7.788/2012 e pela Portaria-SNAS 124/2017 , atentando-se, especialmente, para as atribuições do respectivo Conselho de Assistência Social quanto à fiscalização da execução da política de assistência social; e b) é vedado utilizar esse recurso federal para benefício eventual, no sentido de complementação dos recursos para aquisição de cestas de alimentos, nos termos dos arts. 13, inciso I, 14, inciso I, 15, inciso I, e 22 da Lei 8.742/1993.
 
 Temas: Saúde, Controle, Auditoria e Fiscalização, Processo, Recursos e Sanções.
 
@@ -2226,7 +2220,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A pessoa jurídica de direito privado destinatária de transferências voluntárias de recursos federais responde solidariamente com seus administradores pelos danos causados ao erário na aplicação desses recursos (Súmula TCU 286). Entretanto, no que se refere à responsabilização quanto ao dano relativo à contrapartida, não havendo indícios de locupletamento pelo administrador, o débito deve ser imputado apenas à entidade de direito privado. 
+A pessoa jurídica de direito privado destinatária de transferências voluntárias de recursos federais responde solidariamente com seus administradores pelos danos causados ao erário na aplicação desses recursos (Súmula TCU 286). Entretanto, no que se refere à responsabilização quanto ao dano relativo à contrapartida, não havendo indícios de locupletamento pelo administrador, o débito deve ser imputado apenas à entidade de direito privado.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -2300,7 +2294,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A imputação de débito pela perda de rendimentos em razão da ausência de aplicação financeira dos recursos de convênio não implica bis in idem com a atualização monetária e os juros de mora incidentes sobre os valores da condenação, desde que não haja superposição dos períodos e quantias considerados como bases de cálculo. 
+A imputação de débito pela perda de rendimentos em razão da ausência de aplicação financeira dos recursos de convênio não implica bis in idem com a atualização monetária e os juros de mora incidentes sobre os valores da condenação, desde que não haja superposição dos períodos e quantias considerados como bases de cálculo.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -2318,7 +2312,7 @@ Temas: Prescrição e Prazos, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-A realização de transferências da conta específica do convênio para contas bancárias de titularidade da prefeitura não é suficiente para demonstrar que o município ou a coletividade se beneficiaram dos recursos federais repassados, e, consequentemente, para ensejar a responsabilidade do ente federado convenente pela não aplicação dos recursos na finalidade pactuada. 
+A realização de transferências da conta específica do convênio para contas bancárias de titularidade da prefeitura não é suficiente para demonstrar que o município ou a coletividade se beneficiaram dos recursos federais repassados, e, consequentemente, para ensejar a responsabilidade do ente federado convenente pela não aplicação dos recursos na finalidade pactuada.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -2326,7 +2320,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Bruno Dantas)
 
-A celebração de subconvênios com municípios não afasta a responsabilidade do estado signatário do convênio pela execução do objeto pactuado e pela prestação de contas dos recursos federais transferidos. A ocorrência de dano ao erário pelo inadimplemento do subconvenente conduz à responsabilização solidária do estado que celebrou o ajuste com a União e do gestor do município inadimplente. 
+A celebração de subconvênios com municípios não afasta a responsabilidade do estado signatário do convênio pela execução do objeto pactuado e pela prestação de contas dos recursos federais transferidos. A ocorrência de dano ao erário pelo inadimplemento do subconvenente conduz à responsabilização solidária do estado que celebrou o ajuste com a União e do gestor do município inadimplente.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -2354,7 +2348,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-Não há amparo legal para a contratação de mão de obra mediante a celebração de termos de parceria com Oscip ou de instrumentos congêneres (convênios, termos de colaboração, termos de fomento) com entidades sem fins lucrativos. 
+Não há amparo legal para a contratação de mão de obra mediante a celebração de termos de parceria com Oscip ou de instrumentos congêneres (convênios, termos de colaboração, termos de fomento) com entidades sem fins lucrativos.
 
 Temas: Obras e Engenharia.
 
@@ -2426,7 +2420,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Pedido de Reexame, Relator Ministro Benjamin Zymler)
 
-O secretário municipal de educação, por ser o gestor do sistema de educação da unidade da federação, pode ser responsabilizado pelo TCU por irregularidades ocorridas no cadastramento de dados do censo escolar que levem à majoração indevida de repasses de recursos do FNDE, uma vez que é obrigado a zelar pela veracidade das informações prestadas pelas escolas (art. 2º, § 1º, do Decreto 6.425/2008; art. 4º, inciso II, alínea d, da <ato_normativo_tcu tipo="Portaria" numero="316" ano="2007" >Portaria MEC 316/2007</ato_normativo_tcu> e art. 2º da <ato_normativo_tcu tipo="Portaria" numero="235" ano="2011" >Portaria Inep 235/2011</ato_normativo_tcu>).
+O secretário municipal de educação, por ser o gestor do sistema de educação da unidade da federação, pode ser responsabilizado pelo TCU por irregularidades ocorridas no cadastramento de dados do censo escolar que levem à majoração indevida de repasses de recursos do FNDE, uma vez que é obrigado a zelar pela veracidade das informações prestadas pelas escolas (art. 2º, § 1º, do Decreto 6.425/2008; art. 4º, inciso II, alínea d, da Portaria MEC 316/2007 e art. 2º da Portaria Inep 235/2011 ).
 
 Temas: Processo, Recursos e Sanções.
 
@@ -2480,7 +2474,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Embargos de Declaração, Relator Ministro Bruno Dantas)
 
-Quando houver mudança da situação de empresa estatal não dependente para a de empresa estatal dependente (art. 2º, inciso III, da Lei Complementar 101/2000 - LRF), deve esta ser incluída no orçamento fiscal e da seguridade social, não havendo óbice a que o Poder Executivo, ao definir os procedimentos de transição para essa inclusão no caso concreto, pondere os princípios norteadores da Administração Pública, em especial o que dispõe a parte inicial do art. 1º, § 1º, da LRF, mormente quando decidir sobre aspectos sem plena regulamentação, como no caso de empresas dependentes de capital aberto. Com vistas a conferir maior segurança jurídica ao processo, o Poder Executivo poderá regulamentar os procedimentos de inclusão de forma que os efeitos da transição se deem ao longo de um período pré-determinado, fundamentado e de razoável duração. No período entre a caracterização da dependência de fato da empresa estatal e a sua efetiva inclusão no orçamento fiscal e da seguridade social, o espaço normativo deixado pela Lei Complementar 101/2000 não autoriza o gestor a violar diretrizes do ordenamento jurídico que imponham restrições às estatais dependentes, a exemplo do art. 37, inciso XI e § 9°, da Constituição Federal, referente ao teto remuneratório, e do disposto no art. 2°, inciso III, da LRF, nas hipóteses que especifica. (ALTERA RESPOSTA A CONSULTA CONTIDA NO <acordao_decisao_tcu colegiado="Plenário" numero="89" ano="2020" >ACÓRDÃO 89/2020 PLENÁRIO</acordao_decisao_tcu>)
+Quando houver mudança da situação de empresa estatal não dependente para a de empresa estatal dependente (art. 2º, inciso III, da Lei Complementar 101/2000 - LRF), deve esta ser incluída no orçamento fiscal e da seguridade social, não havendo óbice a que o Poder Executivo, ao definir os procedimentos de transição para essa inclusão no caso concreto, pondere os princípios norteadores da Administração Pública, em especial o que dispõe a parte inicial do art. 1º, § 1º, da LRF, mormente quando decidir sobre aspectos sem plena regulamentação, como no caso de empresas dependentes de capital aberto. Com vistas a conferir maior segurança jurídica ao processo, o Poder Executivo poderá regulamentar os procedimentos de inclusão de forma que os efeitos da transição se deem ao longo de um período pré-determinado, fundamentado e de razoável duração. No período entre a caracterização da dependência de fato da empresa estatal e a sua efetiva inclusão no orçamento fiscal e da seguridade social, o espaço normativo deixado pela Lei Complementar 101/2000 não autoriza o gestor a violar diretrizes do ordenamento jurídico que imponham restrições às estatais dependentes, a exemplo do art. 37, inciso XI e § 9°, da Constituição Federal, referente ao teto remuneratório, e do disposto no art. 2°, inciso III, da LRF, nas hipóteses que especifica. (ALTERA RESPOSTA A CONSULTA CONTIDA NO ACÓRDÃO 89/2020 PLENÁRIO )
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -2526,7 +2520,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A omissão do prefeito sucessor em concluir obra paralisada em gestão anterior, havendo recursos financeiros do convênio disponíveis para tal finalidade, ou em adotar as medidas pertinentes para resguardar o erário enseja sua responsabilização solidária por eventual débito decorrente da não conclusão do objeto conveniado. 
+A omissão do prefeito sucessor em concluir obra paralisada em gestão anterior, havendo recursos financeiros do convênio disponíveis para tal finalidade, ou em adotar as medidas pertinentes para resguardar o erário enseja sua responsabilização solidária por eventual débito decorrente da não conclusão do objeto conveniado.
 
 Temas: Tomada de Contas e Responsabilidade, Obras e Engenharia, Processo, Recursos e Sanções.
 
@@ -2536,7 +2530,7 @@ Temas: Tomada de Contas e Responsabilidade, Obras e Engenharia, Processo, Recurs
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-Não cabe a atribuição de débito solidário ao prefeito que, embora omisso quanto à obrigação de prestar contas em razão de a vigência do convênio adentrar o seu mandato, não geriu qualquer parcela dos recursos transferidos. Nesse caso, as contas do prefeito sucessor são julgadas irregulares, com a aplicação da multa prevista no art. 58, inciso I, da Lei 8.443/1992. 
+Não cabe a atribuição de débito solidário ao prefeito que, embora omisso quanto à obrigação de prestar contas em razão de a vigência do convênio adentrar o seu mandato, não geriu qualquer parcela dos recursos transferidos. Nesse caso, as contas do prefeito sucessor são julgadas irregulares, com a aplicação da multa prevista no art. 58, inciso I, da Lei 8.443/1992.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -2562,7 +2556,7 @@ Temas: Licitações, Contratos, Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-Nos convênios para a realização de eventos, configura débito a diferença entre o valor pago à empresa intermediadora do show a título de cachê e o valor efetivamente repassado ao artista ou a seu representante exclusivo, salvo se demonstrados outros custos incorridos pela empresa que justifiquem a divergência. 
+Nos convênios para a realização de eventos, configura débito a diferença entre o valor pago à empresa intermediadora do show a título de cachê e o valor efetivamente repassado ao artista ou a seu representante exclusivo, salvo se demonstrados outros custos incorridos pela empresa que justifiquem a divergência.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -2580,7 +2574,7 @@ Temas: Saúde.
 
 (Tomada de Contas Especial, Relator Ministra Ana Arraes)
 
-Nos casos de não comprovação da regular aplicação de recursos repassados mediante convênios ou instrumentos similares, a data limite para entrega da prestação de contas final assinala o marco inicial da contagem do prazo de prescrição da pretensão punitiva do TCU. 
+Nos casos de não comprovação da regular aplicação de recursos repassados mediante convênios ou instrumentos similares, a data limite para entrega da prestação de contas final assinala o marco inicial da contagem do prazo de prescrição da pretensão punitiva do TCU.
 
 Temas: Prescrição e Prazos, Processo, Recursos e Sanções.
 
@@ -2618,7 +2612,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Consulta, Relator Ministro-Substituto Weder de Oliveira)
 
-Não há impedimento legal à realização de transferências do Fundo de Amparo ao Trabalhador (FAT) para os fundos do trabalho próprios das esferas de governo que aderirem ao Sistema Nacional de Emprego (Sine) em decorrência de pendências nas prestações de contas de convênios anteriores ao início da entrada em vigor da sistemática instituída pela Lei 13.667/2018. 
+Não há impedimento legal à realização de transferências do Fundo de Amparo ao Trabalhador (FAT) para os fundos do trabalho próprios das esferas de governo que aderirem ao Sistema Nacional de Emprego (Sine) em decorrência de pendências nas prestações de contas de convênios anteriores ao início da entrada em vigor da sistemática instituída pela Lei 13.667/2018.
 
 ### Acórdão 454/2020 — Segunda Câmara
 
@@ -2640,7 +2634,7 @@ O reajuste de preços contratuais é devido após transcorrido um ano, contado a
 
 (Consulta, Relator Ministro Bruno Dantas)
 
-Quando houver mudança da situação de empresa estatal não dependente para a de empresa estatal dependente (art. 2º, inciso III, da Lei Complementar 101/2000 - LRF), deve esta ser incluída no orçamento fiscal e da seguridade social, não havendo óbice a que o Poder Executivo, ao definir os procedimentos de transição para essa inclusão no caso concreto, pondere os princípios norteadores da Administração Pública, em especial o que dispõe a parte inicial do art. 1º, § 1º, da LRF, mormente quando decidir sobre aspectos sem plena regulamentação, como no caso de empresas dependentes de capital aberto. Com vistas a conferir maior segurança jurídica ao processo, o Poder Executivo poderá regulamentar os procedimentos de inclusão de forma que os efeitos da transição se deem ao longo de um período pré-determinado, fundamentado e de razoável duração. No período entre a caracterização da dependência de fato da empresa estatal e a sua efetiva inclusão no orçamento fiscal e da seguridade social, o espaço normativo deixado pela LRF não autoriza o gestor a violar diretrizes do ordenamento jurídico que imponham restrições às estatais dependentes, a exemplo do art. 37, inciso XI e § 9º, da Constituição Federal, referente ao teto remuneratório constitucional, e da proibição do art. 2º, inciso III, da LRF, que desautoriza empresas públicas federais não dependentes de receberem aportes da União nas hipóteses que especifica. (RESPOSTA A CONSULTA ALTERADA, VIDE <acordao_decisao_tcu colegiado="Plenário" numero="1274" ano="2020" >ACÓRDÃO 1274/2020 PLENÁRIO</acordao_decisao_tcu>)
+Quando houver mudança da situação de empresa estatal não dependente para a de empresa estatal dependente (art. 2º, inciso III, da Lei Complementar 101/2000 - LRF), deve esta ser incluída no orçamento fiscal e da seguridade social, não havendo óbice a que o Poder Executivo, ao definir os procedimentos de transição para essa inclusão no caso concreto, pondere os princípios norteadores da Administração Pública, em especial o que dispõe a parte inicial do art. 1º, § 1º, da LRF, mormente quando decidir sobre aspectos sem plena regulamentação, como no caso de empresas dependentes de capital aberto. Com vistas a conferir maior segurança jurídica ao processo, o Poder Executivo poderá regulamentar os procedimentos de inclusão de forma que os efeitos da transição se deem ao longo de um período pré-determinado, fundamentado e de razoável duração. No período entre a caracterização da dependência de fato da empresa estatal e a sua efetiva inclusão no orçamento fiscal e da seguridade social, o espaço normativo deixado pela LRF não autoriza o gestor a violar diretrizes do ordenamento jurídico que imponham restrições às estatais dependentes, a exemplo do art. 37, inciso XI e § 9º, da Constituição Federal, referente ao teto remuneratório constitucional, e da proibição do art. 2º, inciso III, da LRF, que desautoriza empresas públicas federais não dependentes de receberem aportes da União nas hipóteses que especifica. (RESPOSTA A CONSULTA ALTERADA, VIDE ACÓRDÃO 1274/2020 PLENÁRIO )
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -2666,7 +2660,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Pedido de Reexame, Relator Ministro Walton Alencar Rodrigues)
 
-Para que o tempo de serviço prestado como aluno-aprendiz seja computado para fins de aposentadoria, a certidão que o fundamenta deve, em observância à Súmula TCU 96, fazer referência, simultaneamente, a (i) retribuição em prestação pecuniária ou em auxílios materiais (ii) à conta do Orçamento, (iii) à título de contraprestação por labor (iv) na execução de bens e serviços destinados a terceiros, (v) em montante correspondente a uma fração da renda auferida com a execução das encomendas. 
+Para que o tempo de serviço prestado como aluno-aprendiz seja computado para fins de aposentadoria, a certidão que o fundamenta deve, em observância à Súmula TCU 96, fazer referência, simultaneamente, a (i) retribuição em prestação pecuniária ou em auxílios materiais (ii) à conta do Orçamento, (iii) à título de contraprestação por labor (iv) na execução de bens e serviços destinados a terceiros, (v) em montante correspondente a uma fração da renda auferida com a execução das encomendas.
 
 Temas: Pessoal e Remuneração.
 
@@ -2676,7 +2670,7 @@ Temas: Pessoal e Remuneração.
 
 (Recurso de Reconsideração, Relator Ministro-Substituto Marcos Bemquerer)
 
-A utilização de empresa de fachada para a realização do objeto do convênio não permite o estabelecimento do necessário nexo entre os recursos repassados e o objeto avençado, ainda que este esteja, comprovadamente, executado. 
+A utilização de empresa de fachada para a realização do objeto do convênio não permite o estabelecimento do necessário nexo entre os recursos repassados e o objeto avençado, ainda que este esteja, comprovadamente, executado.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -2764,7 +2758,7 @@ Não é exigível do agente político que assina convênio a avaliação da capa
 
 (Recurso de Reconsideração, Relator Ministro Bruno Dantas)
 
-Não há amparo legal na contratação de mão de obra por entidade interposta mediante a celebração de termo de parceria com Oscip ou de instrumentos congêneres, tais como convênios, termos de cooperação ou termos de fomento, firmados com entidades sem fins lucrativos. O termo de parceria é modalidade de ajuste destinada à promoção de mútua cooperação da entidade qualificada como Oscip com o Poder Público, para o fomento e a execução das atividades de interesse público previstas no art. 3º da Lei 9.790/1999, com natureza jurídica diversa da do contrato. 
+Não há amparo legal na contratação de mão de obra por entidade interposta mediante a celebração de termo de parceria com Oscip ou de instrumentos congêneres, tais como convênios, termos de cooperação ou termos de fomento, firmados com entidades sem fins lucrativos. O termo de parceria é modalidade de ajuste destinada à promoção de mútua cooperação da entidade qualificada como Oscip com o Poder Público, para o fomento e a execução das atividades de interesse público previstas no art. 3º da Lei 9.790/1999, com natureza jurídica diversa da do contrato.
 
 Temas: Contratos, Obras e Engenharia.
 
@@ -2806,7 +2800,7 @@ Temas: Licitações.
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-É irregular a alteração de beneficiários de convênios celebrados para a construção ou reforma de unidades habitacionais sem prévia permissão do órgão concedente, por implicar quebra da regra ajustada, comprometendo a regular aplicação dos recursos públicos aportados. 
+É irregular a alteração de beneficiários de convênios celebrados para a construção ou reforma de unidades habitacionais sem prévia permissão do órgão concedente, por implicar quebra da regra ajustada, comprometendo a regular aplicação dos recursos públicos aportados.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -2816,7 +2810,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Consulta, Relator Ministro Vital do Rêgo)
 
-A desvinculação do superávit financeiro de órgãos da Administração Pública Federal a que se refere o art. 45, § 3º, da Lei 9.478/1997 (Lei do Petróleo) não se aplica: i) aos recursos vinculados a fundos especiais, que é o caso do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT) e do Fundo Social (FS), a menos que a lei criadora desse tipo de fundo autorize a transferência de superávit financeiro ao Tesouro Nacional (Leis 11.540/2007 e 12.351/2010, c/c o disposto no art. 73 da Lei 4.320/1964); ii) aos recursos vinculados às áreas de saúde e educação, por força da Lei 12.858/2013. Em relação ao superávit financeiro da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP), tal desvinculação pode ser aplicada, desde que garantidas as necessidades operacionais da agência, consignadas no orçamento aprovado, a teor do art. 15, inciso II, da Lei 9.478/1997. 
+A desvinculação do superávit financeiro de órgãos da Administração Pública Federal a que se refere o art. 45, § 3º, da Lei 9.478/1997 (Lei do Petróleo) não se aplica: i) aos recursos vinculados a fundos especiais, que é o caso do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT) e do Fundo Social (FS), a menos que a lei criadora desse tipo de fundo autorize a transferência de superávit financeiro ao Tesouro Nacional (Leis 11.540/2007 e 12.351/2010, c/c o disposto no art. 73 da Lei 4.320/1964); ii) aos recursos vinculados às áreas de saúde e educação, por força da Lei 12.858/2013. Em relação ao superávit financeiro da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP), tal desvinculação pode ser aplicada, desde que garantidas as necessidades operacionais da agência, consignadas no orçamento aprovado, a teor do art. 15, inciso II, da Lei 9.478/1997.
 
 Temas: Saúde, Processo, Recursos e Sanções.
 
@@ -2842,7 +2836,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Raimundo Carreiro)
 
-Os órgãos concedentes, na análise das prestações de contas, devem fundamentar tecnicamente as conclusões acerca da execução física dos convênios, descrevendo o impacto de eventuais inexecuções parciais para a utilidade do objeto conveniado, justificando desse modo a imputação de débito integral ou parcial aos responsáveis. 
+Os órgãos concedentes, na análise das prestações de contas, devem fundamentar tecnicamente as conclusões acerca da execução física dos convênios, descrevendo o impacto de eventuais inexecuções parciais para a utilidade do objeto conveniado, justificando desse modo a imputação de débito integral ou parcial aos responsáveis.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -2884,7 +2878,7 @@ Temas: Licitações, Contratos, Obras e Engenharia.
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-Declarações e fotografias não têm pleno valor probatório, sobretudo quando desacompanhadas de documentos capazes de estabelecer o nexo causal entre os recursos recebidos da União e as despesas incorridas na execução do objeto do convênio. 
+Declarações e fotografias não têm pleno valor probatório, sobretudo quando desacompanhadas de documentos capazes de estabelecer o nexo causal entre os recursos recebidos da União e as despesas incorridas na execução do objeto do convênio.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -2934,7 +2928,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Denúncia, Relator Ministro-Substituto Augusto Sherman)
 
-Em licitações que tenham por objeto a prestação de serviço de fornecimento de vale-alimentação ou vale-refeição, não deve ser proibida a apresentação de proposta de preço com taxa de administração zero ou negativa, porquanto a remuneração das empresas prestadoras desse serviço não se limita ao recebimento da taxa de administração, mas decorre também da cobrança realizada aos estabelecimentos credenciados e dos rendimentos das aplicações financeiras sobre os repasses dos contratantes, a partir do seu recebimento até o efetivo pagamento à rede conveniada. 
+Em licitações que tenham por objeto a prestação de serviço de fornecimento de vale-alimentação ou vale-refeição, não deve ser proibida a apresentação de proposta de preço com taxa de administração zero ou negativa, porquanto a remuneração das empresas prestadoras desse serviço não se limita ao recebimento da taxa de administração, mas decorre também da cobrança realizada aos estabelecimentos credenciados e dos rendimentos das aplicações financeiras sobre os repasses dos contratantes, a partir do seu recebimento até o efetivo pagamento à rede conveniada.
 
 Temas: Contratos, Pessoal e Remuneração.
 
@@ -2962,7 +2956,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A compensação de itens pagos com valores maiores do que os de referência da contratação com outros com valores inferiores, para fins de apuração de superfaturamento, aplica-se a obras e serviços, em que se desmembra o objeto para fins de orçamentação, sendo inaplicável nos casos de aquisição de bens. 
+A compensação de itens pagos com valores maiores do que os de referência da contratação com outros com valores inferiores, para fins de apuração de superfaturamento, aplica-se a obras e serviços, em que se desmembra o objeto para fins de orçamentação, sendo inaplicável nos casos de aquisição de bens.
 
 Temas: Obras e Engenharia.
 
@@ -3034,7 +3028,7 @@ Temas: Tomada de Contas e Responsabilidade, Obras e Engenharia, Processo, Recurs
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A imputação de débito pela perda de rendimentos em razão da ausência de aplicação financeira dos recursos de convênio não implica bis in idem com a atualização monetária e os juros de mora incidentes sobre os valores da condenação, desde que não haja superposição dos períodos e quantias considerados como bases de cálculo. 
+A imputação de débito pela perda de rendimentos em razão da ausência de aplicação financeira dos recursos de convênio não implica bis in idem com a atualização monetária e os juros de mora incidentes sobre os valores da condenação, desde que não haja superposição dos períodos e quantias considerados como bases de cálculo.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -3128,7 +3122,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Representação, Relator Ministro Bruno Dantas)
 
-A pesquisa de preços para elaboração do orçamento estimativo da licitação não deve se restringir a cotações realizadas junto a potenciais fornecedores, devendo ser utilizadas outras fontes como parâmetro, a exemplo de contratações públicas similares, sistemas referenciais de preços disponíveis, pesquisas na internet em sítios especializados e contratos anteriores do próprio órgão. 
+A pesquisa de preços para elaboração do orçamento estimativo da licitação não deve se restringir a cotações realizadas junto a potenciais fornecedores, devendo ser utilizadas outras fontes como parâmetro, a exemplo de contratações públicas similares, sistemas referenciais de preços disponíveis, pesquisas na internet em sítios especializados e contratos anteriores do próprio órgão.
 
 Temas: Licitações, Contratos.
 
@@ -3144,7 +3138,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-Na contratação de profissional do setor artístico com recursos de convênio, é indevida a exigência de recibo ou documento congênere que comprove o efetivo recebimento do cachê pelo artista ou seu representante exclusivo como condição para o reconhecimento do nexo de causalidade, quando o termo de convênio não contempla tal exigência. 
+Na contratação de profissional do setor artístico com recursos de convênio, é indevida a exigência de recibo ou documento congênere que comprove o efetivo recebimento do cachê pelo artista ou seu representante exclusivo como condição para o reconhecimento do nexo de causalidade, quando o termo de convênio não contempla tal exigência.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -3154,7 +3148,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A celebração de convênio, que tenha por objeto evento com data fixada, sem tempo hábil para a liberação dos recursos necessários à operacionalização do ajuste é irregularidade passível de multa ao parecerista técnico e ao signatário do convênio do órgão concedente, pois gera o repasse financeiro de forma extemporânea, que inviabiliza a execução da despesa em conformidade com as normas que regem a matéria, e coloca em risco o erário, na medida em que torna inexequível qualquer ação de controle concomitante à realização do objeto por parte do concedente. 
+A celebração de convênio, que tenha por objeto evento com data fixada, sem tempo hábil para a liberação dos recursos necessários à operacionalização do ajuste é irregularidade passível de multa ao parecerista técnico e ao signatário do convênio do órgão concedente, pois gera o repasse financeiro de forma extemporânea, que inviabiliza a execução da despesa em conformidade com as normas que regem a matéria, e coloca em risco o erário, na medida em que torna inexequível qualquer ação de controle concomitante à realização do objeto por parte do concedente.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -3190,7 +3184,7 @@ Temas: Obras e Engenharia, Processo, Recursos e Sanções.
 
 (Auditoria, Relator Ministro-Substituto Augusto Sherman)
 
-Nos repasses de recursos do Fundo Nacional de Saúde, na modalidade fundo a fundo, quando o desvio de objeto ou finalidade é identificado em processos originários da atuação do TCU, deve-se, preliminarmente à conversão dos autos em tomada de contas especial, fixar prazo para que o ente beneficiário recomponha o fundo de saúde local, com recursos do próprio tesouro. 
+Nos repasses de recursos do Fundo Nacional de Saúde, na modalidade fundo a fundo, quando o desvio de objeto ou finalidade é identificado em processos originários da atuação do TCU, deve-se, preliminarmente à conversão dos autos em tomada de contas especial, fixar prazo para que o ente beneficiário recomponha o fundo de saúde local, com recursos do próprio tesouro.
 
 Temas: Tomada de Contas e Responsabilidade, Saúde, Processo, Recursos e Sanções.
 
@@ -3216,8 +3210,6 @@ Temas: Licitações.
 
 ### Acórdão 563/2019 — Segunda Câmara
 
-(None, Relator None)
-
 A comprovação de que os atos de gestão do convênio foram praticados por secretário municipal, conforme competência prevista em lei municipal, afasta a responsabilidade do prefeito pela utilização dos recursos transferidos, mesmo que, na condição de agente político, figure como signatário do ajuste.
 
 Temas: Processo, Recursos e Sanções.
@@ -3234,7 +3226,7 @@ Na hipótese de o município estar sendo administrado por outro gestor, que não
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-Não cabe imputação de débito a convenente em razão de despesas bancárias decorrentes da simples utilização de serviços bancários necessários e inevitáveis para a manutenção da conta corrente específica e para a execução do objeto do convênio, que não sejam consequência de comportamento inadequado do titular da conta corrente. 
+Não cabe imputação de débito a convenente em razão de despesas bancárias decorrentes da simples utilização de serviços bancários necessários e inevitáveis para a manutenção da conta corrente específica e para a execução do objeto do convênio, que não sejam consequência de comportamento inadequado do titular da conta corrente.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -3247,8 +3239,6 @@ Temas: Tomada de Contas e Responsabilidade.
 É cabível, no curso de intervenção federal decretada nos termos dos arts. 34 e 36 da Constituição Federal, o pagamento por parte da União de despesas com pessoal do estado-membro sob intervenção, exclusivamente no que se refere às despesas com pessoal das áreas que justificaram o ato de intervenção federal, e desde que comprovada a insuficiência financeira estadual para honrar os compromissos de sua competência originária e, ainda, que se comprove que, concomitantemente, estão sendo adotadas, pelo interventor federal, as medidas saneadoras previstas no art. 169, §§ 3º e 4º, da Constituição Federal e nos arts. 22 e 23 da LC 101/2000 (Lei de Responsabilidade Fiscal), sem que haja restrições ou exigência de condicionantes do art. 25 dessa lei para as demais despesas correntes e de capital necessárias à execução do ato de intervenção. Não sendo possível a União executar diretamente a despesa, a transferência intergovernamental necessária para a consecução do objeto da intervenção federal terá natureza obrigatória, sob pena de frustrar a finalidade do ato de índole constitucional.
 
 ### Acórdão 2991/2018 — Plenário
-
-(None, Relator None)
 
 É causa de responsabilização dos gestores principais do órgão concedente a celebração rotineira de convênios baseada em pareceres omissos quanto ao exame da viabilidade do projeto, da capacidade técnica e operacional do convenente e da adequabilidade dos preços propostos.
 

@@ -26,8 +26,6 @@ Temas: Pessoal e Remuneração.
 
 ### Acórdão 2759/2026 — Plenário
 
-(None, Relator None)
-
 No âmbito do Programa Farmácia Popular do Brasil (PFPB), modalidade "Aqui Tem Farmácia Popular", diante da relação contratual, e não convenial, entre o Ministério da Saúde e as farmácias privadas credenciadas, a pessoa jurídica é, em regra, a responsável pelas irregularidades apuradas, sendo inaplicável a Súmula TCU 286. A responsabilidade pessoal do administrador somente pode ocorrer quando: i) o estabelecimento for explorado por empresário individual, hipótese em que o titular é o próprio sujeito contratado; ii) a pessoa natural tiver concorrido diretamente para a irregularidade ou para o dano (art. 16, § 2º, alínea b, da Lei 8.443/1992); iii) houver disposição legal específica que estabeleça responsabilidade pessoal; ou iv) estiverem presentes os requisitos para a desconsideração da personalidade jurídica.
 
 Temas: Contratos.
@@ -48,7 +46,7 @@ Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-O pagamento, ao Ministério da Saúde, da multa administrativa referente a descumprimento de regras estabelecidas no Programa Farmácia Popular do Brasil - Aqui Tem Farmácia Popular - PFPB (art. 42 do Anexo LXXVII da <ato_normativo_tcu tipo="Portaria" numero="5" ano="2017" >Portaria de Consolidação GM/MS 5/2017</ato_normativo_tcu>), relativa a fatos coincidentes com aqueles em apuração no âmbito do TCU, deve ser considerado para fins de abatimento da multa prevista no art. 57 da Lei 8.443/1992, em respeito ao princípio do non bis in idem e ao disposto no art. 22, § 3º, da Lindb. 
+O pagamento, ao Ministério da Saúde, da multa administrativa referente a descumprimento de regras estabelecidas no Programa Farmácia Popular do Brasil - Aqui Tem Farmácia Popular - PFPB (art. 42 do Anexo LXXVII da Portaria de Consolidação GM/MS 5/2017 ), relativa a fatos coincidentes com aqueles em apuração no âmbito do TCU, deve ser considerado para fins de abatimento da multa prevista no art. 57 da Lei 8.443/1992, em respeito ao princípio do non bis in idem e ao disposto no art. 22, § 3º, da Lindb.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -58,7 +56,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Pedido de Reexame, Relator Ministro Augusto Nardes)
 
-É ilegal a acumulação de cargo privativo de profissional da saúde com posto de soldado combatente da Polícia Militar. A previsão contida no art. 42, § 3º, da Constituição Federal (redação dada pela EC 101/2019) não criou nova hipótese de acumulação de cargos públicos além daquelas já previstas no art. 37, inciso XVI, alíneas "a", "b" e "c", da Constituição Federal, mas tão somente estendeu a possibilidade dessa acumulação aos militares dos estados, do Distrito Federal e dos territórios, que era vedada até então. 
+É ilegal a acumulação de cargo privativo de profissional da saúde com posto de soldado combatente da Polícia Militar. A previsão contida no art. 42, § 3º, da Constituição Federal (redação dada pela EC 101/2019) não criou nova hipótese de acumulação de cargos públicos além daquelas já previstas no art. 37, inciso XVI, alíneas "a", "b" e "c", da Constituição Federal, mas tão somente estendeu a possibilidade dessa acumulação aos militares dos estados, do Distrito Federal e dos territórios, que era vedada até então.
 
 ## Boletim 584/2026
 
@@ -66,7 +64,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-No âmbito do Programa Farmácia Popular do Brasil (PFPB), na modalidade "Aqui Tem Farmácia Popular", a não apresentação das notas fiscais de aquisição dos medicamentos dispensados constitui falha grave, pois inviabiliza a comprovação do nexo entre a compra e a dispensação dos produtos, comprometendo a regularidade dos pagamentos efetuados pelo Ministério da Saúde. 
+No âmbito do Programa Farmácia Popular do Brasil (PFPB), na modalidade "Aqui Tem Farmácia Popular", a não apresentação das notas fiscais de aquisição dos medicamentos dispensados constitui falha grave, pois inviabiliza a comprovação do nexo entre a compra e a dispensação dos produtos, comprometendo a regularidade dos pagamentos efetuados pelo Ministério da Saúde.
 
 ## Boletim 575/2026
 
@@ -116,7 +114,7 @@ Temas: Licitações.
 
 (Consulta, Relator Ministro Benjamin Zymler)
 
-Os órgãos máximos responsáveis pela elaboração de normativos no sentido de transparência da aplicação de recursos federais repassados e sub-repassados a organizações sociais na área de saúde são o Ministério da Saúde, o Ministério da Fazenda e o Ministério da Gestão e da Inovação em Serviços Públicos, de acordo com as competências regimentais previstas nos Decretos 11.798/2023, 11.907/2024 e 12.102/2024. 
+Os órgãos máximos responsáveis pela elaboração de normativos no sentido de transparência da aplicação de recursos federais repassados e sub-repassados a organizações sociais na área de saúde são o Ministério da Saúde, o Ministério da Fazenda e o Ministério da Gestão e da Inovação em Serviços Públicos, de acordo com as competências regimentais previstas nos Decretos 11.798/2023, 11.907/2024 e 12.102/2024.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -124,7 +122,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Consulta, Relator Ministro Benjamin Zymler)
 
-Toda e qualquer transferência de recursos da União destinados à saúde, incluindo as voluntárias e as realizadas na modalidade fundo a fundo, deve ser executada por meio de contas bancárias mantidas em instituições financeiras oficiais federais, nos termos do art. 13, § 2º, da LC 141/2012 e do art. 3º-A da <ato_normativo_tcu tipo="Portaria" numero="6" ano="2017" >Portaria de Consolidação 6/2017</ato_normativo_tcu> do Ministério da Saúde, com redação atualizada pela <ato_normativo_tcu tipo="Portaria" numero="1.063" ano="2023" >Portaria GM/MS 1.063/2023</ato_normativo_tcu>. 
+Toda e qualquer transferência de recursos da União destinados à saúde, incluindo as voluntárias e as realizadas na modalidade fundo a fundo, deve ser executada por meio de contas bancárias mantidas em instituições financeiras oficiais federais, nos termos do art. 13, § 2º, da LC 141/2012 e do art. 3º-A da Portaria de Consolidação 6/2017 do Ministério da Saúde, com redação atualizada pela Portaria GM/MS 1.063/2023 .
 
 Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -144,7 +142,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Consulta, Relator Ministro Benjamin Zymler)
 
-Para operacionalização e divulgação, em sistema centralizado, dos dados de transparência relativos aos recursos federais destinados a ações e serviços de saúde, inclusive quando sub-repassados a organizações sociais e entidades congêneres (<acordao_decisao_tcu colegiado="Plenário" numero="2179" ano="2021" >Acórdão 2.179/2021-Plenário</acordao_decisao_tcu>), os entes federativos podem editar regulamentos próprios e devem respeitar as normas gerais de direito financeiro editadas sobre o tema, além de outros procedimentos de transparência que vierem a ser estabelecidos pela plataforma centralizada de gerenciamento de transferências de recursos públicos e de acesso público, a exemplo do Transferegov.br.
+Para operacionalização e divulgação, em sistema centralizado, dos dados de transparência relativos aos recursos federais destinados a ações e serviços de saúde, inclusive quando sub-repassados a organizações sociais e entidades congêneres ( Acórdão 2.179/2021-Plenário ), os entes federativos podem editar regulamentos próprios e devem respeitar as normas gerais de direito financeiro editadas sobre o tema, além de outros procedimentos de transparência que vierem a ser estabelecidos pela plataforma centralizada de gerenciamento de transferências de recursos públicos e de acesso público, a exemplo do Transferegov.br.
 
 Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -164,7 +162,7 @@ Temas: Pessoal e Remuneração.
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-No âmbito do Programa Farmácia Popular do Brasil (PFPB), na modalidade "Aqui Tem Farmácia Popular", a não apresentação das notas fiscais de aquisição dos medicamentos dispensados constitui falha grave, pois inviabiliza a comprovação do nexo entre a compra e a dispensação dos produtos, comprometendo a regularidade dos pagamentos efetuados pelo Ministério da Saúde. 
+No âmbito do Programa Farmácia Popular do Brasil (PFPB), na modalidade "Aqui Tem Farmácia Popular", a não apresentação das notas fiscais de aquisição dos medicamentos dispensados constitui falha grave, pois inviabiliza a comprovação do nexo entre a compra e a dispensação dos produtos, comprometendo a regularidade dos pagamentos efetuados pelo Ministério da Saúde.
 
 ## Boletim 556/2025
 
@@ -182,7 +180,7 @@ Temas: Pessoal e Remuneração.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-Tratando-se de débito decorrente do recebimento irregular de recursos do Sistema Único de Saúde transferidos fundo a fundo aos estados, municípios e ao Distrito Federal, independentemente do destino dado aos recursos repassados, cabe ao ente recebedor restituir o Fundo Nacional de Saúde, podendo, ainda, haver aplicação de multa ao agente público causador da irregularidade. 
+Tratando-se de débito decorrente do recebimento irregular de recursos do Sistema Único de Saúde transferidos fundo a fundo aos estados, municípios e ao Distrito Federal, independentemente do destino dado aos recursos repassados, cabe ao ente recebedor restituir o Fundo Nacional de Saúde, podendo, ainda, haver aplicação de multa ao agente público causador da irregularidade.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -248,7 +246,7 @@ Temas: Orçamento, Finanças e Repasses, Controle, Auditoria e Fiscalização, P
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A presunção de responsabilidade do secretário municipal de saúde em relação à malversação de recursos do SUS (art. 9º, inciso III, c/c art. 32, § 2°, da Lei 8.080/1990) é relativa e deve ser afastada na presença de evidências de que o gestor local de saúde não teve participação efetiva na gestão dos recursos. 
+A presunção de responsabilidade do secretário municipal de saúde em relação à malversação de recursos do SUS (art. 9º, inciso III, c/c art. 32, § 2°, da Lei 8.080/1990) é relativa e deve ser afastada na presença de evidências de que o gestor local de saúde não teve participação efetiva na gestão dos recursos.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -288,7 +286,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-No caso de desvio de objeto no uso de recursos do SUS, transferidos fundo a fundo, se a irregularidade tiver ocorrido durante a vigência de plano de saúde plurianual já encerrado, o TCU pode dispensar a devolução dos valores pelo ente federado ao respectivo fundo de saúde, em razão de a exigência ter o potencial de afetar o cumprimento das metas previstas no plano local vigente, ante as disposições do art. 20 do Decreto-Lei 4.657/1942 (Lindb), sem prejuízo de julgar irregulares as contas do gestor faltoso, imputando-lhe multa, uma vez que a prática de desvio de objeto com recursos da saúde constitui violação à estratégia da política pública da área, definida nas leis orçamentárias. 
+No caso de desvio de objeto no uso de recursos do SUS, transferidos fundo a fundo, se a irregularidade tiver ocorrido durante a vigência de plano de saúde plurianual já encerrado, o TCU pode dispensar a devolução dos valores pelo ente federado ao respectivo fundo de saúde, em razão de a exigência ter o potencial de afetar o cumprimento das metas previstas no plano local vigente, ante as disposições do art. 20 do Decreto-Lei 4.657/1942 (Lindb), sem prejuízo de julgar irregulares as contas do gestor faltoso, imputando-lhe multa, uma vez que a prática de desvio de objeto com recursos da saúde constitui violação à estratégia da política pública da área, definida nas leis orçamentárias.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -334,7 +332,7 @@ Temas: Contratos, Orçamento, Finanças e Repasses.
 
 (Consulta, Relator Ministro Jhonatan de Jesus)
 
-Cabe à Administração Pública, no exercício do seu poder discricionário, eleger o meio pelo qual proporcionará assistência à saúde do servidor público, ativo ou inativo, e de sua família, considerando os limites estipulados no art. 230 da Lei 8.112/1990 e os critérios de oportunidade e conveniência. Compete aos órgãos e às entidades da Administração Pública a regulamentação da prestação de assistência suplementar de saúde dos servidores a eles vinculados, inclusive, se for o caso, da prestação de auxílio-saúde (a exemplo das condições, dos requisitos e das questões operacionais), desde que respeitados os limites legais, em razão do poder regulamentar conferido no art. 230, caput in fine, da Lei 8.112/1990. O auxílio-saúde se destina a reembolso parcial das despesas de beneficiários com planos ou seguros privados de assistência à saúde, estando o ressarcimento limitado ao total dessas despesas, consoante o disposto no art. 230, caput e § 5º, da Lei 8.112/1990. 
+Cabe à Administração Pública, no exercício do seu poder discricionário, eleger o meio pelo qual proporcionará assistência à saúde do servidor público, ativo ou inativo, e de sua família, considerando os limites estipulados no art. 230 da Lei 8.112/1990 e os critérios de oportunidade e conveniência. Compete aos órgãos e às entidades da Administração Pública a regulamentação da prestação de assistência suplementar de saúde dos servidores a eles vinculados, inclusive, se for o caso, da prestação de auxílio-saúde (a exemplo das condições, dos requisitos e das questões operacionais), desde que respeitados os limites legais, em razão do poder regulamentar conferido no art. 230, caput in fine, da Lei 8.112/1990. O auxílio-saúde se destina a reembolso parcial das despesas de beneficiários com planos ou seguros privados de assistência à saúde, estando o ressarcimento limitado ao total dessas despesas, consoante o disposto no art. 230, caput e § 5º, da Lei 8.112/1990.
 
 Temas: Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
@@ -354,7 +352,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Consulta, Relator Ministro Antonio Anastasia)
 
-O servidor em atividade que tenha cumprido os requisitos para a aposentadoria especial, inclusive a decorrente de efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, tem direito ao abono de permanência enquanto permanecer no cargo, independentemente de a aquisição do direito haver ocorrido antes ou depois da promulgação da EC 103/2019. 
+O servidor em atividade que tenha cumprido os requisitos para a aposentadoria especial, inclusive a decorrente de efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, tem direito ao abono de permanência enquanto permanecer no cargo, independentemente de a aquisição do direito haver ocorrido antes ou depois da promulgação da EC 103/2019.
 
 Temas: Pessoal e Remuneração.
 
@@ -362,7 +360,7 @@ Temas: Pessoal e Remuneração.
 
 (Consulta, Relator Ministro Antonio Anastasia)
 
-O recebimento do abono de permanência pelo servidor que cumpriu todos os requisitos para obtenção da aposentadoria voluntária em qualquer regra, incluindo a modalidade especial decorrente de efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, não constitui impedimento à futura concessão de aposentadoria sob outro fundamento que o segurado entender mais vantajoso, desde que cumpridos os requisitos necessários à concessão, o que abrange as hipóteses do art. 4º, § 6º, inciso I, c/c § 7º, inciso I; e do art. 20, § 2º, inciso I, c/c § 3º, inciso I, da EC 103/2019 (integralidade e paridade de proventos). 
+O recebimento do abono de permanência pelo servidor que cumpriu todos os requisitos para obtenção da aposentadoria voluntária em qualquer regra, incluindo a modalidade especial decorrente de efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, não constitui impedimento à futura concessão de aposentadoria sob outro fundamento que o segurado entender mais vantajoso, desde que cumpridos os requisitos necessários à concessão, o que abrange as hipóteses do art. 4º, § 6º, inciso I, c/c § 7º, inciso I; e do art. 20, § 2º, inciso I, c/c § 3º, inciso I, da EC 103/2019 (integralidade e paridade de proventos).
 
 Temas: Pessoal e Remuneração.
 
@@ -372,7 +370,7 @@ Temas: Pessoal e Remuneração.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-Embora a direção do Sistema Único de Saúde (SUS) no município seja de competência da respectiva secretaria de saúde ou órgão equivalente (art. 9º, inciso III, da Lei 8.080/1990), o prefeito responde caso tenha participado de atos irregulares na aplicação dos recursos. 
+Embora a direção do Sistema Único de Saúde (SUS) no município seja de competência da respectiva secretaria de saúde ou órgão equivalente (art. 9º, inciso III, da Lei 8.080/1990), o prefeito responde caso tenha participado de atos irregulares na aplicação dos recursos.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -382,7 +380,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-É desnecessária a reposição ao Fundo Municipal de Saúde, pelo ente da federação respectivo, de valores decorrentes da aplicação de recursos que, a despeito de constituir desvio de objeto à luz das normas vigentes à época do fato, é atualmente autorizada pelo art. 5º, incisos I e II, da <ato_normativo_tcu tipo="Portaria" numero="3.992" ano="2017" >Portaria MS 3.992/2017</ato_normativo_tcu>, a qual reuniu os antigos blocos de financiamento de custeio em um único bloco.
+É desnecessária a reposição ao Fundo Municipal de Saúde, pelo ente da federação respectivo, de valores decorrentes da aplicação de recursos que, a despeito de constituir desvio de objeto à luz das normas vigentes à época do fato, é atualmente autorizada pelo art. 5º, incisos I e II, da Portaria MS 3.992/2017 , a qual reuniu os antigos blocos de financiamento de custeio em um único bloco.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -430,7 +428,7 @@ Temas: Licitações.
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-O desvio de objeto na aplicação de recursos do Fundo Nacional de Saúde transferidos na modalidade fundo a fundo a estados, municípios e ao Distrito Federal, se ocorrido anteriormente à publicação da LC 141/2012, não configura débito e, portanto, não enseja a necessidade de restituição dos valores empregados. 
+O desvio de objeto na aplicação de recursos do Fundo Nacional de Saúde transferidos na modalidade fundo a fundo a estados, municípios e ao Distrito Federal, se ocorrido anteriormente à publicação da LC 141/2012, não configura débito e, portanto, não enseja a necessidade de restituição dos valores empregados.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -448,7 +446,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Antonio Anastasia)
 
-Tratando-se de débito decorrente do recebimento irregular de recursos do Sistema Único de Saúde transferidos fundo a fundo aos estados, municípios e ao Distrito Federal, independentemente do destino final dado aos recursos repassados, cabe ao ente recebedor restituir o Fundo Nacional de Saúde, podendo, ainda, haver aplicação de multa ao agente público causador da irregularidade. 
+Tratando-se de débito decorrente do recebimento irregular de recursos do Sistema Único de Saúde transferidos fundo a fundo aos estados, municípios e ao Distrito Federal, independentemente do destino final dado aos recursos repassados, cabe ao ente recebedor restituir o Fundo Nacional de Saúde, podendo, ainda, haver aplicação de multa ao agente público causador da irregularidade.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -468,7 +466,7 @@ Temas: Contratos.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-É desnecessária a reposição ao Fundo Municipal de Saúde, pelo ente da federação respectivo, de valores decorrentes da aplicação de recursos que, a despeito de constituir desvio de objeto à luz das normas vigentes à época do fato, é atualmente autorizada pelo art. 5º, incisos I e II, da <ato_normativo_tcu tipo="Portaria" numero="3.992" ano="2017" >Portaria MS 3.992/2017</ato_normativo_tcu>, a qual reuniu os antigos blocos de financiamento de custeio em um único bloco.
+É desnecessária a reposição ao Fundo Municipal de Saúde, pelo ente da federação respectivo, de valores decorrentes da aplicação de recursos que, a despeito de constituir desvio de objeto à luz das normas vigentes à época do fato, é atualmente autorizada pelo art. 5º, incisos I e II, da Portaria MS 3.992/2017 , a qual reuniu os antigos blocos de financiamento de custeio em um único bloco.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -488,7 +486,7 @@ Temas: Licitações, Obras e Engenharia.
 
 (Tomada de Contas Especial, Relator Ministro Antonio Anastasia)
 
-No caso de desvio de objeto no uso de recursos do SUS transferidos fundo a fundo, se a irregularidade tiver ocorrido durante a vigência de plano de saúde plurianual já encerrado, o TCU pode dispensar a devolução dos valores pelo ente federado ao respectivo fundo de saúde, em razão de a exigência ter o potencial de afetar o cumprimento das metas previstas no plano local vigente (art. 20 do Decreto-lei 4.657/1942 - Lindb); cabendo, contudo, a imposição de multa ao gestor responsável e o julgamento pela irregularidade de suas contas, uma vez que a prática de desvio de objeto com recursos da saúde constitui violação à estratégia da política pública da área definida nas leis orçamentárias. 
+No caso de desvio de objeto no uso de recursos do SUS transferidos fundo a fundo, se a irregularidade tiver ocorrido durante a vigência de plano de saúde plurianual já encerrado, o TCU pode dispensar a devolução dos valores pelo ente federado ao respectivo fundo de saúde, em razão de a exigência ter o potencial de afetar o cumprimento das metas previstas no plano local vigente (art. 20 do Decreto-lei 4.657/1942 - Lindb); cabendo, contudo, a imposição de multa ao gestor responsável e o julgamento pela irregularidade de suas contas, uma vez que a prática de desvio de objeto com recursos da saúde constitui violação à estratégia da política pública da área definida nas leis orçamentárias.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -508,7 +506,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Consulta, Relator Ministro Bruno Dantas)
 
-Aos estados, ao Distrito Federal e aos municípios, em relação aos recursos recebidos da União por meio do Fundo Nacional de Assistência Social (FNAS), via transferência fundo a fundo, destinados ao enfrentamento da Emergência de Saúde Pública decorrente da covid-19: a) é permitido realizar transferência direta a pessoas físicas na modalidade cartão magnético para aquisição restrita de bens alimentícios, sujeitando-se às normas de execução orçamentária e financeira do FNAS, tais como as definidas pelo Decreto 7.788/2012 e pela <ato_normativo_tcu tipo="Portaria" numero="124" ano="2017" >Portaria-SNAS 124/2017</ato_normativo_tcu>, atentando-se, especialmente, para as atribuições do respectivo Conselho de Assistência Social quanto à fiscalização da execução da política de assistência social; e b) é vedado utilizar esse recurso federal para benefício eventual, no sentido de complementação dos recursos para aquisição de cestas de alimentos, nos termos dos arts. 13, inciso I, 14, inciso I, 15, inciso I, e 22 da Lei 8.742/1993.
+Aos estados, ao Distrito Federal e aos municípios, em relação aos recursos recebidos da União por meio do Fundo Nacional de Assistência Social (FNAS), via transferência fundo a fundo, destinados ao enfrentamento da Emergência de Saúde Pública decorrente da covid-19: a) é permitido realizar transferência direta a pessoas físicas na modalidade cartão magnético para aquisição restrita de bens alimentícios, sujeitando-se às normas de execução orçamentária e financeira do FNAS, tais como as definidas pelo Decreto 7.788/2012 e pela Portaria-SNAS 124/2017 , atentando-se, especialmente, para as atribuições do respectivo Conselho de Assistência Social quanto à fiscalização da execução da política de assistência social; e b) é vedado utilizar esse recurso federal para benefício eventual, no sentido de complementação dos recursos para aquisição de cestas de alimentos, nos termos dos arts. 13, inciso I, 14, inciso I, 15, inciso I, e 22 da Lei 8.742/1993.
 
 Temas: Orçamento, Finanças e Repasses, Controle, Auditoria e Fiscalização, Processo, Recursos e Sanções.
 
@@ -564,7 +562,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Pedido de Reexame, Relator Ministro Raimundo Carreiro)
 
-A aplicação do princípio da segurança jurídica, para fins de manutenção excepcional dos efeitos financeiros de atos de concessão ilegais, deve cingir-se àquelas hipóteses em que for irreversível a situação fática do interessado ou insuportável o prejuízo a ele causado, relacionadas em regra: i) à impossibilidade de reversão do servidor à atividade para complementar tempo de serviço considerado ilegal; ii) à supressão dos meios de subsistência condigna; iii) ao estado de saúde do beneficiário; ou iv) à absoluta impossibilidade de preenchimento de algum requisito legal para aposentadoria. 
+A aplicação do princípio da segurança jurídica, para fins de manutenção excepcional dos efeitos financeiros de atos de concessão ilegais, deve cingir-se àquelas hipóteses em que for irreversível a situação fática do interessado ou insuportável o prejuízo a ele causado, relacionadas em regra: i) à impossibilidade de reversão do servidor à atividade para complementar tempo de serviço considerado ilegal; ii) à supressão dos meios de subsistência condigna; iii) ao estado de saúde do beneficiário; ou iv) à absoluta impossibilidade de preenchimento de algum requisito legal para aposentadoria.
 
 Temas: Pessoal e Remuneração.
 
@@ -574,7 +572,7 @@ Temas: Pessoal e Remuneração.
 
 (Representação, Relator Ministra Ana Arraes)
 
-No caso de não aplicação regular dos recursos do Programa de Requalificação de Unidades Básicas de Saúde transferidos aos estados, Distrito Federal e municípios, compete ao Ministério da Saúde adotar as seguintes alternativas: buscar a devolução dos recursos prevista na regulamentação do programa (art. 99, inciso I, da <ato_normativo_tcu tipo="Portaria" numero="6" ano="2017" >Portaria de Consolidação MS 6/2017</ato_normativo_tcu>); esgotar as medidas administrativas de que trata o art. 23, § 1º, do Decreto 7.827/2012, com vistas a realocação de recursos do próprio ente beneficiário para o cumprimento do objeto acordado; instaurar tomada de contas especial, caso não obtenha êxito ao aplicar as alternativas anteriores.
+No caso de não aplicação regular dos recursos do Programa de Requalificação de Unidades Básicas de Saúde transferidos aos estados, Distrito Federal e municípios, compete ao Ministério da Saúde adotar as seguintes alternativas: buscar a devolução dos recursos prevista na regulamentação do programa (art. 99, inciso I, da Portaria de Consolidação MS 6/2017 ); esgotar as medidas administrativas de que trata o art. 23, § 1º, do Decreto 7.827/2012, com vistas a realocação de recursos do próprio ente beneficiário para o cumprimento do objeto acordado; instaurar tomada de contas especial, caso não obtenha êxito ao aplicar as alternativas anteriores.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -600,7 +598,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-É desnecessária a reposição ao Fundo Municipal de Saúde, pelo ente da federação respectivo, de valores decorrentes da aplicação de recursos que, a despeito de constituir desvio de objeto à luz das normas vigentes à época do fato, é atualmente autorizada pelo art. 5º, incisos I e II, da <ato_normativo_tcu tipo="Portaria" numero="3.992" ano="2017" >Portaria MS 3.992/2017</ato_normativo_tcu>, a qual reuniu os antigos blocos de financiamento de custeio em um único bloco.
+É desnecessária a reposição ao Fundo Municipal de Saúde, pelo ente da federação respectivo, de valores decorrentes da aplicação de recursos que, a despeito de constituir desvio de objeto à luz das normas vigentes à época do fato, é atualmente autorizada pelo art. 5º, incisos I e II, da Portaria MS 3.992/2017 , a qual reuniu os antigos blocos de financiamento de custeio em um único bloco.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -638,7 +636,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Consulta, Relator Ministro Augusto Nardes)
 
-É possível a contratação da execução indireta da prestação dos serviços acessórios ou complementares realizados por servidores efetivos da área técnica da Fundação Nacional da Saúde, nos termos da IN MPDG 5/2017 e do Decreto 9.507/2018, desde não estejam presentes, na relação entre o pessoal da prestadora de serviço e a Administração Pública, as características da pessoalidade e da subordinação, próprias da relação empregatícia, e não se incorra nas vedações do art. 3º do mencionado decreto, de modo que, entre outras, não constituam atividade inerente às categorias funcionais abrangidas pelo plano de cargos da entidade, salvo disposição legal em contrário ou quando se tratar de cargo extinto, total ou parcialmente, ou em extinção. 
+É possível a contratação da execução indireta da prestação dos serviços acessórios ou complementares realizados por servidores efetivos da área técnica da Fundação Nacional da Saúde, nos termos da IN MPDG 5/2017 e do Decreto 9.507/2018, desde não estejam presentes, na relação entre o pessoal da prestadora de serviço e a Administração Pública, as características da pessoalidade e da subordinação, próprias da relação empregatícia, e não se incorra nas vedações do art. 3º do mencionado decreto, de modo que, entre outras, não constituam atividade inerente às categorias funcionais abrangidas pelo plano de cargos da entidade, salvo disposição legal em contrário ou quando se tratar de cargo extinto, total ou parcialmente, ou em extinção.
 
 Temas: Pessoal e Remuneração.
 
@@ -696,7 +694,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Weder de Oliveira)
 
-A presunção de responsabilidade do secretário municipal de saúde em relação à malversação de recursos do SUS (art. 9º, inciso III c/c art. 32, § 2°, da Lei 8.080/1990) é relativa e deve ser afastada na presença de evidências de que o gestor local de saúde não teve participação efetiva na gestão dos recursos. 
+A presunção de responsabilidade do secretário municipal de saúde em relação à malversação de recursos do SUS (art. 9º, inciso III c/c art. 32, § 2°, da Lei 8.080/1990) é relativa e deve ser afastada na presença de evidências de que o gestor local de saúde não teve participação efetiva na gestão dos recursos.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -734,7 +732,7 @@ Temas: Pessoal e Remuneração.
 
 (Consulta, Relator Ministro Vital do Rêgo)
 
-A desvinculação do superávit financeiro de órgãos da Administração Pública Federal a que se refere o art. 45, § 3º, da Lei 9.478/1997 (Lei do Petróleo) não se aplica: i) aos recursos vinculados a fundos especiais, que é o caso do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT) e do Fundo Social (FS), a menos que a lei criadora desse tipo de fundo autorize a transferência de superávit financeiro ao Tesouro Nacional (Leis 11.540/2007 e 12.351/2010, c/c o disposto no art. 73 da Lei 4.320/1964); ii) aos recursos vinculados às áreas de saúde e educação, por força da Lei 12.858/2013. Em relação ao superávit financeiro da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP), tal desvinculação pode ser aplicada, desde que garantidas as necessidades operacionais da agência, consignadas no orçamento aprovado, a teor do art. 15, inciso II, da Lei 9.478/1997. 
+A desvinculação do superávit financeiro de órgãos da Administração Pública Federal a que se refere o art. 45, § 3º, da Lei 9.478/1997 (Lei do Petróleo) não se aplica: i) aos recursos vinculados a fundos especiais, que é o caso do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT) e do Fundo Social (FS), a menos que a lei criadora desse tipo de fundo autorize a transferência de superávit financeiro ao Tesouro Nacional (Leis 11.540/2007 e 12.351/2010, c/c o disposto no art. 73 da Lei 4.320/1964); ii) aos recursos vinculados às áreas de saúde e educação, por força da Lei 12.858/2013. Em relação ao superávit financeiro da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP), tal desvinculação pode ser aplicada, desde que garantidas as necessidades operacionais da agência, consignadas no orçamento aprovado, a teor do art. 15, inciso II, da Lei 9.478/1997.
 
 Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -742,9 +740,7 @@ Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
 ### Acórdão 1895/2019 — Plenário
 
-(None, Relator None)
-
-É irregular o pagamento, com recursos do Fundo Constitucional do Distrito Federal (FCDF), de pensões e aposentadorias instituídas em favor de servidores das áreas de saúde e educação do Distrito Federal, por estar em desacordo com os arts. 21, inciso XIV, da Constituição Federal e 1º da Lei 10.633/2002. 
+É irregular o pagamento, com recursos do Fundo Constitucional do Distrito Federal (FCDF), de pensões e aposentadorias instituídas em favor de servidores das áreas de saúde e educação do Distrito Federal, por estar em desacordo com os arts. 21, inciso XIV, da Constituição Federal e 1º da Lei 10.633/2002.
 
 Temas: Pessoal e Remuneração, Processo, Recursos e Sanções.
 
@@ -790,7 +786,7 @@ Temas: Pessoal e Remuneração, Orçamento, Finanças e Repasses.
 
 (Auditoria, Relator Ministro-Substituto Augusto Sherman)
 
-Nos repasses de recursos do Fundo Nacional de Saúde, na modalidade fundo a fundo, quando o desvio de objeto ou finalidade é identificado em processos originários da atuação do TCU, deve-se, preliminarmente à conversão dos autos em tomada de contas especial, fixar prazo para que o ente beneficiário recomponha o fundo de saúde local, com recursos do próprio tesouro. 
+Nos repasses de recursos do Fundo Nacional de Saúde, na modalidade fundo a fundo, quando o desvio de objeto ou finalidade é identificado em processos originários da atuação do TCU, deve-se, preliminarmente à conversão dos autos em tomada de contas especial, fixar prazo para que o ente beneficiário recomponha o fundo de saúde local, com recursos do próprio tesouro.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 

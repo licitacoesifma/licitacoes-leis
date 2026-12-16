@@ -1,6 +1,22 @@
 # Prescrição e Prazos — Boletins de Jurisprudência do TCU (2019–2026)
 
-252 enunciados.
+254 enunciados.
+
+## Boletim 613/2026
+
+### Acórdão 3154/2026 — Plenário
+
+(Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
+
+Havendo recebimento de denúncia criminal relativa aos mesmos fatos do processo de controle externo, o prazo prescricional das pretensões punitiva e ressarcitória do TCU rege-se pela legislação penal (art. 3º da Resolução TCU 344/2022 ), observando-se: i) a pena máxima em abstrato cominada ao delito (art. 109 do Código Penal), quando não houver condenação definitiva; e ii) a pena concretamente aplicada (art. 110, § 1º, do Código Penal), quando houver condenação penal transitada em julgado.
+
+Temas: Controle, Auditoria e Fiscalização.
+
+### Acórdão 3164/2026 — Plenário
+
+(Embargos de Declaração, Relator Ministro-Substituto Marcos Bemquerer)
+
+Quando a prescrição das pretensões punitiva e ressarcitória do TCU for regida pela lei penal (art. 3º da Resolução TCU 344/2022 ), a redução do prazo pela metade para responsável maior de setenta anos (art. 115 do Código Penal) exige que essa idade seja alcançada até a data da primeira decisão condenatória na esfera penal, não sendo suficiente que isso ocorra apenas antes da prolação do acórdão do TCU.
 
 ## Boletim 611/2026
 
@@ -8,7 +24,7 @@
 
 (Embargos de Declaração, Relator Ministro Walton Alencar Rodrigues)
 
-Não se aplica no âmbito do TCU o princípio da unicidade da interrupção prescricional (art. 202, caput, do Código Civil), pois regramento interno do Tribunal admite que a prescrição seja interrompida mais de uma vez, inclusive por causas repetíveis no curso do processo (art. 5º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), como atos inequívocos de apuração dos fatos, abrangendo os procedimentos da fase interna da tomada de contas especial.
+Não se aplica no âmbito do TCU o princípio da unicidade da interrupção prescricional (art. 202, caput, do Código Civil), pois regramento interno do Tribunal admite que a prescrição seja interrompida mais de uma vez, inclusive por causas repetíveis no curso do processo (art. 5º, § 1º, da Resolução TCU 344/2022 ), como atos inequívocos de apuração dos fatos, abrangendo os procedimentos da fase interna da tomada de contas especial.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -16,15 +32,13 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Revisão, Relator Ministro Jhonatan de Jesus)
 
-O prazo de cinco anos para que o TCU se manifeste sobre a prescrição em processo com decisão transitada em julgado (art. 10, parágrafo único, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) deve ser aferido a partir da definitividade em relação a cada responsável, ainda que a condenação seja solidária, pois o trânsito em julgado pode ocorrer em momentos distintos, conforme as respectivas notificações e o esgotamento dos prazos recursais.
+O prazo de cinco anos para que o TCU se manifeste sobre a prescrição em processo com decisão transitada em julgado (art. 10, parágrafo único, da Resolução TCU 344/2022 ) deve ser aferido a partir da definitividade em relação a cada responsável, ainda que a condenação seja solidária, pois o trânsito em julgado pode ocorrer em momentos distintos, conforme as respectivas notificações e o esgotamento dos prazos recursais.
 
 ## Boletim 610/2026
 
 ### Acórdão 3011/2026 — Plenário
 
-(None, Relator None)
-
-Acórdão do TCU que determina a autuação de tomada de contas especial é ato inequívoco de apuração do fato, constituindo-se marco interruptivo das prescrições principal e intercorrente (arts. 5º, inciso II, e 8º, § 2º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>). A autuação em si, entretanto, representa mero ato de operacionalização da decisão colegiada, não configurando, assim, ato interruptivo da prescrição.
+Acórdão do TCU que determina a autuação de tomada de contas especial é ato inequívoco de apuração do fato, constituindo-se marco interruptivo das prescrições principal e intercorrente (arts. 5º, inciso II, e 8º, § 2º, da Resolução TCU 344/2022 ). A autuação em si, entretanto, representa mero ato de operacionalização da decisão colegiada, não configurando, assim, ato interruptivo da prescrição.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -32,7 +46,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Antonio Anastasia)
 
-Se o recebimento de denúncia na esfera criminal sobre os mesmos fatos ocorrer após o transcurso do prazo de prescrição das pretensões punitiva e ressarcitória do TCU, a legislação penal não se aplica ao exame prescricional no âmbito do Tribunal, uma vez que a modulação de prazos (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) incide apenas nos casos em que subsistam as pretensões do TCU, pois não há previsão no ordenamento jurídico que autorize reavivar pretensão que foi fulminada pela prescrição.
+Se o recebimento de denúncia na esfera criminal sobre os mesmos fatos ocorrer após o transcurso do prazo de prescrição das pretensões punitiva e ressarcitória do TCU, a legislação penal não se aplica ao exame prescricional no âmbito do Tribunal, uma vez que a modulação de prazos (art. 3º da Resolução TCU 344/2022 ) incide apenas nos casos em que subsistam as pretensões do TCU, pois não há previsão no ordenamento jurídico que autorize reavivar pretensão que foi fulminada pela prescrição.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -48,7 +62,7 @@ A notificação dirigida a um dos responsáveis identificados no processo interr
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Weder de Oliveira)
 
-O marco interruptivo da prescrição em razão da realização de diligência é a data de expedição do ofício que demanda informações, documentos ou esclarecimentos relevantes, e não a de seu recebimento pelo destinatário, pois é no momento da expedição que se manifesta o ato inequívoco de apuração do fato (arts. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> c/c 240, § 1º, e 802 do CPC e 202, inciso I, do Código Civil).
+O marco interruptivo da prescrição em razão da realização de diligência é a data de expedição do ofício que demanda informações, documentos ou esclarecimentos relevantes, e não a de seu recebimento pelo destinatário, pois é no momento da expedição que se manifesta o ato inequívoco de apuração do fato (arts. 5º, inciso II, da Resolução TCU 344/2022 c/c 240, § 1º, e 802 do CPC e 202, inciso I, do Código Civil).
 
 ## Boletim 608/2026
 
@@ -56,13 +70,13 @@ O marco interruptivo da prescrição em razão da realização de diligência é
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-Em caso de apresentação intempestiva da prestação de contas, o termo inicial para a contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU é a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), e não a data de sua efetiva apresentação (art. 4º, inciso II, da mesma resolução). Ainda que os responsáveis não tenham sido citados pela omissão no dever de prestar contas, mas por irregularidades identificadas na documentação apresentada a destempo, a apuração dessas irregularidades integra atividade de controle de competência do Tribunal para o julgamento de contas (art. 71, inciso II, da Constituição Federal), já passível de exercício desde a data estabelecida para a apresentação das contas.
+Em caso de apresentação intempestiva da prestação de contas, o termo inicial para a contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU é a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da Resolução TCU 344/2022 ), e não a data de sua efetiva apresentação (art. 4º, inciso II, da mesma resolução). Ainda que os responsáveis não tenham sido citados pela omissão no dever de prestar contas, mas por irregularidades identificadas na documentação apresentada a destempo, a apuração dessas irregularidades integra atividade de controle de competência do Tribunal para o julgamento de contas (art. 71, inciso II, da Constituição Federal), já passível de exercício desde a data estabelecida para a apresentação das contas.
 
 ### Acórdão 5170/2026 — Segunda Câmara
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-Em caso de concessão fraudulenta de benefício previdenciário de natureza continuada, o termo inicial para a contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU em relação ao servidor responsável pela concessão é a data da ciência formal da irregularidade pelo INSS (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), e não a data do último pagamento do benefício (inciso V do mesmo dispositivo), pois a conduta do servidor é de natureza instantânea, ainda que produza efeitos permanentes.
+Em caso de concessão fraudulenta de benefício previdenciário de natureza continuada, o termo inicial para a contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU em relação ao servidor responsável pela concessão é a data da ciência formal da irregularidade pelo INSS (art. 4º, inciso IV, da Resolução TCU 344/2022 ), e não a data do último pagamento do benefício (inciso V do mesmo dispositivo), pois a conduta do servidor é de natureza instantânea, ainda que produza efeitos permanentes.
 
 Temas: Pessoal e Remuneração.
 
@@ -72,7 +86,7 @@ Temas: Pessoal e Remuneração.
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) constitui causa objetiva de interrupção da prescrição das pretensões punitiva e ressarcitória do TCU, atingindo também eventuais responsáveis pela irregularidade ainda não identificados na investigação. Exigir a prévia identificação de todos os responsáveis para que ocorra a interrupção da prescrição esvaziaria a própria finalidade da fase interna da tomada de contas especial, destinada ao esclarecimento dos fatos e à definição do polo passivo.
+Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da Resolução TCU 344/2022 ) constitui causa objetiva de interrupção da prescrição das pretensões punitiva e ressarcitória do TCU, atingindo também eventuais responsáveis pela irregularidade ainda não identificados na investigação. Exigir a prévia identificação de todos os responsáveis para que ocorra a interrupção da prescrição esvaziaria a própria finalidade da fase interna da tomada de contas especial, destinada ao esclarecimento dos fatos e à definição do polo passivo.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -80,7 +94,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Rodrigo Pacheco)
 
-Acórdãos proferidos em processo de monitoramento autuado para verificar o cumprimento de determinação de instauração da tomada de contas especial, mediante os quais o TCU ordena a adoção de medidas para superar a inércia do ente instaurador e viabilizar a apuração dos fatos, possuem conteúdo material apto a interromper a prescrição das pretensões punitiva e ressarcitória do Tribunal (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Acórdãos proferidos em processo de monitoramento autuado para verificar o cumprimento de determinação de instauração da tomada de contas especial, mediante os quais o TCU ordena a adoção de medidas para superar a inércia do ente instaurador e viabilizar a apuração dos fatos, possuem conteúdo material apto a interromper a prescrição das pretensões punitiva e ressarcitória do Tribunal (art. 5º, inciso II, da Resolução TCU 344/2022 ).
 
 Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização.
 
@@ -90,7 +104,7 @@ Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização
 
 (Monitoramento, Relator Ministro Walton Alencar Rodrigues)
 
-Em tomada de contas especial instaurada em decorrência da aplicação de recursos de precatórios do Fundef com desvio de finalidade em benefício do município, pode o TCU, por ocasião da citação, facultar ao ente federativo, além do recolhimento integral do débito e da apresentação de alegações de defesa, a possibilidade de oferecer proposta de compromisso de recomposição programada dos valores, mediante plano de ação que especifique: i) os objetos em que serão aplicados os recursos restituídos, vinculados à manutenção e ao desenvolvimento do ensino; ii) as fontes de financiamento; iii) o cronograma de restituição, com metas intermediárias e prazos determinados; e iv) a obrigação de apresentar prestações de contas parciais ao Tribunal. A proposta deve conter, ainda, o reconhecimento inequívoco e irretratável da dívida, atualizada monetariamente, e ciência expressa de que sua aceitação suspende o curso da tomada de contas especial e do prazo prescricional (art. 7º, inciso V, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), cessando essa suspensão em caso de descumprimento de etapa relevante do cronograma.
+Em tomada de contas especial instaurada em decorrência da aplicação de recursos de precatórios do Fundef com desvio de finalidade em benefício do município, pode o TCU, por ocasião da citação, facultar ao ente federativo, além do recolhimento integral do débito e da apresentação de alegações de defesa, a possibilidade de oferecer proposta de compromisso de recomposição programada dos valores, mediante plano de ação que especifique: i) os objetos em que serão aplicados os recursos restituídos, vinculados à manutenção e ao desenvolvimento do ensino; ii) as fontes de financiamento; iii) o cronograma de restituição, com metas intermediárias e prazos determinados; e iv) a obrigação de apresentar prestações de contas parciais ao Tribunal. A proposta deve conter, ainda, o reconhecimento inequívoco e irretratável da dívida, atualizada monetariamente, e ciência expressa de que sua aceitação suspende o curso da tomada de contas especial e do prazo prescricional (art. 7º, inciso V, da Resolução TCU 344/2022 ), cessando essa suspensão em caso de descumprimento de etapa relevante do cronograma.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -98,7 +112,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Weder de Oliveira)
 
-A aplicação do prazo prescricional previsto na lei penal às pretensões punitiva e ressarcitória do TCU (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) exige que a ação penal abranja os fatos específicos relativos à irregularidade que deu origem ao débito apurado na tomada de contas especial, não sendo suficiente que se refira a outras condutas praticadas pelo responsável, ainda que enquadradas na mesma tipificação penal e executadas mediante idêntico modus operandi.
+A aplicação do prazo prescricional previsto na lei penal às pretensões punitiva e ressarcitória do TCU (art. 3º da Resolução TCU 344/2022 ) exige que a ação penal abranja os fatos específicos relativos à irregularidade que deu origem ao débito apurado na tomada de contas especial, não sendo suficiente que se refira a outras condutas praticadas pelo responsável, ainda que enquadradas na mesma tipificação penal e executadas mediante idêntico modus operandi.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -114,13 +128,13 @@ No caso de descumprimento, por bolsista, da obrigação de retornar e permanecer
 
 (Representação, Relator Ministro Benjamin Zymler)
 
-A autuação de processo apartado para apuração de responsabilidades apontadas no processo originador não interrompe, por si só, a prescrição intercorrente, pois, embora constitua ato de andamento regular do processo, não interfere de modo relevante no curso dessas apurações (art. 8º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>). 
+A autuação de processo apartado para apuração de responsabilidades apontadas no processo originador não interrompe, por si só, a prescrição intercorrente, pois, embora constitua ato de andamento regular do processo, não interfere de modo relevante no curso dessas apurações (art. 8º, § 1º, da Resolução TCU 344/2022 ).
 
 ### Acórdão 2541/2026 — Plenário
 
 (Recurso de Revisão, Relator Ministro Augusto Nardes)
 
-O não conhecimento do recurso não é óbice para a análise da prescrição, pois trata-se de matéria de ordem pública, que pode ser apreciada de ofício pelo Tribunal, observadas as condições do art. 10, parágrafo único, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>.
+O não conhecimento do recurso não é óbice para a análise da prescrição, pois trata-se de matéria de ordem pública, que pode ser apreciada de ofício pelo Tribunal, observadas as condições do art. 10, parágrafo único, da Resolução TCU 344/2022 .
 
 Temas: Processo, Recursos e Sanções.
 
@@ -138,19 +152,19 @@ O envio de mensagem eletrônica ao endereço de e-mail do responsável não cons
 
 (Tomada de Contas Especial, Relator Ministro Bruno Dantas)
 
-Atos inequívocos de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) não interrompem a prescrição das pretensões punitiva e ressarcitória do TCU em relação a eventuais responsáveis ainda não identificados no procedimento apuratório, pois constituem causa subjetiva de interrupção, atingindo apenas os responsáveis aos quais as medidas investigativas foram direcionadas. 
+Atos inequívocos de apuração dos fatos (art. 5º, inciso II, da Resolução TCU 344/2022 ) não interrompem a prescrição das pretensões punitiva e ressarcitória do TCU em relação a eventuais responsáveis ainda não identificados no procedimento apuratório, pois constituem causa subjetiva de interrupção, atingindo apenas os responsáveis aos quais as medidas investigativas foram direcionadas.
 
 ### Acórdão 2257/2026 — Plenário
 
 (Tomada de Contas Especial, Relator Ministro Bruno Dantas)
 
-Pronunciamentos técnicos ou decisões que se manifestam pelo afastamento de responsabilidade ou pela aprovação de contas não configuram atos inequívocos de apuração aptos a interromper a prescrição das pretensões punitiva ou ressarcitória do TCU (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), pois atuam em sentido oposto ao exercício dessas pretensões.
+Pronunciamentos técnicos ou decisões que se manifestam pelo afastamento de responsabilidade ou pela aprovação de contas não configuram atos inequívocos de apuração aptos a interromper a prescrição das pretensões punitiva ou ressarcitória do TCU (art. 5º, inciso II, da Resolução TCU 344/2022 ), pois atuam em sentido oposto ao exercício dessas pretensões.
 
 ### Acórdão 2273/2026 — Plenário
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-Recebida denúncia na esfera criminal sobre os mesmos fatos objeto do processo de controle externo, o prazo prescricional previsto na legislação penal aplica-se a todos os agentes identificados pelo TCU como responsáveis por esses fatos, ainda que nem todos tenham sido denunciados, pois o art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> exige identidade entre os fatos apurados nas esferas penal e de controle externo, e não coincidência entre os denunciados criminalmente e os responsáveis perante o Tribunal.
+Recebida denúncia na esfera criminal sobre os mesmos fatos objeto do processo de controle externo, o prazo prescricional previsto na legislação penal aplica-se a todos os agentes identificados pelo TCU como responsáveis por esses fatos, ainda que nem todos tenham sido denunciados, pois o art. 3º da Resolução TCU 344/2022 exige identidade entre os fatos apurados nas esferas penal e de controle externo, e não coincidência entre os denunciados criminalmente e os responsáveis perante o Tribunal.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -160,7 +174,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-Em caso de recebimento de denúncia na esfera penal sobre os mesmos fatos objeto do processo de controle externo, a prescrição das pretensões punitiva e ressarcitória do TCU, inclusive a intercorrente (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), regula-se pelo máximo da pena privativa de liberdade cominada ao crime (pena in abstracto), nos termos do art. 109 do Código Penal, independentemente do desfecho da ação penal, devendo, na hipótese de concurso de crimes, ser considerado o prazo da prescrição para aquele com maior pena prevista.
+Em caso de recebimento de denúncia na esfera penal sobre os mesmos fatos objeto do processo de controle externo, a prescrição das pretensões punitiva e ressarcitória do TCU, inclusive a intercorrente (art. 3º da Resolução TCU 344/2022 ), regula-se pelo máximo da pena privativa de liberdade cominada ao crime (pena in abstracto), nos termos do art. 109 do Código Penal, independentemente do desfecho da ação penal, devendo, na hipótese de concurso de crimes, ser considerado o prazo da prescrição para aquele com maior pena prevista.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -168,7 +182,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Recurso de Revisão, Relator Ministro Antonio Anastasia)
 
-Em caso de apresentação intempestiva da prestação de contas, o termo inicial para contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU é a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), e não a data da sua efetiva apresentação (art. 4º, inciso II, da mencionada resolução).
+Em caso de apresentação intempestiva da prestação de contas, o termo inicial para contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU é a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da Resolução TCU 344/2022 ), e não a data da sua efetiva apresentação (art. 4º, inciso II, da mencionada resolução).
 
 ## Boletim 598/2026
 
@@ -194,13 +208,13 @@ Na cobrança de valores relativos a benefício previdenciário pagos indevidamen
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-Em caso de concessão fraudulenta de benefício previdenciário de natureza continuada, o termo inicial para a contagem do prazo prescricional é a data da ciência dos fatos (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), e não a data do último pagamento realizado (inciso V do mesmo dispositivo). 
+Em caso de concessão fraudulenta de benefício previdenciário de natureza continuada, o termo inicial para a contagem do prazo prescricional é a data da ciência dos fatos (art. 4º, inciso IV, da Resolução TCU 344/2022 ), e não a data do último pagamento realizado (inciso V do mesmo dispositivo).
 
 ### Acórdão 3516/2026 — Primeira Câmara
 
 (Tomada de Contas Especial, Relator Ministro Walton Alencar Rodrigues)
 
-Em processos que envolvam a análise de diversas irregularidades, o ato de apuração relativo a uma irregularidade específica não interrompe a contagem da prescrição para as demais. A interrupção da prescrição por ato inequívoco que importe apuração do fato (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) exige identidade entre as irregularidades investigadas e aquelas que futuramente venham a justificar o exercício da pretensão punitiva ou ressarcitória.
+Em processos que envolvam a análise de diversas irregularidades, o ato de apuração relativo a uma irregularidade específica não interrompe a contagem da prescrição para as demais. A interrupção da prescrição por ato inequívoco que importe apuração do fato (art. 5º, inciso II, da Resolução TCU 344/2022 ) exige identidade entre as irregularidades investigadas e aquelas que futuramente venham a justificar o exercício da pretensão punitiva ou ressarcitória.
 
 ## Boletim 591/2026
 
@@ -216,7 +230,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Eventuais responsáveis identificados após o primeiro ato inequívoco de apuração do fato (marco interruptivo da prescrição, nos termos do art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> c/c o art. 2º, inciso II, da Lei 9.873/1999) devem ser cientificados pela autoridade competente ou por órgão de controle no prazo máximo de cinco anos, contado daquele ato, sob pena de prescrição das pretensões ressarcitória e sancionatória do TCU em relação a tais responsáveis.
+Eventuais responsáveis identificados após o primeiro ato inequívoco de apuração do fato (marco interruptivo da prescrição, nos termos do art. 5º, inciso II, da Resolução TCU 344/2022 c/c o art. 2º, inciso II, da Lei 9.873/1999) devem ser cientificados pela autoridade competente ou por órgão de controle no prazo máximo de cinco anos, contado daquele ato, sob pena de prescrição das pretensões ressarcitória e sancionatória do TCU em relação a tais responsáveis.
 
 ## Boletim 589/2026
 
@@ -224,7 +238,7 @@ Eventuais responsáveis identificados após o primeiro ato inequívoco de apura�
 
 (Recurso de Revisão, Relator Ministro Jorge Oliveira)
 
-No caso de provocação do interessado, o prazo limite de cinco anos, contado do trânsito em julgado do acordão condenatório, para que o TCU possa se manifestar sobre a ocorrência da prescrição (art. 10, parágrafo único, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) aplica-se à solicitação ou à interposição do recurso, e não à manifestação do Tribunal, pois eventual demora na análise do pedido não está na esfera de controle ou intervenção do responsável, não sendo razoável que opere contra seu interesse.
+No caso de provocação do interessado, o prazo limite de cinco anos, contado do trânsito em julgado do acordão condenatório, para que o TCU possa se manifestar sobre a ocorrência da prescrição (art. 10, parágrafo único, da Resolução TCU 344/2022 ) aplica-se à solicitação ou à interposição do recurso, e não à manifestação do Tribunal, pois eventual demora na análise do pedido não está na esfera de controle ou intervenção do responsável, não sendo razoável que opere contra seu interesse.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -242,7 +256,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Embargos de Declaração, Relator Ministro Walton Alencar Rodrigues)
 
-A apresentação de novos elementos de defesa pelo responsável, embora suspenda a fluência do prazo de prescrição (art. 7º, inciso VI, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), não afasta o dever do TCU de apreciá-los em prazo razoável, sendo cabível o reconhecimento da prescrição intercorrente quando o processo permanecer paralisado por mais de três anos sem a prática de ato que interfira de modo relevante no curso das apurações.
+A apresentação de novos elementos de defesa pelo responsável, embora suspenda a fluência do prazo de prescrição (art. 7º, inciso VI, da Resolução TCU 344/2022 ), não afasta o dever do TCU de apreciá-los em prazo razoável, sendo cabível o reconhecimento da prescrição intercorrente quando o processo permanecer paralisado por mais de três anos sem a prática de ato que interfira de modo relevante no curso das apurações.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -252,7 +266,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Bruno Dantas)
 
-Em caso de acumulação irregular de proventos com remuneração de cargo público, não se aplicam as regras de prescrição estabelecidas no Decreto 20.910/1932, pois os respectivos pagamentos não ocorreram em decorrência de erro da Administração, mas da omissão do responsável quanto ao dever de informar à fonte pagadora dos proventos sua posse no novo cargo. Nessa hipótese, não configurada a prescrição nos termos da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>, o débito deve ser cobrado em sua integralidade, desde o início da irregularidade.
+Em caso de acumulação irregular de proventos com remuneração de cargo público, não se aplicam as regras de prescrição estabelecidas no Decreto 20.910/1932, pois os respectivos pagamentos não ocorreram em decorrência de erro da Administração, mas da omissão do responsável quanto ao dever de informar à fonte pagadora dos proventos sua posse no novo cargo. Nessa hipótese, não configurada a prescrição nos termos da Resolução TCU 344/2022 , o débito deve ser cobrado em sua integralidade, desde o início da irregularidade.
 
 Temas: Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
@@ -270,7 +284,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-Não se aplica no âmbito do TCU a tese da unicidade das causas interruptivas da prescrição (art. 202, caput, do Código Civil), pois regramento interno do Tribunal estabelece a possibilidade de a prescrição das pretensões punitiva e ressarcitória ser interrompida mais de uma vez (art. 5º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>). 
+Não se aplica no âmbito do TCU a tese da unicidade das causas interruptivas da prescrição (art. 202, caput, do Código Civil), pois regramento interno do Tribunal estabelece a possibilidade de a prescrição das pretensões punitiva e ressarcitória ser interrompida mais de uma vez (art. 5º, § 1º, da Resolução TCU 344/2022 ).
 
 ## Boletim 580/2026
 
@@ -278,13 +292,13 @@ Não se aplica no âmbito do TCU a tese da unicidade das causas interruptivas da
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-A notificação dirigida a um dos responsáveis identificados no processo interrompe a contagem da prescrição intercorrente para todos. Embora a notificação seja considerada causa interruptiva de natureza pessoal para fins de interrupção da prescrição principal (art. 5º, § 5º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), tal raciocínio não se aplica à prescrição intercorrente, cuja interrupção ocorre com qualquer ato processual tendente a impulsionar de modo relevante o processo (art. 8º, § 1º, da mencionada resolução).
+A notificação dirigida a um dos responsáveis identificados no processo interrompe a contagem da prescrição intercorrente para todos. Embora a notificação seja considerada causa interruptiva de natureza pessoal para fins de interrupção da prescrição principal (art. 5º, § 5º, da Resolução TCU 344/2022 ), tal raciocínio não se aplica à prescrição intercorrente, cuja interrupção ocorre com qualquer ato processual tendente a impulsionar de modo relevante o processo (art. 8º, § 1º, da mencionada resolução).
 
 ### Acórdão 1624/2026 — Segunda Câmara
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) constitui causa objetiva de interrupção da prescrição das pretensões punitiva e ressarcitória do TCU, atingindo também eventuais responsáveis pela irregularidade ainda não identificados na investigação.
+Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da Resolução TCU 344/2022 ) constitui causa objetiva de interrupção da prescrição das pretensões punitiva e ressarcitória do TCU, atingindo também eventuais responsáveis pela irregularidade ainda não identificados na investigação.
 
 ## Boletim 579/2026
 
@@ -292,7 +306,7 @@ Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_
 
 (Tomada de Contas Especial, Relator Ministro Bruno Dantas)
 
-Em caso de concessão fraudulenta de benefício previdenciário de natureza continuada, o termo inicial para a contagem do prazo prescricional é a data da ciência formal da irregularidade pelo INSS (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), e não a data do último pagamento realizado (inciso V do mesmo dispositivo), pois, para atos não sujeitos à prestação de contas, o prazo deve fluir a partir da data de expedição do documento que formaliza o conhecimento dos fatos.
+Em caso de concessão fraudulenta de benefício previdenciário de natureza continuada, o termo inicial para a contagem do prazo prescricional é a data da ciência formal da irregularidade pelo INSS (art. 4º, inciso IV, da Resolução TCU 344/2022 ), e não a data do último pagamento realizado (inciso V do mesmo dispositivo), pois, para atos não sujeitos à prestação de contas, o prazo deve fluir a partir da data de expedição do documento que formaliza o conhecimento dos fatos.
 
 ## Boletim 578/2026
 
@@ -300,7 +314,7 @@ Em caso de concessão fraudulenta de benefício previdenciário de natureza cont
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-Em caso de concessão fraudulenta de benefício previdenciário de natureza continuada cujo conhecimento pelo INSS tenha se dado antes da cessação dos pagamentos irregulares, o termo inicial para a contagem do prazo prescricional é a data da ciência dos fatos (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), e não a data do último pagamento realizado (inciso V do mesmo dispositivo). 
+Em caso de concessão fraudulenta de benefício previdenciário de natureza continuada cujo conhecimento pelo INSS tenha se dado antes da cessação dos pagamentos irregulares, o termo inicial para a contagem do prazo prescricional é a data da ciência dos fatos (art. 4º, inciso IV, da Resolução TCU 344/2022 ), e não a data do último pagamento realizado (inciso V do mesmo dispositivo).
 
 ## Boletim 576/2026
 
@@ -308,7 +322,7 @@ Em caso de concessão fraudulenta de benefício previdenciário de natureza cont
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Weder de Oliveira)
 
-Não configurada a prescrição em caso de pagamentos irregulares a pensionista decorrentes de fraude, a imputação de débito deve abranger a totalidade dos valores impugnados, não se limitando a cobrança ao montante recebido nos cinco anos anteriores à primeira interrupção da prescrição, pois incide, em situações de irregularidade permanente ou continuada proveniente de fraude (dolo), o regime prescricional da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> (art. 4º, inciso V), e não as regras de prescrição estabelecidas no Decreto 20.910/1932, as quais aplicam-se, por analogia, para o caso de pagamentos irregulares por erro (culpa) da Administração.
+Não configurada a prescrição em caso de pagamentos irregulares a pensionista decorrentes de fraude, a imputação de débito deve abranger a totalidade dos valores impugnados, não se limitando a cobrança ao montante recebido nos cinco anos anteriores à primeira interrupção da prescrição, pois incide, em situações de irregularidade permanente ou continuada proveniente de fraude (dolo), o regime prescricional da Resolução TCU 344/2022 (art. 4º, inciso V), e não as regras de prescrição estabelecidas no Decreto 20.910/1932, as quais aplicam-se, por analogia, para o caso de pagamentos irregulares por erro (culpa) da Administração.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -318,7 +332,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-O deferimento de pedido de prorrogação de prazo para apresentação de defesa de um dos responsáveis constitui hipótese de suspensão da prescrição intercorrente (arts. 7º, inciso VI, e 8º, § 2º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) para todos, porque a paralisação legítima do processo para aguardar a manifestação da parte descaracteriza a inércia do TCU. 
+O deferimento de pedido de prorrogação de prazo para apresentação de defesa de um dos responsáveis constitui hipótese de suspensão da prescrição intercorrente (arts. 7º, inciso VI, e 8º, § 2º, da Resolução TCU 344/2022 ) para todos, porque a paralisação legítima do processo para aguardar a manifestação da parte descaracteriza a inércia do TCU.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -328,7 +342,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-Em caso de recebimento de denúncia na esfera penal sobre os mesmos fatos objeto do processo de controle externo, a prescrição das pretensões punitiva e ressarcitória do TCU, inclusive a intercorrente (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), regula-se pelo máximo da pena privativa de liberdade cominada ao crime (pena in abstracto), nos termos do art. 109 do Código Penal, independentemente do desfecho da ação penal, devendo, na hipótese de concurso de crimes, ser considerado o prazo da prescrição para aquele com maior pena prevista.
+Em caso de recebimento de denúncia na esfera penal sobre os mesmos fatos objeto do processo de controle externo, a prescrição das pretensões punitiva e ressarcitória do TCU, inclusive a intercorrente (art. 3º da Resolução TCU 344/2022 ), regula-se pelo máximo da pena privativa de liberdade cominada ao crime (pena in abstracto), nos termos do art. 109 do Código Penal, independentemente do desfecho da ação penal, devendo, na hipótese de concurso de crimes, ser considerado o prazo da prescrição para aquele com maior pena prevista.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -338,7 +352,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-Atos processuais praticados pelas partes não interrompem a prescrição, podendo, no máximo e a depender das circunstâncias de cada processo, suspender a contagem do prazo prescricional, nas hipóteses do art. 7º, inciso VI, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>. Todas as causas interruptivas, sejam as da prescrição principal, sejam as da prescrição intercorrente, são relativas a atos praticados por quem tem a competência para promover o impulso oficial do processo, uma vez que a prescrição é consequência da inércia de quem tem o dever de agir, no caso, o dever de dar o impulso oficial ao processo.
+Atos processuais praticados pelas partes não interrompem a prescrição, podendo, no máximo e a depender das circunstâncias de cada processo, suspender a contagem do prazo prescricional, nas hipóteses do art. 7º, inciso VI, da Resolução TCU 344/2022 . Todas as causas interruptivas, sejam as da prescrição principal, sejam as da prescrição intercorrente, são relativas a atos praticados por quem tem a competência para promover o impulso oficial do processo, uma vez que a prescrição é consequência da inércia de quem tem o dever de agir, no caso, o dever de dar o impulso oficial ao processo.
 
 ## Boletim 569/2026
 
@@ -346,13 +360,13 @@ Atos processuais praticados pelas partes não interrompem a prescrição, podend
 
 (Tomada de Contas Especial, Relator Ministro Bruno Dantas)
 
-Atos praticados no âmbito de processo administrativo disciplinar (PAD) interrompem a prescrição das pretensões punitiva e ressarcitória do TCU, quando se tratar de fato coincidente ou conexo, na linha de desdobramento causal da irregularidade ou do dano investigado pelo Tribunal, por constituírem atos inequívocos de apuração. Não se encontra prevista, entre as exceções do art. 6º, § 2º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>, regra que exclua processos disciplinares, como PADs e sindicâncias funcionais, da regra geral do art. 6º, caput, da referida resolução.
+Atos praticados no âmbito de processo administrativo disciplinar (PAD) interrompem a prescrição das pretensões punitiva e ressarcitória do TCU, quando se tratar de fato coincidente ou conexo, na linha de desdobramento causal da irregularidade ou do dano investigado pelo Tribunal, por constituírem atos inequívocos de apuração. Não se encontra prevista, entre as exceções do art. 6º, § 2º, da Resolução TCU 344/2022 , regra que exclua processos disciplinares, como PADs e sindicâncias funcionais, da regra geral do art. 6º, caput, da referida resolução.
 
 ### Acórdão 2937/2025 — Plenário
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-Quando constatado que os mesmos fatos em apuração em processo de controle externo foram recebidos mediante denúncia na esfera criminal como concurso de crimes, o prazo prescricional das pretensões punitiva e de ressarcimento no âmbito do TCU será aquele previsto na lei penal (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) para o crime com a maior pena.
+Quando constatado que os mesmos fatos em apuração em processo de controle externo foram recebidos mediante denúncia na esfera criminal como concurso de crimes, o prazo prescricional das pretensões punitiva e de ressarcimento no âmbito do TCU será aquele previsto na lei penal (art. 3º da Resolução TCU 344/2022 ) para o crime com a maior pena.
 
 Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização.
 
@@ -378,7 +392,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Aposentadoria, Relator Ministro Bruno Dantas)
 
-Na hipótese de alteração de ato de aposentadoria com vistas a averbação de tempo de serviço prestado por servidor público que exerceu, como celetista, no serviço público, atividades insalubres, penosas e perigosas, em período anterior à vigência da Lei 8.112/1990, o marco inicial de contagem da prescrição quinquenal do fundo de direito para a promoção de melhoria no ato de concessão (arts. 1º e 2º do Decreto 20.910/1932 c/c art. 110, inciso I, da Lei 8.112/1990) é 6/11/2006, data de publicação do <acordao_decisao_tcu colegiado="Plenário" numero="2008" ano="2006" >Acórdão 2.008/2006-Plenário</acordao_decisao_tcu>, por meio do qual o TCU, em sede de consulta, passou a reconhecer a possibilidade desse direito, e não a data de vigência do ato de aposentadoria inicial, pois somente a partir daquele precedente surgiu pretensão exercitável.
+Na hipótese de alteração de ato de aposentadoria com vistas a averbação de tempo de serviço prestado por servidor público que exerceu, como celetista, no serviço público, atividades insalubres, penosas e perigosas, em período anterior à vigência da Lei 8.112/1990, o marco inicial de contagem da prescrição quinquenal do fundo de direito para a promoção de melhoria no ato de concessão (arts. 1º e 2º do Decreto 20.910/1932 c/c art. 110, inciso I, da Lei 8.112/1990) é 6/11/2006, data de publicação do Acórdão 2.008/2006-Plenário , por meio do qual o TCU, em sede de consulta, passou a reconhecer a possibilidade desse direito, e não a data de vigência do ato de aposentadoria inicial, pois somente a partir daquele precedente surgiu pretensão exercitável.
 
 Temas: Pessoal e Remuneração, Controle, Auditoria e Fiscalização.
 
@@ -386,13 +400,13 @@ Temas: Pessoal e Remuneração, Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-O registro de inadimplência quanto ao dever de prestar contas não interrompe a prescrição intercorrente, pois, embora constitua ato de seguimento do processo, não interfere de modo relevante no curso das apurações (art. 8º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+O registro de inadimplência quanto ao dever de prestar contas não interrompe a prescrição intercorrente, pois, embora constitua ato de seguimento do processo, não interfere de modo relevante no curso das apurações (art. 8º, § 1º, da Resolução TCU 344/2022 ).
 
 ### Acórdão 8043/2025 — Primeira Câmara
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-Em caso de recebimento de denúncia na esfera penal sobre os mesmos fatos objeto do processo de controle externo, o prazo de prescrição das pretensões punitiva e de ressarcimento no âmbito do TCU é o previsto na lei penal (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), considerando-se o máximo da pena privativa de liberdade cominada ao crime (pena in abstracto), nos termos do art. 109 do Código Penal, não possuindo relevância a pena em concreto eventualmente aplicada. Havendo concurso de crimes, o prazo prescricional é o previsto na lei penal para o crime com a maior pena.
+Em caso de recebimento de denúncia na esfera penal sobre os mesmos fatos objeto do processo de controle externo, o prazo de prescrição das pretensões punitiva e de ressarcimento no âmbito do TCU é o previsto na lei penal (art. 3º da Resolução TCU 344/2022 ), considerando-se o máximo da pena privativa de liberdade cominada ao crime (pena in abstracto), nos termos do art. 109 do Código Penal, não possuindo relevância a pena em concreto eventualmente aplicada. Havendo concurso de crimes, o prazo prescricional é o previsto na lei penal para o crime com a maior pena.
 
 Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização.
 
@@ -400,7 +414,7 @@ Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-Se o recebimento de denúncia na esfera criminal sobre os mesmos fatos ocorrer após o transcurso do prazo de prescrição das pretensões punitiva e ressarcitória do TCU, a legislação penal não se aplica ao exame prescricional no âmbito do Tribunal, uma vez que a modulação de prazos (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) incide apenas nos casos em que subsistam as pretensões do TCU, pois não há previsão no ordenamento jurídico que autorize reavivar pretensão que foi fulminada pela prescrição.
+Se o recebimento de denúncia na esfera criminal sobre os mesmos fatos ocorrer após o transcurso do prazo de prescrição das pretensões punitiva e ressarcitória do TCU, a legislação penal não se aplica ao exame prescricional no âmbito do Tribunal, uma vez que a modulação de prazos (art. 3º da Resolução TCU 344/2022 ) incide apenas nos casos em que subsistam as pretensões do TCU, pois não há previsão no ordenamento jurídico que autorize reavivar pretensão que foi fulminada pela prescrição.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -418,7 +432,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-Relatório de sindicância instaurada para a responsabilização disciplinar do agente constitui ato inequívoco de apuração do fato (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução-TCU 344/2022</ato_normativo_tcu>), interrompendo o curso do prazo prescricional no âmbito do TCU. Não se exige que o ato de apuração pela Administração possua a mesma natureza ou finalidade da pretensão ressarcitória do Tribunal, mas somente que se demonstre inequívoca atuação estatal na elucidação dos fatos geradores do dano em apuração.
+Relatório de sindicância instaurada para a responsabilização disciplinar do agente constitui ato inequívoco de apuração do fato (art. 5º, inciso II, da Resolução-TCU 344/2022 ), interrompendo o curso do prazo prescricional no âmbito do TCU. Não se exige que o ato de apuração pela Administração possua a mesma natureza ou finalidade da pretensão ressarcitória do Tribunal, mas somente que se demonstre inequívoca atuação estatal na elucidação dos fatos geradores do dano em apuração.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -444,7 +458,7 @@ A revelia do ente federado conduz ao julgamento do mérito de suas contas, afast
 
 (Monitoramento, Relator Ministro Walton Alencar Rodrigues)
 
-A autuação de processo apartado para apuração de responsabilidades apontadas no processo originador não interrompe, por si só, a prescrição intercorrente, pois, embora constitua ato de andamento regular do processo, não interfere de modo relevante no curso das apurações (art. 8º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>). 
+A autuação de processo apartado para apuração de responsabilidades apontadas no processo originador não interrompe, por si só, a prescrição intercorrente, pois, embora constitua ato de andamento regular do processo, não interfere de modo relevante no curso das apurações (art. 8º, § 1º, da Resolução TCU 344/2022 ).
 
 ## Boletim 560/2025
 
@@ -452,7 +466,7 @@ A autuação de processo apartado para apuração de responsabilidades apontadas
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-Atos de apuração conduzidos por órgão não jurisdicionado do Tribunal de Contas da União, a exemplo de procedimentos no âmbito de tribunal de contas estadual, não podem ser aproveitados como causas interruptivas da prescrição das pretensões punitiva e ressarcitória do TCU (art. 6º, caput e § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Atos de apuração conduzidos por órgão não jurisdicionado do Tribunal de Contas da União, a exemplo de procedimentos no âmbito de tribunal de contas estadual, não podem ser aproveitados como causas interruptivas da prescrição das pretensões punitiva e ressarcitória do TCU (art. 6º, caput e § 1º, da Resolução TCU 344/2022 ).
 
 ## Boletim 559/2025
 
@@ -460,7 +474,7 @@ Atos de apuração conduzidos por órgão não jurisdicionado do Tribunal de Con
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-Acórdão por meio do qual o TCU determina a instauração de tomada de contas especial é ato inequívoco de apuração do fato, constituindo-se marco interruptivo das prescrições principal e intercorrente (arts. 5º, inciso II, e 8º, § 2º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>). Entretanto, acórdãos que reiteram aquela determinação, fixando novos prazos para seu cumprimento, não caracterizam novos marcos interruptivos da prescrição principal, apenas demonstram que a Administração não permaneceu inerte, servindo tão somente para afastar a incidência da prescrição intercorrente. 
+Acórdão por meio do qual o TCU determina a instauração de tomada de contas especial é ato inequívoco de apuração do fato, constituindo-se marco interruptivo das prescrições principal e intercorrente (arts. 5º, inciso II, e 8º, § 2º, da Resolução TCU 344/2022 ). Entretanto, acórdãos que reiteram aquela determinação, fixando novos prazos para seu cumprimento, não caracterizam novos marcos interruptivos da prescrição principal, apenas demonstram que a Administração não permaneceu inerte, servindo tão somente para afastar a incidência da prescrição intercorrente.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -478,7 +492,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-No caso de descumprimento, por bolsista, do dever de retornar e permanecer em território nacional por período não inferior ao da vigência da bolsa, o termo inicial para a contagem do prazo prescricional é o dia seguinte à data-limite prevista para que o beneficiário retorne ao Brasil, e não a data final do prazo para o cumprimento do período de interstício. 
+No caso de descumprimento, por bolsista, do dever de retornar e permanecer em território nacional por período não inferior ao da vigência da bolsa, o termo inicial para a contagem do prazo prescricional é o dia seguinte à data-limite prevista para que o beneficiário retorne ao Brasil, e não a data final do prazo para o cumprimento do período de interstício.
 
 ## Boletim 557/2025
 
@@ -494,7 +508,7 @@ A prescrição intercorrente interrompe-se por qualquer ato previsto no curso do
 
 (Monitoramento, Relator Ministro-Substituto Weder de Oliveira)
 
-O ressarcimento administrativo de parcelas indevidamente pagas a agentes públicos não se submete ao regime prescricional previsto na <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução-TCU 344/2022</ato_normativo_tcu>, que disciplina a imputação de dano ao erário, mas sim, por analogia, às regras de prescrição estabelecidas no Decreto 20.910/1932.
+O ressarcimento administrativo de parcelas indevidamente pagas a agentes públicos não se submete ao regime prescricional previsto na Resolução-TCU 344/2022 , que disciplina a imputação de dano ao erário, mas sim, por analogia, às regras de prescrição estabelecidas no Decreto 20.910/1932.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -504,7 +518,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Bruno Dantas)
 
-Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) constitui causa objetiva de interrupção da prescrição das pretensões punitiva e ressarcitória do TCU, atingindo também eventuais responsáveis pela irregularidade ainda não identificados na investigação. Por sua vez, a oitiva, a notificação, a citação ou a audiência (art. 5º, inciso I, do mencionado normativo) constituem causas de interrupção de natureza pessoal, com efeitos somente em relação ao responsável destinatário da comunicação do Tribunal.
+Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da Resolução TCU 344/2022 ) constitui causa objetiva de interrupção da prescrição das pretensões punitiva e ressarcitória do TCU, atingindo também eventuais responsáveis pela irregularidade ainda não identificados na investigação. Por sua vez, a oitiva, a notificação, a citação ou a audiência (art. 5º, inciso I, do mencionado normativo) constituem causas de interrupção de natureza pessoal, com efeitos somente em relação ao responsável destinatário da comunicação do Tribunal.
 
 ## Boletim 552/2025
 
@@ -512,7 +526,7 @@ Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-Constatado o transcurso de prazo prescricional das pretensões punitiva e ressarcitória do TCU, mas havendo nos autos elementos que demonstrem a boa e regular utilização dos recursos públicos, a afastar a irregularidade inicialmente apontada, é possível o emprego analógico do art. 488 do CPC para julgar as contas do responsável pela regularidade, deixando-se de aplicar o art. 11 da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> (arquivamento do processo sem apreciação do mérito). 
+Constatado o transcurso de prazo prescricional das pretensões punitiva e ressarcitória do TCU, mas havendo nos autos elementos que demonstrem a boa e regular utilização dos recursos públicos, a afastar a irregularidade inicialmente apontada, é possível o emprego analógico do art. 488 do CPC para julgar as contas do responsável pela regularidade, deixando-se de aplicar o art. 11 da Resolução TCU 344/2022 (arquivamento do processo sem apreciação do mérito).
 
 Temas: Processo, Recursos e Sanções.
 
@@ -520,7 +534,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-No caso de descumprimento, por bolsista, de termo de compromisso assumido perante o CNPq, o termo inicial para contagem do prazo prescricional é a data em que deveria ter sido entregue o comprovante de cumprimento do período de interstício de permanência no Brasil. Tal comprovação, por se tratar da última obrigação a ser cumprida, assemelha-se a uma prestação de contas, autorizando, diante de sua omissão, a aplicação da lógica do art. 4º, inciso I, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>.
+No caso de descumprimento, por bolsista, de termo de compromisso assumido perante o CNPq, o termo inicial para contagem do prazo prescricional é a data em que deveria ter sido entregue o comprovante de cumprimento do período de interstício de permanência no Brasil. Tal comprovação, por se tratar da última obrigação a ser cumprida, assemelha-se a uma prestação de contas, autorizando, diante de sua omissão, a aplicação da lógica do art. 4º, inciso I, da Resolução TCU 344/2022 .
 
 ## Boletim 551/2025
 
@@ -536,7 +550,7 @@ Em caso de infrações administrativas ou financeiras previstas como crime pela 
 
 (Recurso de Reconsideração, Relator Ministro Aroldo Cedraz)
 
-O ato de aprovação da prestação de contas, pelo órgão repassador dos recursos, não é causa interruptiva da prescrição da pretensão punitiva ou ressarcitória do TCU, haja vista que não constitui ato inequívoco de apuração (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) e atua em sentido oposto à efetivação da pretensão.
+O ato de aprovação da prestação de contas, pelo órgão repassador dos recursos, não é causa interruptiva da prescrição da pretensão punitiva ou ressarcitória do TCU, haja vista que não constitui ato inequívoco de apuração (art. 5º, inciso II, da Resolução TCU 344/2022 ) e atua em sentido oposto à efetivação da pretensão.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -550,7 +564,7 @@ Para fins de interrupção da prescrição intercorrente, não há necessidade d
 
 (Recurso de Reconsideração, Relator Ministro Walton Alencar Rodrigues)
 
-O termo inicial para a contagem do prazo prescricional das pretensões punitiva e ressarcitória do TCU no caso previsto no art. 4º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> (data da apresentação da prestação de contas ao órgão competente para a sua análise inicial) aplica-se à empresa contratada pelo convenente, mesmo que ela tenha sido chamada aos autos apenas na fase externa da tomada de contas especial.
+O termo inicial para a contagem do prazo prescricional das pretensões punitiva e ressarcitória do TCU no caso previsto no art. 4º, inciso II, da Resolução TCU 344/2022 (data da apresentação da prestação de contas ao órgão competente para a sua análise inicial) aplica-se à empresa contratada pelo convenente, mesmo que ela tenha sido chamada aos autos apenas na fase externa da tomada de contas especial.
 
 Temas: Contratos, Tomada de Contas e Responsabilidade.
 
@@ -560,13 +574,13 @@ Temas: Contratos, Tomada de Contas e Responsabilidade.
 
 (Recurso de Revisão, Relator Ministro Augusto Nardes)
 
-A remessa da documentação pertinente aos órgãos ou às entidades executoras para a cobrança judicial da dívida não é óbice à manifestação do TCU sobre a prescrição, desde que o acórdão condenatório tenha transitado em julgado há menos de cinco anos (art. 10, caput e parágrafo único, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+A remessa da documentação pertinente aos órgãos ou às entidades executoras para a cobrança judicial da dívida não é óbice à manifestação do TCU sobre a prescrição, desde que o acórdão condenatório tenha transitado em julgado há menos de cinco anos (art. 10, caput e parágrafo único, da Resolução TCU 344/2022 ).
 
 ### Acórdão 4291/2025 — Primeira Câmara
 
 (Tomada de Contas Especial, Relator Ministro Walton Alencar Rodrigues)
 
-Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) constitui causa objetiva de interrupção da prescrição das pretensões punitiva e ressarcitória do TCU, atingindo também eventuais responsáveis pela irregularidade ainda não identificados na investigação. 
+Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da Resolução TCU 344/2022 ) constitui causa objetiva de interrupção da prescrição das pretensões punitiva e ressarcitória do TCU, atingindo também eventuais responsáveis pela irregularidade ainda não identificados na investigação.
 
 ## Boletim 546/2025
 
@@ -582,7 +596,7 @@ Considera-se ilegal ato de alteração que aumente o valor dos proventos ou bene
 
 (Recurso de Reconsideração, Relator Ministro Walton Alencar Rodrigues)
 
-A instrução de mérito da unidade técnica e o despacho do relator que determina a renovação do contraditório configuram atos que evidenciam o andamento regular do processo e interferem de modo relevante no curso das apurações, sendo, portanto, aptos a interromper a prescrição intercorrente (art. 8º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+A instrução de mérito da unidade técnica e o despacho do relator que determina a renovação do contraditório configuram atos que evidenciam o andamento regular do processo e interferem de modo relevante no curso das apurações, sendo, portanto, aptos a interromper a prescrição intercorrente (art. 8º, § 1º, da Resolução TCU 344/2022 ).
 
 Temas: Processo, Recursos e Sanções.
 
@@ -600,7 +614,7 @@ Temas: Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
 (Embargos de Declaração, Relator Ministro Bruno Dantas)
 
-No caso de inadimplência no dever de prestar contas, o termo inicial para a contagem do prazo prescricional deve ser o dia seguinte à data de vencimento da obrigação de prestá-las (art. 4º, inciso I, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), ainda que tenha sido constatada irregularidade em fiscalização realizada anteriormente. O marco estabelecido no inciso IV do mencionado dispositivo (data do conhecimento da irregularidade ou do dano) tem aplicação primordial em atos administrativos não sujeitos a prestação de contas.
+No caso de inadimplência no dever de prestar contas, o termo inicial para a contagem do prazo prescricional deve ser o dia seguinte à data de vencimento da obrigação de prestá-las (art. 4º, inciso I, da Resolução TCU 344/2022 ), ainda que tenha sido constatada irregularidade em fiscalização realizada anteriormente. O marco estabelecido no inciso IV do mencionado dispositivo (data do conhecimento da irregularidade ou do dano) tem aplicação primordial em atos administrativos não sujeitos a prestação de contas.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -610,7 +624,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-Atos praticados pelo próprio jurisdicionado, como a prestação de informações ou esclarecimentos (arts. 5º, § 3º, e 8º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), não são capazes de interromper os prazos das prescrições ordinária ou intercorrente. Tais atos são incompatíveis com a lógica da interrupção prescricional, uma vez que não caracterizam atuação administrativa finalística, destinada a impulsionar o processo ao seu desfecho.
+Atos praticados pelo próprio jurisdicionado, como a prestação de informações ou esclarecimentos (arts. 5º, § 3º, e 8º, § 1º, da Resolução TCU 344/2022 ), não são capazes de interromper os prazos das prescrições ordinária ou intercorrente. Tais atos são incompatíveis com a lógica da interrupção prescricional, uma vez que não caracterizam atuação administrativa finalística, destinada a impulsionar o processo ao seu desfecho.
 
 ## Boletim 539/2025
 
@@ -618,7 +632,7 @@ Atos praticados pelo próprio jurisdicionado, como a prestação de informaçõe
 
 (Recurso de Revisão, Relator Ministro Jhonatan de Jesus)
 
-Não se aplica o art. 9º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> se o recurso de revisão tem por fim desconstituir punição ou condenação transitada em julgado, pois, nesse caso, a pretensão não é punitiva nem ressarcitória, assim como a natureza do provimento buscado não é condenatória, mas sim desconstitutiva, e a ação de caráter desconstitutivo não se submete a prazo prescricional.
+Não se aplica o art. 9º da Resolução TCU 344/2022 se o recurso de revisão tem por fim desconstituir punição ou condenação transitada em julgado, pois, nesse caso, a pretensão não é punitiva nem ressarcitória, assim como a natureza do provimento buscado não é condenatória, mas sim desconstitutiva, e a ação de caráter desconstitutivo não se submete a prazo prescricional.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -628,7 +642,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Representação, Relator Ministro-Substituto Weder de Oliveira)
 
-A reiteração de diligência a outro órgão estatal não é considerada ato interruptivo da prescrição intercorrente, nos termos da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> (art. 8, § 1º), pois o administrado não deve suportar o ônus e os prejuízos de diferentes naturezas decorrentes do alongamento da apuração e do retardo processual atribuíveis exclusivamente à Administração. A pretensão ressarcitória ou sancionatória é do Estado brasileiro, e não uma pretensão do TCU em si.
+A reiteração de diligência a outro órgão estatal não é considerada ato interruptivo da prescrição intercorrente, nos termos da Resolução TCU 344/2022 (art. 8, § 1º), pois o administrado não deve suportar o ônus e os prejuízos de diferentes naturezas decorrentes do alongamento da apuração e do retardo processual atribuíveis exclusivamente à Administração. A pretensão ressarcitória ou sancionatória é do Estado brasileiro, e não uma pretensão do TCU em si.
 
 ### Acórdão 2274/2025 — Segunda Câmara
 
@@ -642,7 +656,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-A ocorrência de prescrição das pretensões punitiva e ressarcitória do TCU, seja a ordinária, seja a intercorrente (arts. 5º e 8º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>, respectivamente), deve ser examinada nas fases interna e externa do processo de tomada de contas especial. Reconhecida sua incidência, ainda que na fase interna, impõe-se o arquivamento do processo, sem julgamento de mérito, nos termos do art. 11 da mencionada resolução.
+A ocorrência de prescrição das pretensões punitiva e ressarcitória do TCU, seja a ordinária, seja a intercorrente (arts. 5º e 8º da Resolução TCU 344/2022 , respectivamente), deve ser examinada nas fases interna e externa do processo de tomada de contas especial. Reconhecida sua incidência, ainda que na fase interna, impõe-se o arquivamento do processo, sem julgamento de mérito, nos termos do art. 11 da mencionada resolução.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -652,7 +666,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Revisão, Relator Ministro Benjamin Zymler)
 
-Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) constitui causa objetiva de interrupção da prescrição das pretensões punitiva e ressarcitória do TCU, atingindo também eventuais responsáveis pela irregularidade ainda não identificados na investigação. Por sua vez, a oitiva, a notificação, a citação ou a audiência (art. 5º, inciso I, do mencionado normativo) constituem causas de interrupção de natureza pessoal, com efeitos somente em relação ao responsável destinatário da comunicação do Tribunal.
+Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da Resolução TCU 344/2022 ) constitui causa objetiva de interrupção da prescrição das pretensões punitiva e ressarcitória do TCU, atingindo também eventuais responsáveis pela irregularidade ainda não identificados na investigação. Por sua vez, a oitiva, a notificação, a citação ou a audiência (art. 5º, inciso I, do mencionado normativo) constituem causas de interrupção de natureza pessoal, com efeitos somente em relação ao responsável destinatário da comunicação do Tribunal.
 
 ## Boletim 536/2025
 
@@ -666,13 +680,13 @@ Para fins de interrupção da contagem do prazo prescricional das pretensões pu
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) constitui causa objetiva de interrupção da prescrição das pretensões punitiva e ressarcitória do TCU, atingindo também eventuais responsáveis pela irregularidade ainda não identificados na investigação.
+Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da Resolução TCU 344/2022 ) constitui causa objetiva de interrupção da prescrição das pretensões punitiva e ressarcitória do TCU, atingindo também eventuais responsáveis pela irregularidade ainda não identificados na investigação.
 
 ### Acórdão 2058/2025 — Segunda Câmara
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-Atos de apuração dos fatos e notificações dirigidos a determinados responsáveis não interrompem a prescrição das pretensões punitiva e ressarcitória do TCU em relação a outros responsáveis somente identificados posteriormente. 
+Atos de apuração dos fatos e notificações dirigidos a determinados responsáveis não interrompem a prescrição das pretensões punitiva e ressarcitória do TCU em relação a outros responsáveis somente identificados posteriormente.
 
 ## Boletim 535/2025
 
@@ -680,7 +694,7 @@ Atos de apuração dos fatos e notificações dirigidos a determinados responsá
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-O sobrestamento de processo por iniciativa do TCU, com vistas a aguardar o desfecho de ação judicial relativa a fato coincidente ou conexo àquele em apuração no processo de controle externo, não é causa suspensiva da contagem do prazo prescricional, por não constituir fato alheio à vontade do Tribunal (art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+O sobrestamento de processo por iniciativa do TCU, com vistas a aguardar o desfecho de ação judicial relativa a fato coincidente ou conexo àquele em apuração no processo de controle externo, não é causa suspensiva da contagem do prazo prescricional, por não constituir fato alheio à vontade do Tribunal (art. 7º, inciso II, da Resolução TCU 344/2022 ).
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -688,7 +702,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A prescrição das pretensões de ressarcimento e punitiva tem como marco inicial, quando há o dever de prestar contas, a data em que estas deveriam ser prestadas, em caso de omissão, ou a data de sua apresentação ao órgão competente para análise inicial (art. 4º, incisos I e II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>). Entretanto, no caso de fiscalização realizada pelo órgão de controle interno antes desses marcos, a contagem do prazo prescricional se inicia na data do conhecimento do fato (inciso IV do referido dispositivo), sujeitando-se, a partir daí, às causas interruptivas previstas no art. 5º da resolução.
+A prescrição das pretensões de ressarcimento e punitiva tem como marco inicial, quando há o dever de prestar contas, a data em que estas deveriam ser prestadas, em caso de omissão, ou a data de sua apresentação ao órgão competente para análise inicial (art. 4º, incisos I e II, da Resolução TCU 344/2022 ). Entretanto, no caso de fiscalização realizada pelo órgão de controle interno antes desses marcos, a contagem do prazo prescricional se inicia na data do conhecimento do fato (inciso IV do referido dispositivo), sujeitando-se, a partir daí, às causas interruptivas previstas no art. 5º da resolução.
 
 Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização.
 
@@ -696,7 +710,7 @@ Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-Em processos que envolvam a análise de diversas irregularidades, o ato de apuração relativo a uma irregularidade específica não interrompe a contagem da prescrição para as demais. A interrupção da prescrição por ato inequívoco que importe apuração do fato (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) exige identidade entre as irregularidades investigadas e aquelas que futuramente venham a justificar o exercício da pretensão punitiva ou ressarcitória.
+Em processos que envolvam a análise de diversas irregularidades, o ato de apuração relativo a uma irregularidade específica não interrompe a contagem da prescrição para as demais. A interrupção da prescrição por ato inequívoco que importe apuração do fato (art. 5º, inciso II, da Resolução TCU 344/2022 ) exige identidade entre as irregularidades investigadas e aquelas que futuramente venham a justificar o exercício da pretensão punitiva ou ressarcitória.
 
 ## Boletim 534/2025
 
@@ -704,7 +718,7 @@ Em processos que envolvam a análise de diversas irregularidades, o ato de apura
 
 (Embargos de Declaração, Relator Ministro Jhonatan de Jesus)
 
-Ainda que não reconhecida a prescrição das pretensões punitiva e ressarcitória do TCU, acarreta prejuízo ao pleno exercício do direito de defesa o transcurso de tempo superior a dez anos entre a citação e a ocorrência da irregularidade, sem que os responsáveis tenham dado causa à demora. 
+Ainda que não reconhecida a prescrição das pretensões punitiva e ressarcitória do TCU, acarreta prejuízo ao pleno exercício do direito de defesa o transcurso de tempo superior a dez anos entre a citação e a ocorrência da irregularidade, sem que os responsáveis tenham dado causa à demora.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -712,7 +726,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Antonio Anastasia)
 
-Não configurada a prescrição em caso de irregularidade permanente ou continuada, cujo prazo somente começa a fluir a partir da data em que cessa a irregularidade (art. 4º, inciso V, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), a exemplo do recebimento indevido de pensão decorrente de fraude, a imputação de débito deve abranger a totalidade dos valores impugnados, não se limitando ao montante recebido nos cinco anos anteriores à primeira interrupção da prescrição.
+Não configurada a prescrição em caso de irregularidade permanente ou continuada, cujo prazo somente começa a fluir a partir da data em que cessa a irregularidade (art. 4º, inciso V, da Resolução TCU 344/2022 ), a exemplo do recebimento indevido de pensão decorrente de fraude, a imputação de débito deve abranger a totalidade dos valores impugnados, não se limitando ao montante recebido nos cinco anos anteriores à primeira interrupção da prescrição.
 
 Temas: Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
@@ -722,19 +736,19 @@ Temas: Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
 (Tomada de Contas Especial, Relator Ministro Bruno Dantas)
 
-No caso de descumprimento, por bolsista, de termo de compromisso assumido perante o CNPq, o termo inicial para contagem do prazo prescricional é a data em que deveria ter sido entregue o comprovante de cumprimento do período de interstício de permanência no Brasil. Tal comprovação, por se tratar da última obrigação a ser cumprida, assemelha-se a uma prestação de contas, autorizando, diante de sua omissão, a aplicação da lógica do art. 4º, inciso I, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>.
+No caso de descumprimento, por bolsista, de termo de compromisso assumido perante o CNPq, o termo inicial para contagem do prazo prescricional é a data em que deveria ter sido entregue o comprovante de cumprimento do período de interstício de permanência no Brasil. Tal comprovação, por se tratar da última obrigação a ser cumprida, assemelha-se a uma prestação de contas, autorizando, diante de sua omissão, a aplicação da lógica do art. 4º, inciso I, da Resolução TCU 344/2022 .
 
 ### Acórdão 2070/2025 — Primeira Câmara
 
 (Recurso de Reconsideração, Relator Ministro Jhonatan de Jesus)
 
-A notificação dirigida a um dos responsáveis identificados no processo interrompe a contagem da prescrição intercorrente para todos. Embora a notificação seja considerada causa interruptiva de natureza pessoal para fins de interrupção da prescrição principal (art. 5º, § 5º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), tal raciocínio não se aplica à prescrição intercorrente, cuja interrupção ocorre com qualquer ato processual tendente a impulsionar de modo relevante o processo (art. 8º, § 1º, da mencionada resolução). 
+A notificação dirigida a um dos responsáveis identificados no processo interrompe a contagem da prescrição intercorrente para todos. Embora a notificação seja considerada causa interruptiva de natureza pessoal para fins de interrupção da prescrição principal (art. 5º, § 5º, da Resolução TCU 344/2022 ), tal raciocínio não se aplica à prescrição intercorrente, cuja interrupção ocorre com qualquer ato processual tendente a impulsionar de modo relevante o processo (art. 8º, § 1º, da mencionada resolução).
 
 ### Acórdão 1705/2025 — Segunda Câmara
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Atos inequívocos de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) somente interrompem a prescrição das pretensões punitiva e ressarcitória do TCU em relação aos responsáveis já identificados no procedimento apuratório.
+Atos inequívocos de apuração dos fatos (art. 5º, inciso II, da Resolução TCU 344/2022 ) somente interrompem a prescrição das pretensões punitiva e ressarcitória do TCU em relação aos responsáveis já identificados no procedimento apuratório.
 
 ## Boletim 532/2025
 
@@ -742,19 +756,19 @@ Atos inequívocos de apuração dos fatos (art. 5º, inciso II, da <ato_normativ
 
 (Recurso de Revisão, Relator Ministro Walton Alencar Rodrigues)
 
-No caso de prestação de contas parcial, o termo inicial para contagem do prazo da prescrição das pretensões punitiva e ressarcitória do TCU é a data da apresentação da respectiva parcela das contas (art. 4º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), em relação às irregularidades a ela atreladas.
+No caso de prestação de contas parcial, o termo inicial para contagem do prazo da prescrição das pretensões punitiva e ressarcitória do TCU é a data da apresentação da respectiva parcela das contas (art. 4º, inciso II, da Resolução TCU 344/2022 ), em relação às irregularidades a ela atreladas.
 
 ### Acórdão 583/2025 — Plenário
 
 (Recurso de Revisão, Relator Ministro Walton Alencar Rodrigues)
 
-A interrupção da prescrição por ato inequívoco que importe apuração do fato (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) exige identidade entre as irregularidades investigadas e aquelas que futuramente venham a justificar o exercício da pretensão punitiva ou ressarcitória.
+A interrupção da prescrição por ato inequívoco que importe apuração do fato (art. 5º, inciso II, da Resolução TCU 344/2022 ) exige identidade entre as irregularidades investigadas e aquelas que futuramente venham a justificar o exercício da pretensão punitiva ou ressarcitória.
 
 ### Acórdão 1532/2025 — Segunda Câmara
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-Atos de apuração conduzidos por órgão não jurisdicionado do Tribunal de Contas da União, a exemplo de procedimentos no âmbito de tribunal de contas estadual, não podem ser aproveitados como causas interruptivas da prescrição das pretensões punitiva e ressarcitória do TCU (art. 6º, caput e § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Atos de apuração conduzidos por órgão não jurisdicionado do Tribunal de Contas da União, a exemplo de procedimentos no âmbito de tribunal de contas estadual, não podem ser aproveitados como causas interruptivas da prescrição das pretensões punitiva e ressarcitória do TCU (art. 6º, caput e § 1º, da Resolução TCU 344/2022 ).
 
 ## Boletim 531/2025
 
@@ -762,7 +776,7 @@ Atos de apuração conduzidos por órgão não jurisdicionado do Tribunal de Con
 
 (Recurso de Revisão, Relator Ministro Bruno Dantas)
 
-No caso de omissão no dever de prestar contas, o termo inicial para a contagem do prazo prescricional deve ser a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), ainda que tenha sido constatada irregularidade em fiscalização realizada anteriormente. O marco estabelecido no inciso IV do mencionado dispositivo (data do conhecimento da irregularidade ou do dano) tem aplicação primordial em atos administrativos não sujeitos a prestação de contas.
+No caso de omissão no dever de prestar contas, o termo inicial para a contagem do prazo prescricional deve ser a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da Resolução TCU 344/2022 ), ainda que tenha sido constatada irregularidade em fiscalização realizada anteriormente. O marco estabelecido no inciso IV do mencionado dispositivo (data do conhecimento da irregularidade ou do dano) tem aplicação primordial em atos administrativos não sujeitos a prestação de contas.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -770,7 +784,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Aposentadoria, Relator Ministro Walton Alencar Rodrigues)
 
-Caso haja mudança de entendimento do TCU, fixado em caráter normativo por meio de resposta a consulta (art. 1º, § 2º, da Lei 8.443/1992), o marco inicial de contagem da prescrição quinquenal do fundo de direito para a promoção de melhorias em atos de pessoal (arts. 1º e 2º do Decreto 20.910/1932 c/c art. 110, inciso I, da Lei 8.112/1990), motivadas pela alteração de entendimento, é a data dessa decisão, e não a da concessão inicial. 
+Caso haja mudança de entendimento do TCU, fixado em caráter normativo por meio de resposta a consulta (art. 1º, § 2º, da Lei 8.443/1992), o marco inicial de contagem da prescrição quinquenal do fundo de direito para a promoção de melhorias em atos de pessoal (arts. 1º e 2º do Decreto 20.910/1932 c/c art. 110, inciso I, da Lei 8.112/1990), motivadas pela alteração de entendimento, é a data dessa decisão, e não a da concessão inicial.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -778,7 +792,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-Em caso de apresentação intempestiva da prestação de contas, o termo inicial para a contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU é a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), e não a data da sua efetiva apresentação (art. 4º, inciso II, da mencionada resolução), entendimento que também se aplica à empresa contratada responsabilizada pelo dano.
+Em caso de apresentação intempestiva da prestação de contas, o termo inicial para a contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU é a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da Resolução TCU 344/2022 ), e não a data da sua efetiva apresentação (art. 4º, inciso II, da mencionada resolução), entendimento que também se aplica à empresa contratada responsabilizada pelo dano.
 
 Temas: Contratos.
 
@@ -788,7 +802,7 @@ Temas: Contratos.
 
 (Embargos de Declaração, Relator Ministro Antonio Anastasia)
 
-A prescrição das pretensões punitiva e ressarcitória do TCU pode ser interrompida mais de uma vez por causa que, por sua natureza, seja repetível no curso do processo (art. 5º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), regra que encontra amparo no art. 2º, inciso II, da Lei 9.873/1999, pois não há no texto da lei qualquer restrição a impor a interrupção da prescrição em apenas uma única oportunidade.
+A prescrição das pretensões punitiva e ressarcitória do TCU pode ser interrompida mais de uma vez por causa que, por sua natureza, seja repetível no curso do processo (art. 5º, § 1º, da Resolução TCU 344/2022 ), regra que encontra amparo no art. 2º, inciso II, da Lei 9.873/1999, pois não há no texto da lei qualquer restrição a impor a interrupção da prescrição em apenas uma única oportunidade.
 
 ## Boletim 527/2025
 
@@ -796,7 +810,7 @@ A prescrição das pretensões punitiva e ressarcitória do TCU pode ser interro
 
 (Recurso de Revisão, Relator Ministro Bruno Dantas)
 
-Notificações, oitivas, citações e audiências constituem causas interruptivas da prescrição apenas em relação ao responsável destinatário da comunicação do TCU (art. 5º, § 5º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) e, para esse efeito, só podem ser consideradas efetivas no momento da ciência do destinatário.
+Notificações, oitivas, citações e audiências constituem causas interruptivas da prescrição apenas em relação ao responsável destinatário da comunicação do TCU (art. 5º, § 5º, da Resolução TCU 344/2022 ) e, para esse efeito, só podem ser consideradas efetivas no momento da ciência do destinatário.
 
 ## Boletim 526/2025
 
@@ -804,7 +818,7 @@ Notificações, oitivas, citações e audiências constituem causas interruptiva
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) constitui causa objetiva de interrupção da prescrição das pretensões punitiva e ressarcitória do TCU, atingindo também eventuais responsáveis pela irregularidade ainda não identificados na investigação.
+Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da Resolução TCU 344/2022 ) constitui causa objetiva de interrupção da prescrição das pretensões punitiva e ressarcitória do TCU, atingindo também eventuais responsáveis pela irregularidade ainda não identificados na investigação.
 
 ## Boletim 525/2025
 
@@ -812,7 +826,7 @@ Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_
 
 (Recurso de Revisão, Relator Ministro Antonio Anastasia)
 
-O termo inicial para contagem do prazo de prescrição das pretensões punitiva e de ressarcimento do TCU, quando a irregularidade é constatada em auditorias (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), corresponde à data de assinatura do respectivo relatório, e não à data do acórdão que aprecia o processo de fiscalização.
+O termo inicial para contagem do prazo de prescrição das pretensões punitiva e de ressarcimento do TCU, quando a irregularidade é constatada em auditorias (art. 4º, inciso IV, da Resolução TCU 344/2022 ), corresponde à data de assinatura do respectivo relatório, e não à data do acórdão que aprecia o processo de fiscalização.
 
 Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização.
 
@@ -830,7 +844,7 @@ Atos de apuração dos fatos e notificações dirigidos a determinados responsá
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-Nos casos em que há o dever de prestar contas, o termo inicial para a contagem do prazo prescricional deve ser a data da apresentação das contas (art. 4º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), ainda que tenha sido constatada irregularidade em fiscalização realizada anteriormente. O marco estabelecido no inciso IV do mencionado dispositivo (data do conhecimento da irregularidade ou do dano) tem aplicação primordial em atos administrativos não sujeitos à prestação de contas. 
+Nos casos em que há o dever de prestar contas, o termo inicial para a contagem do prazo prescricional deve ser a data da apresentação das contas (art. 4º, inciso II, da Resolução TCU 344/2022 ), ainda que tenha sido constatada irregularidade em fiscalização realizada anteriormente. O marco estabelecido no inciso IV do mencionado dispositivo (data do conhecimento da irregularidade ou do dano) tem aplicação primordial em atos administrativos não sujeitos à prestação de contas.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -840,7 +854,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Recurso de Reconsideração, Relator Ministro Walton Alencar Rodrigues)
 
-A instauração de tomada de contas especial é ato inequívoco de apuração do fato (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) e causa objetiva de interrupção da prescrição das pretensões punitiva e de ressarcimento do TCU, inclusive em relação a agentes ainda não identificados nos autos, na medida em que a identificação dos responsáveis consiste, justamente, em um dos objetivos da tomada de contas especial.
+A instauração de tomada de contas especial é ato inequívoco de apuração do fato (art. 5º, inciso II, da Resolução TCU 344/2022 ) e causa objetiva de interrupção da prescrição das pretensões punitiva e de ressarcimento do TCU, inclusive em relação a agentes ainda não identificados nos autos, na medida em que a identificação dos responsáveis consiste, justamente, em um dos objetivos da tomada de contas especial.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -892,7 +906,7 @@ Temas: Pessoal e Remuneração.
 
 (Embargos de Declaração, Relator Ministro Antonio Anastasia)
 
-A prescrição intercorrente é interrompida por atos que contribuem para o andamento regular do processo, incluindo, além das medidas apuratórias em sentido estrito, as medidas de saneamento dos autos. A expressão "no curso das apurações" (art. 8º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) abrange não apenas os atos de coleta ou produção de informações, mas também os atos necessários para viabilizar a análise dos dados obtidos e a instrução regular e eficiente do processo.
+A prescrição intercorrente é interrompida por atos que contribuem para o andamento regular do processo, incluindo, além das medidas apuratórias em sentido estrito, as medidas de saneamento dos autos. A expressão "no curso das apurações" (art. 8º, § 1º, da Resolução TCU 344/2022 ) abrange não apenas os atos de coleta ou produção de informações, mas também os atos necessários para viabilizar a análise dos dados obtidos e a instrução regular e eficiente do processo.
 
 ## Boletim 515/2024
 
@@ -900,13 +914,13 @@ A prescrição intercorrente é interrompida por atos que contribuem para o anda
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-Ato inequívoco de apuração do fato interrompe a prescrição das pretensões punitiva e ressarcitória do TCU, mesmo para eventuais responsáveis pela irregularidade objeto da investigação ainda não identificados. O art. 2º, inciso II, da Lei 9.873/1999 estabelece que a interrupção ocorre com a apuração do fato, não fazendo menção explícita à apuração da autoria. 
+Ato inequívoco de apuração do fato interrompe a prescrição das pretensões punitiva e ressarcitória do TCU, mesmo para eventuais responsáveis pela irregularidade objeto da investigação ainda não identificados. O art. 2º, inciso II, da Lei 9.873/1999 estabelece que a interrupção ocorre com a apuração do fato, não fazendo menção explícita à apuração da autoria.
 
 ### Acórdão 7085/2024 — Segunda Câmara
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-Em caso de apresentação intempestiva da prestação de contas, o termo inicial para contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU é a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), e não a data da sua efetiva apresentação (art. 4º, inciso II, da mencionada resolução). 
+Em caso de apresentação intempestiva da prestação de contas, o termo inicial para contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU é a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da Resolução TCU 344/2022 ), e não a data da sua efetiva apresentação (art. 4º, inciso II, da mencionada resolução).
 
 ## Boletim 514/2024
 
@@ -914,7 +928,7 @@ Em caso de apresentação intempestiva da prestação de contas, o termo inicial
 
 (Recurso de Revisão, Relator Ministro Antonio Anastasia)
 
-No caso de provocação do interessado, o prazo limite de cinco anos, contado do trânsito em julgado do acordão condenatório, para que o TCU possa se manifestar sobre a ocorrência da prescrição (art. 10, parágrafo único, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) aplica-se à solicitação, e não à manifestação do Tribunal, que pode ocorrer em momento posterior. 
+No caso de provocação do interessado, o prazo limite de cinco anos, contado do trânsito em julgado do acordão condenatório, para que o TCU possa se manifestar sobre a ocorrência da prescrição (art. 10, parágrafo único, da Resolução TCU 344/2022 ) aplica-se à solicitação, e não à manifestação do Tribunal, que pode ocorrer em momento posterior.
 
 ## Boletim 512/2024
 
@@ -928,7 +942,7 @@ Ato inequívoco de apuração do fato interrompe a prescrição das pretensões 
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-Notificações, oitivas, citações e audiências constituem causas interruptivas da prescrição somente em relação ao responsável destinatário da comunicação do TCU (art. 5º, § 5º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), mesmo quando da análise da prescrição intercorrente.
+Notificações, oitivas, citações e audiências constituem causas interruptivas da prescrição somente em relação ao responsável destinatário da comunicação do TCU (art. 5º, § 5º, da Resolução TCU 344/2022 ), mesmo quando da análise da prescrição intercorrente.
 
 ## Boletim 511/2024
 
@@ -936,7 +950,7 @@ Notificações, oitivas, citações e audiências constituem causas interruptiva
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-Se o recebimento de denúncia na esfera criminal sobre os mesmos fatos ocorrer após o transcurso do prazo de prescrição das pretensões punitiva e ressarcitória do TCU, a legislação penal não se aplica ao exame prescricional no âmbito do Tribunal, uma vez que a modulação de prazos (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) incide apenas nos casos em que subsistam as pretensões do TCU, pois não há previsão no ordenamento jurídico que autorize reavivar pretensão que foi fulminada pela prescrição.
+Se o recebimento de denúncia na esfera criminal sobre os mesmos fatos ocorrer após o transcurso do prazo de prescrição das pretensões punitiva e ressarcitória do TCU, a legislação penal não se aplica ao exame prescricional no âmbito do Tribunal, uma vez que a modulação de prazos (art. 3º da Resolução TCU 344/2022 ) incide apenas nos casos em que subsistam as pretensões do TCU, pois não há previsão no ordenamento jurídico que autorize reavivar pretensão que foi fulminada pela prescrição.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -956,7 +970,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-Não constitui marco interruptivo da prescrição intercorrente o ato do tomador de contas que determina o retorno do processo a uma de suas unidades para a juntada de peças faltantes, visto que não interfere de modo relevante no curso das apurações (art. 8º, §1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Não constitui marco interruptivo da prescrição intercorrente o ato do tomador de contas que determina o retorno do processo a uma de suas unidades para a juntada de peças faltantes, visto que não interfere de modo relevante no curso das apurações (art. 8º, §1º, da Resolução TCU 344/2022 ).
 
 ## Boletim 502/2024
 
@@ -964,13 +978,13 @@ Não constitui marco interruptivo da prescrição intercorrente o ato do tomador
 
 (Pedido de Reexame, Relator Ministro Jorge Oliveira)
 
-A prescrição das pretensões punitiva e ressarcitória do TCU pode ser interrompida mais de uma vez por causa que, por sua natureza, seja repetível no curso do processo (art. 5º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>). A Lei 9.873/1999, ao dispor que qualquer ato inequívoco de apuração do fato (art. 2º, inciso II) interrompe o curso do prazo prescricional, ampara a incidência de múltiplas causas interruptivas.
+A prescrição das pretensões punitiva e ressarcitória do TCU pode ser interrompida mais de uma vez por causa que, por sua natureza, seja repetível no curso do processo (art. 5º, § 1º, da Resolução TCU 344/2022 ). A Lei 9.873/1999, ao dispor que qualquer ato inequívoco de apuração do fato (art. 2º, inciso II) interrompe o curso do prazo prescricional, ampara a incidência de múltiplas causas interruptivas.
 
 ### Acórdão 1364/2024 — Plenário
 
 (Pedido de Reexame, Relator Ministro Jorge Oliveira)
 
-As instruções da unidade técnica e os pareceres do Ministério Público junto ao TCU, diretamente relacionados à matéria dos autos e que objetivam o exercício das pretensões sancionatória ou ressarcitória do Tribunal, são atos inequívocos de apuração do fato (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), capazes de interromper a prescrição.
+As instruções da unidade técnica e os pareceres do Ministério Público junto ao TCU, diretamente relacionados à matéria dos autos e que objetivam o exercício das pretensões sancionatória ou ressarcitória do Tribunal, são atos inequívocos de apuração do fato (art. 5º, inciso II, da Resolução TCU 344/2022 ), capazes de interromper a prescrição.
 
 ### Acórdão 4203/2024 — Segunda Câmara
 
@@ -984,7 +998,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-Em caso de apresentação intempestiva da prestação de contas, o termo inicial para a contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU é a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), e não a data da sua efetiva apresentação (art. 4º, inciso II, da mencionada resolução).
+Em caso de apresentação intempestiva da prestação de contas, o termo inicial para a contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU é a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da Resolução TCU 344/2022 ), e não a data da sua efetiva apresentação (art. 4º, inciso II, da mencionada resolução).
 
 ## Boletim 500/2024
 
@@ -992,7 +1006,7 @@ Em caso de apresentação intempestiva da prestação de contas, o termo inicial
 
 (Recurso de Reconsideração, Relator Ministro Jhonatan de Jesus)
 
-O termo inicial para a contagem do prazo prescricional das pretensões punitiva e de ressarcimento do TCU, no caso de concessão fraudulenta de benefício previdenciário de natureza continuada, é a data do último pagamento realizado (art. 4º, inciso V, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+O termo inicial para a contagem do prazo prescricional das pretensões punitiva e de ressarcimento do TCU, no caso de concessão fraudulenta de benefício previdenciário de natureza continuada, é a data do último pagamento realizado (art. 4º, inciso V, da Resolução TCU 344/2022 ).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1000,7 +1014,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Não constitui ato interruptivo da prescrição das pretensões punitiva e de ressarcimento do TCU a simples juntada de documentação aos autos, a exemplo de extratos bancários, por não caracterizar ato inequívoco de apuração da irregularidade (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), mas sim ato de instrução processual de mero seguimento do curso das apurações (art. 5º, § 3º, da mencionada norma).
+Não constitui ato interruptivo da prescrição das pretensões punitiva e de ressarcimento do TCU a simples juntada de documentação aos autos, a exemplo de extratos bancários, por não caracterizar ato inequívoco de apuração da irregularidade (art. 5º, inciso II, da Resolução TCU 344/2022 ), mas sim ato de instrução processual de mero seguimento do curso das apurações (art. 5º, § 3º, da mencionada norma).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1018,7 +1032,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses, Pr
 
 (Recurso de Reconsideração, Relator Ministro Aroldo Cedraz)
 
-Quando constatado que os mesmos fatos em apuração em processo de controle externo foram recebidos mediante denúncia na esfera criminal como concurso de crimes, o prazo prescricional das pretensões punitiva e de ressarcimento no âmbito do TCU será aquele previsto na lei penal (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) para o crime com a maior pena. 
+Quando constatado que os mesmos fatos em apuração em processo de controle externo foram recebidos mediante denúncia na esfera criminal como concurso de crimes, o prazo prescricional das pretensões punitiva e de ressarcimento no âmbito do TCU será aquele previsto na lei penal (art. 3º da Resolução TCU 344/2022 ) para o crime com a maior pena.
 
 Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização.
 
@@ -1028,15 +1042,13 @@ Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) constitui causa objetiva de interrupção do prazo prescricional, que atinge todos os possíveis responsáveis indistintamente, pois possui natureza geral, de sorte a possibilitar a identificação dos responsáveis. Contudo, a oitiva, a notificação, a citação ou a audiência (art. 5º, inciso I, do mencionado normativo) constituem causas de interrupção de natureza pessoal, com efeitos somente em relação ao responsável destinatário da comunicação do TCU. 
+Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da Resolução TCU 344/2022 ) constitui causa objetiva de interrupção do prazo prescricional, que atinge todos os possíveis responsáveis indistintamente, pois possui natureza geral, de sorte a possibilitar a identificação dos responsáveis. Contudo, a oitiva, a notificação, a citação ou a audiência (art. 5º, inciso I, do mencionado normativo) constituem causas de interrupção de natureza pessoal, com efeitos somente em relação ao responsável destinatário da comunicação do TCU.
 
 ## Boletim 496/2024
 
 ### Acórdão 3828/2024 — Primeira Câmara
 
-(None, Relator None)
-
-Acórdão que fixa prazo ao jurisdicionado para instauração de tomada de contas especial interrompe a prescrição das pretensões punitiva e ressarcitória do TCU, pois configura inequívoco ato de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), e não ato de mera movimentação processual.
+Acórdão que fixa prazo ao jurisdicionado para instauração de tomada de contas especial interrompe a prescrição das pretensões punitiva e ressarcitória do TCU, pois configura inequívoco ato de apuração dos fatos (art. 5º, inciso II, da Resolução TCU 344/2022 ), e não ato de mera movimentação processual.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1052,7 +1064,7 @@ A notificação dirigida a um dos responsáveis identificados no processo interr
 
 (Embargos de Declaração, Relator Ministro Jorge Oliveira)
 
-Em processos que envolvam a análise de diversas irregularidades, o ato de apuração relativo a uma irregularidade específica não interrompe a contagem da prescrição para as demais. A interrupção da prescrição por ato inequívoco que importe apuração do fato exige identidade entre as irregularidades investigadas e aquelas que futuramente venham a justificar o exercício da pretensão punitiva ou ressarcitória. 
+Em processos que envolvam a análise de diversas irregularidades, o ato de apuração relativo a uma irregularidade específica não interrompe a contagem da prescrição para as demais. A interrupção da prescrição por ato inequívoco que importe apuração do fato exige identidade entre as irregularidades investigadas e aquelas que futuramente venham a justificar o exercício da pretensão punitiva ou ressarcitória.
 
 ### Acórdão 3713/2024 — Primeira Câmara
 
@@ -1066,7 +1078,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-O termo inicial para a contagem do prazo prescricional das pretensões punitiva e ressarcitória do TCU no caso previsto no art. 4º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> (data da apresentação da prestação de contas ao órgão competente para a sua análise inicial) aplica-se à empresa contratada pelo convenente, mesmo que ela tenha sido chamada aos autos apenas na fase externa da tomada de contas especial. 
+O termo inicial para a contagem do prazo prescricional das pretensões punitiva e ressarcitória do TCU no caso previsto no art. 4º, inciso II, da Resolução TCU 344/2022 (data da apresentação da prestação de contas ao órgão competente para a sua análise inicial) aplica-se à empresa contratada pelo convenente, mesmo que ela tenha sido chamada aos autos apenas na fase externa da tomada de contas especial.
 
 Temas: Contratos, Tomada de Contas e Responsabilidade.
 
@@ -1084,13 +1096,13 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-O deferimento de pedido de prorrogação de prazo para resposta a oitiva constitui hipótese de suspensão da prescrição intercorrente (arts. 7º, inciso VI, e 8º, § 2º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), e não causa de interrupção.
+O deferimento de pedido de prorrogação de prazo para resposta a oitiva constitui hipótese de suspensão da prescrição intercorrente (arts. 7º, inciso VI, e 8º, § 2º, da Resolução TCU 344/2022 ), e não causa de interrupção.
 
 ### Acórdão 3554/2024 — Primeira Câmara
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-O ato de aprovação da prestação de contas, pelo órgão repassador dos recursos, não é causa interruptiva da prescrição da pretensão punitiva ou ressarcitória do TCU, haja vista que não constitui ato inequívoco de apuração (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) e atua em sentido oposto à efetivação da pretensão.
+O ato de aprovação da prestação de contas, pelo órgão repassador dos recursos, não é causa interruptiva da prescrição da pretensão punitiva ou ressarcitória do TCU, haja vista que não constitui ato inequívoco de apuração (art. 5º, inciso II, da Resolução TCU 344/2022 ) e atua em sentido oposto à efetivação da pretensão.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1116,15 +1128,13 @@ Considera-se ilegal ato de alteração que aumente o valor dos proventos ou bene
 
 (Recurso de Revisão, Relator Ministro Vital do Rêgo)
 
-O não conhecimento do recurso não é óbice para a análise da prescrição, pois trata-se de matéria de ordem pública, que pode ser apreciada de ofício pelo Tribunal, observadas as condições do art. 10, parágrafo único, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>.
+O não conhecimento do recurso não é óbice para a análise da prescrição, pois trata-se de matéria de ordem pública, que pode ser apreciada de ofício pelo Tribunal, observadas as condições do art. 10, parágrafo único, da Resolução TCU 344/2022 .
 
 Temas: Processo, Recursos e Sanções.
 
 ### Acórdão 2926/2024 — Primeira Câmara
 
-(None, Relator None)
-
-Atos praticados no âmbito de processo judicial não interrompem a contagem da prescrição das pretensões punitiva e ressarcitória do TCU, mesmo quando se tratar de fato coincidente ou conexo, na linha de desdobramento causal da irregularidade ou do dano em apuração (art. 6º, §2º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Atos praticados no âmbito de processo judicial não interrompem a contagem da prescrição das pretensões punitiva e ressarcitória do TCU, mesmo quando se tratar de fato coincidente ou conexo, na linha de desdobramento causal da irregularidade ou do dano em apuração (art. 6º, §2º, da Resolução TCU 344/2022 ).
 
 ## Boletim 489/2024
 
@@ -1132,7 +1142,7 @@ Atos praticados no âmbito de processo judicial não interrompem a contagem da p
 
 (Recurso de Revisão, Relator Ministro-Substituto Weder de Oliveira)
 
-No caso de provocação do interessado, o prazo limite de cinco anos, contado do trânsito em julgado do acordão condenatório, para que o TCU possa se manifestar sobre a ocorrência da prescrição (art. 10, parágrafo único, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) aplica-se à solicitação, e não à manifestação do Tribunal, que pode ocorrer em momento posterior.
+No caso de provocação do interessado, o prazo limite de cinco anos, contado do trânsito em julgado do acordão condenatório, para que o TCU possa se manifestar sobre a ocorrência da prescrição (art. 10, parágrafo único, da Resolução TCU 344/2022 ) aplica-se à solicitação, e não à manifestação do Tribunal, que pode ocorrer em momento posterior.
 
 ## Boletim 488/2024
 
@@ -1148,7 +1158,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-O termo inicial para a contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU, no caso de percepção de remuneração sem a respectiva contraprestação laboral, é a data do último pagamento efetuado, por se tratar de irregularidade permanente ou continuada (art. 4º, inciso V, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+O termo inicial para a contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU, no caso de percepção de remuneração sem a respectiva contraprestação laboral, é a data do último pagamento efetuado, por se tratar de irregularidade permanente ou continuada (art. 4º, inciso V, da Resolução TCU 344/2022 ).
 
 Temas: Pessoal e Remuneração.
 
@@ -1158,7 +1168,7 @@ Temas: Pessoal e Remuneração.
 
 (Recurso de Revisão, Relator Ministro Vital do Rêgo)
 
-A remessa da documentação pertinente aos órgãos ou às entidades executoras para a cobrança judicial da dívida não é óbice à manifestação do TCU sobre a prescrição, desde que o acórdão condenatório tenha transitado em julgado há menos de cinco anos (art. 10, caput e parágrafo único, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>, alterada pela <ato_normativo_tcu tipo="Resolução" numero="367" ano="2024" >Resolução TCU 367/2024</ato_normativo_tcu>).
+A remessa da documentação pertinente aos órgãos ou às entidades executoras para a cobrança judicial da dívida não é óbice à manifestação do TCU sobre a prescrição, desde que o acórdão condenatório tenha transitado em julgado há menos de cinco anos (art. 10, caput e parágrafo único, da Resolução TCU 344/2022 , alterada pela Resolução TCU 367/2024 ).
 
 ### Acórdão 2201/2024 — Primeira Câmara
 
@@ -1172,13 +1182,13 @@ Acórdão anulado não constitui marco interruptivo de prescrição das pretens�
 
 (Embargos de Declaração, Relator Ministro Jhonatan de Jesus)
 
-Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) constitui causa objetiva de interrupção do prazo prescricional, que atinge todos os possíveis responsáveis indistintamente, pois possui natureza geral, de sorte a possibilitar a identificação dos responsáveis. Contudo, a oitiva, a notificação, a citação ou a audiência (art. 5º, inciso I, do mencionado normativo) constituem causas de interrupção de natureza pessoal, com efeitos somente em relação ao responsável destinatário da comunicação do TCU (art. 5º, § 5º, do mesmo normativo).
+Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da Resolução TCU 344/2022 ) constitui causa objetiva de interrupção do prazo prescricional, que atinge todos os possíveis responsáveis indistintamente, pois possui natureza geral, de sorte a possibilitar a identificação dos responsáveis. Contudo, a oitiva, a notificação, a citação ou a audiência (art. 5º, inciso I, do mencionado normativo) constituem causas de interrupção de natureza pessoal, com efeitos somente em relação ao responsável destinatário da comunicação do TCU (art. 5º, § 5º, do mesmo normativo).
 
 ### Acórdão 463/2024 — Plenário
 
 (Embargos de Declaração, Relator Ministro Jhonatan de Jesus)
 
-As respostas e os pedidos de prorrogação de prazo interrompem a prescrição intercorrente para todos os responsáveis, porquanto as manifestações tempestivas são determinantes para o andamento regular do processo e para a apuração dos fatos (art. 8º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+As respostas e os pedidos de prorrogação de prazo interrompem a prescrição intercorrente para todos os responsáveis, porquanto as manifestações tempestivas são determinantes para o andamento regular do processo e para a apuração dos fatos (art. 8º, § 1º, da Resolução TCU 344/2022 ).
 
 ## Boletim 483/2024
 
@@ -1196,7 +1206,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Embargos de Declaração, Relator Ministro Vital do Rêgo)
 
-A troca de informações entre órgãos de controle sem interferência relevante nas apurações dos fatos não é marco interruptivo da prescrição intercorrente, por se enquadrar em exceção prevista no art. 8º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>.
+A troca de informações entre órgãos de controle sem interferência relevante nas apurações dos fatos não é marco interruptivo da prescrição intercorrente, por se enquadrar em exceção prevista no art. 8º, § 1º, da Resolução TCU 344/2022 .
 
 ## Boletim 481/2024
 
@@ -1220,7 +1230,7 @@ Não caracteriza marco interruptivo da prescrição das pretensões punitiva e r
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-Em caso de apresentação intempestiva da prestação de contas, o termo inicial para contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU é a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), e não a data da sua efetiva apresentação (art. 4º, inciso II, da mencionada resolução).
+Em caso de apresentação intempestiva da prestação de contas, o termo inicial para contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU é a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da Resolução TCU 344/2022 ), e não a data da sua efetiva apresentação (art. 4º, inciso II, da mencionada resolução).
 
 ### Acórdão 620/2024 — Segunda Câmara
 
@@ -1234,13 +1244,13 @@ Atos de apuração dos fatos e notificações dirigidos a determinados responsá
 
 (Embargos de Declaração, Relator Ministro Benjamin Zymler)
 
-Não se aplica no âmbito do TCU o princípio da unicidade de interrupção da prescrição (art. 202, caput, do Código Civil), pois regramento interno do Tribunal estabelece a possibilidade de a prescrição das pretensões punitiva e ressarcitória ser interrompida mais de uma vez (art. 5º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Não se aplica no âmbito do TCU o princípio da unicidade de interrupção da prescrição (art. 202, caput, do Código Civil), pois regramento interno do Tribunal estabelece a possibilidade de a prescrição das pretensões punitiva e ressarcitória ser interrompida mais de uma vez (art. 5º, § 1º, da Resolução TCU 344/2022 ).
 
 ### Acórdão 65/2024 — Primeira Câmara
 
 (Recurso de Reconsideração, Relator Ministro Walton Alencar Rodrigues)
 
-Não constitui ato interruptivo da prescrição das pretensões punitiva e de ressarcimento do TCU a solicitação, ao responsável, do endereço para envio de correspondência, por não caracterizar ato inequívoco de apuração da irregularidade (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), mas sim ato de instrução processual de mero seguimento do curso das apurações (art. 5º, § 3º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Não constitui ato interruptivo da prescrição das pretensões punitiva e de ressarcimento do TCU a solicitação, ao responsável, do endereço para envio de correspondência, por não caracterizar ato inequívoco de apuração da irregularidade (art. 5º, inciso II, da Resolução TCU 344/2022 ), mas sim ato de instrução processual de mero seguimento do curso das apurações (art. 5º, § 3º, da Resolução TCU 344/2022 ).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1272,7 +1282,7 @@ A juntada de elementos aos autos por iniciativa exclusiva da unidade técnica, c
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-Em representação originada de fiscalização realizada pela CGU, o termo inicial para contagem do prazo prescricional deve ser a data em que foi produzido o relatório de fiscalização pelo órgão de controle interno (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), e não a data de recebimento da representação pelo TCU (art. 4º, inciso III, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Em representação originada de fiscalização realizada pela CGU, o termo inicial para contagem do prazo prescricional deve ser a data em que foi produzido o relatório de fiscalização pelo órgão de controle interno (art. 4º, inciso IV, da Resolução TCU 344/2022 ), e não a data de recebimento da representação pelo TCU (art. 4º, inciso III, da Resolução TCU 344/2022 ).
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -1280,7 +1290,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Recurso de Revisão, Relator Ministro Aroldo Cedraz)
 
-A interposição do recurso de revisão previsto no art. 35 da Lei 8.443/1992 dá origem a novo processo de controle externo para fins de incidência dos prazos prescricionais (art. 9º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), sendo que, só no âmbito deste, a prescrição das pretensões punitiva e ressarcitória do TCU é aferida. O marco inicial para a contagem do prazo de prescrição é a data da interposição do recurso de revisão.
+A interposição do recurso de revisão previsto no art. 35 da Lei 8.443/1992 dá origem a novo processo de controle externo para fins de incidência dos prazos prescricionais (art. 9º da Resolução TCU 344/2022 ), sendo que, só no âmbito deste, a prescrição das pretensões punitiva e ressarcitória do TCU é aferida. O marco inicial para a contagem do prazo de prescrição é a data da interposição do recurso de revisão.
 
 Temas: Controle, Auditoria e Fiscalização, Processo, Recursos e Sanções.
 
@@ -1288,13 +1298,13 @@ Temas: Controle, Auditoria e Fiscalização, Processo, Recursos e Sanções.
 
 (Prestação de Contas, Relator Ministro-Substituto Augusto Sherman)
 
-O sobrestamento de processo por iniciativa do TCU, com vistas a aguardar o julgamento de processos conexos, não constitui causa suspensiva da contagem do prazo prescricional (art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), por não constituir fato alheio à vontade do Tribunal.
+O sobrestamento de processo por iniciativa do TCU, com vistas a aguardar o julgamento de processos conexos, não constitui causa suspensiva da contagem do prazo prescricional (art. 7º, inciso II, da Resolução TCU 344/2022 ), por não constituir fato alheio à vontade do Tribunal.
 
 ### Acórdão 11435/2023 — Segunda Câmara
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-Nas denúncias apresentadas ao TCU, o marco inicial da contagem do prazo prescricional (art. 4º, inciso III, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) deve ser a data de autuação do processo, e não a data do despacho do relator por meio do qual este conhece da denúncia.
+Nas denúncias apresentadas ao TCU, o marco inicial da contagem do prazo prescricional (art. 4º, inciso III, da Resolução TCU 344/2022 ) deve ser a data de autuação do processo, e não a data do despacho do relator por meio do qual este conhece da denúncia.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -1302,7 +1312,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Agravo, Relator Ministro Antonio Anastasia)
 
-Nos casos em que há o dever de prestar contas, o termo inicial para a contagem do prazo prescricional deve ser a data da prestação das contas (art. 4º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), ainda que tenha sido constatada irregularidade em fiscalização realizada anteriormente. Nesse caso, não é aplicável o termo inicial previsto no inciso IV do mencionado dispositivo, pois até o momento da prestação de contas é facultado ao responsável corrigir eventuais falhas constatadas.
+Nos casos em que há o dever de prestar contas, o termo inicial para a contagem do prazo prescricional deve ser a data da prestação das contas (art. 4º, inciso II, da Resolução TCU 344/2022 ), ainda que tenha sido constatada irregularidade em fiscalização realizada anteriormente. Nesse caso, não é aplicável o termo inicial previsto no inciso IV do mencionado dispositivo, pois até o momento da prestação de contas é facultado ao responsável corrigir eventuais falhas constatadas.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -1312,7 +1322,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Agravo, Relator Ministro Walton Alencar Rodrigues)
 
-A superveniência da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>, que regulamenta, no âmbito do Tribunal, a prescrição das pretensões punitiva e de ressarcimento, não autoriza o exame, a pedido ou de ofício, da incidência da prescrição no âmbito de embargos de declaração, se essa questão já houver sido expressamente analisada na decisão embargada.
+A superveniência da Resolução TCU 344/2022 , que regulamenta, no âmbito do Tribunal, a prescrição das pretensões punitiva e de ressarcimento, não autoriza o exame, a pedido ou de ofício, da incidência da prescrição no âmbito de embargos de declaração, se essa questão já houver sido expressamente analisada na decisão embargada.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -1320,7 +1330,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-Movimentação interna do processo para revisão da instrução no âmbito da unidade técnica não constitui causa interruptiva da prescrição intercorrente, pois não caracteriza andamento regular do processo (art. 8º, § 1°, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>). O marco interruptivo da contagem do prazo prescricional no caso de peça produzida pelo próprio TCU deve ser a data da juntada de sua versão definitiva aos autos.
+Movimentação interna do processo para revisão da instrução no âmbito da unidade técnica não constitui causa interruptiva da prescrição intercorrente, pois não caracteriza andamento regular do processo (art. 8º, § 1°, da Resolução TCU 344/2022 ). O marco interruptivo da contagem do prazo prescricional no caso de peça produzida pelo próprio TCU deve ser a data da juntada de sua versão definitiva aos autos.
 
 ## Boletim 474/2023
 
@@ -1328,7 +1338,7 @@ Movimentação interna do processo para revisão da instrução no âmbito da un
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-A referência para atualização do débito a fim de se verificar a aplicação do art. 12, caput e parágrafo único, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> (possibilidade de julgamento de contas a despeito do reconhecimento da prescrição) não é a data indicada na citação dos responsáveis, e sim o disposto no art. 6º, § 4º, da IN TCU 71/2012, que estabelece: (i) a atualização monetária do valor original até 1º/1/2017, no caso de o fato gerador do dano ao erário ser anterior a esta data; e (ii) o valor original, sem atualização monetária, se o fato gerador for posterior. 
+A referência para atualização do débito a fim de se verificar a aplicação do art. 12, caput e parágrafo único, da Resolução TCU 344/2022 (possibilidade de julgamento de contas a despeito do reconhecimento da prescrição) não é a data indicada na citação dos responsáveis, e sim o disposto no art. 6º, § 4º, da IN TCU 71/2012, que estabelece: (i) a atualização monetária do valor original até 1º/1/2017, no caso de o fato gerador do dano ao erário ser anterior a esta data; e (ii) o valor original, sem atualização monetária, se o fato gerador for posterior.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1354,7 +1364,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Monitoramento, Relator Ministro-Substituto Marcos Bemquerer)
 
-A <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> não deve ter os seus parâmetros usados como justificativa para o arquivamento de processos de tomada de contas especial no âmbito do concedente, pois essa norma é de aplicação interna aos processos de controle externo em andamento no TCU. Contudo, tais parâmetros devem ser utilizados pelo repassador dos recursos para identificar as prestações de contas sujeitas a prescrição iminente e priorizar sua análise.
+A Resolução TCU 344/2022 não deve ter os seus parâmetros usados como justificativa para o arquivamento de processos de tomada de contas especial no âmbito do concedente, pois essa norma é de aplicação interna aos processos de controle externo em andamento no TCU. Contudo, tais parâmetros devem ser utilizados pelo repassador dos recursos para identificar as prestações de contas sujeitas a prescrição iminente e priorizar sua análise.
 
 Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização, Processo, Recursos e Sanções.
 
@@ -1368,13 +1378,13 @@ Atos de apuração dos fatos e notificações dirigidos a determinados responsá
 
 (Embargos de Declaração, Relator Ministro Jorge Oliveira)
 
-A prescrição das pretensões punitiva e ressarcitória do TCU pode ser interrompida mais de uma vez por causa que, por sua natureza, seja repetível no curso do processo (art. 5º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), regra que encontra amparo no art. 2º, inciso II, da Lei 9.873/1999, pois não há no texto da lei qualquer restrição a impor a interrupção da prescrição em apenas uma única oportunidade.
+A prescrição das pretensões punitiva e ressarcitória do TCU pode ser interrompida mais de uma vez por causa que, por sua natureza, seja repetível no curso do processo (art. 5º, § 1º, da Resolução TCU 344/2022 ), regra que encontra amparo no art. 2º, inciso II, da Lei 9.873/1999, pois não há no texto da lei qualquer restrição a impor a interrupção da prescrição em apenas uma única oportunidade.
 
 ### Acórdão 10221/2023 — Segunda Câmara
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-O TCU pode, excepcionalmente, em deferência à boa-fé objetiva processual (art. 5º do CPC), em especial à vedação ao comportamento contraditório, deixar de multar o responsável, mesmo que as irregularidades apuradas não tenham sido atingidas pela prescrição na forma definida pela <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>, se a instrução da unidade técnica que fundamentou o chamamento dele aos autos reconheceu a prescrição sancionatória em seu benefício, com base no entendimento vigente à época.
+O TCU pode, excepcionalmente, em deferência à boa-fé objetiva processual (art. 5º do CPC), em especial à vedação ao comportamento contraditório, deixar de multar o responsável, mesmo que as irregularidades apuradas não tenham sido atingidas pela prescrição na forma definida pela Resolução TCU 344/2022 , se a instrução da unidade técnica que fundamentou o chamamento dele aos autos reconheceu a prescrição sancionatória em seu benefício, com base no entendimento vigente à época.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1384,13 +1394,13 @@ Temas: Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-Atos de apuração e persecução na esfera judicial, sejam os realizados pelos órgãos de instrução policial e pelo Ministério Público, sejam os praticados pelo juízo competente, podem ser considerados como causas interruptivas da contagem da prescrição das pretensões punitiva e ressarcitória do TCU, se tiverem como objeto o mesmo fato em análise no Tribunal (art. 6º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Atos de apuração e persecução na esfera judicial, sejam os realizados pelos órgãos de instrução policial e pelo Ministério Público, sejam os praticados pelo juízo competente, podem ser considerados como causas interruptivas da contagem da prescrição das pretensões punitiva e ressarcitória do TCU, se tiverem como objeto o mesmo fato em análise no Tribunal (art. 6º da Resolução TCU 344/2022 ).
 
 ### Acórdão 10041/2023 — Segunda Câmara
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-Despacho que encaminha o processo de prestação de contas de convênio para análise do setor técnico responsável não constitui ato inequívoco de apuração do fato, e sim ato de instrução processual de mero seguimento do curso das apurações, não interrompendo, portanto, a prescrição das pretensões punitiva e ressarcitória do TCU (art. 5º, § 3º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Despacho que encaminha o processo de prestação de contas de convênio para análise do setor técnico responsável não constitui ato inequívoco de apuração do fato, e sim ato de instrução processual de mero seguimento do curso das apurações, não interrompendo, portanto, a prescrição das pretensões punitiva e ressarcitória do TCU (art. 5º, § 3º, da Resolução TCU 344/2022 ).
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -1400,7 +1410,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Pedido de Reexame, Relator Ministro Benjamin Zymler)
 
-A prescrição regulada pela <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> não incide sobre determinação do Tribunal que assina prazo para órgão ou entidade jurisdicionada adotar medidas corretivas para o exato cumprimento da lei, uma vez que tais determinações possuem conteúdo mandamental, não configurando pretensão ressarcitória ou sancionatória direta (art. 12 da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+A prescrição regulada pela Resolução TCU 344/2022 não incide sobre determinação do Tribunal que assina prazo para órgão ou entidade jurisdicionada adotar medidas corretivas para o exato cumprimento da lei, uma vez que tais determinações possuem conteúdo mandamental, não configurando pretensão ressarcitória ou sancionatória direta (art. 12 da Resolução TCU 344/2022 ).
 
 ## Boletim 469/2023
 
@@ -1416,7 +1426,7 @@ Em processos que envolvam a análise de diversas irregularidades, o ato de apura
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Caracterizada a prescrição da pretensão de ressarcimento do TCU, e diante de indícios da prática de ato de improbidade administrativa previsto na Lei 8.429/1992, o Tribunal deve encaminhar cópia dos autos ao Ministério Público Federal (art. 13, caput, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) para que avalie o caso sob a ótica do Tema 897, decidido pelo STF em Repercussão Geral no RE 852.475 (imprescritibilidade das ações de ressarcimento ao erário fundadas na prática de ato administrativo doloso tipificado na Lei de Improbidade Administrativa).
+Caracterizada a prescrição da pretensão de ressarcimento do TCU, e diante de indícios da prática de ato de improbidade administrativa previsto na Lei 8.429/1992, o Tribunal deve encaminhar cópia dos autos ao Ministério Público Federal (art. 13, caput, da Resolução TCU 344/2022 ) para que avalie o caso sob a ótica do Tema 897, decidido pelo STF em Repercussão Geral no RE 852.475 (imprescritibilidade das ações de ressarcimento ao erário fundadas na prática de ato administrativo doloso tipificado na Lei de Improbidade Administrativa).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1434,7 +1444,7 @@ Temas: Tomada de Contas e Responsabilidade, Saúde, Processo, Recursos e Sançõ
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-Em caso de débito apontado em auditoria no âmbito do Programa Farmácia Popular do Brasil (PFPB), o marco inicial da contagem do prazo da prescrição das pretensões punitiva e ressarcitória do TCU é a data do relatório da respectiva auditoria (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), pois as irregularidades não se caracterizam como de natureza continuada, referindo-se, em regra, a eventos pontuais, a exemplo da dispensação de medicamentos sem a correspondente nota fiscal que comprove sua aquisição pelo estabelecimento comercial ou destinados a pessoa já falecida.
+Em caso de débito apontado em auditoria no âmbito do Programa Farmácia Popular do Brasil (PFPB), o marco inicial da contagem do prazo da prescrição das pretensões punitiva e ressarcitória do TCU é a data do relatório da respectiva auditoria (art. 4º, inciso IV, da Resolução TCU 344/2022 ), pois as irregularidades não se caracterizam como de natureza continuada, referindo-se, em regra, a eventos pontuais, a exemplo da dispensação de medicamentos sem a correspondente nota fiscal que comprove sua aquisição pelo estabelecimento comercial ou destinados a pessoa já falecida.
 
 Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização.
 
@@ -1444,7 +1454,7 @@ Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-Nos casos em que a tomada de contas especial for instaurada por determinação do TCU, proferida em processo de denúncia ou representação apresentada ao Tribunal, o marco inicial para contagem do prazo da prescrição das pretensões punitiva e ressarcitória é a data do recebimento da denúncia ou da representação (art. 4º, inciso III, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Nos casos em que a tomada de contas especial for instaurada por determinação do TCU, proferida em processo de denúncia ou representação apresentada ao Tribunal, o marco inicial para contagem do prazo da prescrição das pretensões punitiva e ressarcitória é a data do recebimento da denúncia ou da representação (art. 4º, inciso III, da Resolução TCU 344/2022 ).
 
 Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização.
 
@@ -1454,7 +1464,7 @@ Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização
 
 (Pedido de Reexame, Relator Ministro Aroldo Cedraz)
 
-A prescrição das pretensões punitiva e ressarcitória do TCU se interrompe por qualquer ato inequívoco de apuração dos fatos ocorrido no âmbito do próprio órgão ou entidade da Administração Pública onde ocorreu a irregularidade, tenha a apuração decorrido de iniciativa própria ou de determinação do Tribunal (art. 5º, inciso II e § 4º, e art. 6º, caput e parágrafo único, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+A prescrição das pretensões punitiva e ressarcitória do TCU se interrompe por qualquer ato inequívoco de apuração dos fatos ocorrido no âmbito do próprio órgão ou entidade da Administração Pública onde ocorreu a irregularidade, tenha a apuração decorrido de iniciativa própria ou de determinação do Tribunal (art. 5º, inciso II e § 4º, e art. 6º, caput e parágrafo único, da Resolução TCU 344/2022 ).
 
 ## Boletim 460/2023
 
@@ -1472,7 +1482,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Vital do Rêgo)
 
-O relatório de tomada de contas especial é ato inequívoco de apuração dos fatos, interrompendo, portanto, o prazo de prescrição das pretensões punitiva e ressarcitória do TCU (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), pois materializa nos autos as averiguações realizadas no âmbito do tomador de contas e culmina na emissão de parecer conclusivo a respeito dos fatos apontados (art. 10, inciso I, alínea h, e §§ 1º a 3º, da IN TCU 71/2012).
+O relatório de tomada de contas especial é ato inequívoco de apuração dos fatos, interrompendo, portanto, o prazo de prescrição das pretensões punitiva e ressarcitória do TCU (art. 5º, inciso II, da Resolução TCU 344/2022 ), pois materializa nos autos as averiguações realizadas no âmbito do tomador de contas e culmina na emissão de parecer conclusivo a respeito dos fatos apontados (art. 10, inciso I, alínea h, e §§ 1º a 3º, da IN TCU 71/2012).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1488,7 +1498,7 @@ Ato inequívoco de apuração do fato interrompe a prescrição das pretensões 
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-A prescrição pode ser interrompida mais de uma vez por causa que, por sua natureza, seja repetível no curso do processo, a exemplo de atos inequívocos de apuração do fato ocorridos durante a fase interna da tomada de contas especial, começando a fluir novo prazo a partir de então (art. 5º, §§ 1º e 2º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+A prescrição pode ser interrompida mais de uma vez por causa que, por sua natureza, seja repetível no curso do processo, a exemplo de atos inequívocos de apuração do fato ocorridos durante a fase interna da tomada de contas especial, começando a fluir novo prazo a partir de então (art. 5º, §§ 1º e 2º, da Resolução TCU 344/2022 ).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1498,7 +1508,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Embargos de Declaração, Relator Ministro Benjamin Zymler)
 
-No transcorrer de tomada de contas especial instaurada contra unidade da Federação não se aplica a prescrição prevista no Decreto 20.910/1932, e sim os marcos estabelecidos pela <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>. O prazo de cinco anos de que trata o mencionado decreto aplica-se à fase executória da dívida constituída no âmbito do TCU, contados do trânsito em julgado do acórdão condenatório.
+No transcorrer de tomada de contas especial instaurada contra unidade da Federação não se aplica a prescrição prevista no Decreto 20.910/1932, e sim os marcos estabelecidos pela Resolução TCU 344/2022 . O prazo de cinco anos de que trata o mencionado decreto aplica-se à fase executória da dívida constituída no âmbito do TCU, contados do trânsito em julgado do acórdão condenatório.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1508,7 +1518,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Agravo, Relator Ministro Jhonatan de Jesus)
 
-A autuação da tomada de contas especial interrompe o prazo de prescrição das pretensões punitiva e ressarcitória do TCU, pois configura ato voltado à apuração dos fatos, descaracterizando a inércia da Administração (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+A autuação da tomada de contas especial interrompe o prazo de prescrição das pretensões punitiva e ressarcitória do TCU, pois configura ato voltado à apuração dos fatos, descaracterizando a inércia da Administração (art. 5º, inciso II, da Resolução TCU 344/2022 ).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1518,7 +1528,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-Não caracteriza marco interruptivo da prescrição das pretensões punitiva e ressarcitória do TCU ato de investigação dos fatos que não contém medidas inequívocas de apuração de condutas individualmente descritas e imputadas ao responsável. 
+Não caracteriza marco interruptivo da prescrição das pretensões punitiva e ressarcitória do TCU ato de investigação dos fatos que não contém medidas inequívocas de apuração de condutas individualmente descritas e imputadas ao responsável.
 
 ## Boletim 453/2023
 
@@ -1550,13 +1560,13 @@ Considera-se ilegal ato de alteração que aumente o valor dos proventos ou bene
 
 (Tomada de Contas Especial, Relator Ministro Walton Alencar Rodrigues)
 
-A revelia do ente federado conduz ao julgamento do mérito de suas contas, afastando-se eventual possibilidade de concessão de novo e improrrogável prazo para que recolha o valor devido (art. 12, §§ 1º e 2º, da Lei 8.443/1992), tendo em vista: a gravidade da omissão em não responder a citação do TCU, incompatível com a boa-fé; a não percepção de resultado útil na adoção da medida preliminar, inconciliável com o princípio da razoável duração do processo (art. 5º, inciso LXXVIII, da Constituição Federal); além de constituir risco de fragilização da atuação do Tribunal, pela possibilidade de ocorrência de prescrição para os demais responsáveis para os quais o processo já está devidamente instruído. 
+A revelia do ente federado conduz ao julgamento do mérito de suas contas, afastando-se eventual possibilidade de concessão de novo e improrrogável prazo para que recolha o valor devido (art. 12, §§ 1º e 2º, da Lei 8.443/1992), tendo em vista: a gravidade da omissão em não responder a citação do TCU, incompatível com a boa-fé; a não percepção de resultado útil na adoção da medida preliminar, inconciliável com o princípio da razoável duração do processo (art. 5º, inciso LXXVIII, da Constituição Federal); além de constituir risco de fragilização da atuação do Tribunal, pela possibilidade de ocorrência de prescrição para os demais responsáveis para os quais o processo já está devidamente instruído.
 
 ### Acórdão 3137/2023 — Segunda Câmara
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-A retirada de processo da pauta de julgamento, em atendimento a pedido apresentado pelo responsável, interrompe a contagem do prazo de prescrição intercorrente (art. 8º, § 1°, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+A retirada de processo da pauta de julgamento, em atendimento a pedido apresentado pelo responsável, interrompe a contagem do prazo de prescrição intercorrente (art. 8º, § 1°, da Resolução TCU 344/2022 ).
 
 ## Boletim 444/2023
 
@@ -1564,7 +1574,7 @@ A retirada de processo da pauta de julgamento, em atendimento a pedido apresenta
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-Para fins de contagem do prazo prescricional, a data do conhecimento da irregularidade em fiscalizações (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) corresponde àquela na qual há o registro formal dos achados de auditoria, ou seja, a data de assinatura do respectivo relatório de fiscalização.
+Para fins de contagem do prazo prescricional, a data do conhecimento da irregularidade em fiscalizações (art. 4º, inciso IV, da Resolução TCU 344/2022 ) corresponde àquela na qual há o registro formal dos achados de auditoria, ou seja, a data de assinatura do respectivo relatório de fiscalização.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -1572,7 +1582,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Embargos de Declaração, Relator Ministro-Substituto Augusto Sherman)
 
-A aprovação da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>, que regulamenta, no âmbito do Tribunal, a prescrição para o exercício das pretensões punitiva e de ressarcimento, constitui fato superveniente que autoriza o exame de ofício da incidência da prescrição em sede de embargos de declaração, mesmo que essa questão já tenha sido expressamente analisada, sob a égide do entendimento anterior à resolução, na decisão embargada, por se tratar de matéria de ordem pública.
+A aprovação da Resolução TCU 344/2022 , que regulamenta, no âmbito do Tribunal, a prescrição para o exercício das pretensões punitiva e de ressarcimento, constitui fato superveniente que autoriza o exame de ofício da incidência da prescrição em sede de embargos de declaração, mesmo que essa questão já tenha sido expressamente analisada, sob a égide do entendimento anterior à resolução, na decisão embargada, por se tratar de matéria de ordem pública.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -1600,7 +1610,7 @@ Em processos que envolvam a análise de diversas irregularidades, o ato de apura
 
 (Recurso de Reconsideração, Relator Ministro Vital do Rêgo)
 
-Despacho declaratório de impedimento para relatar processo, com o consequente sorteio de novo relator, não interrompe o curso da prescrição (arts. 5º, § 3º, e 8º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Despacho declaratório de impedimento para relatar processo, com o consequente sorteio de novo relator, não interrompe o curso da prescrição (arts. 5º, § 3º, e 8º, § 1º, da Resolução TCU 344/2022 ).
 
 ### Acórdão 2151/2023 — Primeira Câmara
 
@@ -1612,7 +1622,7 @@ No caso de as datas suscitadas para avaliação da prescrição encontrarem-se p
 
 (Embargos de Declaração, Relator Ministro Jhonatan de Jesus)
 
-Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) constitui causa objetiva de interrupção do prazo prescricional, que atinge todos os possíveis responsáveis indistintamente, pois possui natureza geral, de sorte a possibilitar a identificação dos responsáveis. Contudo, a oitiva, a notificação, a citação ou a audiência (art. 5º, inciso I, do mencionado normativo) constituem causas de interrupção de natureza pessoal, com efeitos somente em relação ao responsável destinatário da comunicação do TCU.
+Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da Resolução TCU 344/2022 ) constitui causa objetiva de interrupção do prazo prescricional, que atinge todos os possíveis responsáveis indistintamente, pois possui natureza geral, de sorte a possibilitar a identificação dos responsáveis. Contudo, a oitiva, a notificação, a citação ou a audiência (art. 5º, inciso I, do mencionado normativo) constituem causas de interrupção de natureza pessoal, com efeitos somente em relação ao responsável destinatário da comunicação do TCU.
 
 ## Boletim 440/2023
 
@@ -1620,7 +1630,7 @@ Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-O marco inicial de contagem de prazo da prescrição intercorrente (art. 8º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) é a ocorrência do primeiro marco interruptivo da prescrição ordinária (art. 5º da resolução).
+O marco inicial de contagem de prazo da prescrição intercorrente (art. 8º da Resolução TCU 344/2022 ) é a ocorrência do primeiro marco interruptivo da prescrição ordinária (art. 5º da resolução).
 
 ## Boletim 438/2023
 
@@ -1628,7 +1638,7 @@ O marco inicial de contagem de prazo da prescrição intercorrente (art. 8º da 
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-Nas denúncias e representações apresentadas ao TCU, a data de início da contagem do prazo prescricional (art. 4º, inciso III, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) deve ser a do recebimento da documentação pelo protocolo do Tribunal, e não a data de autuação do respectivo processo.
+Nas denúncias e representações apresentadas ao TCU, a data de início da contagem do prazo prescricional (art. 4º, inciso III, da Resolução TCU 344/2022 ) deve ser a do recebimento da documentação pelo protocolo do Tribunal, e não a data de autuação do respectivo processo.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -1638,7 +1648,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Representação, Relator Ministro Vital do Rêgo)
 
-Para fins de aplicação da sanção de declaração de inidoneidade (art. 46 da Lei 8.443/1992), é cabível o sobrestamento da apreciação da responsabilidade de empresa celebrante de acordo de leniência abrangendo os mesmos fatos em apuração no TCU, até que haja manifestação dos órgãos públicos signatários do acordo quanto ao cumprimento ou descumprimento das obrigações pactuadas, ainda que nenhuma informação contida no ajuste tenha sido utilizada pelo TCU em sua atividade fiscalizatória. Em consequência do sobrestamento, deve ser suspensa a prescrição da pretensão punitiva do Tribunal (art. 7º, inciso V, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Para fins de aplicação da sanção de declaração de inidoneidade (art. 46 da Lei 8.443/1992), é cabível o sobrestamento da apreciação da responsabilidade de empresa celebrante de acordo de leniência abrangendo os mesmos fatos em apuração no TCU, até que haja manifestação dos órgãos públicos signatários do acordo quanto ao cumprimento ou descumprimento das obrigações pactuadas, ainda que nenhuma informação contida no ajuste tenha sido utilizada pelo TCU em sua atividade fiscalizatória. Em consequência do sobrestamento, deve ser suspensa a prescrição da pretensão punitiva do Tribunal (art. 7º, inciso V, da Resolução TCU 344/2022 ).
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1654,7 +1664,7 @@ O direito ao gozo da assistência pré-escolar surge com o atendimento aos requi
 
 (Embargos de Declaração, Relator Ministro Walton Alencar Rodrigues)
 
-A ocorrência de prescrição da pretensão punitiva ou ressarcitória do TCU, matéria de ordem pública, pode ser revista de ofício em sede de embargos de declaração, mesmo que já tenha sido devidamente enfrentada na decisão recorrida, se esta foi proferida anteriormente à edição da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>, que regulamentou a matéria no âmbito do Tribunal.
+A ocorrência de prescrição da pretensão punitiva ou ressarcitória do TCU, matéria de ordem pública, pode ser revista de ofício em sede de embargos de declaração, mesmo que já tenha sido devidamente enfrentada na decisão recorrida, se esta foi proferida anteriormente à edição da Resolução TCU 344/2022 , que regulamentou a matéria no âmbito do Tribunal.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1662,7 +1672,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-A ocorrência da prescrição, inclusive a intercorrente (art. 8º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), deve ser examinada nas fases interna e externa do processo de tomada de contas especial.
+A ocorrência da prescrição, inclusive a intercorrente (art. 8º da Resolução TCU 344/2022 ), deve ser examinada nas fases interna e externa do processo de tomada de contas especial.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1670,7 +1680,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-Não é causa de interrupção da prescrição a movimentação do processo entre unidades técnicas do TCU em razão de alterações em suas responsabilidades, pois não é ato que interfere de modo relevante no curso das apurações (art. 8º, §1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Não é causa de interrupção da prescrição a movimentação do processo entre unidades técnicas do TCU em razão de alterações em suas responsabilidades, pois não é ato que interfere de modo relevante no curso das apurações (art. 8º, §1º, da Resolução TCU 344/2022 ).
 
 ## Boletim 434/2023
 
@@ -1686,13 +1696,13 @@ No exercício do poder de polícia, despachos de mero expediente não interrompe
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-O envio de ofício solicitando informação ou documentação complementar ao responsável, sem evidência da efetiva notificação ou de manifestação formal nos autos em razão do expediente enviado, não interrompe a prescrição intercorrente (art. 8º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+O envio de ofício solicitando informação ou documentação complementar ao responsável, sem evidência da efetiva notificação ou de manifestação formal nos autos em razão do expediente enviado, não interrompe a prescrição intercorrente (art. 8º da Resolução TCU 344/2022 ).
 
 ### Acórdão 23/2023 — Segunda Câmara
 
 (Embargos de Declaração, Relator Ministro-Substituto Marcos Bemquerer)
 
-O fato de o responsável ter suscitado a ocorrência de prescrição apenas em sede de embargos de declaração não impede o TCU de examiná-la, uma vez que, por se tratar de matéria de ordem pública, a prescrição deve ser aferida em todos os processos em tramitação no TCU, à exceção daqueles já remetidos aos órgãos ou entidades competentes para cobrança judicial (art. 10 da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) ou para os quais já tenha ocorrido o trânsito em julgado no TCU até a data de publicação da mencionada resolução (art. 18).
+O fato de o responsável ter suscitado a ocorrência de prescrição apenas em sede de embargos de declaração não impede o TCU de examiná-la, uma vez que, por se tratar de matéria de ordem pública, a prescrição deve ser aferida em todos os processos em tramitação no TCU, à exceção daqueles já remetidos aos órgãos ou entidades competentes para cobrança judicial (art. 10 da Resolução TCU 344/2022 ) ou para os quais já tenha ocorrido o trânsito em julgado no TCU até a data de publicação da mencionada resolução (art. 18).
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1710,7 +1720,7 @@ Temas: Controle, Auditoria e Fiscalização, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Bruno Dantas)
 
-A troca de correspondências entre o órgão concedente e o Ministério Público sobre a situação da prestação de contas e a emissão de despachos de encaminhamento visando à realização de inspeção in loco e à análise das contas não são marcos interruptivos da prescrição, por serem atos de mero seguimento do curso das apurações (art. 5º, § 3º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+A troca de correspondências entre o órgão concedente e o Ministério Público sobre a situação da prestação de contas e a emissão de despachos de encaminhamento visando à realização de inspeção in loco e à análise das contas não são marcos interruptivos da prescrição, por serem atos de mero seguimento do curso das apurações (art. 5º, § 3º, da Resolução TCU 344/2022 ).
 
 ## Boletim 430/2023
 
@@ -1718,7 +1728,7 @@ A troca de correspondências entre o órgão concedente e o Ministério Público
 
 (Tomada de Contas Especial, Relator Ministro Walton Alencar Rodrigues)
 
-O transcurso de mais de dez anos entre o fato gerador da irregularidade e a notificação dos responsáveis pela autoridade administrativa competente representa prejuízo ao pleno exercício do direito ao contraditório e à ampla defesa e conduz ao arquivamento da tomada de contas especial, sem julgamento de mérito, por ausência de pressuposto de constituição e de desenvolvimento válido e regular do processo (art. 212 do Regimento Interno do TCU c/c o art. 6º, inciso II, da IN/TCU 71/2012), ainda que o Tribunal reconheça a não ocorrência da prescrição, nos termos estabelecidos pela <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>.
+O transcurso de mais de dez anos entre o fato gerador da irregularidade e a notificação dos responsáveis pela autoridade administrativa competente representa prejuízo ao pleno exercício do direito ao contraditório e à ampla defesa e conduz ao arquivamento da tomada de contas especial, sem julgamento de mérito, por ausência de pressuposto de constituição e de desenvolvimento válido e regular do processo (art. 212 do Regimento Interno do TCU c/c o art. 6º, inciso II, da IN/TCU 71/2012), ainda que o Tribunal reconheça a não ocorrência da prescrição, nos termos estabelecidos pela Resolução TCU 344/2022 .
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -1728,7 +1738,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-A prescrição da pretensão de ressarcimento e punitiva tem como marco inicial, quando há o dever de prestar contas, a data em que essas deveriam ser prestadas, em caso de omissão; ou a data de sua apresentação ao órgão competente para análise inicial (art. 4º, incisos I e II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>). Entretanto, ocorrendo fiscalização do TCU antes desses marcos, a contagem do prazo prescricional se inicia na data do conhecimento dos fatos pelo Tribunal (inciso IV do referido dispositivo), sujeitando-se, a partir daí, às causas interruptivas previstas no art. 5º da resolução.
+A prescrição da pretensão de ressarcimento e punitiva tem como marco inicial, quando há o dever de prestar contas, a data em que essas deveriam ser prestadas, em caso de omissão; ou a data de sua apresentação ao órgão competente para análise inicial (art. 4º, incisos I e II, da Resolução TCU 344/2022 ). Entretanto, ocorrendo fiscalização do TCU antes desses marcos, a contagem do prazo prescricional se inicia na data do conhecimento dos fatos pelo Tribunal (inciso IV do referido dispositivo), sujeitando-se, a partir daí, às causas interruptivas previstas no art. 5º da resolução.
 
 Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização.
 
@@ -1736,7 +1746,7 @@ Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-Para fins de contagem do prazo prescricional, a data do conhecimento da irregularidade pelo TCU em suas fiscalizações (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) corresponde àquela na qual há o registro dos achados de auditoria: a data em que for lavrado ou assinado o respectivo relatório de auditoria, relatório de fiscalização ou parecer da unidade técnica responsável, a partir da qual a irregularidade constará registrada nos autos.
+Para fins de contagem do prazo prescricional, a data do conhecimento da irregularidade pelo TCU em suas fiscalizações (art. 4º, inciso IV, da Resolução TCU 344/2022 ) corresponde àquela na qual há o registro dos achados de auditoria: a data em que for lavrado ou assinado o respectivo relatório de auditoria, relatório de fiscalização ou parecer da unidade técnica responsável, a partir da qual a irregularidade constará registrada nos autos.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -1744,7 +1754,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) constitui causa objetiva de interrupção do prazo prescricional, que atinge todos os possíveis responsáveis indistintamente, pois possui natureza geral, de sorte a possibilitar a identificação dos responsáveis. Contudo, a oitiva, a notificação, a citação ou a audiência (art. 5º, inciso I, do mencionado normativo) constituem causas de interrupção de natureza pessoal, com efeitos somente em relação ao responsável destinatário da comunicação do TCU. 
+Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da Resolução TCU 344/2022 ) constitui causa objetiva de interrupção do prazo prescricional, que atinge todos os possíveis responsáveis indistintamente, pois possui natureza geral, de sorte a possibilitar a identificação dos responsáveis. Contudo, a oitiva, a notificação, a citação ou a audiência (art. 5º, inciso I, do mencionado normativo) constituem causas de interrupção de natureza pessoal, com efeitos somente em relação ao responsável destinatário da comunicação do TCU.
 
 ## Boletim 428/2022
 
@@ -1752,7 +1762,7 @@ Ato inequívoco de apuração dos fatos (art. 5º, inciso II, da <ato_normativo_
 
 (Levantamento, Relator Ministro Benjamin Zymler)
 
-Na hipótese de pagamentos de valores superfaturados em contrato, o marco inicial da contagem do prazo prescricional é a data do último pagamento em benefício do contratado, tendo em vista a natureza continuada da irregularidade ensejadora do dano (art. 4º, inciso V, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Na hipótese de pagamentos de valores superfaturados em contrato, o marco inicial da contagem do prazo prescricional é a data do último pagamento em benefício do contratado, tendo em vista a natureza continuada da irregularidade ensejadora do dano (art. 4º, inciso V, da Resolução TCU 344/2022 ).
 
 Temas: Contratos.
 
@@ -1762,13 +1772,13 @@ Temas: Contratos.
 
 (Pedido de Reexame, Relator Ministro Bruno Dantas)
 
-A instrução de mérito da unidade técnica constitui ato inequívoco de apuração do fato (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), provocando a interrupção da contagem do prazo prescricional das pretensões punitiva e ressarcitória do TCU.
+A instrução de mérito da unidade técnica constitui ato inequívoco de apuração do fato (art. 5º, inciso II, da Resolução TCU 344/2022 ), provocando a interrupção da contagem do prazo prescricional das pretensões punitiva e ressarcitória do TCU.
 
 ### Acórdão 2509/2022 — Plenário
 
 (Pedido de Reexame, Relator Ministro Walton Alencar Rodrigues)
 
-Despacho de mero expediente comunicando a autuação de processo conexo não é marco interruptivo da prescrição intercorrente, por se tratar de ato que não interfere de modo relevante no curso das apurações, assemelhando-se à prestação de informações (art. 8º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>). 
+Despacho de mero expediente comunicando a autuação de processo conexo não é marco interruptivo da prescrição intercorrente, por se tratar de ato que não interfere de modo relevante no curso das apurações, assemelhando-se à prestação de informações (art. 8º, § 1º, da Resolução TCU 344/2022 ).
 
 ## Boletim 426/2022
 
@@ -1776,13 +1786,13 @@ Despacho de mero expediente comunicando a autuação de processo conexo não é 
 
 (Embargos de Declaração, Relator Ministro Antonio Anastasia)
 
-O reconhecimento da prescrição em relação a um dos responsáveis solidários não alcança os demais quando, relativamente a estes, já tenha ocorrido o trânsito em julgado da decisão condenatória previamente à edição da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> (art. 18).
+O reconhecimento da prescrição em relação a um dos responsáveis solidários não alcança os demais quando, relativamente a estes, já tenha ocorrido o trânsito em julgado da decisão condenatória previamente à edição da Resolução TCU 344/2022 (art. 18).
 
 ### Acórdão 7861/2022 — Primeira Câmara
 
 (Embargos de Declaração, Relator Ministro Vital do Rêgo)
 
-A prescrição pode ser interrompida mais de uma vez por causa que seja repetível no curso da tomada de contas especial, começando a fluir novo prazo a partir de então. Procedimentos adotados na fase interna da TCE também podem constituir hipóteses de interrupção do prazo prescricional, a exemplo de atos inequívocos de apuração do fato ou de tentativa de solução conciliatória (art. 5º, §§ 1º, 2º e 4º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+A prescrição pode ser interrompida mais de uma vez por causa que seja repetível no curso da tomada de contas especial, começando a fluir novo prazo a partir de então. Procedimentos adotados na fase interna da TCE também podem constituir hipóteses de interrupção do prazo prescricional, a exemplo de atos inequívocos de apuração do fato ou de tentativa de solução conciliatória (art. 5º, §§ 1º, 2º e 4º, da Resolução TCU 344/2022 ).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1792,13 +1802,13 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Embargos de Declaração, Relator Ministro Benjamin Zymler)
 
-O transcurso de mais de três anos sem a prática de ato que evidencie o andamento regular do processo ou que interfira de modo relevante no curso das apurações implica a incidência da prescrição intercorrente, que atinge as pretensões punitiva e ressarcitória do TCU (art. 1º, §1º, da Lei 9.873/1999 c/c art. 8º, caput e §1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+O transcurso de mais de três anos sem a prática de ato que evidencie o andamento regular do processo ou que interfira de modo relevante no curso das apurações implica a incidência da prescrição intercorrente, que atinge as pretensões punitiva e ressarcitória do TCU (art. 1º, §1º, da Lei 9.873/1999 c/c art. 8º, caput e §1º, da Resolução TCU 344/2022 ).
 
 ### Acórdão 7712/2022 — Primeira Câmara
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-A data de início da contagem do prazo prescricional na hipótese de recebimento de representação pelo TCU (art. 4º, inciso III, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) é a do protocolo da representação, e não a data de autuação do respectivo processo.
+A data de início da contagem do prazo prescricional na hipótese de recebimento de representação pelo TCU (art. 4º, inciso III, da Resolução TCU 344/2022 ) é a do protocolo da representação, e não a data de autuação do respectivo processo.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -1806,13 +1816,13 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro Antonio Anastasia)
 
-O transcurso de mais de cinco anos entre duas causas de interrupção da contagem do prazo prescricional implica a incidência da prescrição das pretensões punitiva e ressarcitória do TCU. Não interrompem a prescrição atos de instrução processual de mero seguimento do curso das apurações, como solicitação de cópia dos autos pelo responsável, requerimento de informações pelo Poder Judiciário e seu respectivo fornecimento (art. 5º, §§ 2° e 3º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+O transcurso de mais de cinco anos entre duas causas de interrupção da contagem do prazo prescricional implica a incidência da prescrição das pretensões punitiva e ressarcitória do TCU. Não interrompem a prescrição atos de instrução processual de mero seguimento do curso das apurações, como solicitação de cópia dos autos pelo responsável, requerimento de informações pelo Poder Judiciário e seu respectivo fornecimento (art. 5º, §§ 2° e 3º, da Resolução TCU 344/2022 ).
 
 ### Acórdão 6867/2022 — Segunda Câmara
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-A data de início da contagem do prazo prescricional na hipótese em que os fatos foram constatados em fiscalização do TCU (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) deve ser a da juntada do relatório de fiscalização ao processo. 
+A data de início da contagem do prazo prescricional na hipótese em que os fatos foram constatados em fiscalização do TCU (art. 4º, inciso IV, da Resolução TCU 344/2022 ) deve ser a da juntada do relatório de fiscalização ao processo.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -1846,7 +1856,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-O termo inicial para a contagem do prazo de prescrição da pretensão punitiva do TCU em se tratando da aplicação de recursos federais captados ao amparo da Lei 8.313/1991 (Lei Rouanet) é a data de cada captação, e não a data da entrega da prestação de contas. 
+O termo inicial para a contagem do prazo de prescrição da pretensão punitiva do TCU em se tratando da aplicação de recursos federais captados ao amparo da Lei 8.313/1991 (Lei Rouanet) é a data de cada captação, e não a data da entrega da prestação de contas.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1856,7 +1866,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A inobservância do prazo regulamentar para instauração de tomada de contas especial não gera nulidade processual, preclusão em benefício do responsável ou prescrição da pretensão punitiva do TCU. O prazo tem por objetivo atender ao princípio do custo-benefício do controle, permitindo que a autoridade responsável esgote as providências administrativas com vistas à reintegração dos recursos aos cofres públicos, a fim de evitar os custos envolvidos na instauração, processamento e julgamento da tomada de contas especial. 
+A inobservância do prazo regulamentar para instauração de tomada de contas especial não gera nulidade processual, preclusão em benefício do responsável ou prescrição da pretensão punitiva do TCU. O prazo tem por objetivo atender ao princípio do custo-benefício do controle, permitindo que a autoridade responsável esgote as providências administrativas com vistas à reintegração dos recursos aos cofres públicos, a fim de evitar os custos envolvidos na instauração, processamento e julgamento da tomada de contas especial.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -1882,7 +1892,7 @@ A prescrição da pretensão punitiva do TCU subordina-se ao prazo geral de pres
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-O termo inicial para a contagem do prazo de prescrição da pretensão punitiva do TCU em se tratando de pagamento fraudulento de benefícios remuneratórios de natureza continuada é a data do último pagamento indevidamente realizado, em analogia à regra do direito penal afeta ao crime permanente. 
+O termo inicial para a contagem do prazo de prescrição da pretensão punitiva do TCU em se tratando de pagamento fraudulento de benefícios remuneratórios de natureza continuada é a data do último pagamento indevidamente realizado, em analogia à regra do direito penal afeta ao crime permanente.
 
 ## Boletim 405/2022
 
@@ -1962,7 +1972,7 @@ Temas: Pessoal e Remuneração.
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-Quando o fato irregular, ensejador da sanção, tiver ocorrido menos de dez anos antes do início da vigência da Lei 10.406/2002 (novo Código Civil), 11/1/2003, o prazo para a prescrição da pretensão punitiva do TCU (dez anos) é contado a partir dessa data. 
+Quando o fato irregular, ensejador da sanção, tiver ocorrido menos de dez anos antes do início da vigência da Lei 10.406/2002 (novo Código Civil), 11/1/2003, o prazo para a prescrição da pretensão punitiva do TCU (dez anos) é contado a partir dessa data.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1998,7 +2008,7 @@ A prescrição da pretensão punitiva do TCU subordina-se ao prazo geral de pres
 
 (Tomada de Contas Especial, Relator Ministra Ana Arraes)
 
-Nos casos de não comprovação da regular aplicação de recursos repassados mediante convênios ou instrumentos similares, a data limite para entrega da prestação de contas final assinala o marco inicial da contagem do prazo de prescrição da pretensão punitiva do TCU. 
+Nos casos de não comprovação da regular aplicação de recursos repassados mediante convênios ou instrumentos similares, a data limite para entrega da prestação de contas final assinala o marco inicial da contagem do prazo de prescrição da pretensão punitiva do TCU.
 
 Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -2018,7 +2028,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-Quando o fato irregular, ensejador da sanção, tiver ocorrido menos de dez anos antes do início da vigência da Lei 10.406/2002 (novo Código Civil), 11/1/2003, o prazo de dez anos para a prescrição da pretensão punitiva do TCU é contado a partir dessa data (art. 2.028 da mesma lei), e não a partir do fato irregular. 
+Quando o fato irregular, ensejador da sanção, tiver ocorrido menos de dez anos antes do início da vigência da Lei 10.406/2002 (novo Código Civil), 11/1/2003, o prazo de dez anos para a prescrição da pretensão punitiva do TCU é contado a partir dessa data (art. 2.028 da mesma lei), e não a partir do fato irregular.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -2028,7 +2038,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Raimundo Carreiro)
 
-O reconhecimento da prescrição de ações de ressarcimento ao erário no julgamento do Recurso Extraordinário 669.069/MG (Repercussão Geral 666) não atinge os processos de controle externo, uma vez que a decisão do STF se aplica apenas a ações de reparação de danos à Fazenda Pública decorrente de ilícito civil, ou seja, circunscreve-se à prática de atos danosos ao erário que violem normas de Direito Privado. 
+O reconhecimento da prescrição de ações de ressarcimento ao erário no julgamento do Recurso Extraordinário 669.069/MG (Repercussão Geral 666) não atinge os processos de controle externo, uma vez que a decisão do STF se aplica apenas a ações de reparação de danos à Fazenda Pública decorrente de ilícito civil, ou seja, circunscreve-se à prática de atos danosos ao erário que violem normas de Direito Privado.
 
 Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização, Processo, Recursos e Sanções.
 
@@ -2048,7 +2058,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A nulidade da citação não implica a nulidade do despacho que ordenou sua realização, permanecendo válida, portanto, a causa de interrupção da prescrição. 
+A nulidade da citação não implica a nulidade do despacho que ordenou sua realização, permanecendo válida, portanto, a causa de interrupção da prescrição.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -2058,7 +2068,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-O reconhecimento da prescrição da pretensão punitiva do TCU atinge apenas as sanções previstas na Lei 8.443/1992, não constituindo impedimento para que contas sejam julgadas irregulares. Embora desse julgamento possa decorrer inelegibilidade, por força da LC 64/1990, esta não é pena, mas mero óbice ao exercício pleno da cidadania. 
+O reconhecimento da prescrição da pretensão punitiva do TCU atinge apenas as sanções previstas na Lei 8.443/1992, não constituindo impedimento para que contas sejam julgadas irregulares. Embora desse julgamento possa decorrer inelegibilidade, por força da LC 64/1990, esta não é pena, mas mero óbice ao exercício pleno da cidadania.
 
 ## Boletim 248/2019
 

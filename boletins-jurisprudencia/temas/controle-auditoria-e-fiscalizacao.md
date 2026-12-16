@@ -1,6 +1,24 @@
 # Controle, Auditoria e Fiscalização — Boletins de Jurisprudência do TCU (2019–2026)
 
-284 enunciados.
+286 enunciados.
+
+## Boletim 613/2026
+
+### Acórdão 3154/2026 — Plenário
+
+(Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
+
+Havendo recebimento de denúncia criminal relativa aos mesmos fatos do processo de controle externo, o prazo prescricional das pretensões punitiva e ressarcitória do TCU rege-se pela legislação penal (art. 3º da Resolução TCU 344/2022 ), observando-se: i) a pena máxima em abstrato cominada ao delito (art. 109 do Código Penal), quando não houver condenação definitiva; e ii) a pena concretamente aplicada (art. 110, § 1º, do Código Penal), quando houver condenação penal transitada em julgado.
+
+Temas: Prescrição e Prazos.
+
+### Acórdão 3156/2026 — Plenário
+
+(Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
+
+Não se conhece de recurso interposto em nome de responsável falecido quando o advogado subscritor da petição tem conhecimento do óbito e não há habilitação do espólio ou dos sucessores para regularizar a representação processual, pois a morte do outorgante extingue o mandato e a ciência do procurador afasta a ressalva legal relativa aos atos praticados pelo mandatário que desconhecia o falecimento (arts. 682, inciso II, e 689 do Código Civil).
+
+Temas: Licitações, Processo, Recursos e Sanções.
 
 ## Boletim 611/2026
 
@@ -26,7 +44,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Antonio Anastasia)
 
-Se o recebimento de denúncia na esfera criminal sobre os mesmos fatos ocorrer após o transcurso do prazo de prescrição das pretensões punitiva e ressarcitória do TCU, a legislação penal não se aplica ao exame prescricional no âmbito do Tribunal, uma vez que a modulação de prazos (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) incide apenas nos casos em que subsistam as pretensões do TCU, pois não há previsão no ordenamento jurídico que autorize reavivar pretensão que foi fulminada pela prescrição.
+Se o recebimento de denúncia na esfera criminal sobre os mesmos fatos ocorrer após o transcurso do prazo de prescrição das pretensões punitiva e ressarcitória do TCU, a legislação penal não se aplica ao exame prescricional no âmbito do Tribunal, uma vez que a modulação de prazos (art. 3º da Resolução TCU 344/2022 ) incide apenas nos casos em que subsistam as pretensões do TCU, pois não há previsão no ordenamento jurídico que autorize reavivar pretensão que foi fulminada pela prescrição.
 
 Temas: Prescrição e Prazos.
 
@@ -44,7 +62,7 @@ Os dirigentes de entidade fechada de previdência complementar patrocinada pelo 
 
 (Tomada de Contas Especial, Relator Ministro Rodrigo Pacheco)
 
-Acórdãos proferidos em processo de monitoramento autuado para verificar o cumprimento de determinação de instauração da tomada de contas especial, mediante os quais o TCU ordena a adoção de medidas para superar a inércia do ente instaurador e viabilizar a apuração dos fatos, possuem conteúdo material apto a interromper a prescrição das pretensões punitiva e ressarcitória do Tribunal (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Acórdãos proferidos em processo de monitoramento autuado para verificar o cumprimento de determinação de instauração da tomada de contas especial, mediante os quais o TCU ordena a adoção de medidas para superar a inércia do ente instaurador e viabilizar a apuração dos fatos, possuem conteúdo material apto a interromper a prescrição das pretensões punitiva e ressarcitória do Tribunal (art. 5º, inciso II, da Resolução TCU 344/2022 ).
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -62,7 +80,7 @@ Temas: Pessoal e Remuneração.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-No âmbito do TCU, diferentemente da disciplina do CPC (art. 1.026), os embargos de declaração suspendem o prazo para a interposição dos demais recursos, não havendo interrupção da contagem (art. 34, § 2º, da Lei 8.443/1992 c/c art. 287, § 3º, do Regimento Interno do TCU). As regras próprias e específicas do processo de controle externo prevalecem sobre as normas processuais comuns. 
+No âmbito do TCU, diferentemente da disciplina do CPC (art. 1.026), os embargos de declaração suspendem o prazo para a interposição dos demais recursos, não havendo interrupção da contagem (art. 34, § 2º, da Lei 8.443/1992 c/c art. 287, § 3º, do Regimento Interno do TCU). As regras próprias e específicas do processo de controle externo prevalecem sobre as normas processuais comuns.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -78,7 +96,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-Recebida denúncia na esfera criminal sobre os mesmos fatos objeto do processo de controle externo, o prazo prescricional previsto na legislação penal aplica-se a todos os agentes identificados pelo TCU como responsáveis por esses fatos, ainda que nem todos tenham sido denunciados, pois o art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> exige identidade entre os fatos apurados nas esferas penal e de controle externo, e não coincidência entre os denunciados criminalmente e os responsáveis perante o Tribunal.
+Recebida denúncia na esfera criminal sobre os mesmos fatos objeto do processo de controle externo, o prazo prescricional previsto na legislação penal aplica-se a todos os agentes identificados pelo TCU como responsáveis por esses fatos, ainda que nem todos tenham sido denunciados, pois o art. 3º da Resolução TCU 344/2022 exige identidade entre os fatos apurados nas esferas penal e de controle externo, e não coincidência entre os denunciados criminalmente e os responsáveis perante o Tribunal.
 
 Temas: Prescrição e Prazos.
 
@@ -88,7 +106,7 @@ Temas: Prescrição e Prazos.
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-Em caso de recebimento de denúncia na esfera penal sobre os mesmos fatos objeto do processo de controle externo, a prescrição das pretensões punitiva e ressarcitória do TCU, inclusive a intercorrente (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), regula-se pelo máximo da pena privativa de liberdade cominada ao crime (pena in abstracto), nos termos do art. 109 do Código Penal, independentemente do desfecho da ação penal, devendo, na hipótese de concurso de crimes, ser considerado o prazo da prescrição para aquele com maior pena prevista.
+Em caso de recebimento de denúncia na esfera penal sobre os mesmos fatos objeto do processo de controle externo, a prescrição das pretensões punitiva e ressarcitória do TCU, inclusive a intercorrente (art. 3º da Resolução TCU 344/2022 ), regula-se pelo máximo da pena privativa de liberdade cominada ao crime (pena in abstracto), nos termos do art. 109 do Código Penal, independentemente do desfecho da ação penal, devendo, na hipótese de concurso de crimes, ser considerado o prazo da prescrição para aquele com maior pena prevista.
 
 Temas: Prescrição e Prazos.
 
@@ -132,7 +150,7 @@ Temas: Licitações.
 
 (Representação, Relator Ministro Walton Alencar Rodrigues)
 
-Não se conhece de representação em que se verifica a busca por tutela de interesse predominantemente particular, pois cabe ao TCU limitar sua atuação aos casos em que o interesse público seja preponderante em relação a interesses privados. Eventuais perdas reclamadas por terceiros em razão de interesses privados devem ser questionadas judicialmente, foro adequado para pleitos dessa natureza. 
+Não se conhece de representação em que se verifica a busca por tutela de interesse predominantemente particular, pois cabe ao TCU limitar sua atuação aos casos em que o interesse público seja preponderante em relação a interesses privados. Eventuais perdas reclamadas por terceiros em razão de interesses privados devem ser questionadas judicialmente, foro adequado para pleitos dessa natureza.
 
 ## Boletim 593/2026
 
@@ -140,7 +158,7 @@ Não se conhece de representação em que se verifica a busca por tutela de inte
 
 (Representação, Relator Ministro Walton Alencar Rodrigues)
 
-Não se conhece de denúncia ou representação em que haja evidência da presença de interesses predominantemente privados perante a Administração Pública. Embora sempre exista interesse público na correção de atos administrativos praticados pelos jurisdicionados, cabe ao TCU limitar sua atuação aos casos em que o interesse público seja preponderante em relação aos interesses privados que possa vir a tutelar. 
+Não se conhece de denúncia ou representação em que haja evidência da presença de interesses predominantemente privados perante a Administração Pública. Embora sempre exista interesse público na correção de atos administrativos praticados pelos jurisdicionados, cabe ao TCU limitar sua atuação aos casos em que o interesse público seja preponderante em relação aos interesses privados que possa vir a tutelar.
 
 ## Boletim 589/2026
 
@@ -158,7 +176,7 @@ Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
 (Consulta, Relator Ministro Augusto Nardes)
 
-É possível conhecer como consulta demanda formulada ao TCU sob a denominação de solicitação do Congresso Nacional, encaminhada por presidente de comissão de suas casas, em que se requer esclarecimentos sobre a interpretação de dispositivo legal. 
+É possível conhecer como consulta demanda formulada ao TCU sob a denominação de solicitação do Congresso Nacional, encaminhada por presidente de comissão de suas casas, em que se requer esclarecimentos sobre a interpretação de dispositivo legal.
 
 ## Boletim 586/2026
 
@@ -182,7 +200,7 @@ A metodologia de cálculo da receita corrente líquida da União deve ser dispon
 
 (Representação, Relator Ministro Jorge Oliveira)
 
-A celebração de acordo de leniência, de colaboração premiada ou congêneres em outras instâncias de controle, mesmo quando as informações lá colhidas não forem utilizadas para a instrução de processo no âmbito do controle externo, pode ser considerada como circunstância atenuante para fins de responsabilização perante o TCU. O fato de o Tribunal não se subordinar a tais ajustes não impede que sejam considerados no contexto da análise de condutas irregulares, em observância à uniformidade e à coerência da atuação estatal. 
+A celebração de acordo de leniência, de colaboração premiada ou congêneres em outras instâncias de controle, mesmo quando as informações lá colhidas não forem utilizadas para a instrução de processo no âmbito do controle externo, pode ser considerada como circunstância atenuante para fins de responsabilização perante o TCU. O fato de o Tribunal não se subordinar a tais ajustes não impede que sejam considerados no contexto da análise de condutas irregulares, em observância à uniformidade e à coerência da atuação estatal.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -228,7 +246,7 @@ A IN TCU 81/2018, que dispõe sobre a fiscalização dos processos de desestatiz
 
 (Administrativo, Relator Ministro Jorge Oliveira)
 
-Nos processos de controle externo, o direito de acesso, de todo e qualquer cidadão, aos documentos ou às informações utilizados como fundamento da tomada de decisão será assegurado com a edição do respectivo acórdão ou despacho do relator com decisão de mérito (art. 7º, § 3º, da Lei 12.527/2011 c/c art. 4º, §§ 1º e 2º, da <ato_normativo_tcu tipo="Resolução" numero="249" ano="2012" >Resolução TCU 249/2012</ato_normativo_tcu>).
+Nos processos de controle externo, o direito de acesso, de todo e qualquer cidadão, aos documentos ou às informações utilizados como fundamento da tomada de decisão será assegurado com a edição do respectivo acórdão ou despacho do relator com decisão de mérito (art. 7º, § 3º, da Lei 12.527/2011 c/c art. 4º, §§ 1º e 2º, da Resolução TCU 249/2012 ).
 
 ## Boletim 576/2026
 
@@ -264,7 +282,7 @@ Temas: Licitações.
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-Em caso de recebimento de denúncia na esfera penal sobre os mesmos fatos objeto do processo de controle externo, a prescrição das pretensões punitiva e ressarcitória do TCU, inclusive a intercorrente (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), regula-se pelo máximo da pena privativa de liberdade cominada ao crime (pena in abstracto), nos termos do art. 109 do Código Penal, independentemente do desfecho da ação penal, devendo, na hipótese de concurso de crimes, ser considerado o prazo da prescrição para aquele com maior pena prevista.
+Em caso de recebimento de denúncia na esfera penal sobre os mesmos fatos objeto do processo de controle externo, a prescrição das pretensões punitiva e ressarcitória do TCU, inclusive a intercorrente (art. 3º da Resolução TCU 344/2022 ), regula-se pelo máximo da pena privativa de liberdade cominada ao crime (pena in abstracto), nos termos do art. 109 do Código Penal, independentemente do desfecho da ação penal, devendo, na hipótese de concurso de crimes, ser considerado o prazo da prescrição para aquele com maior pena prevista.
 
 Temas: Prescrição e Prazos.
 
@@ -282,13 +300,13 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Pedido de Reexame, Relator Ministro Augusto Nardes)
 
-A paridade contributiva prevista no art. 202, § 3º, da Constituição Federal e no art. 6º, § 1º, da LC 108/2001 contempla participantes e assistidos, incluídos os beneficiários. (ALTERA RESPOSTA A CONSULTA CONTIDA NO <acordao_decisao_tcu colegiado="Plenário" numero="169" ano="2005" >ACÓRDÃO 169/2005 - PLENÁRIO</acordao_decisao_tcu>)
+A paridade contributiva prevista no art. 202, § 3º, da Constituição Federal e no art. 6º, § 1º, da LC 108/2001 contempla participantes e assistidos, incluídos os beneficiários. (ALTERA RESPOSTA A CONSULTA CONTIDA NO ACÓRDÃO 169/2005 - PLENÁRIO )
 
 ### Acórdão 59/2026 — Primeira Câmara
 
 (Embargos de Declaração, Relator Ministro Walton Alencar Rodrigues)
 
-No âmbito do TCU, diferentemente da disciplina do CPC (art. 1.026), os embargos de declaração suspendem o prazo para a interposição dos demais recursos, não havendo interrupção da contagem (art. 34, § 2º, da Lei 8.443/1992 c/c art. 287, § 3º, do Regimento Interno do TCU). As regras próprias e específicas do processo de controle externo prevalecem sobre as normas processuais comuns. 
+No âmbito do TCU, diferentemente da disciplina do CPC (art. 1.026), os embargos de declaração suspendem o prazo para a interposição dos demais recursos, não havendo interrupção da contagem (art. 34, § 2º, da Lei 8.443/1992 c/c art. 287, § 3º, do Regimento Interno do TCU). As regras próprias e específicas do processo de controle externo prevalecem sobre as normas processuais comuns.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -306,7 +324,7 @@ No cálculo das cotas dos fundos de participação dos municípios (FPM) e dos e
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-É válida a citação por edital quando demonstrado que não foi possível localizar o responsável em nenhum dos endereços constantes das bases de dados disponíveis para consulta. 
+É válida a citação por edital quando demonstrado que não foi possível localizar o responsável em nenhum dos endereços constantes das bases de dados disponíveis para consulta.
 
 Temas: Licitações.
 
@@ -314,7 +332,7 @@ Temas: Licitações.
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-Quando constatado que os mesmos fatos em apuração em processo de controle externo foram recebidos mediante denúncia na esfera criminal como concurso de crimes, o prazo prescricional das pretensões punitiva e de ressarcimento no âmbito do TCU será aquele previsto na lei penal (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) para o crime com a maior pena.
+Quando constatado que os mesmos fatos em apuração em processo de controle externo foram recebidos mediante denúncia na esfera criminal como concurso de crimes, o prazo prescricional das pretensões punitiva e de ressarcimento no âmbito do TCU será aquele previsto na lei penal (art. 3º da Resolução TCU 344/2022 ) para o crime com a maior pena.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -324,7 +342,7 @@ Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
 (Aposentadoria, Relator Ministro Bruno Dantas)
 
-Na hipótese de alteração de ato de aposentadoria com vistas a averbação de tempo de serviço prestado por servidor público que exerceu, como celetista, no serviço público, atividades insalubres, penosas e perigosas, em período anterior à vigência da Lei 8.112/1990, o marco inicial de contagem da prescrição quinquenal do fundo de direito para a promoção de melhoria no ato de concessão (arts. 1º e 2º do Decreto 20.910/1932 c/c art. 110, inciso I, da Lei 8.112/1990) é 6/11/2006, data de publicação do <acordao_decisao_tcu colegiado="Plenário" numero="2008" ano="2006" >Acórdão 2.008/2006-Plenário</acordao_decisao_tcu>, por meio do qual o TCU, em sede de consulta, passou a reconhecer a possibilidade desse direito, e não a data de vigência do ato de aposentadoria inicial, pois somente a partir daquele precedente surgiu pretensão exercitável.
+Na hipótese de alteração de ato de aposentadoria com vistas a averbação de tempo de serviço prestado por servidor público que exerceu, como celetista, no serviço público, atividades insalubres, penosas e perigosas, em período anterior à vigência da Lei 8.112/1990, o marco inicial de contagem da prescrição quinquenal do fundo de direito para a promoção de melhoria no ato de concessão (arts. 1º e 2º do Decreto 20.910/1932 c/c art. 110, inciso I, da Lei 8.112/1990) é 6/11/2006, data de publicação do Acórdão 2.008/2006-Plenário , por meio do qual o TCU, em sede de consulta, passou a reconhecer a possibilidade desse direito, e não a data de vigência do ato de aposentadoria inicial, pois somente a partir daquele precedente surgiu pretensão exercitável.
 
 Temas: Pessoal e Remuneração, Prescrição e Prazos.
 
@@ -332,7 +350,7 @@ Temas: Pessoal e Remuneração, Prescrição e Prazos.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-Em caso de recebimento de denúncia na esfera penal sobre os mesmos fatos objeto do processo de controle externo, o prazo de prescrição das pretensões punitiva e de ressarcimento no âmbito do TCU é o previsto na lei penal (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), considerando-se o máximo da pena privativa de liberdade cominada ao crime (pena in abstracto), nos termos do art. 109 do Código Penal, não possuindo relevância a pena em concreto eventualmente aplicada. Havendo concurso de crimes, o prazo prescricional é o previsto na lei penal para o crime com a maior pena.
+Em caso de recebimento de denúncia na esfera penal sobre os mesmos fatos objeto do processo de controle externo, o prazo de prescrição das pretensões punitiva e de ressarcimento no âmbito do TCU é o previsto na lei penal (art. 3º da Resolução TCU 344/2022 ), considerando-se o máximo da pena privativa de liberdade cominada ao crime (pena in abstracto), nos termos do art. 109 do Código Penal, não possuindo relevância a pena em concreto eventualmente aplicada. Havendo concurso de crimes, o prazo prescricional é o previsto na lei penal para o crime com a maior pena.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -340,7 +358,7 @@ Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-Se o recebimento de denúncia na esfera criminal sobre os mesmos fatos ocorrer após o transcurso do prazo de prescrição das pretensões punitiva e ressarcitória do TCU, a legislação penal não se aplica ao exame prescricional no âmbito do Tribunal, uma vez que a modulação de prazos (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) incide apenas nos casos em que subsistam as pretensões do TCU, pois não há previsão no ordenamento jurídico que autorize reavivar pretensão que foi fulminada pela prescrição.
+Se o recebimento de denúncia na esfera criminal sobre os mesmos fatos ocorrer após o transcurso do prazo de prescrição das pretensões punitiva e ressarcitória do TCU, a legislação penal não se aplica ao exame prescricional no âmbito do Tribunal, uma vez que a modulação de prazos (art. 3º da Resolução TCU 344/2022 ) incide apenas nos casos em que subsistam as pretensões do TCU, pois não há previsão no ordenamento jurídico que autorize reavivar pretensão que foi fulminada pela prescrição.
 
 Temas: Prescrição e Prazos.
 
@@ -420,7 +438,7 @@ Temas: Pessoal e Remuneração.
 
 (Tomada de Contas Especial, Relator Ministro Bruno Dantas)
 
-Não cabe ao TCU apurar prejuízo ao erário decorrente de não pagamento ou pagamento a menor de tributo, cuja apuração, lançamento e fiscalização compete aos órgãos arrecadadores. 
+Não cabe ao TCU apurar prejuízo ao erário decorrente de não pagamento ou pagamento a menor de tributo, cuja apuração, lançamento e fiscalização compete aos órgãos arrecadadores.
 
 ## Boletim 551/2025
 
@@ -446,7 +464,7 @@ Temas: Licitações.
 
 (Acompanhamento, Relator Ministro Walton Alencar Rodrigues)
 
-Os recursos de fomento ao desporto, oriundos do produto da arrecadação de loteria de prognósticos numéricos e transferidos às secretarias de esporte ou órgãos equivalentes dos estados e do Distrito Federal (Lei 13.756/2018), devem ser depositados em conta bancária específica, de natureza pública, aberta para recebimento e gestão desses recursos, com o CNPJ do órgão estadual ou distrital de representação do esporte beneficiário, a fim de possibilitar a sua supervisão. 
+Os recursos de fomento ao desporto, oriundos do produto da arrecadação de loteria de prognósticos numéricos e transferidos às secretarias de esporte ou órgãos equivalentes dos estados e do Distrito Federal (Lei 13.756/2018), devem ser depositados em conta bancária específica, de natureza pública, aberta para recebimento e gestão desses recursos, com o CNPJ do órgão estadual ou distrital de representação do esporte beneficiário, a fim de possibilitar a sua supervisão.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -498,7 +516,7 @@ Temas: Pessoal e Remuneração.
 
 (Embargos de Declaração, Relator Ministro Bruno Dantas)
 
-No caso de inadimplência no dever de prestar contas, o termo inicial para a contagem do prazo prescricional deve ser o dia seguinte à data de vencimento da obrigação de prestá-las (art. 4º, inciso I, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), ainda que tenha sido constatada irregularidade em fiscalização realizada anteriormente. O marco estabelecido no inciso IV do mencionado dispositivo (data do conhecimento da irregularidade ou do dano) tem aplicação primordial em atos administrativos não sujeitos a prestação de contas.
+No caso de inadimplência no dever de prestar contas, o termo inicial para a contagem do prazo prescricional deve ser o dia seguinte à data de vencimento da obrigação de prestá-las (art. 4º, inciso I, da Resolução TCU 344/2022 ), ainda que tenha sido constatada irregularidade em fiscalização realizada anteriormente. O marco estabelecido no inciso IV do mencionado dispositivo (data do conhecimento da irregularidade ou do dano) tem aplicação primordial em atos administrativos não sujeitos a prestação de contas.
 
 Temas: Prescrição e Prazos.
 
@@ -506,7 +524,7 @@ Temas: Prescrição e Prazos.
 
 (Recurso de Reconsideração, Relator Ministro Aroldo Cedraz)
 
-O fiscal de contrato designado, diante da sobrecarga de trabalho para exercer adequadamente suas competências, em razão de elevado número de contratos já sob sua fiscalização, deve comunicar a situação a seus superiores, para adoção das medidas pertinentes, sob risco de vir a responder por eventual prejuízo causado ao erário. 
+O fiscal de contrato designado, diante da sobrecarga de trabalho para exercer adequadamente suas competências, em razão de elevado número de contratos já sob sua fiscalização, deve comunicar a situação a seus superiores, para adoção das medidas pertinentes, sob risco de vir a responder por eventual prejuízo causado ao erário.
 
 Temas: Contratos.
 
@@ -516,7 +534,7 @@ Temas: Contratos.
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-O TCU pronuncia-se apenas com base nas provas documentais, não se admitindo a produção de prova testemunhal ou o interrogatório das partes. No processo de controle externo, diversamente do que ocorre no processo civil ou no processo penal, não há audiência de instrução e julgamento assegurando a manifestação oral das partes no processo, tampouco há fase de interrogatório ou possibilidade de se apresentar alegações finais, dada a ausência de previsão legal nesse sentido. 
+O TCU pronuncia-se apenas com base nas provas documentais, não se admitindo a produção de prova testemunhal ou o interrogatório das partes. No processo de controle externo, diversamente do que ocorre no processo civil ou no processo penal, não há audiência de instrução e julgamento assegurando a manifestação oral das partes no processo, tampouco há fase de interrogatório ou possibilidade de se apresentar alegações finais, dada a ausência de previsão legal nesse sentido.
 
 ## Boletim 539/2025
 
@@ -560,7 +578,7 @@ Temas: Contratos, Pessoal e Remuneração.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-O sobrestamento de processo por iniciativa do TCU, com vistas a aguardar o desfecho de ação judicial relativa a fato coincidente ou conexo àquele em apuração no processo de controle externo, não é causa suspensiva da contagem do prazo prescricional, por não constituir fato alheio à vontade do Tribunal (art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+O sobrestamento de processo por iniciativa do TCU, com vistas a aguardar o desfecho de ação judicial relativa a fato coincidente ou conexo àquele em apuração no processo de controle externo, não é causa suspensiva da contagem do prazo prescricional, por não constituir fato alheio à vontade do Tribunal (art. 7º, inciso II, da Resolução TCU 344/2022 ).
 
 Temas: Prescrição e Prazos.
 
@@ -574,7 +592,7 @@ Não se impõe ao gestor o dever de fiscalizar todo e qualquer ato praticado pel
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A prescrição das pretensões de ressarcimento e punitiva tem como marco inicial, quando há o dever de prestar contas, a data em que estas deveriam ser prestadas, em caso de omissão, ou a data de sua apresentação ao órgão competente para análise inicial (art. 4º, incisos I e II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>). Entretanto, no caso de fiscalização realizada pelo órgão de controle interno antes desses marcos, a contagem do prazo prescricional se inicia na data do conhecimento do fato (inciso IV do referido dispositivo), sujeitando-se, a partir daí, às causas interruptivas previstas no art. 5º da resolução.
+A prescrição das pretensões de ressarcimento e punitiva tem como marco inicial, quando há o dever de prestar contas, a data em que estas deveriam ser prestadas, em caso de omissão, ou a data de sua apresentação ao órgão competente para análise inicial (art. 4º, incisos I e II, da Resolução TCU 344/2022 ). Entretanto, no caso de fiscalização realizada pelo órgão de controle interno antes desses marcos, a contagem do prazo prescricional se inicia na data do conhecimento do fato (inciso IV do referido dispositivo), sujeitando-se, a partir daí, às causas interruptivas previstas no art. 5º da resolução.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -618,7 +636,7 @@ Temas: Licitações, Contratos.
 
 (Recurso de Revisão, Relator Ministro Bruno Dantas)
 
-No caso de omissão no dever de prestar contas, o termo inicial para a contagem do prazo prescricional deve ser a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), ainda que tenha sido constatada irregularidade em fiscalização realizada anteriormente. O marco estabelecido no inciso IV do mencionado dispositivo (data do conhecimento da irregularidade ou do dano) tem aplicação primordial em atos administrativos não sujeitos a prestação de contas.
+No caso de omissão no dever de prestar contas, o termo inicial para a contagem do prazo prescricional deve ser a data em que as contas deveriam ter sido prestadas (art. 4º, inciso I, da Resolução TCU 344/2022 ), ainda que tenha sido constatada irregularidade em fiscalização realizada anteriormente. O marco estabelecido no inciso IV do mencionado dispositivo (data do conhecimento da irregularidade ou do dano) tem aplicação primordial em atos administrativos não sujeitos a prestação de contas.
 
 Temas: Prescrição e Prazos.
 
@@ -626,7 +644,7 @@ Temas: Prescrição e Prazos.
 
 (Aposentadoria, Relator Ministro Walton Alencar Rodrigues)
 
-Caso haja mudança de entendimento do TCU, fixado em caráter normativo por meio de resposta a consulta (art. 1º, § 2º, da Lei 8.443/1992), o marco inicial de contagem da prescrição quinquenal do fundo de direito para a promoção de melhorias em atos de pessoal (arts. 1º e 2º do Decreto 20.910/1932 c/c art. 110, inciso I, da Lei 8.112/1990), motivadas pela alteração de entendimento, é a data dessa decisão, e não a da concessão inicial. 
+Caso haja mudança de entendimento do TCU, fixado em caráter normativo por meio de resposta a consulta (art. 1º, § 2º, da Lei 8.443/1992), o marco inicial de contagem da prescrição quinquenal do fundo de direito para a promoção de melhorias em atos de pessoal (arts. 1º e 2º do Decreto 20.910/1932 c/c art. 110, inciso I, da Lei 8.112/1990), motivadas pela alteração de entendimento, é a data dessa decisão, e não a da concessão inicial.
 
 Temas: Prescrição e Prazos.
 
@@ -644,7 +662,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Instaurada a tomada de contas especial, o Tribunal deve julgar o seu mérito ainda que a análise dos documentos e das provas levadas aos autos demonstrem a inexistência de débito ou a ausência de responsabilidade dos gestores, de modo a garantir a devida apreciação do processo e a transparência sobre os atos administrativos, não sendo cabível arquivá-la com base em ausência de pressuposto de desenvolvimento válido e regular do processo (art. 212 do Regimento Interno do TCU). A análise dos requisitos para a instauração de processo de controle externo não deve ser confundida com a apreciação do mérito do caso. 
+Instaurada a tomada de contas especial, o Tribunal deve julgar o seu mérito ainda que a análise dos documentos e das provas levadas aos autos demonstrem a inexistência de débito ou a ausência de responsabilidade dos gestores, de modo a garantir a devida apreciação do processo e a transparência sobre os atos administrativos, não sendo cabível arquivá-la com base em ausência de pressuposto de desenvolvimento válido e regular do processo (art. 212 do Regimento Interno do TCU). A análise dos requisitos para a instauração de processo de controle externo não deve ser confundida com a apreciação do mérito do caso.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -688,13 +706,13 @@ Temas: Processo, Recursos e Sanções.
 
 (Administrativo, Relator Ministro Bruno Dantas)
 
-Nos processos de controle externo, o direito de acesso aos documentos ou às informações utilizados como fundamento da tomada de decisão e do ato administrativo será assegurado com a edição do respectivo acórdão ou despacho do relator com decisão de mérito (art. 7º, § 3º, da Lei 12.527/2011 c/c art. 4º, § 8º, da <ato_normativo_tcu tipo="Resolução" numero="249" ano="2012" >Resolução TCU 249/2012</ato_normativo_tcu>).
+Nos processos de controle externo, o direito de acesso aos documentos ou às informações utilizados como fundamento da tomada de decisão e do ato administrativo será assegurado com a edição do respectivo acórdão ou despacho do relator com decisão de mérito (art. 7º, § 3º, da Lei 12.527/2011 c/c art. 4º, § 8º, da Resolução TCU 249/2012 ).
 
 ### Acórdão 77/2025 — Plenário
 
 (Recurso de Revisão, Relator Ministro Antonio Anastasia)
 
-O termo inicial para contagem do prazo de prescrição das pretensões punitiva e de ressarcimento do TCU, quando a irregularidade é constatada em auditorias (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), corresponde à data de assinatura do respectivo relatório, e não à data do acórdão que aprecia o processo de fiscalização.
+O termo inicial para contagem do prazo de prescrição das pretensões punitiva e de ressarcimento do TCU, quando a irregularidade é constatada em auditorias (art. 4º, inciso IV, da Resolução TCU 344/2022 ), corresponde à data de assinatura do respectivo relatório, e não à data do acórdão que aprecia o processo de fiscalização.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -712,7 +730,7 @@ Temas: Orçamento, Finanças e Repasses, Saúde, Processo, Recursos e Sanções.
 
 (Representação, Relator Ministro-Substituto Marcos Bemquerer)
 
-A adesão a ata de registro de preços deve ser justificada pelo órgão não participante mediante detalhamento das necessidades que pretende suprir por meio do contrato e demonstração da sua compatibilidade com o objeto discriminado na ata, não servindo a esse propósito a mera reprodução, parcial ou integral, do plano de trabalho do órgão gerenciador. A comprovação da vantagem da adesão deve estar evidenciada pelo confronto entre os preços unitários dos bens e serviços constantes da ata de registro de preços e referenciais válidos de mercado, a serem obtidos nos termos do art. 23 da Lei 14.133/2021 e do art. 5º da IN Seges/ME 65/2021, que estabelecem, prioritariamente, a realização de consultas a painel de preços da Administração Pública e a contratações similares de outros entes públicos. 
+A adesão a ata de registro de preços deve ser justificada pelo órgão não participante mediante detalhamento das necessidades que pretende suprir por meio do contrato e demonstração da sua compatibilidade com o objeto discriminado na ata, não servindo a esse propósito a mera reprodução, parcial ou integral, do plano de trabalho do órgão gerenciador. A comprovação da vantagem da adesão deve estar evidenciada pelo confronto entre os preços unitários dos bens e serviços constantes da ata de registro de preços e referenciais válidos de mercado, a serem obtidos nos termos do art. 23 da Lei 14.133/2021 e do art. 5º da IN Seges/ME 65/2021, que estabelecem, prioritariamente, a realização de consultas a painel de preços da Administração Pública e a contratações similares de outros entes públicos.
 
 Temas: Licitações, Contratos.
 
@@ -722,7 +740,7 @@ Temas: Licitações, Contratos.
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-Nos casos em que há o dever de prestar contas, o termo inicial para a contagem do prazo prescricional deve ser a data da apresentação das contas (art. 4º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), ainda que tenha sido constatada irregularidade em fiscalização realizada anteriormente. O marco estabelecido no inciso IV do mencionado dispositivo (data do conhecimento da irregularidade ou do dano) tem aplicação primordial em atos administrativos não sujeitos à prestação de contas. 
+Nos casos em que há o dever de prestar contas, o termo inicial para a contagem do prazo prescricional deve ser a data da apresentação das contas (art. 4º, inciso II, da Resolução TCU 344/2022 ), ainda que tenha sido constatada irregularidade em fiscalização realizada anteriormente. O marco estabelecido no inciso IV do mencionado dispositivo (data do conhecimento da irregularidade ou do dano) tem aplicação primordial em atos administrativos não sujeitos à prestação de contas.
 
 Temas: Prescrição e Prazos.
 
@@ -740,9 +758,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 ### Acórdão 1930/2024 — Plenário
 
-(None, Relator None)
-
-Não há amparo legal para o cômputo do tempo militar federal, estadual ou distrital nas remunerações de contribuição e/ou no fator de conversão do benefício especial previsto na Lei 12.618/2012. (ALTERA RESPOSTA A CONSULTA CONTIDA NO <acordao_decisao_tcu colegiado="Plenário" numero="965" ano="2024" >ACÓRDÃO 965/2024-PLENÁRIO</acordao_decisao_tcu>)
+Não há amparo legal para o cômputo do tempo militar federal, estadual ou distrital nas remunerações de contribuição e/ou no fator de conversão do benefício especial previsto na Lei 12.618/2012. (ALTERA RESPOSTA A CONSULTA CONTIDA NO ACÓRDÃO 965/2024-PLENÁRIO )
 
 ## Boletim 511/2024
 
@@ -750,7 +766,7 @@ Não há amparo legal para o cômputo do tempo militar federal, estadual ou dist
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-Se o recebimento de denúncia na esfera criminal sobre os mesmos fatos ocorrer após o transcurso do prazo de prescrição das pretensões punitiva e ressarcitória do TCU, a legislação penal não se aplica ao exame prescricional no âmbito do Tribunal, uma vez que a modulação de prazos (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) incide apenas nos casos em que subsistam as pretensões do TCU, pois não há previsão no ordenamento jurídico que autorize reavivar pretensão que foi fulminada pela prescrição.
+Se o recebimento de denúncia na esfera criminal sobre os mesmos fatos ocorrer após o transcurso do prazo de prescrição das pretensões punitiva e ressarcitória do TCU, a legislação penal não se aplica ao exame prescricional no âmbito do Tribunal, uma vez que a modulação de prazos (art. 3º da Resolução TCU 344/2022 ) incide apenas nos casos em que subsistam as pretensões do TCU, pois não há previsão no ordenamento jurídico que autorize reavivar pretensão que foi fulminada pela prescrição.
 
 Temas: Prescrição e Prazos.
 
@@ -824,7 +840,7 @@ Temas: Contratos, Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
 (Recurso de Reconsideração, Relator Ministro Aroldo Cedraz)
 
-Quando constatado que os mesmos fatos em apuração em processo de controle externo foram recebidos mediante denúncia na esfera criminal como concurso de crimes, o prazo prescricional das pretensões punitiva e de ressarcimento no âmbito do TCU será aquele previsto na lei penal (art. 3º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) para o crime com a maior pena. 
+Quando constatado que os mesmos fatos em apuração em processo de controle externo foram recebidos mediante denúncia na esfera criminal como concurso de crimes, o prazo prescricional das pretensões punitiva e de ressarcimento no âmbito do TCU será aquele previsto na lei penal (art. 3º da Resolução TCU 344/2022 ) para o crime com a maior pena.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -840,9 +856,7 @@ Temas: Pessoal e Remuneração.
 
 ### Acórdão 965/2024 — Plenário
 
-(None, Relator None)
-
-O tempo militar federal, estadual e distrital pode ser incluído nas remunerações de contribuição e/ou no fator de conversão do benefício especial previstos no art. 3º, §§ 1º e 3º, da Lei 12.618/2012, conforme as disposições do art. 22 da mesma lei, c/c os arts. 201, § 9º-A, da Constituição Federal, 26, caput, da EC 103/2019 e 100 da Lei 8.112/1990. (RESPOSTA A CONSULTA ALTERADA, VIDE <acordao_decisao_tcu colegiado="Plenário" numero="1930" ano="2024" >ACÓRDÃO 1930/2024-PLENÁRIO</acordao_decisao_tcu>)
+O tempo militar federal, estadual e distrital pode ser incluído nas remunerações de contribuição e/ou no fator de conversão do benefício especial previstos no art. 3º, §§ 1º e 3º, da Lei 12.618/2012, conforme as disposições do art. 22 da mesma lei, c/c os arts. 201, § 9º-A, da Constituição Federal, 26, caput, da EC 103/2019 e 100 da Lei 8.112/1990. (RESPOSTA A CONSULTA ALTERADA, VIDE ACÓRDÃO 1930/2024-PLENÁRIO )
 
 ### Acórdão 3713/2024 — Primeira Câmara
 
@@ -868,7 +882,7 @@ Temas: Prescrição e Prazos.
 
 (Representação, Relator Ministro-Substituto Marcos Bemquerer)
 
-As confederações e federações patronais sindicais não estão obrigadas a prestar contas aos serviços sociais autônomos quanto aos repasses de recursos oriundos de contribuições compulsórias dos empregadores sobre a folha de salários (art. 240 da Constituição Federal), tendo em vista a inexistência de lei específica sobre tal obrigatoriedade, não constituindo tal fato, entretanto, óbice à atuação do TCU no exercício do controle externo sobre recursos de natureza parafiscal, bem como na avaliação das exigências de transparência e de cumprimento dos limites legais para tais repasses. 
+As confederações e federações patronais sindicais não estão obrigadas a prestar contas aos serviços sociais autônomos quanto aos repasses de recursos oriundos de contribuições compulsórias dos empregadores sobre a folha de salários (art. 240 da Constituição Federal), tendo em vista a inexistência de lei específica sobre tal obrigatoriedade, não constituindo tal fato, entretanto, óbice à atuação do TCU no exercício do controle externo sobre recursos de natureza parafiscal, bem como na avaliação das exigências de transparência e de cumprimento dos limites legais para tais repasses.
 
 Temas: Orçamento, Finanças e Repasses, Processo, Recursos e Sanções.
 
@@ -912,7 +926,7 @@ Embora seja legal a incorporação de quintos em razão do exercício de funçã
 
 (Embargos de Declaração, Relator Ministro Antonio Anastasia)
 
-O processo de controle externo, disciplinado pela Lei 8.443/1992 e pelo Regimento Interno do TCU, não prevê a produção de prova pericial, cabendo ao responsável trazer aos autos os elementos que entender necessários para sua defesa, inclusive laudos periciais, o que prescinde de autorização do Tribunal. 
+O processo de controle externo, disciplinado pela Lei 8.443/1992 e pelo Regimento Interno do TCU, não prevê a produção de prova pericial, cabendo ao responsável trazer aos autos os elementos que entender necessários para sua defesa, inclusive laudos periciais, o que prescinde de autorização do Tribunal.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -932,13 +946,11 @@ Temas: Prescrição e Prazos.
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-Em representação originada de fiscalização realizada pela CGU, o termo inicial para contagem do prazo prescricional deve ser a data em que foi produzido o relatório de fiscalização pelo órgão de controle interno (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), e não a data de recebimento da representação pelo TCU (art. 4º, inciso III, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Em representação originada de fiscalização realizada pela CGU, o termo inicial para contagem do prazo prescricional deve ser a data em que foi produzido o relatório de fiscalização pelo órgão de controle interno (art. 4º, inciso IV, da Resolução TCU 344/2022 ), e não a data de recebimento da representação pelo TCU (art. 4º, inciso III, da Resolução TCU 344/2022 ).
 
 Temas: Prescrição e Prazos.
 
 ### Acórdão 2719/2023 — Plenário
-
-(None, Relator None)
 
 Não cabe a responsabilização de prefeito por irregularidade que só poderia ser detectada mediante exame detalhado de atos operacionais de competência de setores administrativos do município. A teoria da culpa pela má escolha (in eligendo) ou pela ausência de fiscalização (in vigilando) não impõe ao prefeito o dever de fiscalizar todo e qualquer ato praticado pelos gestores municipais, sendo imprescindível, para a definição das responsabilidades, a análise das situações de fato que envolvem o caso concreto.
 
@@ -948,7 +960,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Revisão, Relator Ministro Aroldo Cedraz)
 
-A interposição do recurso de revisão previsto no art. 35 da Lei 8.443/1992 dá origem a novo processo de controle externo para fins de incidência dos prazos prescricionais (art. 9º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), sendo que, só no âmbito deste, a prescrição das pretensões punitiva e ressarcitória do TCU é aferida. O marco inicial para a contagem do prazo de prescrição é a data da interposição do recurso de revisão.
+A interposição do recurso de revisão previsto no art. 35 da Lei 8.443/1992 dá origem a novo processo de controle externo para fins de incidência dos prazos prescricionais (art. 9º da Resolução TCU 344/2022 ), sendo que, só no âmbito deste, a prescrição das pretensões punitiva e ressarcitória do TCU é aferida. O marco inicial para a contagem do prazo de prescrição é a data da interposição do recurso de revisão.
 
 Temas: Prescrição e Prazos, Processo, Recursos e Sanções.
 
@@ -956,7 +968,7 @@ Temas: Prescrição e Prazos, Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-Nas denúncias apresentadas ao TCU, o marco inicial da contagem do prazo prescricional (art. 4º, inciso III, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) deve ser a data de autuação do processo, e não a data do despacho do relator por meio do qual este conhece da denúncia.
+Nas denúncias apresentadas ao TCU, o marco inicial da contagem do prazo prescricional (art. 4º, inciso III, da Resolução TCU 344/2022 ) deve ser a data de autuação do processo, e não a data do despacho do relator por meio do qual este conhece da denúncia.
 
 Temas: Prescrição e Prazos.
 
@@ -964,7 +976,7 @@ Temas: Prescrição e Prazos.
 
 (Agravo, Relator Ministro Antonio Anastasia)
 
-Nos casos em que há o dever de prestar contas, o termo inicial para a contagem do prazo prescricional deve ser a data da prestação das contas (art. 4º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), ainda que tenha sido constatada irregularidade em fiscalização realizada anteriormente. Nesse caso, não é aplicável o termo inicial previsto no inciso IV do mencionado dispositivo, pois até o momento da prestação de contas é facultado ao responsável corrigir eventuais falhas constatadas.
+Nos casos em que há o dever de prestar contas, o termo inicial para a contagem do prazo prescricional deve ser a data da prestação das contas (art. 4º, inciso II, da Resolução TCU 344/2022 ), ainda que tenha sido constatada irregularidade em fiscalização realizada anteriormente. Nesse caso, não é aplicável o termo inicial previsto no inciso IV do mencionado dispositivo, pois até o momento da prestação de contas é facultado ao responsável corrigir eventuais falhas constatadas.
 
 Temas: Prescrição e Prazos.
 
@@ -974,7 +986,7 @@ Temas: Prescrição e Prazos.
 
 (Embargos de Declaração, Relator Ministro Benjamin Zymler)
 
-Os administradores da Eletrobras com poderes societários advindos da parcela de ações detidas pela União, ou os representantes da União da assembleia-geral, ou, ainda, aqueles que tenham o poder de indicar os interesses da União a serem levados em assembleia-geral podem ser sancionados pelo TCU, com base nos artigos 58 ou 60 da Lei 8.443/1992, em face de condutas omissivas ou comissivas irregulares praticadas em revelia aos seus deveres fiduciários estabelecidos na Lei 6.404/1976, redundando em ato de gestão ruinosa ou de liberalidade às custas da companhia, podendo, ademais, no caso de atos praticados anteriormente à privatização da empresa, terem suas contas julgadas irregulares. Exclui-se a responsabilidade dos representantes da União na assembleia-geral, no exercício do seu poder de representação, quando atuarem nos limites das demandas e informações transmitidas pelo Ministério da Fazenda, salvo em caso de ordem manifestamente ilegal, nos termos do art. 116, inciso IV, da Lei 8.112/1990, c/c arts. 1º, inciso V, e 10, inciso V, alínea a, do Decreto-Lei 147/1967 e art. 20, inciso IX, alínea d, do Anexo I do Decreto 11.344/2023, bem como com os arts. 1º a 5º e 7º do Decreto 89.309/1984. (ALTERA ENTENDIMENTO DO <acordao_decisao_tcu colegiado="Plenário" numero="1134" ano="2023" >ACÓRDÃO 1134/2023-PLENÁRIO</acordao_decisao_tcu>)
+Os administradores da Eletrobras com poderes societários advindos da parcela de ações detidas pela União, ou os representantes da União da assembleia-geral, ou, ainda, aqueles que tenham o poder de indicar os interesses da União a serem levados em assembleia-geral podem ser sancionados pelo TCU, com base nos artigos 58 ou 60 da Lei 8.443/1992, em face de condutas omissivas ou comissivas irregulares praticadas em revelia aos seus deveres fiduciários estabelecidos na Lei 6.404/1976, redundando em ato de gestão ruinosa ou de liberalidade às custas da companhia, podendo, ademais, no caso de atos praticados anteriormente à privatização da empresa, terem suas contas julgadas irregulares. Exclui-se a responsabilidade dos representantes da União na assembleia-geral, no exercício do seu poder de representação, quando atuarem nos limites das demandas e informações transmitidas pelo Ministério da Fazenda, salvo em caso de ordem manifestamente ilegal, nos termos do art. 116, inciso IV, da Lei 8.112/1990, c/c arts. 1º, inciso V, e 10, inciso V, alínea a, do Decreto-Lei 147/1967 e art. 20, inciso IX, alínea d, do Anexo I do Decreto 11.344/2023, bem como com os arts. 1º a 5º e 7º do Decreto 89.309/1984. (ALTERA ENTENDIMENTO DO ACÓRDÃO 1134/2023-PLENÁRIO )
 
 ## Boletim 472/2023
 
@@ -990,7 +1002,7 @@ Temas: Prescrição e Prazos.
 
 (Monitoramento, Relator Ministro-Substituto Marcos Bemquerer)
 
-A <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> não deve ter os seus parâmetros usados como justificativa para o arquivamento de processos de tomada de contas especial no âmbito do concedente, pois essa norma é de aplicação interna aos processos de controle externo em andamento no TCU. Contudo, tais parâmetros devem ser utilizados pelo repassador dos recursos para identificar as prestações de contas sujeitas a prescrição iminente e priorizar sua análise.
+A Resolução TCU 344/2022 não deve ter os seus parâmetros usados como justificativa para o arquivamento de processos de tomada de contas especial no âmbito do concedente, pois essa norma é de aplicação interna aos processos de controle externo em andamento no TCU. Contudo, tais parâmetros devem ser utilizados pelo repassador dos recursos para identificar as prestações de contas sujeitas a prescrição iminente e priorizar sua análise.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos, Processo, Recursos e Sanções.
 
@@ -1026,7 +1038,7 @@ Os normativos internos sobre a organização do quadro de pessoal dos conselhos 
 
 (Recurso de Reconsideração, Relator Ministro Aroldo Cedraz)
 
-O ingresso com representação perante o Ministério Público ou a propositura de ação judicial contra o prefeito antecessor, como medidas legais visando ao resguardo do patrimônio público (Súmula TCU 230), sem comprovação da impossibilidade de acesso aos documentos necessários à prestação de contas dos recursos transferidos, não afasta a responsabilidade do prefeito sucessor pela omissão no dever de prestar contas (art. 9º-B da IN TCU 71/2012). 
+O ingresso com representação perante o Ministério Público ou a propositura de ação judicial contra o prefeito antecessor, como medidas legais visando ao resguardo do patrimônio público (Súmula TCU 230), sem comprovação da impossibilidade de acesso aos documentos necessários à prestação de contas dos recursos transferidos, não afasta a responsabilidade do prefeito sucessor pela omissão no dever de prestar contas (art. 9º-B da IN TCU 71/2012).
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1036,7 +1048,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-Em caso de débito apontado em auditoria no âmbito do Programa Farmácia Popular do Brasil (PFPB), o marco inicial da contagem do prazo da prescrição das pretensões punitiva e ressarcitória do TCU é a data do relatório da respectiva auditoria (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), pois as irregularidades não se caracterizam como de natureza continuada, referindo-se, em regra, a eventos pontuais, a exemplo da dispensação de medicamentos sem a correspondente nota fiscal que comprove sua aquisição pelo estabelecimento comercial ou destinados a pessoa já falecida.
+Em caso de débito apontado em auditoria no âmbito do Programa Farmácia Popular do Brasil (PFPB), o marco inicial da contagem do prazo da prescrição das pretensões punitiva e ressarcitória do TCU é a data do relatório da respectiva auditoria (art. 4º, inciso IV, da Resolução TCU 344/2022 ), pois as irregularidades não se caracterizam como de natureza continuada, referindo-se, em regra, a eventos pontuais, a exemplo da dispensação de medicamentos sem a correspondente nota fiscal que comprove sua aquisição pelo estabelecimento comercial ou destinados a pessoa já falecida.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -1046,7 +1058,7 @@ Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-Nos casos em que a tomada de contas especial for instaurada por determinação do TCU, proferida em processo de denúncia ou representação apresentada ao Tribunal, o marco inicial para contagem do prazo da prescrição das pretensões punitiva e ressarcitória é a data do recebimento da denúncia ou da representação (art. 4º, inciso III, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Nos casos em que a tomada de contas especial for instaurada por determinação do TCU, proferida em processo de denúncia ou representação apresentada ao Tribunal, o marco inicial para contagem do prazo da prescrição das pretensões punitiva e ressarcitória é a data do recebimento da denúncia ou da representação (art. 4º, inciso III, da Resolução TCU 344/2022 ).
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -1074,7 +1086,7 @@ Temas: Contratos, Pessoal e Remuneração, Obras e Engenharia.
 
 (Representação, Relator Ministro Vital do Rêgo)
 
-A anulação ou a revogação da licitação não conduz, necessariamente, à perda de objeto da representação, podendo o exame de mérito se fazer cogente com vistas a orientar pedagogicamente o órgão licitante, de modo a evitar a repetição das ocorrências examinadas, e a responsabilizar, se for o caso, o gestor pelos atos irregulares praticados. 
+A anulação ou a revogação da licitação não conduz, necessariamente, à perda de objeto da representação, podendo o exame de mérito se fazer cogente com vistas a orientar pedagogicamente o órgão licitante, de modo a evitar a repetição das ocorrências examinadas, e a responsabilizar, se for o caso, o gestor pelos atos irregulares praticados.
 
 Temas: Licitações.
 
@@ -1112,7 +1124,7 @@ Temas: Licitações, Pessoal e Remuneração.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-Na contratação direta, por inexigibilidade de licitação, de profissional do setor artístico por meio de empresário exclusivo, a apresentação de autorização, atesto ou carta de exclusividade restrita aos dias e à localidade do evento não atende aos pressupostos do art. 25, inciso III, da Lei 8.666/1993. Para tanto, é necessária a apresentação do contrato de representação exclusiva do artista consagrado com o empresário contratado, registrado em cartório. 
+Na contratação direta, por inexigibilidade de licitação, de profissional do setor artístico por meio de empresário exclusivo, a apresentação de autorização, atesto ou carta de exclusividade restrita aos dias e à localidade do evento não atende aos pressupostos do art. 25, inciso III, da Lei 8.666/1993. Para tanto, é necessária a apresentação do contrato de representação exclusiva do artista consagrado com o empresário contratado, registrado em cartório.
 
 Temas: Licitações, Contratos.
 
@@ -1156,7 +1168,7 @@ A existência de ação judicial sobre mesma matéria tratada no TCU não obsta 
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-Para fins de contagem do prazo prescricional, a data do conhecimento da irregularidade em fiscalizações (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) corresponde àquela na qual há o registro formal dos achados de auditoria, ou seja, a data de assinatura do respectivo relatório de fiscalização.
+Para fins de contagem do prazo prescricional, a data do conhecimento da irregularidade em fiscalizações (art. 4º, inciso IV, da Resolução TCU 344/2022 ) corresponde àquela na qual há o registro formal dos achados de auditoria, ou seja, a data de assinatura do respectivo relatório de fiscalização.
 
 Temas: Prescrição e Prazos.
 
@@ -1218,7 +1230,7 @@ Temas: Licitações, Contratos.
 
 (Denúncia, Relator Ministro-Substituto Weder de Oliveira)
 
-O disposto no art. 6º, § 2º, da Lei 12.514/2011 não permite aos conselhos de fiscalização de profissões regulamentadas a concessão de anistia e remissão de dívidas, sem expressa autorização em lei, em razão do disposto no art. 150, § 6º, da Constituição Federal. 
+O disposto no art. 6º, § 2º, da Lei 12.514/2011 não permite aos conselhos de fiscalização de profissões regulamentadas a concessão de anistia e remissão de dívidas, sem expressa autorização em lei, em razão do disposto no art. 150, § 6º, da Constituição Federal.
 
 ### Acórdão 382/2023 — Plenário
 
@@ -1230,7 +1242,7 @@ O acordo de cooperação técnica pactuado, em 6/8/2020, entre a CGU, a AGU e o 
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-Nas denúncias e representações apresentadas ao TCU, a data de início da contagem do prazo prescricional (art. 4º, inciso III, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) deve ser a do recebimento da documentação pelo protocolo do Tribunal, e não a data de autuação do respectivo processo.
+Nas denúncias e representações apresentadas ao TCU, a data de início da contagem do prazo prescricional (art. 4º, inciso III, da Resolução TCU 344/2022 ) deve ser a do recebimento da documentação pelo protocolo do Tribunal, e não a data de autuação do respectivo processo.
 
 Temas: Prescrição e Prazos.
 
@@ -1240,7 +1252,7 @@ Temas: Prescrição e Prazos.
 
 (Desestatização, Relator Ministro Walton Alencar Rodrigues)
 
-Para admissão de amicus curiae, nos termos do art. 138 do CPC, aplicado subsidiariamente aos processos de controle externo (art. 298 do Regimento Interno do TCU), é necessário o atendimento dos seguintes requisitos: i) a relevância da matéria, que requer que a questão jurídica objeto da controvérsia extrapole os interesses subjetivos das partes; ii) a especificidade do tema, que se relaciona com o conhecimento técnico ou científico do postulante acerca do objeto da demanda, potencialmente útil à formação de convicção pelo julgador sobre a matéria de direito; e iii) a representatividade adequada, fundamentada na necessidade de que o postulante defenda os interesses gerais da coletividade ou daqueles que expressem valores essenciais de determinado grupo ou classe, necessitando que os fins institucionais da pessoa (física ou jurídica, órgão ou entidade especializada) tenham relação com o objeto do processo. 
+Para admissão de amicus curiae, nos termos do art. 138 do CPC, aplicado subsidiariamente aos processos de controle externo (art. 298 do Regimento Interno do TCU), é necessário o atendimento dos seguintes requisitos: i) a relevância da matéria, que requer que a questão jurídica objeto da controvérsia extrapole os interesses subjetivos das partes; ii) a especificidade do tema, que se relaciona com o conhecimento técnico ou científico do postulante acerca do objeto da demanda, potencialmente útil à formação de convicção pelo julgador sobre a matéria de direito; e iii) a representatividade adequada, fundamentada na necessidade de que o postulante defenda os interesses gerais da coletividade ou daqueles que expressem valores essenciais de determinado grupo ou classe, necessitando que os fins institucionais da pessoa (física ou jurídica, órgão ou entidade especializada) tenham relação com o objeto do processo.
 
 ## Boletim 435/2023
 
@@ -1248,7 +1260,7 @@ Para admissão de amicus curiae, nos termos do art. 138 do CPC, aplicado subsidi
 
 (Recurso de Revisão, Relator Ministro Antonio Anastasia)
 
-Em processo de contas ordinárias, deve-se avaliar toda a gestão, de modo que os atos reputados irregulares em processo de fiscalização sejam mensurados frente à totalidade dos atos praticados no exercício, objetivando com isso a formulação de juízo sobre a regularidade ou irregularidade da gestão. 
+Em processo de contas ordinárias, deve-se avaliar toda a gestão, de modo que os atos reputados irregulares em processo de fiscalização sejam mensurados frente à totalidade dos atos praticados no exercício, objetivando com isso a formulação de juízo sobre a regularidade ou irregularidade da gestão.
 
 ## Boletim 434/2023
 
@@ -1282,7 +1294,7 @@ Temas: Licitações.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-A prescrição da pretensão de ressarcimento e punitiva tem como marco inicial, quando há o dever de prestar contas, a data em que essas deveriam ser prestadas, em caso de omissão; ou a data de sua apresentação ao órgão competente para análise inicial (art. 4º, incisos I e II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>). Entretanto, ocorrendo fiscalização do TCU antes desses marcos, a contagem do prazo prescricional se inicia na data do conhecimento dos fatos pelo Tribunal (inciso IV do referido dispositivo), sujeitando-se, a partir daí, às causas interruptivas previstas no art. 5º da resolução.
+A prescrição da pretensão de ressarcimento e punitiva tem como marco inicial, quando há o dever de prestar contas, a data em que essas deveriam ser prestadas, em caso de omissão; ou a data de sua apresentação ao órgão competente para análise inicial (art. 4º, incisos I e II, da Resolução TCU 344/2022 ). Entretanto, ocorrendo fiscalização do TCU antes desses marcos, a contagem do prazo prescricional se inicia na data do conhecimento dos fatos pelo Tribunal (inciso IV do referido dispositivo), sujeitando-se, a partir daí, às causas interruptivas previstas no art. 5º da resolução.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -1290,7 +1302,7 @@ Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-Para fins de contagem do prazo prescricional, a data do conhecimento da irregularidade pelo TCU em suas fiscalizações (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) corresponde àquela na qual há o registro dos achados de auditoria: a data em que for lavrado ou assinado o respectivo relatório de auditoria, relatório de fiscalização ou parecer da unidade técnica responsável, a partir da qual a irregularidade constará registrada nos autos.
+Para fins de contagem do prazo prescricional, a data do conhecimento da irregularidade pelo TCU em suas fiscalizações (art. 4º, inciso IV, da Resolução TCU 344/2022 ) corresponde àquela na qual há o registro dos achados de auditoria: a data em que for lavrado ou assinado o respectivo relatório de auditoria, relatório de fiscalização ou parecer da unidade técnica responsável, a partir da qual a irregularidade constará registrada nos autos.
 
 Temas: Prescrição e Prazos.
 
@@ -1318,7 +1330,7 @@ Temas: Licitações, Obras e Engenharia, Processo, Recursos e Sanções.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-A data de início da contagem do prazo prescricional na hipótese de recebimento de representação pelo TCU (art. 4º, inciso III, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) é a do protocolo da representação, e não a data de autuação do respectivo processo.
+A data de início da contagem do prazo prescricional na hipótese de recebimento de representação pelo TCU (art. 4º, inciso III, da Resolução TCU 344/2022 ) é a do protocolo da representação, e não a data de autuação do respectivo processo.
 
 Temas: Prescrição e Prazos.
 
@@ -1326,7 +1338,7 @@ Temas: Prescrição e Prazos.
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-A data de início da contagem do prazo prescricional na hipótese em que os fatos foram constatados em fiscalização do TCU (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) deve ser a da juntada do relatório de fiscalização ao processo. 
+A data de início da contagem do prazo prescricional na hipótese em que os fatos foram constatados em fiscalização do TCU (art. 4º, inciso IV, da Resolução TCU 344/2022 ) deve ser a da juntada do relatório de fiscalização ao processo.
 
 Temas: Prescrição e Prazos.
 
@@ -1420,7 +1432,7 @@ Temas: Licitações, Obras e Engenharia.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-O entendimento proferido pelo STF no RE 636.886 (Tema 899 da Repercussão Geral), a respeito da prescritibilidade da pretensão de ressarcimento ao erário com base em decisão de tribunal de contas, alcança tão somente a fase judicial de execução do título extrajudicial, não atingindo os processos de controle externo em trâmite no TCU. As ações de ressarcimento movidas pelo Estado contra os agentes causadores de dano ao erário são imprescritíveis (Súmula TCU 282) . 
+O entendimento proferido pelo STF no RE 636.886 (Tema 899 da Repercussão Geral), a respeito da prescritibilidade da pretensão de ressarcimento ao erário com base em decisão de tribunal de contas, alcança tão somente a fase judicial de execução do título extrajudicial, não atingindo os processos de controle externo em trâmite no TCU. As ações de ressarcimento movidas pelo Estado contra os agentes causadores de dano ao erário são imprescritíveis (Súmula TCU 282) .
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1438,13 +1450,13 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Pedido de Reexame, Relator Ministro Vital do Rêgo)
 
-No âmbito dos conselhos de fiscalização profissional, o jeton (art. 2º, § 3º, da Lei 11.000/2004): i) corresponde ao pagamento pela presença de conselheiro em órgãos de deliberação coletiva, com valor definido em observância aos princípios da razoabilidade, da economicidade e da moralidade, e, se for a título de indenização, não pode ser acumulado com outras verbas indenizatórias sob o mesmo fundamento; e ii) deve ter seu valor e frequência fixados de modo a não descaracterizar a natureza honorífica do cargo de conselheiro. (ALTERA ENTENDIMENTO DO <acordao_decisao_tcu colegiado="Plenário" numero="1925" ano="2019" >ACÓRDÃO 1925/2019-PLENÁRIO</acordao_decisao_tcu>)
+No âmbito dos conselhos de fiscalização profissional, o jeton (art. 2º, § 3º, da Lei 11.000/2004): i) corresponde ao pagamento pela presença de conselheiro em órgãos de deliberação coletiva, com valor definido em observância aos princípios da razoabilidade, da economicidade e da moralidade, e, se for a título de indenização, não pode ser acumulado com outras verbas indenizatórias sob o mesmo fundamento; e ii) deve ter seu valor e frequência fixados de modo a não descaracterizar a natureza honorífica do cargo de conselheiro. (ALTERA ENTENDIMENTO DO ACÓRDÃO 1925/2019-PLENÁRIO )
 
 ### Acórdão 1237/2022 — Plenário
 
 (Pedido de Reexame, Relator Ministro Vital do Rêgo)
 
-No âmbito dos conselhos de fiscalização profissional, o auxílio de representação (art. 2º, § 3º, da Lei 11.000/2004): i) destina-se à indenização dos custos incorridos pelo profissional para a execução de atividades de interesse do conselho indelegáveis a terceiros; ii) não pode configurar gratificação ou retribuição pelo exercício de atividade; iii) deve ter seu valor fixado com moderação, de forma a não se converter em remuneração nem implicar descumprimento dos princípios da moralidade, da economicidade e da razoabilidade. (ALTERA ENTENDIMENTO DO <acordao_decisao_tcu colegiado="Plenário" numero="1925" ano="2019" >ACÓRDÃO 1925/2019-PLENÁRIO</acordao_decisao_tcu>)
+No âmbito dos conselhos de fiscalização profissional, o auxílio de representação (art. 2º, § 3º, da Lei 11.000/2004): i) destina-se à indenização dos custos incorridos pelo profissional para a execução de atividades de interesse do conselho indelegáveis a terceiros; ii) não pode configurar gratificação ou retribuição pelo exercício de atividade; iii) deve ter seu valor fixado com moderação, de forma a não se converter em remuneração nem implicar descumprimento dos princípios da moralidade, da economicidade e da razoabilidade. (ALTERA ENTENDIMENTO DO ACÓRDÃO 1925/2019-PLENÁRIO )
 
 Temas: Pessoal e Remuneração.
 
@@ -1452,13 +1464,13 @@ Temas: Pessoal e Remuneração.
 
 (Pedido de Reexame, Relator Ministro Vital do Rêgo)
 
-No âmbito dos conselhos de fiscalização profissional, é vedada a concessão de empréstimos de qualquer natureza a terceiros, mas admitida entre conselhos, desde que para o atendimento de situação ocasional e a juros, quando incidentes, compatíveis com os praticados em aplicações financeiras. (ALTERA ENTENDIMENTO DO <acordao_decisao_tcu colegiado="Plenário" numero="1925" ano="2019" >ACÓRDÃO 1925/2019-PLENÁRIO</acordao_decisao_tcu>)
+No âmbito dos conselhos de fiscalização profissional, é vedada a concessão de empréstimos de qualquer natureza a terceiros, mas admitida entre conselhos, desde que para o atendimento de situação ocasional e a juros, quando incidentes, compatíveis com os praticados em aplicações financeiras. (ALTERA ENTENDIMENTO DO ACÓRDÃO 1925/2019-PLENÁRIO )
 
 ### Acórdão 1237/2022 — Plenário
 
 (Pedido de Reexame, Relator Ministro Vital do Rêgo)
 
-No âmbito dos conselhos de fiscalização profissional, a diária (art. 2º, § 3º, da Lei 11.000/2004): i) destina-se à cobertura de despesas com hospedagem, alimentação e deslocamentos urbanos por ocasião de afastamento da sede da entidade, quando se tratar de empregados; ou, de forma excepcional, do domicílio do beneficiário, quando se tratar de conselheiro; ii) não pode configurar gratificação ou retribuição pelo exercício de atividade; iii) não pode ser concedida por afastamento dentro da mesma região metropolitana, aglomeração urbana ou microrregião, constituídas por municípios limítrofes e regularmente instituídas; iv) deve ter seu valor consentâneo com os parâmetros estabelecidos nos anexos I, classificação "C", e II do Decreto 5.992/2006, e no anexo III, grupo "D", classe I, do Decreto 71.733/1973, ou pelos atos normativos que os sucederem, ressalvada a possibilidade de adoção de outro valor devidamente justificado e obediente aos princípios gerais da gestão pública, especialmente os da razoabilidade, da economicidade, da moralidade e da publicidade; v) é devida em metade de seu valor no caso de afastamento que não exija pernoite, ou no dia de retorno. (ALTERA ENTENDIMENTO DO <acordao_decisao_tcu colegiado="Plenário" numero="1925" ano="2019" >ACÓRDÃO 1925/2019-PLENÁRIO</acordao_decisao_tcu>)
+No âmbito dos conselhos de fiscalização profissional, a diária (art. 2º, § 3º, da Lei 11.000/2004): i) destina-se à cobertura de despesas com hospedagem, alimentação e deslocamentos urbanos por ocasião de afastamento da sede da entidade, quando se tratar de empregados; ou, de forma excepcional, do domicílio do beneficiário, quando se tratar de conselheiro; ii) não pode configurar gratificação ou retribuição pelo exercício de atividade; iii) não pode ser concedida por afastamento dentro da mesma região metropolitana, aglomeração urbana ou microrregião, constituídas por municípios limítrofes e regularmente instituídas; iv) deve ter seu valor consentâneo com os parâmetros estabelecidos nos anexos I, classificação "C", e II do Decreto 5.992/2006, e no anexo III, grupo "D", classe I, do Decreto 71.733/1973, ou pelos atos normativos que os sucederem, ressalvada a possibilidade de adoção de outro valor devidamente justificado e obediente aos princípios gerais da gestão pública, especialmente os da razoabilidade, da economicidade, da moralidade e da publicidade; v) é devida em metade de seu valor no caso de afastamento que não exija pernoite, ou no dia de retorno. (ALTERA ENTENDIMENTO DO ACÓRDÃO 1925/2019-PLENÁRIO )
 
 ### Acórdão 1237/2022 — Plenário
 
@@ -1514,7 +1526,7 @@ Para admissão de amicus curiae, nos termos do art. 138 do CPC, aplicado subsidi
 
 (Pedido de Reexame, Relator Ministro Bruno Dantas)
 
-A celebração de acordo de leniência, de colaboração premiada ou congêneres em outras instâncias de controle, mesmo quando as informações lá colhidas não forem utilizadas para a instrução de processo no âmbito do controle externo, pode ser considerada como circunstância atenuante para fins de responsabilização perante o TCU. O fato de o Tribunal não se subordinar a tais ajustes não impede que sejam considerados no contexto da análise de condutas irregulares, em observância à uniformidade e à coerência da atuação estatal. 
+A celebração de acordo de leniência, de colaboração premiada ou congêneres em outras instâncias de controle, mesmo quando as informações lá colhidas não forem utilizadas para a instrução de processo no âmbito do controle externo, pode ser considerada como circunstância atenuante para fins de responsabilização perante o TCU. O fato de o Tribunal não se subordinar a tais ajustes não impede que sejam considerados no contexto da análise de condutas irregulares, em observância à uniformidade e à coerência da atuação estatal.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1544,7 +1556,7 @@ Temas: Licitações.
 
 (Embargos de Declaração, Relator Ministro Vital do Rêgo)
 
-A partir do <acordao_decisao_tcu colegiado="Plenário" numero="193" ano="2022" >Acórdão 193/2022-TCU-Plenário</acordao_decisao_tcu>, não é possível renúncia a aposentadoria vinculada a regime próprio de previdência com objetivo de contagem de tempo de contribuição já utilizado, em outro benefício, seja vinculado a regime próprio, seja vinculado ao regime geral, em razão de não haver previsão legal do direito à desaposentação para os servidores públicos. Constitui ressalva a essa regra a renúncia formal à aposentadoria estatutária nos casos em que o servidor não houver usufruído efetivamente a condição de aposentado no cargo anterior (recebimento de proventos sem a contraprestação laboral), sejam os cargos acumuláveis ou não, nos termos da Constituição Federal. (ALTERA RESPOSTA A CONSULTA CONTIDA NO <acordao_decisao_tcu colegiado="Plenário" numero="2126" ano="2018" >ACÓRDÃO 2126/2018-PLENÁRIO</acordao_decisao_tcu>)
+A partir do Acórdão 193/2022-TCU-Plenário , não é possível renúncia a aposentadoria vinculada a regime próprio de previdência com objetivo de contagem de tempo de contribuição já utilizado, em outro benefício, seja vinculado a regime próprio, seja vinculado ao regime geral, em razão de não haver previsão legal do direito à desaposentação para os servidores públicos. Constitui ressalva a essa regra a renúncia formal à aposentadoria estatutária nos casos em que o servidor não houver usufruído efetivamente a condição de aposentado no cargo anterior (recebimento de proventos sem a contraprestação laboral), sejam os cargos acumuláveis ou não, nos termos da Constituição Federal. (ALTERA RESPOSTA A CONSULTA CONTIDA NO ACÓRDÃO 2126/2018-PLENÁRIO )
 
 Temas: Pessoal e Remuneração.
 
@@ -1584,7 +1596,7 @@ Temas: Licitações.
 
 (Representação, Relator Ministro Raimundo Carreiro)
 
-A fiscalização de atos de magistrados no exercício da prestação jurisdicional não se insere no rol de competências do TCU. O poder de fiscalização dos tribunais de contas sobre membros do Poder Judiciário restringe-se aos atos administrativos. 
+A fiscalização de atos de magistrados no exercício da prestação jurisdicional não se insere no rol de competências do TCU. O poder de fiscalização dos tribunais de contas sobre membros do Poder Judiciário restringe-se aos atos administrativos.
 
 Temas: Pessoal e Remuneração.
 
@@ -1602,7 +1614,7 @@ Temas: Pessoal e Remuneração.
 
 (Pedido de Reexame, Relator Ministro Vital do Rêgo)
 
-A concessão ou a ampliação de incentivo ou benefício de natureza tributária dos quais decorram renúncias de receitas, por ato normativo do Poder Executivo, deve obedecer aos requisitos previstos no art. 14 da LRF, ressalvadas as hipóteses do art. 14, § 3.º, inciso I, da referida lei, bem como aos dispositivos pertinentes da LDO em vigor, aplicando-se, no que couber, a resposta à consulta julgada por meio do <acordao_decisao_tcu colegiado="Plenário" numero="1907" ano="2019" >Acórdão 1907/2019-Plenário</acordao_decisao_tcu>. O disposto no art. 113 do ADCT, segundo o qual a proposição legislativa que crie ou altere despesa obrigatória ou renúncia de receita deverá ser acompanhada da estimativa do seu impacto orçamentário e financeiro, não se aplica aos atos normativos expedidos pelo Poder Executivo, a exemplo de decretos e portarias, por estes não fazerem parte do rol de dispositivos constantes do art. 59 da Constituição Federal.
+A concessão ou a ampliação de incentivo ou benefício de natureza tributária dos quais decorram renúncias de receitas, por ato normativo do Poder Executivo, deve obedecer aos requisitos previstos no art. 14 da LRF, ressalvadas as hipóteses do art. 14, § 3.º, inciso I, da referida lei, bem como aos dispositivos pertinentes da LDO em vigor, aplicando-se, no que couber, a resposta à consulta julgada por meio do Acórdão 1907/2019-Plenário . O disposto no art. 113 do ADCT, segundo o qual a proposição legislativa que crie ou altere despesa obrigatória ou renúncia de receita deverá ser acompanhada da estimativa do seu impacto orçamentário e financeiro, não se aplica aos atos normativos expedidos pelo Poder Executivo, a exemplo de decretos e portarias, por estes não fazerem parte do rol de dispositivos constantes do art. 59 da Constituição Federal.
 
 ## Boletim 377/2021
 
@@ -1620,7 +1632,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Consulta, Relator Ministro Raimundo Carreiro)
 
-O TCU pode conhecer de consulta para reanálise de matéria que já tenha sido objeto de consulta anterior, quando considerar que os fundamentos fáticos e jurídicos trazidos são suficientemente densos e relevantes e desde que não haja abuso de direito por parte do consulente. 
+O TCU pode conhecer de consulta para reanálise de matéria que já tenha sido objeto de consulta anterior, quando considerar que os fundamentos fáticos e jurídicos trazidos são suficientemente densos e relevantes e desde que não haja abuso de direito por parte do consulente.
 
 ## Boletim 370/2021
 
@@ -1656,7 +1668,7 @@ Temas: Contratos.
 
 (Pedido de Reexame, Relator Ministro Jorge Oliveira)
 
-A aquisição de passagens aéreas nacionais e internacionais pelos conselhos de fiscalização profissional deve ser feita exclusivamente em classe econômica para os representantes oficialmente designados em organismos internacionais e empregados ocupantes de cargos em comissão de coordenadores e equivalentes, bem como para os demais empregados e convidados, em consonância com os parâmetros estabelecidos no art. 27-A do Decreto 71.733/1973 e no <acordao_decisao_tcu colegiado="Plenário" numero="1925" ano="2019" >Acórdão 1.925/2019-Plenário</acordao_decisao_tcu>, com a finalidade de dar cumprimento aos princípios da eficiência e da economicidade.
+A aquisição de passagens aéreas nacionais e internacionais pelos conselhos de fiscalização profissional deve ser feita exclusivamente em classe econômica para os representantes oficialmente designados em organismos internacionais e empregados ocupantes de cargos em comissão de coordenadores e equivalentes, bem como para os demais empregados e convidados, em consonância com os parâmetros estabelecidos no art. 27-A do Decreto 71.733/1973 e no Acórdão 1.925/2019-Plenário , com a finalidade de dar cumprimento aos princípios da eficiência e da economicidade.
 
 ## Boletim 362/2021
 
@@ -1724,8 +1736,6 @@ Nos processos de controle externo, a solidariedade passiva é benefício do Esta
 
 ### Acórdão 741/2021 — Plenário
 
-(None, Relator None)
-
 Não cabe o sobrestamento de processos em trâmite no TCU, nos quais esteja em questão a prescritibilidade da pretensão de ressarcimento ao erário, até a decisão definitiva do STF no RE 636.886 (Tema 899 da Repercussão Geral), uma vez que a suspensão de que trata o art. 1.035, § 5º, do CPC não alcança os processos no âmbito do controle externo.
 
 Temas: Tomada de Contas e Responsabilidade.
@@ -1746,7 +1756,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Consulta, Relator Ministro Bruno Dantas)
 
-Aos estados, ao Distrito Federal e aos municípios, em relação aos recursos recebidos da União por meio do Fundo Nacional de Assistência Social (FNAS), via transferência fundo a fundo, destinados ao enfrentamento da Emergência de Saúde Pública decorrente da covid-19: a) é permitido realizar transferência direta a pessoas físicas na modalidade cartão magnético para aquisição restrita de bens alimentícios, sujeitando-se às normas de execução orçamentária e financeira do FNAS, tais como as definidas pelo Decreto 7.788/2012 e pela <ato_normativo_tcu tipo="Portaria" numero="124" ano="2017" >Portaria-SNAS 124/2017</ato_normativo_tcu>, atentando-se, especialmente, para as atribuições do respectivo Conselho de Assistência Social quanto à fiscalização da execução da política de assistência social; e b) é vedado utilizar esse recurso federal para benefício eventual, no sentido de complementação dos recursos para aquisição de cestas de alimentos, nos termos dos arts. 13, inciso I, 14, inciso I, 15, inciso I, e 22 da Lei 8.742/1993.
+Aos estados, ao Distrito Federal e aos municípios, em relação aos recursos recebidos da União por meio do Fundo Nacional de Assistência Social (FNAS), via transferência fundo a fundo, destinados ao enfrentamento da Emergência de Saúde Pública decorrente da covid-19: a) é permitido realizar transferência direta a pessoas físicas na modalidade cartão magnético para aquisição restrita de bens alimentícios, sujeitando-se às normas de execução orçamentária e financeira do FNAS, tais como as definidas pelo Decreto 7.788/2012 e pela Portaria-SNAS 124/2017 , atentando-se, especialmente, para as atribuições do respectivo Conselho de Assistência Social quanto à fiscalização da execução da política de assistência social; e b) é vedado utilizar esse recurso federal para benefício eventual, no sentido de complementação dos recursos para aquisição de cestas de alimentos, nos termos dos arts. 13, inciso I, 14, inciso I, 15, inciso I, e 22 da Lei 8.742/1993.
 
 Temas: Orçamento, Finanças e Repasses, Saúde, Processo, Recursos e Sanções.
 
@@ -1788,7 +1798,7 @@ Não se conhece de representação que aponte suposta irregularidade por descump
 
 (Consulta, Relator Ministro Raimundo Carreiro)
 
-É possível, em caráter excepcional, conhecer de consulta formulada por autoridade não legitimada pelo Regimento Interno do TCU quando se tratar de matéria de interesse geral, com potencial de impacto em toda a Administração Pública. 
+É possível, em caráter excepcional, conhecer de consulta formulada por autoridade não legitimada pelo Regimento Interno do TCU quando se tratar de matéria de interesse geral, com potencial de impacto em toda a Administração Pública.
 
 ### Acórdão 180/2021 — Plenário
 
@@ -1832,7 +1842,7 @@ Temas: Orçamento, Finanças e Repasses, Saúde.
 
 (Representação, Relator Ministro-Substituto Augusto Sherman)
 
-É irregular a exigência de que o atestado de capacidade técnico-operacional de empresa participante de licitação seja registrado ou averbado no Crea (art. 55 da <ato_normativo_tcu tipo="Resolução" numero="1.025" ano="2009" >Resolução-Confea 1.025/2009</ato_normativo_tcu>), cabendo tal exigência apenas para fins de qualificação técnico-profissional. Podem, no entanto, ser solicitadas as certidões de acervo técnico (CAT) ou as anotações e registros de responsabilidade técnica (ART/RRT) emitidas pelo conselho de fiscalização em nome dos profissionais vinculados aos atestados, como forma de conferir autenticidade e veracidade às informações constantes nos documentos emitidos em nome das licitantes.
+É irregular a exigência de que o atestado de capacidade técnico-operacional de empresa participante de licitação seja registrado ou averbado no Crea (art. 55 da Resolução-Confea 1.025/2009 ), cabendo tal exigência apenas para fins de qualificação técnico-profissional. Podem, no entanto, ser solicitadas as certidões de acervo técnico (CAT) ou as anotações e registros de responsabilidade técnica (ART/RRT) emitidas pelo conselho de fiscalização em nome dos profissionais vinculados aos atestados, como forma de conferir autenticidade e veracidade às informações constantes nos documentos emitidos em nome das licitantes.
 
 Temas: Licitações.
 
@@ -1858,7 +1868,7 @@ As informações sigilosas obtidas pelo TCU no exercício de sua atividade de co
 
 (Representação, Relator Ministro Raimundo Carreiro)
 
-A concessão ou ampliação de incentivo ou benefício de natureza tributária dos quais decorram renúncias de receitas, por ato normativo do Poder Executivo, deve obedecer aos requisitos previstos no art. 14 da LRF, ressalvadas as hipóteses do art. 14, § 3º, inciso I, da referida lei, bem como ao art. 113 do ADCT e aos dispositivos pertinentes da LDO em vigor, aplicando-se, no que couber, a resposta à consulta julgada por meio do <acordao_decisao_tcu colegiado="Plenário" numero="1907" ano="2019" >Acórdão 1907/2019-TCU-Plenário</acordao_decisao_tcu>.
+A concessão ou ampliação de incentivo ou benefício de natureza tributária dos quais decorram renúncias de receitas, por ato normativo do Poder Executivo, deve obedecer aos requisitos previstos no art. 14 da LRF, ressalvadas as hipóteses do art. 14, § 3º, inciso I, da referida lei, bem como ao art. 113 do ADCT e aos dispositivos pertinentes da LDO em vigor, aplicando-se, no que couber, a resposta à consulta julgada por meio do Acórdão 1907/2019-TCU-Plenário .
 
 ### Acórdão 2836/2020 — Plenário
 
@@ -1894,7 +1904,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Denúncia, Relator Ministro-Substituto Augusto Sherman)
 
-A aquisição de passagens aéreas nacionais e internacionais pelos conselhos de fiscalização profissional deve ser feita exclusivamente em classe econômica para os representantes oficialmente designados em organismos internacionais e empregados ocupantes de cargos em comissão de coordenadores e equivalentes, bem como para os demais empregados e convidados, em consonância com os parâmetros estabelecidos no art. 27-A do Decreto 71.733/1973 e no <acordao_decisao_tcu colegiado="Plenário" numero="1925" ano="2019" >Acórdão 1.925/2019-Plenário</acordao_decisao_tcu>, com a finalidade de dar cumprimento aos princípios da eficiência e da economicidade.
+A aquisição de passagens aéreas nacionais e internacionais pelos conselhos de fiscalização profissional deve ser feita exclusivamente em classe econômica para os representantes oficialmente designados em organismos internacionais e empregados ocupantes de cargos em comissão de coordenadores e equivalentes, bem como para os demais empregados e convidados, em consonância com os parâmetros estabelecidos no art. 27-A do Decreto 71.733/1973 e no Acórdão 1.925/2019-Plenário , com a finalidade de dar cumprimento aos princípios da eficiência e da economicidade.
 
 ## Boletim 322/2020
 
@@ -1902,7 +1912,7 @@ A aquisição de passagens aéreas nacionais e internacionais pelos conselhos de
 
 (Tomada de Contas Especial, Relator Ministra Ana Arraes)
 
-O entendimento proferido pelo STF no RE 636.886 (Tema 899 da Repercussão Geral), a respeito da prescritibilidade da pretensão de ressarcimento ao erário com base em decisão de tribunal de contas, alcança tão somente a fase judicial de execução do título extrajudicial, não atingindo os processos de controle externo em trâmite no TCU. 
+O entendimento proferido pelo STF no RE 636.886 (Tema 899 da Repercussão Geral), a respeito da prescritibilidade da pretensão de ressarcimento ao erário com base em decisão de tribunal de contas, alcança tão somente a fase judicial de execução do título extrajudicial, não atingindo os processos de controle externo em trâmite no TCU.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1930,7 +1940,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Pedido de Reexame, Relator Ministro Benjamin Zymler)
 
-O fato de o processo ter se originado em razão de indícios de irregularidades apontados em denúncia anônima ou em documento sem comprovação de autenticidade quanto ao denunciante não representa óbice à atuação do TCU, tendo em vista a prerrogativa constitucional e legal de o Tribunal, por iniciativa própria, realizar fiscalizações. 
+O fato de o processo ter se originado em razão de indícios de irregularidades apontados em denúncia anônima ou em documento sem comprovação de autenticidade quanto ao denunciante não representa óbice à atuação do TCU, tendo em vista a prerrogativa constitucional e legal de o Tribunal, por iniciativa própria, realizar fiscalizações.
 
 ## Boletim 316/2020
 
@@ -1992,7 +2002,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Embargos de Declaração, Relator Ministro Bruno Dantas)
 
-Quando houver mudança da situação de empresa estatal não dependente para a de empresa estatal dependente (art. 2º, inciso III, da Lei Complementar 101/2000 - LRF), deve esta ser incluída no orçamento fiscal e da seguridade social, não havendo óbice a que o Poder Executivo, ao definir os procedimentos de transição para essa inclusão no caso concreto, pondere os princípios norteadores da Administração Pública, em especial o que dispõe a parte inicial do art. 1º, § 1º, da LRF, mormente quando decidir sobre aspectos sem plena regulamentação, como no caso de empresas dependentes de capital aberto. Com vistas a conferir maior segurança jurídica ao processo, o Poder Executivo poderá regulamentar os procedimentos de inclusão de forma que os efeitos da transição se deem ao longo de um período pré-determinado, fundamentado e de razoável duração. No período entre a caracterização da dependência de fato da empresa estatal e a sua efetiva inclusão no orçamento fiscal e da seguridade social, o espaço normativo deixado pela Lei Complementar 101/2000 não autoriza o gestor a violar diretrizes do ordenamento jurídico que imponham restrições às estatais dependentes, a exemplo do art. 37, inciso XI e § 9°, da Constituição Federal, referente ao teto remuneratório, e do disposto no art. 2°, inciso III, da LRF, nas hipóteses que especifica. (ALTERA RESPOSTA A CONSULTA CONTIDA NO <acordao_decisao_tcu colegiado="Plenário" numero="89" ano="2020" >ACÓRDÃO 89/2020 PLENÁRIO</acordao_decisao_tcu>)
+Quando houver mudança da situação de empresa estatal não dependente para a de empresa estatal dependente (art. 2º, inciso III, da Lei Complementar 101/2000 - LRF), deve esta ser incluída no orçamento fiscal e da seguridade social, não havendo óbice a que o Poder Executivo, ao definir os procedimentos de transição para essa inclusão no caso concreto, pondere os princípios norteadores da Administração Pública, em especial o que dispõe a parte inicial do art. 1º, § 1º, da LRF, mormente quando decidir sobre aspectos sem plena regulamentação, como no caso de empresas dependentes de capital aberto. Com vistas a conferir maior segurança jurídica ao processo, o Poder Executivo poderá regulamentar os procedimentos de inclusão de forma que os efeitos da transição se deem ao longo de um período pré-determinado, fundamentado e de razoável duração. No período entre a caracterização da dependência de fato da empresa estatal e a sua efetiva inclusão no orçamento fiscal e da seguridade social, o espaço normativo deixado pela Lei Complementar 101/2000 não autoriza o gestor a violar diretrizes do ordenamento jurídico que imponham restrições às estatais dependentes, a exemplo do art. 37, inciso XI e § 9°, da Constituição Federal, referente ao teto remuneratório, e do disposto no art. 2°, inciso III, da LRF, nas hipóteses que especifica. (ALTERA RESPOSTA A CONSULTA CONTIDA NO ACÓRDÃO 89/2020 PLENÁRIO )
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -2082,7 +2092,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Embargos de Declaração, Relator Ministro Aroldo Cedraz)
 
-No âmbito do TCU, diferentemente da disciplina do CPC (art. 1.026), os embargos de declaração suspendem o prazo para a interposição dos demais recursos, não havendo interrupção da contagem (art. 34, § 2º, da Lei 8.443/1992 c/c art. 287, § 3º, do Regimento Interno do TCU). As regras próprias e específicas do processo de controle externo prevalecem sobre as normas processuais comuns. 
+No âmbito do TCU, diferentemente da disciplina do CPC (art. 1.026), os embargos de declaração suspendem o prazo para a interposição dos demais recursos, não havendo interrupção da contagem (art. 34, § 2º, da Lei 8.443/1992 c/c art. 287, § 3º, do Regimento Interno do TCU). As regras próprias e específicas do processo de controle externo prevalecem sobre as normas processuais comuns.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -2110,7 +2120,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Embargos de Declaração, Relator Ministro Bruno Dantas)
 
-Os conselhos de fiscalização profissional, na fixação do valor de diárias e de outras indenizações correlatas, com base no art. 2º, § 3º, da Lei 11.000/2004, devem adotar valores razoáveis, que não excedam injustificadamente aqueles estabelecidos por outros órgãos e entidades da Administração Pública Federal. 
+Os conselhos de fiscalização profissional, na fixação do valor de diárias e de outras indenizações correlatas, com base no art. 2º, § 3º, da Lei 11.000/2004, devem adotar valores razoáveis, que não excedam injustificadamente aqueles estabelecidos por outros órgãos e entidades da Administração Pública Federal.
 
 ## Boletim 300/2020
 
@@ -2118,7 +2128,7 @@ Os conselhos de fiscalização profissional, na fixação do valor de diárias e
 
 (Consulta, Relator Ministra Ana Arraes)
 
-A alienação de direitos minerários de empresas estatais, mediante contratos de parceria para execução de empreendimentos públicos de infraestrutura qualificados no Programa de Parcerias de Investimentos (PPI), configura espécie de desestatização, nos termos da Lei 13.334/2016, e é, portanto, alcançada pelo rito de fiscalização previsto na IN-TCU 81/2018. 
+A alienação de direitos minerários de empresas estatais, mediante contratos de parceria para execução de empreendimentos públicos de infraestrutura qualificados no Programa de Parcerias de Investimentos (PPI), configura espécie de desestatização, nos termos da Lei 13.334/2016, e é, portanto, alcançada pelo rito de fiscalização previsto na IN-TCU 81/2018.
 
 Temas: Contratos.
 
@@ -2128,7 +2138,7 @@ Temas: Contratos.
 
 (Tomada de Contas Especial, Relator Ministro Raimundo Carreiro)
 
-Compete ao TCU julgar as contas de pessoas físicas ou jurídicas de direito privado que causarem dano ao erário, independentemente da coparticipação de servidor, empregado ou agente público, desde que as ações do particular contrárias ao interesse público derivem de ato, contrato administrativo ou instrumento congênere sujeito ao controle externo (arts. 70, parágrafo único, e 71, inciso II, da Constituição Federal c/c os arts. 5º, inciso II, 16, § 2º, e 19 da Lei 8.443/1992 e o art. 209, § 6º, do Regimento Interno do TCU). 
+Compete ao TCU julgar as contas de pessoas físicas ou jurídicas de direito privado que causarem dano ao erário, independentemente da coparticipação de servidor, empregado ou agente público, desde que as ações do particular contrárias ao interesse público derivem de ato, contrato administrativo ou instrumento congênere sujeito ao controle externo (arts. 70, parágrafo único, e 71, inciso II, da Constituição Federal c/c os arts. 5º, inciso II, 16, § 2º, e 19 da Lei 8.443/1992 e o art. 209, § 6º, do Regimento Interno do TCU).
 
 Temas: Contratos, Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
@@ -2143,8 +2153,6 @@ Em processos de fiscalização em que disponha de todos os elementos fáticos pa
 Temas: Tomada de Contas e Responsabilidade.
 
 ### Acórdão 304/2020 — Plenário
-
-(None, Relator None)
 
 Na análise de economicidade de contrato de obra pública, é preferível o uso de uma única fonte de referência. Contudo, não há vedação ao uso simultâneo de diferentes sistemas de custos, especialmente nos casos de fontes oficiais de consulta, como o Sicro e o Sinapi, bastando que a composição de referência seja compatível com as condições de execução da obra e as especificações de projeto.
 
@@ -2188,7 +2196,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Consulta, Relator Ministro Bruno Dantas)
 
-Quando houver mudança da situação de empresa estatal não dependente para a de empresa estatal dependente (art. 2º, inciso III, da Lei Complementar 101/2000 - LRF), deve esta ser incluída no orçamento fiscal e da seguridade social, não havendo óbice a que o Poder Executivo, ao definir os procedimentos de transição para essa inclusão no caso concreto, pondere os princípios norteadores da Administração Pública, em especial o que dispõe a parte inicial do art. 1º, § 1º, da LRF, mormente quando decidir sobre aspectos sem plena regulamentação, como no caso de empresas dependentes de capital aberto. Com vistas a conferir maior segurança jurídica ao processo, o Poder Executivo poderá regulamentar os procedimentos de inclusão de forma que os efeitos da transição se deem ao longo de um período pré-determinado, fundamentado e de razoável duração. No período entre a caracterização da dependência de fato da empresa estatal e a sua efetiva inclusão no orçamento fiscal e da seguridade social, o espaço normativo deixado pela LRF não autoriza o gestor a violar diretrizes do ordenamento jurídico que imponham restrições às estatais dependentes, a exemplo do art. 37, inciso XI e § 9º, da Constituição Federal, referente ao teto remuneratório constitucional, e da proibição do art. 2º, inciso III, da LRF, que desautoriza empresas públicas federais não dependentes de receberem aportes da União nas hipóteses que especifica. (RESPOSTA A CONSULTA ALTERADA, VIDE <acordao_decisao_tcu colegiado="Plenário" numero="1274" ano="2020" >ACÓRDÃO 1274/2020 PLENÁRIO</acordao_decisao_tcu>)
+Quando houver mudança da situação de empresa estatal não dependente para a de empresa estatal dependente (art. 2º, inciso III, da Lei Complementar 101/2000 - LRF), deve esta ser incluída no orçamento fiscal e da seguridade social, não havendo óbice a que o Poder Executivo, ao definir os procedimentos de transição para essa inclusão no caso concreto, pondere os princípios norteadores da Administração Pública, em especial o que dispõe a parte inicial do art. 1º, § 1º, da LRF, mormente quando decidir sobre aspectos sem plena regulamentação, como no caso de empresas dependentes de capital aberto. Com vistas a conferir maior segurança jurídica ao processo, o Poder Executivo poderá regulamentar os procedimentos de inclusão de forma que os efeitos da transição se deem ao longo de um período pré-determinado, fundamentado e de razoável duração. No período entre a caracterização da dependência de fato da empresa estatal e a sua efetiva inclusão no orçamento fiscal e da seguridade social, o espaço normativo deixado pela LRF não autoriza o gestor a violar diretrizes do ordenamento jurídico que imponham restrições às estatais dependentes, a exemplo do art. 37, inciso XI e § 9º, da Constituição Federal, referente ao teto remuneratório constitucional, e da proibição do art. 2º, inciso III, da LRF, que desautoriza empresas públicas federais não dependentes de receberem aportes da União nas hipóteses que especifica. (RESPOSTA A CONSULTA ALTERADA, VIDE ACÓRDÃO 1274/2020 PLENÁRIO )
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -2234,7 +2242,7 @@ Temas: Pessoal e Remuneração.
 
 (Pedido de Reexame, Relator Ministro Bruno Dantas)
 
-O andamento de negociação para a celebração de acordo de leniência no âmbito da CGU não é motivo para o sobrestamento de processo no TCU em que se analisa a possibilidade de aplicação da pena de declaração de inidoneidade (art. 46 da Lei 8.443/1992), porquanto trata-se do exercício de competência constitucional do controle externo e de sanção que tem contorno de incidência distinto das aplicadas pelos próprios órgãos administrativos ou pelo controle interno com fundamento no 87 da Lei 8.666/1993. 
+O andamento de negociação para a celebração de acordo de leniência no âmbito da CGU não é motivo para o sobrestamento de processo no TCU em que se analisa a possibilidade de aplicação da pena de declaração de inidoneidade (art. 46 da Lei 8.443/1992), porquanto trata-se do exercício de competência constitucional do controle externo e de sanção que tem contorno de incidência distinto das aplicadas pelos próprios órgãos administrativos ou pelo controle interno com fundamento no 87 da Lei 8.666/1993.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -2260,7 +2268,7 @@ O cargo de delegado regional em conselho de fiscalização profissional, por sua
 
 (Monitoramento, Relator Ministro-Substituto Augusto Sherman)
 
-Os conselhos de fiscalização profissional, apesar de não estarem sujeitos às limitações de despesa impostas pela LC 101/2000 (LRF), devem observar as normas gerais e os princípios que norteiam a gestão pública responsável, com destaque para a ação planejada e transparente, com vistas a prevenir riscos e corrigir desvios capazes de afetar o equilíbrio de suas contas (art. 1°, § 1º, da LRF). 
+Os conselhos de fiscalização profissional, apesar de não estarem sujeitos às limitações de despesa impostas pela LC 101/2000 (LRF), devem observar as normas gerais e os princípios que norteiam a gestão pública responsável, com destaque para a ação planejada e transparente, com vistas a prevenir riscos e corrigir desvios capazes de afetar o equilíbrio de suas contas (art. 1°, § 1º, da LRF).
 
 ## Boletim 281/2019
 
@@ -2268,7 +2276,7 @@ Os conselhos de fiscalização profissional, apesar de não estarem sujeitos às
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-A autoridade delegante pode ser responsabilizada sempre que verificada: a) a fiscalização deficiente dos atos delegados, pela lesividade, materialidade, abrangência e caráter reiterado das falhas e pelo conhecimento efetivo ou potencial dos atos irregulares praticados (culpa in vigilando); ou b) a má escolha do agente delegado, comprovada circunstancialmente em cada situação analisada (culpa in eligendo). 
+A autoridade delegante pode ser responsabilizada sempre que verificada: a) a fiscalização deficiente dos atos delegados, pela lesividade, materialidade, abrangência e caráter reiterado das falhas e pelo conhecimento efetivo ou potencial dos atos irregulares praticados (culpa in vigilando); ou b) a má escolha do agente delegado, comprovada circunstancialmente em cada situação analisada (culpa in eligendo).
 
 ## Boletim 279/2019
 
@@ -2290,7 +2298,7 @@ No âmbito dos conselhos de fiscalização profissional, as diárias e o auxíli
 
 (Auditoria, Relator Ministro-Substituto Weder de Oliveira)
 
-No âmbito dos conselhos de fiscalização profissional, o jeton (art. 2º, § 3º, da Lei 11.000/2004): i) tem natureza remuneratória e corresponde a gratificação por presença de conselheiro em órgãos de deliberação coletiva; e ii) deve ter seu valor e frequência fixados de modo a não descaracterizar a natureza honorífica do cargo de conselheiro. (ENTENDIMENTO ALTERADO PELO <acordao_decisao_tcu colegiado="Plenário" numero="1237" ano="2022" >ACÓRDÃO 1237/2022-PLENÁRIO</acordao_decisao_tcu>)
+No âmbito dos conselhos de fiscalização profissional, o jeton (art. 2º, § 3º, da Lei 11.000/2004): i) tem natureza remuneratória e corresponde a gratificação por presença de conselheiro em órgãos de deliberação coletiva; e ii) deve ter seu valor e frequência fixados de modo a não descaracterizar a natureza honorífica do cargo de conselheiro. (ENTENDIMENTO ALTERADO PELO ACÓRDÃO 1237/2022-PLENÁRIO )
 
 ## Boletim 278/2019
 
@@ -2306,7 +2314,7 @@ O pedido de desistência de representação formulada ao TCU não obsta o prosse
 
 (Recurso de Reconsideração, Relator Ministro Bruno Dantas)
 
-O TCU deve julgar o mérito de tomada de contas especial remetida ao Tribunal por órgão ou entidade da Administração Pública, ainda que afastado o indício de dano ao erário que motivou a sua instauração, não havendo previsão regimental de converter o processo em representação caso subsista a ocorrência de ato de gestão irregular, a fim de se aplicar multa, sem a necessidade de realizar julgamento de contas. 
+O TCU deve julgar o mérito de tomada de contas especial remetida ao Tribunal por órgão ou entidade da Administração Pública, ainda que afastado o indício de dano ao erário que motivou a sua instauração, não havendo previsão regimental de converter o processo em representação caso subsista a ocorrência de ato de gestão irregular, a fim de se aplicar multa, sem a necessidade de realizar julgamento de contas.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -2326,7 +2334,7 @@ Temas: Licitações.
 
 (Tomada de Contas Especial, Relator Ministro Raimundo Carreiro)
 
-O reconhecimento da prescrição de ações de ressarcimento ao erário no julgamento do Recurso Extraordinário 669.069/MG (Repercussão Geral 666) não atinge os processos de controle externo, uma vez que a decisão do STF se aplica apenas a ações de reparação de danos à Fazenda Pública decorrente de ilícito civil, ou seja, circunscreve-se à prática de atos danosos ao erário que violem normas de Direito Privado. 
+O reconhecimento da prescrição de ações de ressarcimento ao erário no julgamento do Recurso Extraordinário 669.069/MG (Repercussão Geral 666) não atinge os processos de controle externo, uma vez que a decisão do STF se aplica apenas a ações de reparação de danos à Fazenda Pública decorrente de ilícito civil, ou seja, circunscreve-se à prática de atos danosos ao erário que violem normas de Direito Privado.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos, Processo, Recursos e Sanções.
 
@@ -2410,7 +2418,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Administrativo, Relator Ministro Bruno Dantas)
 
-Nos processos de controle externo, o direito de acesso aos documentos ou às informações neles contidas utilizados como fundamento da tomada de decisão e do ato administrativo será assegurado com a edição do respectivo acórdão do TCU ou do despacho do relator com decisão de mérito (art. 7º, § 3º, da Lei 12.527/2011 c/c art. 4º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="249" ano="2012" >Resolução-TCU 249/2012</ato_normativo_tcu>). 
+Nos processos de controle externo, o direito de acesso aos documentos ou às informações neles contidas utilizados como fundamento da tomada de decisão e do ato administrativo será assegurado com a edição do respectivo acórdão do TCU ou do despacho do relator com decisão de mérito (art. 7º, § 3º, da Lei 12.527/2011 c/c art. 4º, § 1º, da Resolução-TCU 249/2012 ).
 
 ## Boletim 256/2019
 

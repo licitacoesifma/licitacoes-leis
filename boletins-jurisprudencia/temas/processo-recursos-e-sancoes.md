@@ -1,6 +1,36 @@
 # Processo, Recursos e Sanções — Boletins de Jurisprudência do TCU (2019–2026)
 
-1058 enunciados.
+1062 enunciados.
+
+## Boletim 613/2026
+
+### Acórdão 3156/2026 — Plenário
+
+(Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
+
+Não se conhece de recurso interposto em nome de responsável falecido quando o advogado subscritor da petição tem conhecimento do óbito e não há habilitação do espólio ou dos sucessores para regularizar a representação processual, pois a morte do outorgante extingue o mandato e a ciência do procurador afasta a ressalva legal relativa aos atos praticados pelo mandatário que desconhecia o falecimento (arts. 682, inciso II, e 689 do Código Civil).
+
+Temas: Licitações, Controle, Auditoria e Fiscalização.
+
+### Acórdão 3156/2026 — Plenário
+
+(Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
+
+O TCU pode rever de ofício acórdão para tornar insubsistente a sanção de inabilitação para o exercício de cargo em comissão ou função de confiança aplicada a responsável falecido antes do trânsito em julgado da deliberação, mediante aplicação, por analogia, do art. 3º, § 2º, da Resolução TCU 178/2005 , uma vez que tanto a multa, objeto do referido dispositivo, quanto a inabilitação têm caráter personalíssimo e não se transmitem aos sucessores (art. 5º, inciso XLV, da Constituição Federal).
+
+Temas: Pessoal e Remuneração.
+
+### Acórdão 3157/2026 — Plenário
+
+(Embargos de Declaração, Relator Ministro Jhonatan de Jesus)
+
+Admite-se, excepcionalmente, a modificação de julgado por meio de embargos de declaração com efeitos infringentes, para a correção de premissa equivocada com base em erro de fato, sobre a qual tenha se fundado o acórdão embargado, quando o erro tenha sido decisivo para o resultado do julgamento.
+
+### Acórdão 5469/2026 — Segunda Câmara
+
+(Recurso de Reconsideração, Relator Ministro Jhonatan de Jesus)
+
+O efeito devolutivo do recurso de reconsideração (arts. 32, inciso I, e 33 da Lei 8.443/1992) é amplo, devolvendo ao TCU o exame da matéria impugnada sem se restringir aos fundamentos deduzidos pelo recorrente, o que autoriza o uso de entendimento jurisprudencial superveniente para afastar a condenação, ainda que não invocado nas razões recursais.
 
 ## Boletim 611/2026
 
@@ -78,7 +108,7 @@ O conhecimento de recurso de revisão exige, além do preenchimento dos pressupo
 
 (Representação, Relator Ministro Rodrigo Pacheco)
 
-Embora o sistema recursal previsto no art. 165 da Lei 14.133/2021 se esgote com a decisão de quem praticou o ato ou da autoridade superior, não havendo previsão de recurso à instância seguinte, nada impede que esta, uma vez provocada, reconheça e corrija a irregularidade apontada, com fundamento no princípio da autotutela administrativa (art. 53 da Lei 9.784/1999 e Súmula STF 473). A nova deliberação, contudo, deve ser precedida do oferecimento de contraditório à licitante atingida (art. 71, § 3º, da Lei 14.133/2021 e art. 5º, inciso LV, da Constituição Federal). 
+Embora o sistema recursal previsto no art. 165 da Lei 14.133/2021 se esgote com a decisão de quem praticou o ato ou da autoridade superior, não havendo previsão de recurso à instância seguinte, nada impede que esta, uma vez provocada, reconheça e corrija a irregularidade apontada, com fundamento no princípio da autotutela administrativa (art. 53 da Lei 9.784/1999 e Súmula STF 473). A nova deliberação, contudo, deve ser precedida do oferecimento de contraditório à licitante atingida (art. 71, § 3º, da Lei 14.133/2021 e art. 5º, inciso LV, da Constituição Federal).
 
 Temas: Licitações.
 
@@ -92,7 +122,7 @@ A ausência ou a indicação equivocada, na pauta de julgamentos, do nome de adv
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A constatação de que a pessoa jurídica já estava extinta quando da aplicação de multa pelo TCU autoriza a revisão de ofício da deliberação sancionatória, para tornar insubsistente a penalidade, mediante aplicação analógica do art. 3º, § 2º, da <ato_normativo_tcu tipo="Resolução" numero="178" ano="2005" >Resolução TCU 178/2005</ato_normativo_tcu>, que prevê a revisão de acórdão em que tenha sido aplicada multa a gestor falecido antes do trânsito em julgado da deliberação.
+A constatação de que a pessoa jurídica já estava extinta quando da aplicação de multa pelo TCU autoriza a revisão de ofício da deliberação sancionatória, para tornar insubsistente a penalidade, mediante aplicação analógica do art. 3º, § 2º, da Resolução TCU 178/2005 , que prevê a revisão de acórdão em que tenha sido aplicada multa a gestor falecido antes do trânsito em julgado da deliberação.
 
 ### Acórdão 5601/2026 — Primeira Câmara
 
@@ -130,7 +160,7 @@ O transcurso de mais de dez anos entre a ocorrência dos fatos e a primeira noti
 
 (Monitoramento, Relator Ministro Walton Alencar Rodrigues)
 
-Em tomada de contas especial instaurada em decorrência da aplicação de recursos de precatórios do Fundef com desvio de finalidade em benefício do município, pode o TCU, por ocasião da citação, facultar ao ente federativo, além do recolhimento integral do débito e da apresentação de alegações de defesa, a possibilidade de oferecer proposta de compromisso de recomposição programada dos valores, mediante plano de ação que especifique: i) os objetos em que serão aplicados os recursos restituídos, vinculados à manutenção e ao desenvolvimento do ensino; ii) as fontes de financiamento; iii) o cronograma de restituição, com metas intermediárias e prazos determinados; e iv) a obrigação de apresentar prestações de contas parciais ao Tribunal. A proposta deve conter, ainda, o reconhecimento inequívoco e irretratável da dívida, atualizada monetariamente, e ciência expressa de que sua aceitação suspende o curso da tomada de contas especial e do prazo prescricional (art. 7º, inciso V, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), cessando essa suspensão em caso de descumprimento de etapa relevante do cronograma.
+Em tomada de contas especial instaurada em decorrência da aplicação de recursos de precatórios do Fundef com desvio de finalidade em benefício do município, pode o TCU, por ocasião da citação, facultar ao ente federativo, além do recolhimento integral do débito e da apresentação de alegações de defesa, a possibilidade de oferecer proposta de compromisso de recomposição programada dos valores, mediante plano de ação que especifique: i) os objetos em que serão aplicados os recursos restituídos, vinculados à manutenção e ao desenvolvimento do ensino; ii) as fontes de financiamento; iii) o cronograma de restituição, com metas intermediárias e prazos determinados; e iv) a obrigação de apresentar prestações de contas parciais ao Tribunal. A proposta deve conter, ainda, o reconhecimento inequívoco e irretratável da dívida, atualizada monetariamente, e ciência expressa de que sua aceitação suspende o curso da tomada de contas especial e do prazo prescricional (art. 7º, inciso V, da Resolução TCU 344/2022 ), cessando essa suspensão em caso de descumprimento de etapa relevante do cronograma.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -236,7 +266,7 @@ Não caracteriza omissão apta ao acolhimento de embargos de declaração a aus�
 
 (Recurso de Revisão, Relator Ministro Augusto Nardes)
 
-O não conhecimento do recurso não é óbice para a análise da prescrição, pois trata-se de matéria de ordem pública, que pode ser apreciada de ofício pelo Tribunal, observadas as condições do art. 10, parágrafo único, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>.
+O não conhecimento do recurso não é óbice para a análise da prescrição, pois trata-se de matéria de ordem pública, que pode ser apreciada de ofício pelo Tribunal, observadas as condições do art. 10, parágrafo único, da Resolução TCU 344/2022 .
 
 Temas: Prescrição e Prazos.
 
@@ -254,7 +284,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
 (Embargos de Declaração, Relator Ministro-Substituto Augusto Sherman)
 
-Não caracteriza omissão apta ao acolhimento de embargos de declaração a ausência de pronunciamento do TCU quanto a alegação ou pedido que sequer foi ventilado na deliberação recorrida, pois a inovação argumentativa não se conforma com os limites dos embargos. 
+Não caracteriza omissão apta ao acolhimento de embargos de declaração a ausência de pronunciamento do TCU quanto a alegação ou pedido que sequer foi ventilado na deliberação recorrida, pois a inovação argumentativa não se conforma com os limites dos embargos.
 
 ### Acórdão 4911/2026 — Primeira Câmara
 
@@ -274,7 +304,7 @@ A ausência do parecer conclusivo do Conselho de Acompanhamento e Controle Socia
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-No âmbito do TCU, diferentemente da disciplina do CPC (art. 1.026), os embargos de declaração suspendem o prazo para a interposição dos demais recursos, não havendo interrupção da contagem (art. 34, § 2º, da Lei 8.443/1992 c/c art. 287, § 3º, do Regimento Interno do TCU). As regras próprias e específicas do processo de controle externo prevalecem sobre as normas processuais comuns. 
+No âmbito do TCU, diferentemente da disciplina do CPC (art. 1.026), os embargos de declaração suspendem o prazo para a interposição dos demais recursos, não havendo interrupção da contagem (art. 34, § 2º, da Lei 8.443/1992 c/c art. 287, § 3º, do Regimento Interno do TCU). As regras próprias e específicas do processo de controle externo prevalecem sobre as normas processuais comuns.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -292,7 +322,7 @@ Temas: Contratos, Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-Em convênio ou instrumento congênere celebrado para a construção de unidades habitacionais, a não comprovação da titularidade dos imóveis em favor dos destinatários, desacompanhada de dano ao erário ou de comprometimento da finalidade pública do objeto, não justifica a imposição de sanção ao responsável, cabendo, caso constituída validamente a relação processual, o julgamento de suas contas pela regularidade com ressalva, com a correspondente quitação, sem prejuízo de o TCU determinar ao convenente que proceda à regularização fundiária dos imóveis. 
+Em convênio ou instrumento congênere celebrado para a construção de unidades habitacionais, a não comprovação da titularidade dos imóveis em favor dos destinatários, desacompanhada de dano ao erário ou de comprometimento da finalidade pública do objeto, não justifica a imposição de sanção ao responsável, cabendo, caso constituída validamente a relação processual, o julgamento de suas contas pela regularidade com ressalva, com a correspondente quitação, sem prejuízo de o TCU determinar ao convenente que proceda à regularização fundiária dos imóveis.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
@@ -300,7 +330,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-A responsabilidade pela omissão no dever de prestar contas de recursos do Programa Dinheiro Direto na Escola (PDDE) recai sobre o prefeito em cujo mandato deveria ter ocorrido a análise e a consolidação das prestações de contas das unidades executoras e seu encaminhamento ao FNDE, ainda que a aplicação dos recursos tenha ocorrido em gestão anterior. 
+A responsabilidade pela omissão no dever de prestar contas de recursos do Programa Dinheiro Direto na Escola (PDDE) recai sobre o prefeito em cujo mandato deveria ter ocorrido a análise e a consolidação das prestações de contas das unidades executoras e seu encaminhamento ao FNDE, ainda que a aplicação dos recursos tenha ocorrido em gestão anterior.
 
 ## Boletim 600/2026
 
@@ -360,7 +390,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Denúncia, Relator Ministro Bruno Dantas)
 
-Embora as entidades mantidas pelo Sistema S - a exemplo do Instituto Euvaldo Lodi (IEL) - não sejam obrigadas a segregar suas receitas de acordo com a fonte e discriminar contabilmente a origem dos recursos utilizados em suas despesas, elas têm o ônus de fazê-lo caso queiram invocar que determinado dispêndio foi custeado com recursos de natureza privada, de modo a afastar a competência do TCU. 
+Embora as entidades mantidas pelo Sistema S - a exemplo do Instituto Euvaldo Lodi (IEL) - não sejam obrigadas a segregar suas receitas de acordo com a fonte e discriminar contabilmente a origem dos recursos utilizados em suas despesas, elas têm o ônus de fazê-lo caso queiram invocar que determinado dispêndio foi custeado com recursos de natureza privada, de modo a afastar a competência do TCU.
 
 ### Acórdão 3974/2026 — Segunda Câmara
 
@@ -448,7 +478,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro Bruno Dantas)
 
-No âmbito do Programa Farmácia Popular do Brasil (PFPB), na modalidade "Aqui Tem Farmácia Popular", embora os administradores sejam solidariamente responsáveis com a empresa por prejuízos provocados aos cofres públicos, em razão de regras próprias do programa, a aplicação da multa prevista no art. 57 da Lei 8.443/1992 depende da indicação de elementos que permitam o estabelecimento do nexo de causalidade entre as irregularidades verificadas e as condutas das pessoas físicas, não cabendo a aplicação da sanção unicamente em razão de sua posição gerencial ou administrativa, em observância ao princípio da individualização da pena. 
+No âmbito do Programa Farmácia Popular do Brasil (PFPB), na modalidade "Aqui Tem Farmácia Popular", embora os administradores sejam solidariamente responsáveis com a empresa por prejuízos provocados aos cofres públicos, em razão de regras próprias do programa, a aplicação da multa prevista no art. 57 da Lei 8.443/1992 depende da indicação de elementos que permitam o estabelecimento do nexo de causalidade entre as irregularidades verificadas e as condutas das pessoas físicas, não cabendo a aplicação da sanção unicamente em razão de sua posição gerencial ou administrativa, em observância ao princípio da individualização da pena.
 
 ### Acórdão 3581/2026 — Segunda Câmara
 
@@ -462,7 +492,7 @@ Os recursos dos precatórios do extinto Fundef devem ser movimentados em conta b
 
 (Representação, Relator Ministro-Substituto Weder de Oliveira)
 
-O modelo de prestação de contas por objeto previsto na Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil - MROSC) exige, por parte do concedente, avaliação prévia criteriosa da conformidade dos orçamentos apresentados pelas entidades parceiras, especialmente quanto à compatibilidade dos preços, quantitativos e especificações com o objeto pactuado, sob pena de comprometimento da efetividade dos controles preventivos da parceria, ainda que os recursos transferidos sejam oriundos de emendas parlamentares. 
+O modelo de prestação de contas por objeto previsto na Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil - MROSC) exige, por parte do concedente, avaliação prévia criteriosa da conformidade dos orçamentos apresentados pelas entidades parceiras, especialmente quanto à compatibilidade dos preços, quantitativos e especificações com o objeto pactuado, sob pena de comprometimento da efetividade dos controles preventivos da parceria, ainda que os recursos transferidos sejam oriundos de emendas parlamentares.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -478,7 +508,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-O pagamento, ao Ministério da Saúde, da multa administrativa referente a descumprimento de regras estabelecidas no Programa Farmácia Popular do Brasil - Aqui Tem Farmácia Popular - PFPB (art. 42 do Anexo LXXVII da <ato_normativo_tcu tipo="Portaria" numero="5" ano="2017" >Portaria de Consolidação GM/MS 5/2017</ato_normativo_tcu>), relativa a fatos coincidentes com aqueles em apuração no âmbito do TCU, deve ser considerado para fins de abatimento da multa prevista no art. 57 da Lei 8.443/1992, em respeito ao princípio do non bis in idem e ao disposto no art. 22, § 3º, da Lindb. 
+O pagamento, ao Ministério da Saúde, da multa administrativa referente a descumprimento de regras estabelecidas no Programa Farmácia Popular do Brasil - Aqui Tem Farmácia Popular - PFPB (art. 42 do Anexo LXXVII da Portaria de Consolidação GM/MS 5/2017 ), relativa a fatos coincidentes com aqueles em apuração no âmbito do TCU, deve ser considerado para fins de abatimento da multa prevista no art. 57 da Lei 8.443/1992, em respeito ao princípio do non bis in idem e ao disposto no art. 22, § 3º, da Lindb.
 
 Temas: Saúde.
 
@@ -496,7 +526,7 @@ Temas: Contratos, Tomada de Contas e Responsabilidade, Orçamento, Finanças e R
 
 (Recurso de Reconsideração, Relator Ministro Jhonatan de Jesus)
 
-Tomada de contas especial instaurada em razão de suposta aplicação irregular de recursos de precatórios do Fundef deve ser arquivada, por ausência de pressupostos de constituição e de desenvolvimento válido e regular do processo (art. 212 do Regimento Interno do TCU), quando constatado que os valores correspondentes aos juros de mora dos precatórios são suficientes para arcar com os pagamentos das despesas questionadas, tendo em vista que citados valores pertencem ao ente da Federação autor da demanda judicial, restando afastada a competência do TCU para fiscalizar a sua aplicação. 
+Tomada de contas especial instaurada em razão de suposta aplicação irregular de recursos de precatórios do Fundef deve ser arquivada, por ausência de pressupostos de constituição e de desenvolvimento válido e regular do processo (art. 212 do Regimento Interno do TCU), quando constatado que os valores correspondentes aos juros de mora dos precatórios são suficientes para arcar com os pagamentos das despesas questionadas, tendo em vista que citados valores pertencem ao ente da Federação autor da demanda judicial, restando afastada a competência do TCU para fiscalizar a sua aplicação.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -504,7 +534,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Embargos de Declaração, Relator Ministro Jorge Oliveira)
 
-É possível, em caráter excepcional, relevando a ausência de omissão, contradição ou obscuridade, acolher embargos declaratórios e atribuir-lhes efeitos infringentes em razão de documentos novos acostados ao processo, aptos à reforma do mérito da decisão embargada, em observância aos princípios da verdade material, do formalismo moderado e da economia processual. 
+É possível, em caráter excepcional, relevando a ausência de omissão, contradição ou obscuridade, acolher embargos declaratórios e atribuir-lhes efeitos infringentes em razão de documentos novos acostados ao processo, aptos à reforma do mérito da decisão embargada, em observância aos princípios da verdade material, do formalismo moderado e da economia processual.
 
 ## Boletim 590/2026
 
@@ -528,7 +558,7 @@ Temas: Pessoal e Remuneração.
 
 (Recurso de Revisão, Relator Ministro Jorge Oliveira)
 
-No caso de provocação do interessado, o prazo limite de cinco anos, contado do trânsito em julgado do acordão condenatório, para que o TCU possa se manifestar sobre a ocorrência da prescrição (art. 10, parágrafo único, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) aplica-se à solicitação ou à interposição do recurso, e não à manifestação do Tribunal, pois eventual demora na análise do pedido não está na esfera de controle ou intervenção do responsável, não sendo razoável que opere contra seu interesse.
+No caso de provocação do interessado, o prazo limite de cinco anos, contado do trânsito em julgado do acordão condenatório, para que o TCU possa se manifestar sobre a ocorrência da prescrição (art. 10, parágrafo único, da Resolução TCU 344/2022 ) aplica-se à solicitação ou à interposição do recurso, e não à manifestação do Tribunal, pois eventual demora na análise do pedido não está na esfera de controle ou intervenção do responsável, não sendo razoável que opere contra seu interesse.
 
 Temas: Prescrição e Prazos.
 
@@ -652,7 +682,7 @@ Temas: Prescrição e Prazos.
 
 (Embargos de Declaração, Relator Ministro Walton Alencar Rodrigues)
 
-A apresentação de novos elementos de defesa pelo responsável, embora suspenda a fluência do prazo de prescrição (art. 7º, inciso VI, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), não afasta o dever do TCU de apreciá-los em prazo razoável, sendo cabível o reconhecimento da prescrição intercorrente quando o processo permanecer paralisado por mais de três anos sem a prática de ato que interfira de modo relevante no curso das apurações.
+A apresentação de novos elementos de defesa pelo responsável, embora suspenda a fluência do prazo de prescrição (art. 7º, inciso VI, da Resolução TCU 344/2022 ), não afasta o dever do TCU de apreciá-los em prazo razoável, sendo cabível o reconhecimento da prescrição intercorrente quando o processo permanecer paralisado por mais de três anos sem a prática de ato que interfira de modo relevante no curso das apurações.
 
 Temas: Prescrição e Prazos.
 
@@ -694,7 +724,7 @@ Temas: Licitações, Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-As multas previstas nos incisos do art. 58 da Lei 8.443/1992 são destinadas aos agentes públicos e aos particulares que atuam como gestores de recursos públicos, não sendo cabível sua aplicação a pessoas jurídicas que contratam com a Administração, uma vez que não praticam atos de gestão. 
+As multas previstas nos incisos do art. 58 da Lei 8.443/1992 são destinadas aos agentes públicos e aos particulares que atuam como gestores de recursos públicos, não sendo cabível sua aplicação a pessoas jurídicas que contratam com a Administração, uma vez que não praticam atos de gestão.
 
 ### Acórdão 1848/2026 — Segunda Câmara
 
@@ -734,7 +764,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-Não configura cerceamento de defesa a recusa do TCU em realizar oitiva de testemunhas ou coleta de depoimento pessoal do responsável. O fato de a produção de provas no âmbito do Tribunal ser feita apenas de forma documental não contraria os princípios do contraditório e da ampla defesa (STF, MS 29.137), pois é facultado às partes reduzirem a termo os depoimentos que queiram colher para juntá-los ao processo (art. 162 do Regimento Interno do TCU). 
+Não configura cerceamento de defesa a recusa do TCU em realizar oitiva de testemunhas ou coleta de depoimento pessoal do responsável. O fato de a produção de provas no âmbito do Tribunal ser feita apenas de forma documental não contraria os princípios do contraditório e da ampla defesa (STF, MS 29.137), pois é facultado às partes reduzirem a termo os depoimentos que queiram colher para juntá-los ao processo (art. 162 do Regimento Interno do TCU).
 
 ### Acórdão 1679/2026 — Primeira Câmara
 
@@ -800,7 +830,7 @@ Temas: Pessoal e Remuneração.
 
 (Pedido de Reexame, Relator Ministro Antonio Anastasia)
 
-Na expedição de ciência a unidade jurisdicionada, exercício de jurisdição objetiva pelo TCU, a ausência de contraditório prévio não acarreta nulidade, pois a natureza da ciência é declaratória, com o objetivo de evitar que uma irregularidade se concretize ou se repita (arts. 2º, inciso II, e 9º da <ato_normativo_tcu tipo="Resolução" numero="315" ano="2020" >Resolução TCU 315/2020</ato_normativo_tcu>).
+Na expedição de ciência a unidade jurisdicionada, exercício de jurisdição objetiva pelo TCU, a ausência de contraditório prévio não acarreta nulidade, pois a natureza da ciência é declaratória, com o objetivo de evitar que uma irregularidade se concretize ou se repita (arts. 2º, inciso II, e 9º da Resolução TCU 315/2020 ).
 
 ### Acórdão 1402/2026 — Segunda Câmara
 
@@ -814,7 +844,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A responsabilidade do prefeito sucessor fica caracterizada quando, com recursos disponíveis e sem comprovação de inviabilidade, não der seguimento a obra iniciada e não acabada pelo seu antecessor, por implicar desperdício de recursos públicos e contrariar o princípio da continuidade administrativa. 
+A responsabilidade do prefeito sucessor fica caracterizada quando, com recursos disponíveis e sem comprovação de inviabilidade, não der seguimento a obra iniciada e não acabada pelo seu antecessor, por implicar desperdício de recursos públicos e contrariar o princípio da continuidade administrativa.
 
 Temas: Obras e Engenharia.
 
@@ -824,7 +854,7 @@ Temas: Obras e Engenharia.
 
 (Recurso de Reconsideração, Relator Ministro Walton Alencar Rodrigues)
 
-É indevida a inclusão do valor da multa aplicada com base no art. 6º, § 1º, da Lei 8.685/1993 (Lei do Audiovisual) no valor do débito a ser imputado aos responsáveis, pois não é da competência do TCU realizar a cobrança de multas aplicadas pela Administração Pública aos administrados, não importando tratar-se de multas contratuais ou não. 
+É indevida a inclusão do valor da multa aplicada com base no art. 6º, § 1º, da Lei 8.685/1993 (Lei do Audiovisual) no valor do débito a ser imputado aos responsáveis, pois não é da competência do TCU realizar a cobrança de multas aplicadas pela Administração Pública aos administrados, não importando tratar-se de multas contratuais ou não.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -838,7 +868,7 @@ O dever de fundamentação das decisões do TCU não obriga o relator a rebater 
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Em convênio ou instrumento congênere celebrado para a construção de unidades habitacionais, ainda que demonstradas a execução do objeto e a entrega aos beneficiários, o que afasta a imputação de débito, a não comprovação da titularidade dos imóveis em favor dos destinatários enseja o julgamento pela irregularidade das contas do responsável, com aplicação da multa do art. 58, inciso I, da Lei 8.443/1992, pois a ausência de regularização fundiária configura grave inobservância do dever de cuidado na gestão de recursos públicos, por frustrar parcialmente os objetivos do ajuste e comprometer a efetividade da política pública habitacional. 
+Em convênio ou instrumento congênere celebrado para a construção de unidades habitacionais, ainda que demonstradas a execução do objeto e a entrega aos beneficiários, o que afasta a imputação de débito, a não comprovação da titularidade dos imóveis em favor dos destinatários enseja o julgamento pela irregularidade das contas do responsável, com aplicação da multa do art. 58, inciso I, da Lei 8.443/1992, pois a ausência de regularização fundiária configura grave inobservância do dever de cuidado na gestão de recursos públicos, por frustrar parcialmente os objetivos do ajuste e comprometer a efetividade da política pública habitacional.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
@@ -858,7 +888,7 @@ Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-O deferimento de pedido de prorrogação de prazo para apresentação de defesa de um dos responsáveis constitui hipótese de suspensão da prescrição intercorrente (arts. 7º, inciso VI, e 8º, § 2º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) para todos, porque a paralisação legítima do processo para aguardar a manifestação da parte descaracteriza a inércia do TCU. 
+O deferimento de pedido de prorrogação de prazo para apresentação de defesa de um dos responsáveis constitui hipótese de suspensão da prescrição intercorrente (arts. 7º, inciso VI, e 8º, § 2º, da Resolução TCU 344/2022 ) para todos, porque a paralisação legítima do processo para aguardar a manifestação da parte descaracteriza a inércia do TCU.
 
 Temas: Prescrição e Prazos.
 
@@ -874,7 +904,7 @@ Temas: Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
 (Recurso de Revisão, Relator Ministro Jhonatan de Jesus)
 
-A ausência de parecer do Conselho de Alimentação Escolar na prestação de contas do Programa Nacional de Alimentação Escolar gera presunção relativa de dano ao erário, não impedindo que a comprovação da boa e regular utilização dos recursos se faça por intermédio de outros meios lícitos de prova. 
+A ausência de parecer do Conselho de Alimentação Escolar na prestação de contas do Programa Nacional de Alimentação Escolar gera presunção relativa de dano ao erário, não impedindo que a comprovação da boa e regular utilização dos recursos se faça por intermédio de outros meios lícitos de prova.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -972,7 +1002,7 @@ Temas: Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A aplicação de multa fundamentada no art. 57 da Lei 8.443/1992 não implica bis in idem em relação a multa anterior baseada no art. 58, inciso II, da referida lei, ainda que a conduta reprovada seja a mesma, pois a causa da nova sanção é a ocorrência de débito, aspecto não contemplado na pena anterior, devendo-se, todavia, abater da segunda sanção o montante da multa antecedente. 
+A aplicação de multa fundamentada no art. 57 da Lei 8.443/1992 não implica bis in idem em relação a multa anterior baseada no art. 58, inciso II, da referida lei, ainda que a conduta reprovada seja a mesma, pois a causa da nova sanção é a ocorrência de débito, aspecto não contemplado na pena anterior, devendo-se, todavia, abater da segunda sanção o montante da multa antecedente.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -986,7 +1016,7 @@ A partir da vigência da Lei 13.756/2018, as entidades desportivas mencionadas e
 
 (Auditoria, Relator Ministro Antonio Anastasia)
 
-A programação orçamentária para despesas com obras de grande porte e longa duração deve fundamentar-se, prioritariamente, em dotações regulares do orçamento fiscal da União (arts. 15 e 16 da LRF). Emendas parlamentares não constituem fonte de recursos suficiente e segura para garantir a continuidade das obras, diante do caráter discricionário e da variabilidade interanual dessas emendas. 
+A programação orçamentária para despesas com obras de grande porte e longa duração deve fundamentar-se, prioritariamente, em dotações regulares do orçamento fiscal da União (arts. 15 e 16 da LRF). Emendas parlamentares não constituem fonte de recursos suficiente e segura para garantir a continuidade das obras, diante do caráter discricionário e da variabilidade interanual dessas emendas.
 
 Temas: Orçamento, Finanças e Repasses, Obras e Engenharia.
 
@@ -1012,7 +1042,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Consulta, Relator Ministro Benjamin Zymler)
 
-Os órgãos máximos responsáveis pela elaboração de normativos no sentido de transparência da aplicação de recursos federais repassados e sub-repassados a organizações sociais na área de saúde são o Ministério da Saúde, o Ministério da Fazenda e o Ministério da Gestão e da Inovação em Serviços Públicos, de acordo com as competências regimentais previstas nos Decretos 11.798/2023, 11.907/2024 e 12.102/2024. 
+Os órgãos máximos responsáveis pela elaboração de normativos no sentido de transparência da aplicação de recursos federais repassados e sub-repassados a organizações sociais na área de saúde são o Ministério da Saúde, o Ministério da Fazenda e o Ministério da Gestão e da Inovação em Serviços Públicos, de acordo com as competências regimentais previstas nos Decretos 11.798/2023, 11.907/2024 e 12.102/2024.
 
 Temas: Saúde.
 
@@ -1020,7 +1050,7 @@ Temas: Saúde.
 
 (Consulta, Relator Ministro Benjamin Zymler)
 
-Toda e qualquer transferência de recursos da União destinados à saúde, incluindo as voluntárias e as realizadas na modalidade fundo a fundo, deve ser executada por meio de contas bancárias mantidas em instituições financeiras oficiais federais, nos termos do art. 13, § 2º, da LC 141/2012 e do art. 3º-A da <ato_normativo_tcu tipo="Portaria" numero="6" ano="2017" >Portaria de Consolidação 6/2017</ato_normativo_tcu> do Ministério da Saúde, com redação atualizada pela <ato_normativo_tcu tipo="Portaria" numero="1.063" ano="2023" >Portaria GM/MS 1.063/2023</ato_normativo_tcu>. 
+Toda e qualquer transferência de recursos da União destinados à saúde, incluindo as voluntárias e as realizadas na modalidade fundo a fundo, deve ser executada por meio de contas bancárias mantidas em instituições financeiras oficiais federais, nos termos do art. 13, § 2º, da LC 141/2012 e do art. 3º-A da Portaria de Consolidação 6/2017 do Ministério da Saúde, com redação atualizada pela Portaria GM/MS 1.063/2023 .
 
 Temas: Orçamento, Finanças e Repasses, Saúde.
 
@@ -1042,7 +1072,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses, Ob
 
 (Embargos de Declaração, Relator Ministro Walton Alencar Rodrigues)
 
-No âmbito do TCU, diferentemente da disciplina do CPC (art. 1.026), os embargos de declaração suspendem o prazo para a interposição dos demais recursos, não havendo interrupção da contagem (art. 34, § 2º, da Lei 8.443/1992 c/c art. 287, § 3º, do Regimento Interno do TCU). As regras próprias e específicas do processo de controle externo prevalecem sobre as normas processuais comuns. 
+No âmbito do TCU, diferentemente da disciplina do CPC (art. 1.026), os embargos de declaração suspendem o prazo para a interposição dos demais recursos, não havendo interrupção da contagem (art. 34, § 2º, da Lei 8.443/1992 c/c art. 287, § 3º, do Regimento Interno do TCU). As regras próprias e específicas do processo de controle externo prevalecem sobre as normas processuais comuns.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -1096,7 +1126,7 @@ Decreto municipal que delega competência a secretário para ordenar despesas é
 
 (Consulta, Relator Ministro Benjamin Zymler)
 
-Para operacionalização e divulgação, em sistema centralizado, dos dados de transparência relativos aos recursos federais destinados a ações e serviços de saúde, inclusive quando sub-repassados a organizações sociais e entidades congêneres (<acordao_decisao_tcu colegiado="Plenário" numero="2179" ano="2021" >Acórdão 2.179/2021-Plenário</acordao_decisao_tcu>), os entes federativos podem editar regulamentos próprios e devem respeitar as normas gerais de direito financeiro editadas sobre o tema, além de outros procedimentos de transparência que vierem a ser estabelecidos pela plataforma centralizada de gerenciamento de transferências de recursos públicos e de acesso público, a exemplo do Transferegov.br.
+Para operacionalização e divulgação, em sistema centralizado, dos dados de transparência relativos aos recursos federais destinados a ações e serviços de saúde, inclusive quando sub-repassados a organizações sociais e entidades congêneres ( Acórdão 2.179/2021-Plenário ), os entes federativos podem editar regulamentos próprios e devem respeitar as normas gerais de direito financeiro editadas sobre o tema, além de outros procedimentos de transparência que vierem a ser estabelecidos pela plataforma centralizada de gerenciamento de transferências de recursos públicos e de acesso público, a exemplo do Transferegov.br.
 
 Temas: Orçamento, Finanças e Repasses, Saúde.
 
@@ -1106,7 +1136,7 @@ Temas: Orçamento, Finanças e Repasses, Saúde.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-A multa prevista em contrato que rege a aplicação de recursos em projetos de competência da Agência Nacional do Cinema (Ancine) não deve compor o débito imputado pelo TCU, pois a dívida apurada pelo Tribunal possui natureza ressarcitória pelo dano efetivamente causado ao erário, enquanto a multa prevista em contrato tem caráter sancionatório, de modo que a cumulação de ambas descaracteriza a natureza do débito; além disso, a aplicação da multa prevista no art. 57 da Lei 8.443/1992 sobre valor já acrescido de outra sanção configura dupla apenação pelo mesmo fato (bis in idem). 
+A multa prevista em contrato que rege a aplicação de recursos em projetos de competência da Agência Nacional do Cinema (Ancine) não deve compor o débito imputado pelo TCU, pois a dívida apurada pelo Tribunal possui natureza ressarcitória pelo dano efetivamente causado ao erário, enquanto a multa prevista em contrato tem caráter sancionatório, de modo que a cumulação de ambas descaracteriza a natureza do débito; além disso, a aplicação da multa prevista no art. 57 da Lei 8.443/1992 sobre valor já acrescido de outra sanção configura dupla apenação pelo mesmo fato (bis in idem).
 
 Temas: Contratos, Tomada de Contas e Responsabilidade.
 
@@ -1148,7 +1178,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A sanção de inabilitação para o exercício de cargo em comissão ou função de confiança (art. 60 da Lei 8.443/1992) não se restringe a atos de fraude à licitação ou desvio de dinheiro público, podendo ser aplicada em caso de grave descumprimento de responsabilidades inerentes ao desempenho de funções de alta gerência, inclusive decorrentes de atividades de planejamento e de supervisão que resultem no emprego temerário de recursos públicos, pois o mencionado dispositivo legal não estabeleceu rol taxativo de situações a serem consideradas para sua aplicação. 
+A sanção de inabilitação para o exercício de cargo em comissão ou função de confiança (art. 60 da Lei 8.443/1992) não se restringe a atos de fraude à licitação ou desvio de dinheiro público, podendo ser aplicada em caso de grave descumprimento de responsabilidades inerentes ao desempenho de funções de alta gerência, inclusive decorrentes de atividades de planejamento e de supervisão que resultem no emprego temerário de recursos públicos, pois o mencionado dispositivo legal não estabeleceu rol taxativo de situações a serem consideradas para sua aplicação.
 
 Temas: Licitações, Pessoal e Remuneração.
 
@@ -1198,7 +1228,7 @@ Temas: Licitações, Orçamento, Finanças e Repasses.
 
 (Recurso de Reconsideração, Relator Ministro Aroldo Cedraz)
 
-Considera-se como prejuízo em valores integrais a aplicação dos recursos do convênio em objeto que se revela inservível ou sem funcionalidade após a sua execução, completa ou parcial. 
+Considera-se como prejuízo em valores integrais a aplicação dos recursos do convênio em objeto que se revela inservível ou sem funcionalidade após a sua execução, completa ou parcial.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -1216,7 +1246,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-Embora a regra no Direito Administrativo seja a permissão da reformatio in pejus, desde que assegurado o contraditório (art. 64 da Lei 9.784/1999), a utilização desse instituto não deve ser permitida nos processos do TCU se a reforma da decisão decorrer de mera nova valoração das mesmas provas, sem qualquer inovação no processo, nem qualquer fato ou documento novo, sob pena de servir como instrumento para a insegurança jurídica. 
+Embora a regra no Direito Administrativo seja a permissão da reformatio in pejus, desde que assegurado o contraditório (art. 64 da Lei 9.784/1999), a utilização desse instituto não deve ser permitida nos processos do TCU se a reforma da decisão decorrer de mera nova valoração das mesmas provas, sem qualquer inovação no processo, nem qualquer fato ou documento novo, sob pena de servir como instrumento para a insegurança jurídica.
 
 ## Boletim 561/2025
 
@@ -1238,7 +1268,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-Se não houver prejuízo à defesa do responsável alcançado pela decisão, o fato de a citação ter ocorrido antes da desconsideração da personalidade jurídica pelo relator ou pelo Tribunal não impede a aplicação desse instituto para alcançar o patrimônio de sócio de empresa que contribuiu para dano ao erário, tendo em vista a possibilidade de convalidação, pelo colegiado, da citação promovida pela unidade técnica (art. 172 do Regimento Interno do TCU). 
+Se não houver prejuízo à defesa do responsável alcançado pela decisão, o fato de a citação ter ocorrido antes da desconsideração da personalidade jurídica pelo relator ou pelo Tribunal não impede a aplicação desse instituto para alcançar o patrimônio de sócio de empresa que contribuiu para dano ao erário, tendo em vista a possibilidade de convalidação, pelo colegiado, da citação promovida pela unidade técnica (art. 172 do Regimento Interno do TCU).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1264,7 +1294,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Representação, Relator Ministro Jhonatan de Jesus)
 
-Admite-se, excepcionalmente, quando se tratar de município pequeno e com baixo índice de desenvolvimento humano (IDH), a aplicação de recursos oriundos de precatórios do extinto Fundef em despesas com uniforme e instrumentos musicais, não enquadradas como de manutenção e desenvolvimento do ensino, mas importantes para o processo de ensino e aprendizagem. 
+Admite-se, excepcionalmente, quando se tratar de município pequeno e com baixo índice de desenvolvimento humano (IDH), a aplicação de recursos oriundos de precatórios do extinto Fundef em despesas com uniforme e instrumentos musicais, não enquadradas como de manutenção e desenvolvimento do ensino, mas importantes para o processo de ensino e aprendizagem.
 
 ## Boletim 558/2025
 
@@ -1272,13 +1302,13 @@ Admite-se, excepcionalmente, quando se tratar de município pequeno e com baixo 
 
 (Representação, Relator Ministro Walton Alencar Rodrigues)
 
-Os recursos de precatórios do Fundef, relacionados à complementação da União, recebidos anteriormente à promulgação da EC 114/2021 não podem ser usados para pagamentos de rateios, abonos indenizatórios, passivos trabalhistas ou previdenciários, remunerações ordinárias, ou de outras denominações de mesma natureza, aos profissionais da educação. 
+Os recursos de precatórios do Fundef, relacionados à complementação da União, recebidos anteriormente à promulgação da EC 114/2021 não podem ser usados para pagamentos de rateios, abonos indenizatórios, passivos trabalhistas ou previdenciários, remunerações ordinárias, ou de outras denominações de mesma natureza, aos profissionais da educação.
 
 ### Acórdão 2172/2025 — Plenário
 
 (Recurso de Revisão, Relator Ministro Benjamin Zymler)
 
-Em convênio para a realização de evento, celebrado antes da edição da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-MTur 153/2009</ato_normativo_tcu>, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, podendo essa comprovação ser feita mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente, pois somente após a alteração do mencionado normativo, pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, os documentos comprobatórios do efetivo recebimento do cachê pelo artista passaram a ser exigidos na prestação de contas.
+Em convênio para a realização de evento, celebrado antes da edição da Portaria-MTur 153/2009 , envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, podendo essa comprovação ser feita mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente, pois somente após a alteração do mencionado normativo, pela Portaria-MTur 73/2010 , os documentos comprobatórios do efetivo recebimento do cachê pelo artista passaram a ser exigidos na prestação de contas.
 
 Temas: Contratos, Orçamento, Finanças e Repasses.
 
@@ -1286,13 +1316,13 @@ Temas: Contratos, Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-A constatação de que a pessoa jurídica se encontrava extinta no momento de sua citação impõe a declaração de nulidade do seu chamamento aos autos e de todos os atos processuais decorrentes. 
+A constatação de que a pessoa jurídica se encontrava extinta no momento de sua citação impõe a declaração de nulidade do seu chamamento aos autos e de todos os atos processuais decorrentes.
 
 ### Acórdão 5586/2025 — Segunda Câmara
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-As penalidades previstas na Lei 8.443/1992 (Lei Orgânica do TCU) podem ser aplicadas conjuntamente com outras previstas na legislação, a exemplo das estipuladas pelas Leis 8.112/1990 e 8.429/1992, pois o princípio do non bis in idem não veda a possibilidade de a legislação atribuir mais de uma sanção administrativa à mesma conduta. 
+As penalidades previstas na Lei 8.443/1992 (Lei Orgânica do TCU) podem ser aplicadas conjuntamente com outras previstas na legislação, a exemplo das estipuladas pelas Leis 8.112/1990 e 8.429/1992, pois o princípio do non bis in idem não veda a possibilidade de a legislação atribuir mais de uma sanção administrativa à mesma conduta.
 
 ## Boletim 557/2025
 
@@ -1346,7 +1376,7 @@ A ausência de juntada aos autos do ato pelo qual o relator delega ao titular de
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-Nos casos em que o responsável tenha sido citado por omissão no dever de prestar contas e venha a apresentar a reclamada prestação de contas, mas na análise das alegações de defesa sejam constatadas irregularidades que caracterizam dano ao erário, não é necessária a renovação da citação se: i) no ofício citatório estiver expressamente consignado que o débito decorre da não comprovação da boa e regular aplicação dos recursos geridos; e ii) o valor do dano apurado ao final não seja superior àquele que constou da citação. 
+Nos casos em que o responsável tenha sido citado por omissão no dever de prestar contas e venha a apresentar a reclamada prestação de contas, mas na análise das alegações de defesa sejam constatadas irregularidades que caracterizam dano ao erário, não é necessária a renovação da citação se: i) no ofício citatório estiver expressamente consignado que o débito decorre da não comprovação da boa e regular aplicação dos recursos geridos; e ii) o valor do dano apurado ao final não seja superior àquele que constou da citação.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1388,13 +1418,13 @@ Temas: Contratos.
 
 (Tomada de Contas Especial, Relator Ministro Antonio Anastasia)
 
-O fato de o prazo final para prestação de contas adentrar o mandato do prefeito sucessor não desonera o antecessor do ônus de comprovar o regular emprego dos recursos federais efetivamente gastos no período de sua gestão (art. 70, parágrafo único, da Constituição Federal c/c arts. 93 do Decreto-lei 200/1967 e 5º, inciso I, da Lei 8.443/1992), independentemente de eventual responsabilidade do sucessor por omissão no dever de prestar contas (Súmula TCU 230). 
+O fato de o prazo final para prestação de contas adentrar o mandato do prefeito sucessor não desonera o antecessor do ônus de comprovar o regular emprego dos recursos federais efetivamente gastos no período de sua gestão (art. 70, parágrafo único, da Constituição Federal c/c arts. 93 do Decreto-lei 200/1967 e 5º, inciso I, da Lei 8.443/1992), independentemente de eventual responsabilidade do sucessor por omissão no dever de prestar contas (Súmula TCU 230).
 
 ### Acórdão 5070/2025 — Segunda Câmara
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-Não cabe ao TCU determinar, a pedido do responsável, a realização de diligência, perícia ou inspeção para a obtenção de provas, uma vez que constitui obrigação da parte apresentar os elementos que entender necessários para a sua defesa. 
+Não cabe ao TCU determinar, a pedido do responsável, a realização de diligência, perícia ou inspeção para a obtenção de provas, uma vez que constitui obrigação da parte apresentar os elementos que entender necessários para a sua defesa.
 
 ## Boletim 552/2025
 
@@ -1410,7 +1440,7 @@ Temas: Licitações, Contratos.
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-Constatado o transcurso de prazo prescricional das pretensões punitiva e ressarcitória do TCU, mas havendo nos autos elementos que demonstrem a boa e regular utilização dos recursos públicos, a afastar a irregularidade inicialmente apontada, é possível o emprego analógico do art. 488 do CPC para julgar as contas do responsável pela regularidade, deixando-se de aplicar o art. 11 da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> (arquivamento do processo sem apreciação do mérito). 
+Constatado o transcurso de prazo prescricional das pretensões punitiva e ressarcitória do TCU, mas havendo nos autos elementos que demonstrem a boa e regular utilização dos recursos públicos, a afastar a irregularidade inicialmente apontada, é possível o emprego analógico do art. 488 do CPC para julgar as contas do responsável pela regularidade, deixando-se de aplicar o art. 11 da Resolução TCU 344/2022 (arquivamento do processo sem apreciação do mérito).
 
 Temas: Prescrição e Prazos.
 
@@ -1482,7 +1512,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Aroldo Cedraz)
 
-O ato de aprovação da prestação de contas, pelo órgão repassador dos recursos, não é causa interruptiva da prescrição da pretensão punitiva ou ressarcitória do TCU, haja vista que não constitui ato inequívoco de apuração (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) e atua em sentido oposto à efetivação da pretensão.
+O ato de aprovação da prestação de contas, pelo órgão repassador dos recursos, não é causa interruptiva da prescrição da pretensão punitiva ou ressarcitória do TCU, haja vista que não constitui ato inequívoco de apuração (art. 5º, inciso II, da Resolução TCU 344/2022 ) e atua em sentido oposto à efetivação da pretensão.
 
 Temas: Prescrição e Prazos.
 
@@ -1498,7 +1528,7 @@ Temas: Contratos.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-Tratando-se de débito decorrente do recebimento irregular de recursos do Sistema Único de Saúde transferidos fundo a fundo aos estados, municípios e ao Distrito Federal, independentemente do destino dado aos recursos repassados, cabe ao ente recebedor restituir o Fundo Nacional de Saúde, podendo, ainda, haver aplicação de multa ao agente público causador da irregularidade. 
+Tratando-se de débito decorrente do recebimento irregular de recursos do Sistema Único de Saúde transferidos fundo a fundo aos estados, municípios e ao Distrito Federal, independentemente do destino dado aos recursos repassados, cabe ao ente recebedor restituir o Fundo Nacional de Saúde, podendo, ainda, haver aplicação de multa ao agente público causador da irregularidade.
 
 Temas: Tomada de Contas e Responsabilidade, Saúde.
 
@@ -1508,7 +1538,7 @@ Temas: Tomada de Contas e Responsabilidade, Saúde.
 
 (Acompanhamento, Relator Ministro Walton Alencar Rodrigues)
 
-Os recursos de fomento ao desporto, oriundos do produto da arrecadação de loteria de prognósticos numéricos e transferidos às secretarias de esporte ou órgãos equivalentes dos estados e do Distrito Federal (Lei 13.756/2018), devem ser depositados em conta bancária específica, de natureza pública, aberta para recebimento e gestão desses recursos, com o CNPJ do órgão estadual ou distrital de representação do esporte beneficiário, a fim de possibilitar a sua supervisão. 
+Os recursos de fomento ao desporto, oriundos do produto da arrecadação de loteria de prognósticos numéricos e transferidos às secretarias de esporte ou órgãos equivalentes dos estados e do Distrito Federal (Lei 13.756/2018), devem ser depositados em conta bancária específica, de natureza pública, aberta para recebimento e gestão desses recursos, com o CNPJ do órgão estadual ou distrital de representação do esporte beneficiário, a fim de possibilitar a sua supervisão.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -1554,7 +1584,7 @@ Os efeitos da declaração de inidoneidade (art. 46 da Lei 8.443/1992) devem abr
 
 (Embargos de Declaração, Relator Ministro Benjamin Zymler)
 
-Não se conhece de embargos de declaração em que o recorrente se limita a alegar a ocorrência de obscuridade, contradição, omissão ou erro no acórdão impugnado, sem indicar, de forma argumentativa, o vício supostamente existente. 
+Não se conhece de embargos de declaração em que o recorrente se limita a alegar a ocorrência de obscuridade, contradição, omissão ou erro no acórdão impugnado, sem indicar, de forma argumentativa, o vício supostamente existente.
 
 ### Acórdão 3968/2025 — Primeira Câmara
 
@@ -1574,7 +1604,7 @@ As irregularidades não relacionadas diretamente à prestação de contas devem 
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Na hipótese de dano ao erário envolvendo empresa de natureza jurídica individual, apenas o proprietário deve ser responsabilizado pelo débito, apondo-se no acórdão condenatório, contudo, os números do CPF e do CNPJ ao lado do nome do empresário individual, a fim de ampliar a busca pelos bens na fase de execução. A multa também deve ser aplicada apenas ao empresário, visto que a firma individual não possui personalidade diversa e separada de seu titular. 
+Na hipótese de dano ao erário envolvendo empresa de natureza jurídica individual, apenas o proprietário deve ser responsabilizado pelo débito, apondo-se no acórdão condenatório, contudo, os números do CPF e do CNPJ ao lado do nome do empresário individual, a fim de ampliar a busca pelos bens na fase de execução. A multa também deve ser aplicada apenas ao empresário, visto que a firma individual não possui personalidade diversa e separada de seu titular.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1584,7 +1614,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Walton Alencar Rodrigues)
 
-A instrução de mérito da unidade técnica e o despacho do relator que determina a renovação do contraditório configuram atos que evidenciam o andamento regular do processo e interferem de modo relevante no curso das apurações, sendo, portanto, aptos a interromper a prescrição intercorrente (art. 8º, § 1º, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+A instrução de mérito da unidade técnica e o despacho do relator que determina a renovação do contraditório configuram atos que evidenciam o andamento regular do processo e interferem de modo relevante no curso das apurações, sendo, portanto, aptos a interromper a prescrição intercorrente (art. 8º, § 1º, da Resolução TCU 344/2022 ).
 
 Temas: Prescrição e Prazos.
 
@@ -1614,7 +1644,7 @@ A ausência de impugnação tempestiva da deliberação, por meio dos recursos c
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Weder de Oliveira)
 
-O longo transcurso de tempo entre a prática do ato pelo responsável falecido e a citação do espólio ou de seus herdeiros, sem que tenham dado causa à demora processual, inviabiliza o exercício do contraditório e da ampla defesa, dando ensejo ao arquivamento das contas, sem julgamento do mérito, por ausência de pressupostos para desenvolvimento válido e regular do processo (art. 212 do Regimento Interno do TCU). 
+O longo transcurso de tempo entre a prática do ato pelo responsável falecido e a citação do espólio ou de seus herdeiros, sem que tenham dado causa à demora processual, inviabiliza o exercício do contraditório e da ampla defesa, dando ensejo ao arquivamento das contas, sem julgamento do mérito, por ausência de pressupostos para desenvolvimento válido e regular do processo (art. 212 do Regimento Interno do TCU).
 
 ### Acórdão 3719/2025 — Primeira Câmara
 
@@ -1652,7 +1682,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Revisão, Relator Ministro Benjamin Zymler)
 
-Afastada, em etapa recursal, a condenação em débito, o TCU pode manter o julgamento pela irregularidade das contas e alterar o valor e o fundamento legal da multa, se remanescer ato ilegal sobre o qual já se tenha oportunizado ao responsável o exercício do contraditório e da ampla defesa. 
+Afastada, em etapa recursal, a condenação em débito, o TCU pode manter o julgamento pela irregularidade das contas e alterar o valor e o fundamento legal da multa, se remanescer ato ilegal sobre o qual já se tenha oportunizado ao responsável o exercício do contraditório e da ampla defesa.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1746,7 +1776,7 @@ Temas: Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-A ausência de notificação do responsável na fase interna do processo de tomada de contas especial não implica vício, porquanto a fase interna constitui procedimento inquisitório de coleta de provas, assemelhado ao inquérito policial, e a fase externa, que se inicia com a autuação do processo no TCU, é que garante o direito à ampla defesa e ao contraditório. 
+A ausência de notificação do responsável na fase interna do processo de tomada de contas especial não implica vício, porquanto a fase interna constitui procedimento inquisitório de coleta de provas, assemelhado ao inquérito policial, e a fase externa, que se inicia com a autuação do processo no TCU, é que garante o direito à ampla defesa e ao contraditório.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -1770,7 +1800,7 @@ Os embargos devem se limitar ao conteúdo da deliberação questionada, para cor
 
 (Recurso de Revisão, Relator Ministro Jhonatan de Jesus)
 
-Não se aplica o art. 9º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> se o recurso de revisão tem por fim desconstituir punição ou condenação transitada em julgado, pois, nesse caso, a pretensão não é punitiva nem ressarcitória, assim como a natureza do provimento buscado não é condenatória, mas sim desconstitutiva, e a ação de caráter desconstitutivo não se submete a prazo prescricional.
+Não se aplica o art. 9º da Resolução TCU 344/2022 se o recurso de revisão tem por fim desconstituir punição ou condenação transitada em julgado, pois, nesse caso, a pretensão não é punitiva nem ressarcitória, assim como a natureza do provimento buscado não é condenatória, mas sim desconstitutiva, e a ação de caráter desconstitutivo não se submete a prazo prescricional.
 
 Temas: Prescrição e Prazos.
 
@@ -1831,8 +1861,6 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 ## Boletim 537/2025
 
 ### Acórdão 886/2025 — Plenário
-
-(None, Relator None)
 
 O TCU deve, diante de circunstâncias excepcionais devidamente demonstradas, afastar a responsabilização de agente público cuja conduta, embora em desconformidade com a norma, tenha se dado num contexto de inexigibilidade de conduta diversa (art. 22 da Lindb), removendo-se, assim, o pressuposto da culpabilidade, necessário à imposição de sanção.
 
@@ -1908,7 +1936,7 @@ Temas: Licitações, Controle, Auditoria e Fiscalização.
 
 (Recurso de Reconsideração, Relator Ministro Jhonatan de Jesus)
 
-A utilização de empresa de fachada para a realização do objeto do convênio não permite o estabelecimento do necessário nexo entre os recursos repassados e o objeto avençado, ainda que este esteja, comprovadamente, executado. 
+A utilização de empresa de fachada para a realização do objeto do convênio não permite o estabelecimento do necessário nexo entre os recursos repassados e o objeto avençado, ainda que este esteja, comprovadamente, executado.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -1916,7 +1944,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Embargos de Declaração, Relator Ministro Jhonatan de Jesus)
 
-Ainda que não reconhecida a prescrição das pretensões punitiva e ressarcitória do TCU, acarreta prejuízo ao pleno exercício do direito de defesa o transcurso de tempo superior a dez anos entre a citação e a ocorrência da irregularidade, sem que os responsáveis tenham dado causa à demora. 
+Ainda que não reconhecida a prescrição das pretensões punitiva e ressarcitória do TCU, acarreta prejuízo ao pleno exercício do direito de defesa o transcurso de tempo superior a dez anos entre a citação e a ocorrência da irregularidade, sem que os responsáveis tenham dado causa à demora.
 
 Temas: Prescrição e Prazos.
 
@@ -1960,13 +1988,13 @@ Temas: Contratos, Tomada de Contas e Responsabilidade.
 
 (Pedido de Reexame, Relator Ministro Benjamin Zymler)
 
-Para fins de aplicação de regras de finanças públicas tratadas na LRF (LC 101/2000), empresa estatal federal dependente é aquela que utiliza aportes de recursos da União para pagamento de despesas com pessoal ou de custeio em geral ou de capital, exceto, neste último caso, se os recursos forem provenientes de aumento da participação acionária da União (art. 2º, § 5º, do Decreto 10.690/2021). 
+Para fins de aplicação de regras de finanças públicas tratadas na LRF (LC 101/2000), empresa estatal federal dependente é aquela que utiliza aportes de recursos da União para pagamento de despesas com pessoal ou de custeio em geral ou de capital, exceto, neste último caso, se os recursos forem provenientes de aumento da participação acionária da União (art. 2º, § 5º, do Decreto 10.690/2021).
 
 ### Acórdão 525/2025 — Plenário
 
 (Recurso de Revisão, Relator Ministro Jorge Oliveira)
 
-Somente ocorre a responsabilização do ente federado beneficiário de transferência de recursos da União caso haja a comprovação de que ele auferiu benefício decorrente da irregularidade apurada; caso contrário, a responsabilidade pelo dano é exclusiva do agente público. A realização de transferências da conta específica do convênio para contas bancárias de titularidade da prefeitura não é suficiente para demonstrar que houve benefício por parte do ente federado. 
+Somente ocorre a responsabilização do ente federado beneficiário de transferência de recursos da União caso haja a comprovação de que ele auferiu benefício decorrente da irregularidade apurada; caso contrário, a responsabilidade pelo dano é exclusiva do agente público. A realização de transferências da conta específica do convênio para contas bancárias de titularidade da prefeitura não é suficiente para demonstrar que houve benefício por parte do ente federado.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
@@ -1984,13 +2012,13 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-Havendo a extinção da pessoa jurídica antes do trânsito em julgado da decisão sancionatória, a multa aplicada deve ser declarada, de ofício, inexistente, diante da perda de objeto dessa sanção, aplicando-se, por analogia, o art. 3º, § 2º, da <ato_normativo_tcu tipo="Resolução" numero="178" ano="2005" >Resolução TCU 178/2005</ato_normativo_tcu>, que trata da revisão de acórdão em que houver sido aplicada multa a gestor que tenha falecido antes do trânsito em julgado da deliberação. 
+Havendo a extinção da pessoa jurídica antes do trânsito em julgado da decisão sancionatória, a multa aplicada deve ser declarada, de ofício, inexistente, diante da perda de objeto dessa sanção, aplicando-se, por analogia, o art. 3º, § 2º, da Resolução TCU 178/2005 , que trata da revisão de acórdão em que houver sido aplicada multa a gestor que tenha falecido antes do trânsito em julgado da deliberação.
 
 ### Acórdão 1217/2025 — Segunda Câmara
 
 (Prestação de Contas, Relator Ministro-Substituto Marcos Bemquerer)
 
-É possível a declaração de nulidade apenas parcial de acórdão condenatório, por vício insanável na citação de um dos responsabilizados, quando não resultar em prejuízo aos demais responsáveis. 
+É possível a declaração de nulidade apenas parcial de acórdão condenatório, por vício insanável na citação de um dos responsabilizados, quando não resultar em prejuízo aos demais responsáveis.
 
 ### Acórdão 1219/2025 — Segunda Câmara
 
@@ -2088,7 +2116,7 @@ Os efeitos da declaração de inidoneidade (art. 46 da Lei 8.443/1992) devem abr
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-O bloqueio judicial de recursos de convênio para pagamento de dívidas alheias ao objeto pactuado configura débito decorrente de desvio de finalidade e, portanto, não afasta a responsabilidade de o ente beneficiado restituir os respectivos valores aos cofres do concedente. 
+O bloqueio judicial de recursos de convênio para pagamento de dívidas alheias ao objeto pactuado configura débito decorrente de desvio de finalidade e, portanto, não afasta a responsabilidade de o ente beneficiado restituir os respectivos valores aos cofres do concedente.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
@@ -2114,7 +2142,7 @@ Temas: Obras e Engenharia.
 
 (Recurso de Reconsideração, Relator Ministro Walton Alencar Rodrigues)
 
-No âmbito do Programa Farmácia Popular do Brasil (PFPB), na modalidade "Aqui Tem Farmácia Popular", embora os administradores sejam solidariamente responsáveis com a empresa por prejuízos provocados aos cofres públicos, em razão de regras próprias do programa, a aplicação da multa prevista no art. 57 da Lei 8.443/1992 depende da indicação de elementos que permitam o estabelecimento do nexo de causalidade entre as irregularidades verificadas e as condutas das pessoas físicas, não cabendo a aplicação da sanção unicamente em razão de sua posição gerencial ou administrativa, em observância ao princípio da individualização da pena. 
+No âmbito do Programa Farmácia Popular do Brasil (PFPB), na modalidade "Aqui Tem Farmácia Popular", embora os administradores sejam solidariamente responsáveis com a empresa por prejuízos provocados aos cofres públicos, em razão de regras próprias do programa, a aplicação da multa prevista no art. 57 da Lei 8.443/1992 depende da indicação de elementos que permitam o estabelecimento do nexo de causalidade entre as irregularidades verificadas e as condutas das pessoas físicas, não cabendo a aplicação da sanção unicamente em razão de sua posição gerencial ou administrativa, em observância ao princípio da individualização da pena.
 
 ### Acórdão 21/2025 — Segunda Câmara
 
@@ -2130,7 +2158,7 @@ Temas: Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A ocorrência de desfalque aos cofres de instituição financeira oficial, por meio de fraude cometida por empregado, enseja não só o julgamento pela irregularidade da tomada de contas especial instaurada, com imputação de débito e cominação de multa, como também a declaração de inabilitação do responsável para o exercício de cargo em comissão ou função de confiança no âmbito da Administração Pública Federal (art. 60 da Lei 8.443/1992). 
+A ocorrência de desfalque aos cofres de instituição financeira oficial, por meio de fraude cometida por empregado, enseja não só o julgamento pela irregularidade da tomada de contas especial instaurada, com imputação de débito e cominação de multa, como também a declaração de inabilitação do responsável para o exercício de cargo em comissão ou função de confiança no âmbito da Administração Pública Federal (art. 60 da Lei 8.443/1992).
 
 Temas: Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
@@ -2156,7 +2184,7 @@ Temas: Orçamento, Finanças e Repasses, Saúde, Controle, Auditoria e Fiscaliza
 
 (Recurso de Revisão, Relator Ministro Jorge Oliveira)
 
-Em convênio para a realização de evento, celebrado antes da alteração da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-Mtur 153/2009</ato_normativo_tcu> pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente. 
+Em convênio para a realização de evento, celebrado antes da alteração da Portaria-Mtur 153/2009 pela Portaria-MTur 73/2010 , de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Contratos, Orçamento, Finanças e Repasses.
 
@@ -2166,19 +2194,19 @@ Temas: Contratos, Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro Walton Alencar Rodrigues)
 
-A constatação de que a pessoa jurídica se encontrava extinta no momento de sua citação impõe a declaração de nulidade do seu chamamento aos autos e de todos os atos processuais decorrentes. 
+A constatação de que a pessoa jurídica se encontrava extinta no momento de sua citação impõe a declaração de nulidade do seu chamamento aos autos e de todos os atos processuais decorrentes.
 
 ### Acórdão 10390/2024 — Primeira Câmara
 
 (Embargos de Declaração, Relator Ministro-Substituto Augusto Sherman)
 
-É possível, relevando a ausência de omissão, contradição ou obscuridade, acolher embargos declaratórios e atribuir-lhes efeitos infringentes em razão de modificação do entendimento do TCU sobre a matéria, apta à reforma do mérito da decisão embargada, em observância aos princípios da verdade material, do formalismo moderado e da economia processual. 
+É possível, relevando a ausência de omissão, contradição ou obscuridade, acolher embargos declaratórios e atribuir-lhes efeitos infringentes em razão de modificação do entendimento do TCU sobre a matéria, apta à reforma do mérito da decisão embargada, em observância aos princípios da verdade material, do formalismo moderado e da economia processual.
 
 ### Acórdão 8315/2024 — Segunda Câmara
 
 (Recurso de Reconsideração, Relator Ministro Vital do Rêgo)
 
-Padece de nulidade, por erro de procedimento (error in procedendo), acórdão que julga processo sem analisar requerimento de sustentação oral efetuado nos termos das disposições regimentais. 
+Padece de nulidade, por erro de procedimento (error in procedendo), acórdão que julga processo sem analisar requerimento de sustentação oral efetuado nos termos das disposições regimentais.
 
 ### Acórdão 8354/2024 — Segunda Câmara
 
@@ -2208,7 +2236,7 @@ Temas: Licitações.
 
 (Representação, Relator Ministro Jhonatan de Jesus)
 
-No exercício de jurisdição objetiva pelo TCU, consubstanciada na emissão de determinações abstratas aos jurisdicionados para o cumprimento de normas cogentes de aplicação geral, não há nulidade de determinação em razão da ausência de contraditório. 
+No exercício de jurisdição objetiva pelo TCU, consubstanciada na emissão de determinações abstratas aos jurisdicionados para o cumprimento de normas cogentes de aplicação geral, não há nulidade de determinação em razão da ausência de contraditório.
 
 ## Boletim 521/2024
 
@@ -2336,7 +2364,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Antonio Anastasia)
 
-Eventuais dificuldades do gestor na obtenção dos documentos necessários à prestação de contas dos recursos geridos, inclusive as derivadas de ordem política, se não resolvidas administrativamente, devem ser por ele levadas ao conhecimento do Poder Judiciário por meio de ação própria, uma vez que a responsabilidade pela comprovação da boa e regular aplicação dos recursos públicos é pessoal. 
+Eventuais dificuldades do gestor na obtenção dos documentos necessários à prestação de contas dos recursos geridos, inclusive as derivadas de ordem política, se não resolvidas administrativamente, devem ser por ele levadas ao conhecimento do Poder Judiciário por meio de ação própria, uma vez que a responsabilidade pela comprovação da boa e regular aplicação dos recursos públicos é pessoal.
 
 ## Boletim 512/2024
 
@@ -2360,7 +2388,7 @@ Temas: Licitações, Contratos.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Weder de Oliveira)
 
-As entidades do Sistema S, por gerirem recursos públicos e estarem sujeitas, portanto, aos princípios constitucionais inerentes à atividade administrativa, estão obrigadas a exigir prestação de contas, física e financeira, dos valores transferidos a entidades privadas por meio de contratos de patrocínio; bem como os terceiros patrocinados estão obrigados a prestá-las, por força do art. 70 da Constituição Federal. 
+As entidades do Sistema S, por gerirem recursos públicos e estarem sujeitas, portanto, aos princípios constitucionais inerentes à atividade administrativa, estão obrigadas a exigir prestação de contas, física e financeira, dos valores transferidos a entidades privadas por meio de contratos de patrocínio; bem como os terceiros patrocinados estão obrigados a prestá-las, por força do art. 70 da Constituição Federal.
 
 Temas: Contratos.
 
@@ -2376,7 +2404,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Consulta, Relator Ministro-Substituto Marcos Bemquerer)
 
-A descentralização dos recursos recebidos pelas entidades beneficiárias indicadas no art. 22 da Lei 13.756/2018 (COB, CPB, CBC, CBDE, CBDU e Fenaclubes, entre outras) não pode ser feita a entidades inadimplentes perante a União, os estados, o Distrito Federal e os municípios, inclusive quando inscritas no Cadastro de Entidades Privadas Sem Fins Lucrativos Impedidas (Cepim), tendo em vista o disposto no art. 20, § 4º, do Decreto 7.984/2013 e o entendimento firmado no <acordao_decisao_tcu colegiado="Plenário" numero="699" ano="2019" >Acórdão 699/2019 - Plenário</acordao_decisao_tcu>.
+A descentralização dos recursos recebidos pelas entidades beneficiárias indicadas no art. 22 da Lei 13.756/2018 (COB, CPB, CBC, CBDE, CBDU e Fenaclubes, entre outras) não pode ser feita a entidades inadimplentes perante a União, os estados, o Distrito Federal e os municípios, inclusive quando inscritas no Cadastro de Entidades Privadas Sem Fins Lucrativos Impedidas (Cepim), tendo em vista o disposto no art. 20, § 4º, do Decreto 7.984/2013 e o entendimento firmado no Acórdão 699/2019 - Plenário .
 
 ## Boletim 511/2024
 
@@ -2402,7 +2430,7 @@ Temas: Licitações.
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-O fato de o prazo final para prestação de contas adentrar o mandato do prefeito sucessor não desonera o antecessor do ônus de comprovar o regular emprego dos recursos federais efetivamente gastos no período de sua gestão (art. 70, parágrafo único, da Constituição Federal c/c arts. 93 do Decreto-lei 200/1967 e 5º, inciso I, da Lei 8.443/1992), independentemente de eventual responsabilidade do sucessor por omissão no dever de prestar contas (Súmula TCU 230). 
+O fato de o prazo final para prestação de contas adentrar o mandato do prefeito sucessor não desonera o antecessor do ônus de comprovar o regular emprego dos recursos federais efetivamente gastos no período de sua gestão (art. 70, parágrafo único, da Constituição Federal c/c arts. 93 do Decreto-lei 200/1967 e 5º, inciso I, da Lei 8.443/1992), independentemente de eventual responsabilidade do sucessor por omissão no dever de prestar contas (Súmula TCU 230).
 
 ### Acórdão 7588/2024 — Primeira Câmara
 
@@ -2450,7 +2478,7 @@ Temas: Orçamento, Finanças e Repasses, Saúde, Controle, Auditoria e Fiscaliza
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A presunção de responsabilidade do secretário municipal de saúde em relação à malversação de recursos do SUS (art. 9º, inciso III, c/c art. 32, § 2°, da Lei 8.080/1990) é relativa e deve ser afastada na presença de evidências de que o gestor local de saúde não teve participação efetiva na gestão dos recursos. 
+A presunção de responsabilidade do secretário municipal de saúde em relação à malversação de recursos do SUS (art. 9º, inciso III, c/c art. 32, § 2°, da Lei 8.080/1990) é relativa e deve ser afastada na presença de evidências de que o gestor local de saúde não teve participação efetiva na gestão dos recursos.
 
 Temas: Saúde.
 
@@ -2474,7 +2502,7 @@ Temas: Contratos.
 
 (Embargos de Declaração, Relator Ministro Augusto Nardes)
 
-Não se conhece de embargos declaratórios contra deliberação já objeto de interposição anterior, pelo mesmo responsável, de recurso de revisão ou de reconsideração, em face de preclusão lógica. 
+Não se conhece de embargos declaratórios contra deliberação já objeto de interposição anterior, pelo mesmo responsável, de recurso de revisão ou de reconsideração, em face de preclusão lógica.
 
 ## Boletim 506/2024
 
@@ -2490,7 +2518,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-A pessoa jurídica de direito privado e seus administradores respondem solidariamente pelos danos causados ao erário na aplicação de recursos oriundos de subvenção econômica, uma vez que esta configura transferência voluntária de recursos federais de ente público para pessoa jurídica, pública ou privada, visando ao atingimento de interesse comum (Súmula TCU 286). 
+A pessoa jurídica de direito privado e seus administradores respondem solidariamente pelos danos causados ao erário na aplicação de recursos oriundos de subvenção econômica, uma vez que esta configura transferência voluntária de recursos federais de ente público para pessoa jurídica, pública ou privada, visando ao atingimento de interesse comum (Súmula TCU 286).
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -2576,7 +2604,7 @@ Temas: Contratos, Tomada de Contas e Responsabilidade.
 
 (Embargos de Declaração, Relator Ministro Benjamin Zymler)
 
-A contradição a ser sanada em embargos de declaração deve estar contida nos termos da própria decisão recorrida. Não se acolhem embargos por eventual contradição entre o acórdão embargado e o ordenamento jurídico, a doutrina, a jurisprudência ou mesmo outras deliberações do TCU ou de outros tribunais. 
+A contradição a ser sanada em embargos de declaração deve estar contida nos termos da própria decisão recorrida. Não se acolhem embargos por eventual contradição entre o acórdão embargado e o ordenamento jurídico, a doutrina, a jurisprudência ou mesmo outras deliberações do TCU ou de outros tribunais.
 
 ### Acórdão 5607/2024 — Primeira Câmara
 
@@ -2590,7 +2618,7 @@ A mera alegação do representante legal do espólio de não possuir acesso a me
 
 (Recurso de Reconsideração, Relator Ministro Jhonatan de Jesus)
 
-Os serviços sociais autônomos se sujeitam ao controle do TCU, uma vez que administram recursos públicos de natureza tributária, advindos de contribuições parafiscais e destinados ao atendimento de fins de interesse público. 
+Os serviços sociais autônomos se sujeitam ao controle do TCU, uma vez que administram recursos públicos de natureza tributária, advindos de contribuições parafiscais e destinados ao atendimento de fins de interesse público.
 
 ## Boletim 501/2024
 
@@ -2598,7 +2626,7 @@ Os serviços sociais autônomos se sujeitam ao controle do TCU, uma vez que admi
 
 (Pedido de Reexame, Relator Ministro Jorge Oliveira)
 
-Desconstituída decisão judicial que assegurava a servidor ou pensionista o pagamento de vantagem considerada irregular pelo TCU, e não havendo determinação em contrário na deliberação definitiva do Poder Judiciário, cabe à Administração promover a restituição dos valores pagos em cumprimento à decisão rescindida, mediante instauração de processo administrativo por parte do órgão jurisdicionado para apuração dos valores devidos (art. 46, § 3º, da Lei 8.112/1990), no qual se assegure ao interessado o direito ao contraditório e à ampla defesa. 
+Desconstituída decisão judicial que assegurava a servidor ou pensionista o pagamento de vantagem considerada irregular pelo TCU, e não havendo determinação em contrário na deliberação definitiva do Poder Judiciário, cabe à Administração promover a restituição dos valores pagos em cumprimento à decisão rescindida, mediante instauração de processo administrativo por parte do órgão jurisdicionado para apuração dos valores devidos (art. 46, § 3º, da Lei 8.112/1990), no qual se assegure ao interessado o direito ao contraditório e à ampla defesa.
 
 Temas: Pessoal e Remuneração.
 
@@ -2606,7 +2634,7 @@ Temas: Pessoal e Remuneração.
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Existe relação de subordinação entre as condutas de não comprovação da aplicação dos recursos e de omissão na prestação de contas, sendo a primeira consequência da segunda, o que enseja, na ocorrência das duas irregularidades, afastar a aplicação da multa do art. 58, inciso I, da Lei 8.443/1992 e fazer prevalecer a multa do art. 57 da mesma lei. 
+Existe relação de subordinação entre as condutas de não comprovação da aplicação dos recursos e de omissão na prestação de contas, sendo a primeira consequência da segunda, o que enseja, na ocorrência das duas irregularidades, afastar a aplicação da multa do art. 58, inciso I, da Lei 8.443/1992 e fazer prevalecer a multa do art. 57 da mesma lei.
 
 ## Boletim 500/2024
 
@@ -2738,7 +2766,7 @@ Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-O ato de aprovação da prestação de contas, pelo órgão repassador dos recursos, não é causa interruptiva da prescrição da pretensão punitiva ou ressarcitória do TCU, haja vista que não constitui ato inequívoco de apuração (art. 5º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) e atua em sentido oposto à efetivação da pretensão.
+O ato de aprovação da prestação de contas, pelo órgão repassador dos recursos, não é causa interruptiva da prescrição da pretensão punitiva ou ressarcitória do TCU, haja vista que não constitui ato inequívoco de apuração (art. 5º, inciso II, da Resolução TCU 344/2022 ) e atua em sentido oposto à efetivação da pretensão.
 
 Temas: Prescrição e Prazos.
 
@@ -2746,7 +2774,7 @@ Temas: Prescrição e Prazos.
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-No caso de desvio de objeto no uso de recursos do SUS, transferidos fundo a fundo, se a irregularidade tiver ocorrido durante a vigência de plano de saúde plurianual já encerrado, o TCU pode dispensar a devolução dos valores pelo ente federado ao respectivo fundo de saúde, em razão de a exigência ter o potencial de afetar o cumprimento das metas previstas no plano local vigente, ante as disposições do art. 20 do Decreto-Lei 4.657/1942 (Lindb), sem prejuízo de julgar irregulares as contas do gestor faltoso, imputando-lhe multa, uma vez que a prática de desvio de objeto com recursos da saúde constitui violação à estratégia da política pública da área, definida nas leis orçamentárias. 
+No caso de desvio de objeto no uso de recursos do SUS, transferidos fundo a fundo, se a irregularidade tiver ocorrido durante a vigência de plano de saúde plurianual já encerrado, o TCU pode dispensar a devolução dos valores pelo ente federado ao respectivo fundo de saúde, em razão de a exigência ter o potencial de afetar o cumprimento das metas previstas no plano local vigente, ante as disposições do art. 20 do Decreto-Lei 4.657/1942 (Lindb), sem prejuízo de julgar irregulares as contas do gestor faltoso, imputando-lhe multa, uma vez que a prática de desvio de objeto com recursos da saúde constitui violação à estratégia da política pública da área, definida nas leis orçamentárias.
 
 Temas: Saúde.
 
@@ -2754,7 +2782,7 @@ Temas: Saúde.
 
 (Embargos de Declaração, Relator Ministro Jorge Oliveira)
 
-É nula a citação realizada por edital sem que tenham sido previamente esgotadas as possibilidades de localização do responsável, impondo-se a anulação do acórdão que o condenou e o retorno dos autos ao relator a quo, em respeito aos princípios da garantia à ampla defesa e ao contraditório. 
+É nula a citação realizada por edital sem que tenham sido previamente esgotadas as possibilidades de localização do responsável, impondo-se a anulação do acórdão que o condenou e o retorno dos autos ao relator a quo, em respeito aos princípios da garantia à ampla defesa e ao contraditório.
 
 Temas: Licitações.
 
@@ -2778,7 +2806,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-A inexistência de bens a partilhar não é fator impeditivo para o julgamento das contas de responsável falecido e para a condenação em débito do seu espólio ou dos seus sucessores, uma vez que tal circunstância constitui matéria de defesa no âmbito do processo de execução judicial. 
+A inexistência de bens a partilhar não é fator impeditivo para o julgamento das contas de responsável falecido e para a condenação em débito do seu espólio ou dos seus sucessores, uma vez que tal circunstância constitui matéria de defesa no âmbito do processo de execução judicial.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -2786,7 +2814,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A responsabilidade do prefeito sucessor fica caracterizada quando, com recursos garantidos para tal e sem justificativa de inviabilidade, não retomar obra iniciada e não acabada pelo seu antecessor, por implicar desperdício de recursos públicos e contrariar o princípio da continuidade administrativa. 
+A responsabilidade do prefeito sucessor fica caracterizada quando, com recursos garantidos para tal e sem justificativa de inviabilidade, não retomar obra iniciada e não acabada pelo seu antecessor, por implicar desperdício de recursos públicos e contrariar o princípio da continuidade administrativa.
 
 Temas: Obras e Engenharia.
 
@@ -2802,7 +2830,7 @@ A constatação de que a pessoa jurídica se encontrava extinta no momento de su
 
 (Tomada de Contas Especial, Relator Ministro Walton Alencar Rodrigues)
 
-A realização de transferências da conta específica do convênio para contas bancárias de titularidade da prefeitura não é suficiente para demonstrar que o município ou a coletividade se beneficiaram dos recursos federais repassados, e, consequentemente, para ensejar a responsabilidade do ente federado convenente pela não aplicação dos recursos na finalidade pactuada. 
+A realização de transferências da conta específica do convênio para contas bancárias de titularidade da prefeitura não é suficiente para demonstrar que o município ou a coletividade se beneficiaram dos recursos federais repassados, e, consequentemente, para ensejar a responsabilidade do ente federado convenente pela não aplicação dos recursos na finalidade pactuada.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -2810,7 +2838,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro Walton Alencar Rodrigues)
 
-Sócios que não exercem atividade gerencial em pessoa jurídica que recebe recursos com amparo em lei de incentivo à cultura, a exemplo da Lei 8.685/1993 (Lei do Audiovisual), não devem responder solidariamente com a empresa pelas irregularidades detectadas, exceto nas situações em que fica patente que eles se valeram de forma abusiva da sociedade empresária para tomar parte nas práticas irregulares. 
+Sócios que não exercem atividade gerencial em pessoa jurídica que recebe recursos com amparo em lei de incentivo à cultura, a exemplo da Lei 8.685/1993 (Lei do Audiovisual), não devem responder solidariamente com a empresa pelas irregularidades detectadas, exceto nas situações em que fica patente que eles se valeram de forma abusiva da sociedade empresária para tomar parte nas práticas irregulares.
 
 ## Boletim 492/2024
 
@@ -2840,7 +2868,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Não é cabível a instauração de tomada de contas especial com vistas à devolução de valores recebidos por servidor ou pensionista mediante antecipação de tutela posteriormente revogada, por não se tratar de desfalque ou desvio de recursos, tampouco prática de ato ilegal, ilegítimo ou antieconômico por parte do beneficiado, que recebeu as quantias por determinação de legítima decisão judicial. Compete à AGU adotar as medidas cabíveis no sentido de obter a devolução, para a União, dos valores recebidos por força da decisão revogada, e ao Poder Judiciário decidir sobre o ressarcimento (art. 302, inciso I e parágrafo único, do CPC). 
+Não é cabível a instauração de tomada de contas especial com vistas à devolução de valores recebidos por servidor ou pensionista mediante antecipação de tutela posteriormente revogada, por não se tratar de desfalque ou desvio de recursos, tampouco prática de ato ilegal, ilegítimo ou antieconômico por parte do beneficiado, que recebeu as quantias por determinação de legítima decisão judicial. Compete à AGU adotar as medidas cabíveis no sentido de obter a devolução, para a União, dos valores recebidos por força da decisão revogada, e ao Poder Judiciário decidir sobre o ressarcimento (art. 302, inciso I e parágrafo único, do CPC).
 
 Temas: Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
@@ -2856,8 +2884,6 @@ Temas: Orçamento, Finanças e Repasses.
 
 ### Acórdão 812/2024 — Plenário
 
-(None, Relator None)
-
 Não cabe a imputação de débito ao prefeito antecessor, em razão da inexecução parcial do objeto do convênio, quando demonstrado que adotou medidas necessárias para que o prefeito sucessor dispusesse de tempo e recursos suficientes para a conclusão do empreendimento, em observância ao princípio da continuidade administrativa.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
@@ -2866,7 +2892,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro Walton Alencar Rodrigues)
 
-A delegação de competência a secretário realizada por decreto municipal é insuficiente para afastar a responsabilidade do prefeito pela utilização de recursos federais. Se não houver lei municipal dispondo diferentemente, o ordenador de despesas é o prefeito, titular máximo da administração pública local. 
+A delegação de competência a secretário realizada por decreto municipal é insuficiente para afastar a responsabilidade do prefeito pela utilização de recursos federais. Se não houver lei municipal dispondo diferentemente, o ordenador de despesas é o prefeito, titular máximo da administração pública local.
 
 ### Acórdão 2733/2024 — Segunda Câmara
 
@@ -2882,7 +2908,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Revisão, Relator Ministro Vital do Rêgo)
 
-O não conhecimento do recurso não é óbice para a análise da prescrição, pois trata-se de matéria de ordem pública, que pode ser apreciada de ofício pelo Tribunal, observadas as condições do art. 10, parágrafo único, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>.
+O não conhecimento do recurso não é óbice para a análise da prescrição, pois trata-se de matéria de ordem pública, que pode ser apreciada de ofício pelo Tribunal, observadas as condições do art. 10, parágrafo único, da Resolução TCU 344/2022 .
 
 Temas: Prescrição e Prazos.
 
@@ -2890,7 +2916,7 @@ Temas: Prescrição e Prazos.
 
 (Representação, Relator Ministro-Substituto Marcos Bemquerer)
 
-As confederações e federações patronais sindicais não estão obrigadas a prestar contas aos serviços sociais autônomos quanto aos repasses de recursos oriundos de contribuições compulsórias dos empregadores sobre a folha de salários (art. 240 da Constituição Federal), tendo em vista a inexistência de lei específica sobre tal obrigatoriedade, não constituindo tal fato, entretanto, óbice à atuação do TCU no exercício do controle externo sobre recursos de natureza parafiscal, bem como na avaliação das exigências de transparência e de cumprimento dos limites legais para tais repasses. 
+As confederações e federações patronais sindicais não estão obrigadas a prestar contas aos serviços sociais autônomos quanto aos repasses de recursos oriundos de contribuições compulsórias dos empregadores sobre a folha de salários (art. 240 da Constituição Federal), tendo em vista a inexistência de lei específica sobre tal obrigatoriedade, não constituindo tal fato, entretanto, óbice à atuação do TCU no exercício do controle externo sobre recursos de natureza parafiscal, bem como na avaliação das exigências de transparência e de cumprimento dos limites legais para tais repasses.
 
 Temas: Orçamento, Finanças e Repasses, Controle, Auditoria e Fiscalização.
 
@@ -2904,7 +2930,7 @@ Em caráter excepcional, havendo circunstâncias atenuantes e inexistindo quaisq
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-O transcurso de dez anos entre a data do ato irregular e a citação não é, por si só, razão suficiente para o arquivamento da tomada de contas especial, sem exame de mérito. É preciso que, além disso, fique demonstrado efetivo prejuízo à ampla defesa. 
+O transcurso de dez anos entre a data do ato irregular e a citação não é, por si só, razão suficiente para o arquivamento da tomada de contas especial, sem exame de mérito. É preciso que, além disso, fique demonstrado efetivo prejuízo à ampla defesa.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -2930,7 +2956,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A responsabilização pessoal do administrador em solidariedade com a pessoa jurídica participante do Programa Farmácia Popular do Brasil (PFPB) decorre da natureza convenial da relação jurídica estabelecida com o poder público, não havendo necessidade de o TCU recorrer ao instituto da desconsideração da personalidade jurídica. Ao assumir voluntariamente o encargo da gestão de recursos do PFPB, o particular se submete à obrigação de prestar contas (art. 70, parágrafo único, da Constituição Federal) e a eventual responsabilização em caso de mau uso dos recursos geridos (art. 71, inciso II, da Lei Maior). 
+A responsabilização pessoal do administrador em solidariedade com a pessoa jurídica participante do Programa Farmácia Popular do Brasil (PFPB) decorre da natureza convenial da relação jurídica estabelecida com o poder público, não havendo necessidade de o TCU recorrer ao instituto da desconsideração da personalidade jurídica. Ao assumir voluntariamente o encargo da gestão de recursos do PFPB, o particular se submete à obrigação de prestar contas (art. 70, parágrafo único, da Constituição Federal) e a eventual responsabilização em caso de mau uso dos recursos geridos (art. 71, inciso II, da Lei Maior).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -2980,7 +3006,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Jhonatan de Jesus)
 
-Até 31/7/2011, os débitos atribuídos pelo TCU devem ser atualizados monetariamente pelo Índice de Preços ao Consumidor Amplo (IPCA) e acrescidos de juros simples de mora de 1% ao mês. A partir dessa data, aos débitos imputados deve ser aplicada a taxa Selic, que comporta juros e correção monetária. As dívidas oriundas de multas ou de débitos em que se reconhece a boa-fé do responsável, enquanto os processos estiverem tramitando no Tribunal, devem ser atualizadas monetariamente pelo IPCA, independentemente da data de ocorrência, uma vez que para estas dívidas não há previsão (arts. 12, § 2º, e 59 da Lei 8.443/1992) de incidência de juros de mora. 
+Até 31/7/2011, os débitos atribuídos pelo TCU devem ser atualizados monetariamente pelo Índice de Preços ao Consumidor Amplo (IPCA) e acrescidos de juros simples de mora de 1% ao mês. A partir dessa data, aos débitos imputados deve ser aplicada a taxa Selic, que comporta juros e correção monetária. As dívidas oriundas de multas ou de débitos em que se reconhece a boa-fé do responsável, enquanto os processos estiverem tramitando no Tribunal, devem ser atualizadas monetariamente pelo IPCA, independentemente da data de ocorrência, uma vez que para estas dívidas não há previsão (arts. 12, § 2º, e 59 da Lei 8.443/1992) de incidência de juros de mora.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -2988,7 +3014,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-Havendo a extinção da pessoa jurídica antes do trânsito em julgado da decisão sancionatória, a multa aplicada deve ser declarada, de ofício, inexistente, diante da perda de objeto dessa sanção, aplicando-se, por analogia, o art. 3º, § 2º, da <ato_normativo_tcu tipo="Resolução" numero="178" ano="2005" >Resolução TCU 178/2005</ato_normativo_tcu>, que trata da revisão de acórdão em que houver sido aplicada multa a gestor que tenha falecido antes do trânsito em julgado da deliberação.
+Havendo a extinção da pessoa jurídica antes do trânsito em julgado da decisão sancionatória, a multa aplicada deve ser declarada, de ofício, inexistente, diante da perda de objeto dessa sanção, aplicando-se, por analogia, o art. 3º, § 2º, da Resolução TCU 178/2005 , que trata da revisão de acórdão em que houver sido aplicada multa a gestor que tenha falecido antes do trânsito em julgado da deliberação.
 
 ## Boletim 486/2024
 
@@ -2996,7 +3022,7 @@ Havendo a extinção da pessoa jurídica antes do trânsito em julgado da decis�
 
 (Recurso de Revisão, Relator Ministro Walton Alencar Rodrigues)
 
-Não se conhece de recurso, por preclusão lógica, quando se verifica que já houve a adoção de medidas, pelo próprio recorrente, com vistas ao cumprimento da decisão recorrida (art. 1.000 do CPC c/c art. 298 do Regimento Interno do TCU e art. 15 do CPC). 
+Não se conhece de recurso, por preclusão lógica, quando se verifica que já houve a adoção de medidas, pelo próprio recorrente, com vistas ao cumprimento da decisão recorrida (art. 1.000 do CPC c/c art. 298 do Regimento Interno do TCU e art. 15 do CPC).
 
 ## Boletim 485/2024
 
@@ -3004,7 +3030,7 @@ Não se conhece de recurso, por preclusão lógica, quando se verifica que já h
 
 (Embargos de Declaração, Relator Ministro Jorge Oliveira)
 
-É cabível a oposição de embargos de declaração contra acórdão do TCU que proferiu recomendações, pois, a despeito de não possuírem natureza cogente, o órgão destinatário é detentor do interesse de agir para esclarecer eventual omissão, obscuridade ou contradição, de forma a obter as informações necessárias à sua avaliação sobre as medidas preconizadas pelo Tribunal. 
+É cabível a oposição de embargos de declaração contra acórdão do TCU que proferiu recomendações, pois, a despeito de não possuírem natureza cogente, o órgão destinatário é detentor do interesse de agir para esclarecer eventual omissão, obscuridade ou contradição, de forma a obter as informações necessárias à sua avaliação sobre as medidas preconizadas pelo Tribunal.
 
 ### Acórdão 440/2024 — Plenário
 
@@ -3040,7 +3066,7 @@ Temas: Prescrição e Prazos.
 
 (Embargos de Declaração, Relator Ministro Antonio Anastasia)
 
-O processo de controle externo, disciplinado pela Lei 8.443/1992 e pelo Regimento Interno do TCU, não prevê a produção de prova pericial, cabendo ao responsável trazer aos autos os elementos que entender necessários para sua defesa, inclusive laudos periciais, o que prescinde de autorização do Tribunal. 
+O processo de controle externo, disciplinado pela Lei 8.443/1992 e pelo Regimento Interno do TCU, não prevê a produção de prova pericial, cabendo ao responsável trazer aos autos os elementos que entender necessários para sua defesa, inclusive laudos periciais, o que prescinde de autorização do Tribunal.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -3048,7 +3074,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Embargos de Declaração, Relator Ministro Augusto Nardes)
 
-Não caracteriza omissão apta ao acolhimento de embargos de declaração a ausência de pronunciamento em relação a pedido de retirada de processo de pauta, pois não há direito subjetivo processual da parte quanto à designação de outra data para julgamento. O deferimento do pleito é de caráter facultativo e deve ser sopesado com os princípios da celeridade e da economia processual. 
+Não caracteriza omissão apta ao acolhimento de embargos de declaração a ausência de pronunciamento em relação a pedido de retirada de processo de pauta, pois não há direito subjetivo processual da parte quanto à designação de outra data para julgamento. O deferimento do pleito é de caráter facultativo e deve ser sopesado com os princípios da celeridade e da economia processual.
 
 ## Boletim 482/2024
 
@@ -3096,7 +3122,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Jorge Oliveira)
 
-Em convênio para a realização de evento, celebrado antes da alteração da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-Mtur 153/2009</ato_normativo_tcu> pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
+Em convênio para a realização de evento, celebrado antes da alteração da Portaria-Mtur 153/2009 pela Portaria-MTur 73/2010 , de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Contratos, Orçamento, Finanças e Repasses.
 
@@ -3138,7 +3164,7 @@ Temas: Licitações.
 
 (Recurso de Revisão, Relator Ministro Aroldo Cedraz)
 
-A interposição do recurso de revisão previsto no art. 35 da Lei 8.443/1992 dá origem a novo processo de controle externo para fins de incidência dos prazos prescricionais (art. 9º da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), sendo que, só no âmbito deste, a prescrição das pretensões punitiva e ressarcitória do TCU é aferida. O marco inicial para a contagem do prazo de prescrição é a data da interposição do recurso de revisão.
+A interposição do recurso de revisão previsto no art. 35 da Lei 8.443/1992 dá origem a novo processo de controle externo para fins de incidência dos prazos prescricionais (art. 9º da Resolução TCU 344/2022 ), sendo que, só no âmbito deste, a prescrição das pretensões punitiva e ressarcitória do TCU é aferida. O marco inicial para a contagem do prazo de prescrição é a data da interposição do recurso de revisão.
 
 Temas: Prescrição e Prazos, Controle, Auditoria e Fiscalização.
 
@@ -3156,7 +3182,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Pedido de Reexame, Relator Ministro Walton Alencar Rodrigues)
 
-O sigilo aposto a documentos que integram processo não pode ser obstáculo ao exercício do direito do responsável ao contraditório e à ampla defesa. Contudo, eventual declaração de nulidade em decorrência da ausência de acesso a documentos sigilosos depende da verificação, no caso concreto, de prejuízo insanável à defesa (art. 171 do Regimento Interno do TCU). 
+O sigilo aposto a documentos que integram processo não pode ser obstáculo ao exercício do direito do responsável ao contraditório e à ampla defesa. Contudo, eventual declaração de nulidade em decorrência da ausência de acesso a documentos sigilosos depende da verificação, no caso concreto, de prejuízo insanável à defesa (art. 171 do Regimento Interno do TCU).
 
 ## Boletim 475/2023
 
@@ -3172,7 +3198,7 @@ Temas: Licitações.
 
 (Agravo, Relator Ministro Walton Alencar Rodrigues)
 
-A superveniência da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>, que regulamenta, no âmbito do Tribunal, a prescrição das pretensões punitiva e de ressarcimento, não autoriza o exame, a pedido ou de ofício, da incidência da prescrição no âmbito de embargos de declaração, se essa questão já houver sido expressamente analisada na decisão embargada.
+A superveniência da Resolução TCU 344/2022 , que regulamenta, no âmbito do Tribunal, a prescrição das pretensões punitiva e de ressarcimento, não autoriza o exame, a pedido ou de ofício, da incidência da prescrição no âmbito de embargos de declaração, se essa questão já houver sido expressamente analisada na decisão embargada.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -3196,7 +3222,7 @@ Não caracteriza omissão apta ao acolhimento de embargos de declaração a aus�
 
 (Pedido de Reexame, Relator Ministro Jorge Oliveira)
 
-A declaração de inconstitucionalidade, pelo STF na ADPF 854, das emendas de relator-geral do orçamento (RP-9) - mecanismo popularmente designado "orçamento secreto" - não conduz, por si só, à nulidade dos contratos custeados com recursos oriundos daquelas emendas, devendo ser avaliada em cada caso concreto a ocorrência de outras eventuais irregularidades aptas a ensejar determinação para anulação. 
+A declaração de inconstitucionalidade, pelo STF na ADPF 854, das emendas de relator-geral do orçamento (RP-9) - mecanismo popularmente designado "orçamento secreto" - não conduz, por si só, à nulidade dos contratos custeados com recursos oriundos daquelas emendas, devendo ser avaliada em cada caso concreto a ocorrência de outras eventuais irregularidades aptas a ensejar determinação para anulação.
 
 Temas: Contratos, Orçamento, Finanças e Repasses.
 
@@ -3220,7 +3246,7 @@ Temas: Prescrição e Prazos.
 
 (Monitoramento, Relator Ministro-Substituto Marcos Bemquerer)
 
-A <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu> não deve ter os seus parâmetros usados como justificativa para o arquivamento de processos de tomada de contas especial no âmbito do concedente, pois essa norma é de aplicação interna aos processos de controle externo em andamento no TCU. Contudo, tais parâmetros devem ser utilizados pelo repassador dos recursos para identificar as prestações de contas sujeitas a prescrição iminente e priorizar sua análise.
+A Resolução TCU 344/2022 não deve ter os seus parâmetros usados como justificativa para o arquivamento de processos de tomada de contas especial no âmbito do concedente, pois essa norma é de aplicação interna aos processos de controle externo em andamento no TCU. Contudo, tais parâmetros devem ser utilizados pelo repassador dos recursos para identificar as prestações de contas sujeitas a prescrição iminente e priorizar sua análise.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos, Controle, Auditoria e Fiscalização.
 
@@ -3242,7 +3268,7 @@ Não se conhece de recurso interposto pelo então procurador de responsável fal
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-O TCU pode, excepcionalmente, em deferência à boa-fé objetiva processual (art. 5º do CPC), em especial à vedação ao comportamento contraditório, deixar de multar o responsável, mesmo que as irregularidades apuradas não tenham sido atingidas pela prescrição na forma definida pela <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>, se a instrução da unidade técnica que fundamentou o chamamento dele aos autos reconheceu a prescrição sancionatória em seu benefício, com base no entendimento vigente à época.
+O TCU pode, excepcionalmente, em deferência à boa-fé objetiva processual (art. 5º do CPC), em especial à vedação ao comportamento contraditório, deixar de multar o responsável, mesmo que as irregularidades apuradas não tenham sido atingidas pela prescrição na forma definida pela Resolução TCU 344/2022 , se a instrução da unidade técnica que fundamentou o chamamento dele aos autos reconheceu a prescrição sancionatória em seu benefício, com base no entendimento vigente à época.
 
 Temas: Prescrição e Prazos.
 
@@ -3324,7 +3350,7 @@ Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos, Saúde.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração. 
+No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração.
 
 Temas: Contratos, Pessoal e Remuneração, Orçamento, Finanças e Repasses, Obras e Engenharia.
 
@@ -3368,7 +3394,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Aroldo Cedraz)
 
-O ingresso com representação perante o Ministério Público ou a propositura de ação judicial contra o prefeito antecessor, como medidas legais visando ao resguardo do patrimônio público (Súmula TCU 230), sem comprovação da impossibilidade de acesso aos documentos necessários à prestação de contas dos recursos transferidos, não afasta a responsabilidade do prefeito sucessor pela omissão no dever de prestar contas (art. 9º-B da IN TCU 71/2012). 
+O ingresso com representação perante o Ministério Público ou a propositura de ação judicial contra o prefeito antecessor, como medidas legais visando ao resguardo do patrimônio público (Súmula TCU 230), sem comprovação da impossibilidade de acesso aos documentos necessários à prestação de contas dos recursos transferidos, não afasta a responsabilidade do prefeito sucessor pela omissão no dever de prestar contas (art. 9º-B da IN TCU 71/2012).
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -3422,7 +3448,7 @@ Temas: Contratos, Tomada de Contas e Responsabilidade.
 
 (Representação, Relator Ministro Benjamin Zymler)
 
-É cabível a aplicação da sanção de declaração de inidoneidade quando verificada fraude em procedimentos de contratação direta, uma vez que o termo "licitação" a que se refere o art. 46 da Lei 8.443/1992 não se restringe aos procedimentos licitatórios em sentido estrito, abarcando também as contratações diretas. 
+É cabível a aplicação da sanção de declaração de inidoneidade quando verificada fraude em procedimentos de contratação direta, uma vez que o termo "licitação" a que se refere o art. 46 da Lei 8.443/1992 não se restringe aos procedimentos licitatórios em sentido estrito, abarcando também as contratações diretas.
 
 Temas: Licitações.
 
@@ -3452,7 +3478,7 @@ A interdição judicial do responsável posterior aos atos tidos por irregulares
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-O descumprimento da previsão legal de demonstrar a regular aplicação de recursos federais recebidos por meio de transferência voluntária constitui grave inobservância do dever de cuidado no trato com a coisa pública, revelando a existência de culpa grave, uma vez que se distancia do que seria esperado de um administrador minimamente diligente, o que caracteriza erro grosseiro a que alude o art. 28 do Decreto-lei 4.657/1942 (Lindb). 
+O descumprimento da previsão legal de demonstrar a regular aplicação de recursos federais recebidos por meio de transferência voluntária constitui grave inobservância do dever de cuidado no trato com a coisa pública, revelando a existência de culpa grave, uma vez que se distancia do que seria esperado de um administrador minimamente diligente, o que caracteriza erro grosseiro a que alude o art. 28 do Decreto-lei 4.657/1942 (Lindb).
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -3460,13 +3486,13 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-Havendo a extinção da pessoa jurídica antes do trânsito em julgado da decisão condenatória, o TCU pode aplicar, por analogia, as disposições do art. 3º, § 2º, da <ato_normativo_tcu tipo="Resolução" numero="178" ano="2005" >Resolução TCU 178/2005</ato_normativo_tcu> para, de ofício, tornar insubsistente a multa aplicada.
+Havendo a extinção da pessoa jurídica antes do trânsito em julgado da decisão condenatória, o TCU pode aplicar, por analogia, as disposições do art. 3º, § 2º, da Resolução TCU 178/2005 para, de ofício, tornar insubsistente a multa aplicada.
 
 ### Acórdão 9026/2023 — Segunda Câmara
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-A delegação de competência a secretário realizada por decreto municipal é insuficiente para afastar a responsabilidade do prefeito pela utilização de recursos federais. Se não houver lei municipal dispondo diferentemente, o ordenador de despesas é o prefeito, titular máximo da administração pública local. 
+A delegação de competência a secretário realizada por decreto municipal é insuficiente para afastar a responsabilidade do prefeito pela utilização de recursos federais. Se não houver lei municipal dispondo diferentemente, o ordenador de despesas é o prefeito, titular máximo da administração pública local.
 
 ## Boletim 463/2023
 
@@ -3474,7 +3500,7 @@ A delegação de competência a secretário realizada por decreto municipal é i
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-A impugnação da totalidade das despesas realizadas com os recursos repassados pelo concedente afasta a obrigatoriedade de restituição da parcela referente à contrapartida do convenente, sob pena de enriquecimento sem causa da União. 
+A impugnação da totalidade das despesas realizadas com os recursos repassados pelo concedente afasta a obrigatoriedade de restituição da parcela referente à contrapartida do convenente, sob pena de enriquecimento sem causa da União.
 
 ### Acórdão 9973/2023 — Primeira Câmara
 
@@ -3504,7 +3530,7 @@ A apreciação de embargos declaratórios no TCU observa os seguintes critérios
 
 (Recurso de Revisão, Relator Ministro Aroldo Cedraz)
 
-Para o conhecimento do recurso de revisão com fundamento no art. 35, inciso III, da Lei 8.443/1992 é indispensável que os novos documentos apresentados possam, ao menos em tese, ter eficácia sobre o julgamento de mérito proferido, de forma a desconstituir o julgado anterior. 
+Para o conhecimento do recurso de revisão com fundamento no art. 35, inciso III, da Lei 8.443/1992 é indispensável que os novos documentos apresentados possam, ao menos em tese, ter eficácia sobre o julgamento de mérito proferido, de forma a desconstituir o julgado anterior.
 
 ### Acórdão 9354/2023 — Primeira Câmara
 
@@ -3574,9 +3600,7 @@ O TCU pode, presentes os pressupostos para a concessão da medida cautelar, decr
 
 ### Acórdão 1479/2023 — Plenário
 
-(None, Relator None)
-
-O ressarcimento de valores ao Fundo Constitucional do Distrito Federal (FCDF), em face de cessões de servidores remunerados com recursos do fundo, abrange os policiais civis, os policiais militares e os bombeiros militares distritais, e deve atender às seguintes regras: i) não é exigível para as cessões feitas a órgãos da União ou por ela custeados; ii) é exigível, desde a publicação do <acordao_decisao_tcu colegiado="Plenário" numero="1774" ano="2017" >Acórdão 1774/2017-Plenário</acordao_decisao_tcu> até a véspera da publicação da Lei 13.690/2018, nas cessões de servidores da PCDF, PMDF e CBMDF para a Governadoria e a Vice-Governadoria do Distrito Federal, ou à Secretaria de Estado da Segurança Pública e da Paz Social do Distrito Federal; iii) é exigível, para as cessões aos demais entes públicos, distritais, estaduais ou municipais, desde a publicação do <acordao_decisao_tcu colegiado="Plenário" numero="1774" ano="2017" >Acórdão 1774/2017-Plenário</acordao_decisao_tcu> até o término da cessão, observando-se que, nos termos da Lei 13.690/2018, não é autorizada a cessão de policiais civis, militares e bombeiros militares do Distrito Federal a entes estaduais nem municipais.
+O ressarcimento de valores ao Fundo Constitucional do Distrito Federal (FCDF), em face de cessões de servidores remunerados com recursos do fundo, abrange os policiais civis, os policiais militares e os bombeiros militares distritais, e deve atender às seguintes regras: i) não é exigível para as cessões feitas a órgãos da União ou por ela custeados; ii) é exigível, desde a publicação do Acórdão 1774/2017-Plenário até a véspera da publicação da Lei 13.690/2018, nas cessões de servidores da PCDF, PMDF e CBMDF para a Governadoria e a Vice-Governadoria do Distrito Federal, ou à Secretaria de Estado da Segurança Pública e da Paz Social do Distrito Federal; iii) é exigível, para as cessões aos demais entes públicos, distritais, estaduais ou municipais, desde a publicação do Acórdão 1774/2017-Plenário até o término da cessão, observando-se que, nos termos da Lei 13.690/2018, não é autorizada a cessão de policiais civis, militares e bombeiros militares do Distrito Federal a entes estaduais nem municipais.
 
 Temas: Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
@@ -3600,7 +3624,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Consulta, Relator Ministro-Substituto Augusto Sherman)
 
-Os recursos repassados por força da LC 195/2022 (Lei Paulo Gustavo), por se tratar de transferência obrigatória da União, podem ser utilizados até 31/12/2023, mesmo que não tenham sido empenhados e inscritos em restos a pagar em 2022 (art. 8º, parágrafo único, da LC 101/2000 - LRF). 
+Os recursos repassados por força da LC 195/2022 (Lei Paulo Gustavo), por se tratar de transferência obrigatória da União, podem ser utilizados até 31/12/2023, mesmo que não tenham sido empenhados e inscritos em restos a pagar em 2022 (art. 8º, parágrafo único, da LC 101/2000 - LRF).
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -3608,7 +3632,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A não comprovação da boa e regular aplicação de recursos federais em face da omissão no dever de prestar contas, além de obrigar o gestor omisso a restituir os valores aos cofres públicos por presunção de dano, constitui grave inobservância do dever de cuidado no trato com a coisa pública, revelando a existência de culpa grave, passível de aplicação de penalidade, uma vez que se distancia do que seria esperado de um administrador minimamente diligente, o que caracteriza erro grosseiro a que alude o art. 28 do Decreto-lei 4.657/1942 (Lindb), incluído pela Lei 13.655/2018. 
+A não comprovação da boa e regular aplicação de recursos federais em face da omissão no dever de prestar contas, além de obrigar o gestor omisso a restituir os valores aos cofres públicos por presunção de dano, constitui grave inobservância do dever de cuidado no trato com a coisa pública, revelando a existência de culpa grave, passível de aplicação de penalidade, uma vez que se distancia do que seria esperado de um administrador minimamente diligente, o que caracteriza erro grosseiro a que alude o art. 28 do Decreto-lei 4.657/1942 (Lindb), incluído pela Lei 13.655/2018.
 
 ## Boletim 456/2023
 
@@ -3642,7 +3666,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Walton Alencar Rodrigues)
 
-Na aquisição de medicamentos, a existência de nota fiscal, ainda que atestada, desacompanhada de outras evidências de recebimento dos produtos, é insuficiente para comprovar a regular aplicação dos recursos públicos envolvidos, cabendo a responsabilização solidária da empresa fornecedora caso tenha emitido a nota fiscal sem a indicação dos lotes dos medicamentos (<ato_normativo_tcu tipo="Resolução" numero="430" ano="2020" >Resolução Anvisa - RDC 430/2020</ato_normativo_tcu>).
+Na aquisição de medicamentos, a existência de nota fiscal, ainda que atestada, desacompanhada de outras evidências de recebimento dos produtos, é insuficiente para comprovar a regular aplicação dos recursos públicos envolvidos, cabendo a responsabilização solidária da empresa fornecedora caso tenha emitido a nota fiscal sem a indicação dos lotes dos medicamentos ( Resolução Anvisa - RDC 430/2020 ).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -3660,7 +3684,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Monitoramento, Relator Ministro Walton Alencar Rodrigues)
 
-O TCU pode rever de ofício acórdão condenatório para afastar multa aplicada a responsável falecido, caso o óbito tenha ocorrido após a citação válida, mas antes do trânsito em julgado da decisão (art. 3º, § 2º, da <ato_normativo_tcu tipo="Resolução" numero="178" ano="2005" >Resolução TCU 178/2005</ato_normativo_tcu>).
+O TCU pode rever de ofício acórdão condenatório para afastar multa aplicada a responsável falecido, caso o óbito tenha ocorrido após a citação válida, mas antes do trânsito em julgado da decisão (art. 3º, § 2º, da Resolução TCU 178/2005 ).
 
 ### Acórdão 5235/2023 — Segunda Câmara
 
@@ -3682,7 +3706,7 @@ O TCU pode, excepcionalmente, deixar de aplicar a sanção de declaração de in
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Os valores arrecadados com a cobrança de ingressos em shows e eventos ou com a venda de bens e serviços produzidos ou fornecidos em razão de projetos beneficiados com recursos de convênios devem ser revertidos para a consecução do objeto conveniado ou recolhidos ao erário e, adicionalmente, integrar a prestação de contas do ajuste. A ausência de prestação de contas dessas receitas quebra o nexo de causalidade entre os recursos federais e aqueles necessários para o custeio do objeto, acarretando débito no valor total dos recursos transferidos. 
+Os valores arrecadados com a cobrança de ingressos em shows e eventos ou com a venda de bens e serviços produzidos ou fornecidos em razão de projetos beneficiados com recursos de convênios devem ser revertidos para a consecução do objeto conveniado ou recolhidos ao erário e, adicionalmente, integrar a prestação de contas do ajuste. A ausência de prestação de contas dessas receitas quebra o nexo de causalidade entre os recursos federais e aqueles necessários para o custeio do objeto, acarretando débito no valor total dos recursos transferidos.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
@@ -3690,7 +3714,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-Embora a direção do Sistema Único de Saúde (SUS) no município seja de competência da respectiva secretaria de saúde ou órgão equivalente (art. 9º, inciso III, da Lei 8.080/1990), o prefeito responde caso tenha participado de atos irregulares na aplicação dos recursos. 
+Embora a direção do Sistema Único de Saúde (SUS) no município seja de competência da respectiva secretaria de saúde ou órgão equivalente (art. 9º, inciso III, da Lei 8.080/1990), o prefeito responde caso tenha participado de atos irregulares na aplicação dos recursos.
 
 Temas: Saúde.
 
@@ -3700,7 +3724,7 @@ Temas: Saúde.
 
 (Aposentadoria, Relator Ministro Benjamin Zymler)
 
-É vedada a acumulação de cargo de professor em regime de dedicação exclusiva com outro cargo público ou com qualquer atividade remunerada de caráter não eventual, independentemente de compatibilização de horários; sendo exigível, assegurado o direito à ampla defesa e ao contraditório, a devolução dos valores irregularmente percebidos durante a acumulação. 
+É vedada a acumulação de cargo de professor em regime de dedicação exclusiva com outro cargo público ou com qualquer atividade remunerada de caráter não eventual, independentemente de compatibilização de horários; sendo exigível, assegurado o direito à ampla defesa e ao contraditório, a devolução dos valores irregularmente percebidos durante a acumulação.
 
 ### Acórdão 4225/2023 — Segunda Câmara
 
@@ -3730,7 +3754,7 @@ Temas: Licitações.
 
 (Recurso de Reconsideração, Relator Ministro Walton Alencar Rodrigues)
 
-Alegações de hipossuficiência financeira, idade avançada e doença grave não impedem a imputação de débito ou a aplicação de multa a responsável. No âmbito do TCU, é possível o parcelamento das dívidas em razão de situação econômica desfavorável do devedor. 
+Alegações de hipossuficiência financeira, idade avançada e doença grave não impedem a imputação de débito ou a aplicação de multa a responsável. No âmbito do TCU, é possível o parcelamento das dívidas em razão de situação econômica desfavorável do devedor.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -3738,7 +3762,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Pedido de Reexame, Relator Ministro Antonio Anastasia)
 
-A autoridade que homologa o pregão deve, sob pena de responsabilização, verificar a existência de fundamentos na manifestação do pregoeiro pelo não provimento de recurso interposto por licitante, especialmente se houve contraposição às razões recursais apresentadas, em observância ao princípio da motivação (art. 2º da Lei 9.784/1999). 
+A autoridade que homologa o pregão deve, sob pena de responsabilização, verificar a existência de fundamentos na manifestação do pregoeiro pelo não provimento de recurso interposto por licitante, especialmente se houve contraposição às razões recursais apresentadas, em observância ao princípio da motivação (art. 2º da Lei 9.784/1999).
 
 Temas: Licitações, Tomada de Contas e Responsabilidade.
 
@@ -3762,7 +3786,7 @@ O superávit financeiro do Fundo de Defesa de Direitos Difusos (Leis 7.347/1985 
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-É desnecessária a reposição ao Fundo Municipal de Saúde, pelo ente da federação respectivo, de valores decorrentes da aplicação de recursos que, a despeito de constituir desvio de objeto à luz das normas vigentes à época do fato, é atualmente autorizada pelo art. 5º, incisos I e II, da <ato_normativo_tcu tipo="Portaria" numero="3.992" ano="2017" >Portaria MS 3.992/2017</ato_normativo_tcu>, a qual reuniu os antigos blocos de financiamento de custeio em um único bloco.
+É desnecessária a reposição ao Fundo Municipal de Saúde, pelo ente da federação respectivo, de valores decorrentes da aplicação de recursos que, a despeito de constituir desvio de objeto à luz das normas vigentes à época do fato, é atualmente autorizada pelo art. 5º, incisos I e II, da Portaria MS 3.992/2017 , a qual reuniu os antigos blocos de financiamento de custeio em um único bloco.
 
 Temas: Saúde.
 
@@ -3776,7 +3800,7 @@ Não configura nulidade processual a recusa do TCU em admitir prova testemunhal.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-Diante da não conclusão do objeto por culpa exclusiva do órgão concedente, não cabe a este questionar o destino dado ao bem parcialmente executado pela entidade convenente nem exigir a devolução dos recursos corretamente aplicados durante a vigência da avença. 
+Diante da não conclusão do objeto por culpa exclusiva do órgão concedente, não cabe a este questionar o destino dado ao bem parcialmente executado pela entidade convenente nem exigir a devolução dos recursos corretamente aplicados durante a vigência da avença.
 
 ## Boletim 449/2023
 
@@ -3794,7 +3818,7 @@ Temas: Obras e Engenharia.
 
 (Representação, Relator Ministro Benjamin Zymler)
 
-É cabível realizar a detração do período efetivamente cumprido da sanção de inidoneidade aplicada pela CGU (art. 87, inciso IV, da Lei 8.666/1993) no cumprimento da pena de inidoneidade aplicada pelo TCU (art. 46 da Lei 8.443/1992) em razão dos mesmos fatos, com base no art. 22, § 3º, do Decreto-lei 4.657/1942 (Lindb), pois constituem penalidades de igual natureza. 
+É cabível realizar a detração do período efetivamente cumprido da sanção de inidoneidade aplicada pela CGU (art. 87, inciso IV, da Lei 8.666/1993) no cumprimento da pena de inidoneidade aplicada pelo TCU (art. 46 da Lei 8.443/1992) em razão dos mesmos fatos, com base no art. 22, § 3º, do Decreto-lei 4.657/1942 (Lindb), pois constituem penalidades de igual natureza.
 
 ### Acórdão 3821/2023 — Primeira Câmara
 
@@ -3838,7 +3862,7 @@ A parcela de quintos incorporada com amparo em funções comissionadas exercidas
 
 (Recurso de Reconsideração, Relator Ministro Jhonatan de Jesus)
 
-A ausência de nomeação de defensor dativo não gera nulidade, pois a constituição de procurador, advogado ou não, é facultativa no âmbito do TCU, podendo as partes praticar diretamente os atos processuais (art. 145 do Regimento Interno do TCU). 
+A ausência de nomeação de defensor dativo não gera nulidade, pois a constituição de procurador, advogado ou não, é facultativa no âmbito do TCU, podendo as partes praticar diretamente os atos processuais (art. 145 do Regimento Interno do TCU).
 
 ### Acórdão 3328/2023 — Segunda Câmara
 
@@ -3868,7 +3892,7 @@ As diligências necessárias ao saneamento de indícios de irregularidades em ap
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-Em convênio para a realização de evento, celebrado antes da alteração da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-Mtur 153/2009</ato_normativo_tcu> pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente. 
+Em convênio para a realização de evento, celebrado antes da alteração da Portaria-Mtur 153/2009 pela Portaria-MTur 73/2010 , de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Contratos, Orçamento, Finanças e Repasses.
 
@@ -3878,15 +3902,13 @@ Temas: Contratos, Orçamento, Finanças e Repasses.
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-Não há prejuízo ao exercício do contraditório e da ampla defesa em razão da ausência de oportunidade de defesa na fase interna de tomada de contas especial, pois nessa etapa, em que se coletam evidências para fins de apuração dos fatos e das responsabilidades, não há uma relação processual constituída. A garantia ao direito de defesa ocorre na fase externa, com o chamamento do responsável aos autos, a partir da sua citação válida. 
+Não há prejuízo ao exercício do contraditório e da ampla defesa em razão da ausência de oportunidade de defesa na fase interna de tomada de contas especial, pois nessa etapa, em que se coletam evidências para fins de apuração dos fatos e das responsabilidades, não há uma relação processual constituída. A garantia ao direito de defesa ocorre na fase externa, com o chamamento do responsável aos autos, a partir da sua citação válida.
 
 Temas: Tomada de Contas e Responsabilidade.
 
 ## Boletim 444/2023
 
 ### Acórdão 739/2023 — Plenário
-
-(None, Relator None)
 
 O TCU tem competência para determinar a órgão ou entidade jurisdicionada que adote providências, a partir da instauração do contraditório em processos administrativos individuais, visando à interrupção de pagamentos de vantagens pecuniárias que, mesmo efetivados com base em norma regulamentar, violam, à luz da jurisprudência do STF, a Constituição Federal, sem que isso represente usurpação do controle concentrado de constitucionalidade.
 
@@ -3908,7 +3930,7 @@ Temas: Obras e Engenharia.
 
 (Embargos de Declaração, Relator Ministro-Substituto Augusto Sherman)
 
-A aprovação da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>, que regulamenta, no âmbito do Tribunal, a prescrição para o exercício das pretensões punitiva e de ressarcimento, constitui fato superveniente que autoriza o exame de ofício da incidência da prescrição em sede de embargos de declaração, mesmo que essa questão já tenha sido expressamente analisada, sob a égide do entendimento anterior à resolução, na decisão embargada, por se tratar de matéria de ordem pública.
+A aprovação da Resolução TCU 344/2022 , que regulamenta, no âmbito do Tribunal, a prescrição para o exercício das pretensões punitiva e de ressarcimento, constitui fato superveniente que autoriza o exame de ofício da incidência da prescrição em sede de embargos de declaração, mesmo que essa questão já tenha sido expressamente analisada, sob a égide do entendimento anterior à resolução, na decisão embargada, por se tratar de matéria de ordem pública.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -3940,7 +3962,7 @@ Temas: Prescrição e Prazos.
 
 (Recurso de Reconsideração, Relator Ministro Walton Alencar Rodrigues)
 
-A omissão no dever de prestar contas fica caracterizada apenas a partir da citação feita pelo TCU. A apresentação da prestação de contas até o momento anterior ao da citação configura intempestividade no dever de prestar contas e deve ser considerada falha formal, hipótese que, aliada à demonstração da adequada e integral aplicação dos recursos, conduz ao julgamento das contas pela regularidade com ressalva. 
+A omissão no dever de prestar contas fica caracterizada apenas a partir da citação feita pelo TCU. A apresentação da prestação de contas até o momento anterior ao da citação configura intempestividade no dever de prestar contas e deve ser considerada falha formal, hipótese que, aliada à demonstração da adequada e integral aplicação dos recursos, conduz ao julgamento das contas pela regularidade com ressalva.
 
 ### Acórdão 2751/2023 — Segunda Câmara
 
@@ -3982,7 +4004,7 @@ Não se conhece de embargos de declaração, com fundamento na preclusão lógic
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-O transcurso de dez anos entre a data do ato irregular e a citação não é, por si só, razão suficiente para o arquivamento da tomada de contas especial, sem exame de mérito. É preciso que, além disso, fique demonstrado efetivo prejuízo à ampla defesa. 
+O transcurso de dez anos entre a data do ato irregular e a citação não é, por si só, razão suficiente para o arquivamento da tomada de contas especial, sem exame de mérito. É preciso que, além disso, fique demonstrado efetivo prejuízo à ampla defesa.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -4076,7 +4098,7 @@ A prolação de acórdão com a finalidade única de correção de erro material
 
 (Representação, Relator Ministro Vital do Rêgo)
 
-Para fins de aplicação da sanção de declaração de inidoneidade (art. 46 da Lei 8.443/1992), é cabível o sobrestamento da apreciação da responsabilidade de empresa celebrante de acordo de leniência abrangendo os mesmos fatos em apuração no TCU, até que haja manifestação dos órgãos públicos signatários do acordo quanto ao cumprimento ou descumprimento das obrigações pactuadas, ainda que nenhuma informação contida no ajuste tenha sido utilizada pelo TCU em sua atividade fiscalizatória. Em consequência do sobrestamento, deve ser suspensa a prescrição da pretensão punitiva do Tribunal (art. 7º, inciso V, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+Para fins de aplicação da sanção de declaração de inidoneidade (art. 46 da Lei 8.443/1992), é cabível o sobrestamento da apreciação da responsabilidade de empresa celebrante de acordo de leniência abrangendo os mesmos fatos em apuração no TCU, até que haja manifestação dos órgãos públicos signatários do acordo quanto ao cumprimento ou descumprimento das obrigações pactuadas, ainda que nenhuma informação contida no ajuste tenha sido utilizada pelo TCU em sua atividade fiscalizatória. Em consequência do sobrestamento, deve ser suspensa a prescrição da pretensão punitiva do Tribunal (art. 7º, inciso V, da Resolução TCU 344/2022 ).
 
 Temas: Prescrição e Prazos.
 
@@ -4094,13 +4116,13 @@ Temas: Licitações.
 
 (Embargos de Declaração, Relator Ministro Walton Alencar Rodrigues)
 
-Os recursos oriundos de precatórios relativos à complementação da União ao Fundef, à exceção do abono previsto no art. 5º, parágrafo único, da EC 114/2021, não podem ser utilizados para pagamentos de rateios, passivos trabalhistas ou previdenciários, remunerações ordinárias, ou outras denominações de mesma natureza, aos profissionais da educação. 
+Os recursos oriundos de precatórios relativos à complementação da União ao Fundef, à exceção do abono previsto no art. 5º, parágrafo único, da EC 114/2021, não podem ser utilizados para pagamentos de rateios, passivos trabalhistas ou previdenciários, remunerações ordinárias, ou outras denominações de mesma natureza, aos profissionais da educação.
 
 ### Acórdão 721/2023 — Primeira Câmara
 
 (Representação, Relator Ministro Walton Alencar Rodrigues)
 
-No pregão, eletrônico ou presencial, o juízo de admissibilidade das intenções de recurso deve avaliar tão somente a presença dos pressupostos recursais (sucumbência, tempestividade, legitimidade, interesse e motivação), constituindo irregularidade a denegação fundada em exame prévio do mérito do pedido. 
+No pregão, eletrônico ou presencial, o juízo de admissibilidade das intenções de recurso deve avaliar tão somente a presença dos pressupostos recursais (sucumbência, tempestividade, legitimidade, interesse e motivação), constituindo irregularidade a denegação fundada em exame prévio do mérito do pedido.
 
 Temas: Licitações.
 
@@ -4108,7 +4130,7 @@ Temas: Licitações.
 
 (Embargos de Declaração, Relator Ministro Walton Alencar Rodrigues)
 
-A ocorrência de prescrição da pretensão punitiva ou ressarcitória do TCU, matéria de ordem pública, pode ser revista de ofício em sede de embargos de declaração, mesmo que já tenha sido devidamente enfrentada na decisão recorrida, se esta foi proferida anteriormente à edição da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>, que regulamentou a matéria no âmbito do Tribunal.
+A ocorrência de prescrição da pretensão punitiva ou ressarcitória do TCU, matéria de ordem pública, pode ser revista de ofício em sede de embargos de declaração, mesmo que já tenha sido devidamente enfrentada na decisão recorrida, se esta foi proferida anteriormente à edição da Resolução TCU 344/2022 , que regulamentou a matéria no âmbito do Tribunal.
 
 Temas: Prescrição e Prazos.
 
@@ -4140,7 +4162,7 @@ Temas: Tomada de Contas e Responsabilidade, Saúde.
 
 (Embargos de Declaração, Relator Ministro-Substituto Marcos Bemquerer)
 
-O fato de o responsável ter suscitado a ocorrência de prescrição apenas em sede de embargos de declaração não impede o TCU de examiná-la, uma vez que, por se tratar de matéria de ordem pública, a prescrição deve ser aferida em todos os processos em tramitação no TCU, à exceção daqueles já remetidos aos órgãos ou entidades competentes para cobrança judicial (art. 10 da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>) ou para os quais já tenha ocorrido o trânsito em julgado no TCU até a data de publicação da mencionada resolução (art. 18).
+O fato de o responsável ter suscitado a ocorrência de prescrição apenas em sede de embargos de declaração não impede o TCU de examiná-la, uma vez que, por se tratar de matéria de ordem pública, a prescrição deve ser aferida em todos os processos em tramitação no TCU, à exceção daqueles já remetidos aos órgãos ou entidades competentes para cobrança judicial (art. 10 da Resolução TCU 344/2022 ) ou para os quais já tenha ocorrido o trânsito em julgado no TCU até a data de publicação da mencionada resolução (art. 18).
 
 Temas: Prescrição e Prazos.
 
@@ -4168,7 +4190,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Solicitação do Congresso Nacional, Relator Ministro Antonio Anastasia)
 
-A parcela dos recursos arrecadados por meio do prêmio instituído no âmbito do Seguro DPVAT vinculada ao financiamento e ao custeio dessa garantia de interesse público, à exceção da margem de resultado, não pertence ao agente operador (seguradoras ou consórcio por elas constituído), estando afetada a uma finalidade de interesse público, na forma da lei e da regulamentação aplicável. 
+A parcela dos recursos arrecadados por meio do prêmio instituído no âmbito do Seguro DPVAT vinculada ao financiamento e ao custeio dessa garantia de interesse público, à exceção da margem de resultado, não pertence ao agente operador (seguradoras ou consórcio por elas constituído), estando afetada a uma finalidade de interesse público, na forma da lei e da regulamentação aplicável.
 
 ### Acórdão 2770/2022 — Plenário
 
@@ -4198,7 +4220,7 @@ Não compete ao TCU fiscalizar a aplicação de recursos oriundos dos juros de m
 
 (Tomada de Contas Especial, Relator Ministro Walton Alencar Rodrigues)
 
-O transcurso de mais de dez anos entre o fato gerador da irregularidade e a notificação dos responsáveis pela autoridade administrativa competente representa prejuízo ao pleno exercício do direito ao contraditório e à ampla defesa e conduz ao arquivamento da tomada de contas especial, sem julgamento de mérito, por ausência de pressuposto de constituição e de desenvolvimento válido e regular do processo (art. 212 do Regimento Interno do TCU c/c o art. 6º, inciso II, da IN/TCU 71/2012), ainda que o Tribunal reconheça a não ocorrência da prescrição, nos termos estabelecidos pela <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>.
+O transcurso de mais de dez anos entre o fato gerador da irregularidade e a notificação dos responsáveis pela autoridade administrativa competente representa prejuízo ao pleno exercício do direito ao contraditório e à ampla defesa e conduz ao arquivamento da tomada de contas especial, sem julgamento de mérito, por ausência de pressuposto de constituição e de desenvolvimento válido e regular do processo (art. 212 do Regimento Interno do TCU c/c o art. 6º, inciso II, da IN/TCU 71/2012), ainda que o Tribunal reconheça a não ocorrência da prescrição, nos termos estabelecidos pela Resolução TCU 344/2022 .
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -4254,7 +4276,7 @@ Temas: Pessoal e Remuneração.
 
 (Recurso de Revisão, Relator Ministro Walton Alencar Rodrigues)
 
-Alteração legislativa não constitui documento novo apto a ensejar o conhecimento de recurso de revisão. Documento novo com eficácia sobre a prova produzida (art. 35, inciso III, da Lei 8.443/1992) é aquele que se relaciona com fatos que integraram as razões adotadas pelo TCU em sua decisão, com potencial de gerar pronunciamento favorável ao recorrente. 
+Alteração legislativa não constitui documento novo apto a ensejar o conhecimento de recurso de revisão. Documento novo com eficácia sobre a prova produzida (art. 35, inciso III, da Lei 8.443/1992) é aquele que se relaciona com fatos que integraram as razões adotadas pelo TCU em sua decisão, com potencial de gerar pronunciamento favorável ao recorrente.
 
 ### Acórdão 2485/2022 — Plenário
 
@@ -4268,7 +4290,7 @@ Temas: Licitações.
 
 (Embargos de Declaração, Relator Ministro Benjamin Zymler)
 
-Para o exame da tempestividade de recurso remetido pelo correio, será considerada como data de interposição aquela da postagem, conforme o art. 1.003, § 4º, da Lei 13.105/2015 (CPC), aplicado subsidiariamente no TCU (art. 298 do Regimento Interno do TCU). 
+Para o exame da tempestividade de recurso remetido pelo correio, será considerada como data de interposição aquela da postagem, conforme o art. 1.003, § 4º, da Lei 13.105/2015 (CPC), aplicado subsidiariamente no TCU (art. 298 do Regimento Interno do TCU).
 
 ### Acórdão 7858/2022 — Primeira Câmara
 
@@ -4324,7 +4346,7 @@ Temas: Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-O desvio de objeto na aplicação de recursos do Fundo Nacional de Saúde transferidos na modalidade fundo a fundo a estados, municípios e ao Distrito Federal, se ocorrido anteriormente à publicação da LC 141/2012, não configura débito e, portanto, não enseja a necessidade de restituição dos valores empregados. 
+O desvio de objeto na aplicação de recursos do Fundo Nacional de Saúde transferidos na modalidade fundo a fundo a estados, municípios e ao Distrito Federal, se ocorrido anteriormente à publicação da LC 141/2012, não configura débito e, portanto, não enseja a necessidade de restituição dos valores empregados.
 
 Temas: Tomada de Contas e Responsabilidade, Saúde.
 
@@ -4378,7 +4400,7 @@ Temas: Saúde.
 
 (Tomada de Contas Especial, Relator Ministro Antonio Anastasia)
 
-Tratando-se de débito decorrente do recebimento irregular de recursos do Sistema Único de Saúde transferidos fundo a fundo aos estados, municípios e ao Distrito Federal, independentemente do destino final dado aos recursos repassados, cabe ao ente recebedor restituir o Fundo Nacional de Saúde, podendo, ainda, haver aplicação de multa ao agente público causador da irregularidade. 
+Tratando-se de débito decorrente do recebimento irregular de recursos do Sistema Único de Saúde transferidos fundo a fundo aos estados, municípios e ao Distrito Federal, independentemente do destino final dado aos recursos repassados, cabe ao ente recebedor restituir o Fundo Nacional de Saúde, podendo, ainda, haver aplicação de multa ao agente público causador da irregularidade.
 
 Temas: Tomada de Contas e Responsabilidade, Saúde.
 
@@ -4426,7 +4448,7 @@ A ausência de citação ou a sua realização com vícios em processo julgado �
 
 (Administrativo, Relator Ministro-Substituto Marcos Bemquerer)
 
-Compete ao TCU fiscalizar a aplicação dos recursos de fomento ao desporto, oriundos do produto da arrecadação da loteria de prognósticos numéricos e transferidos, com base nos arts. 6º e 7º da Lei 9.615/1998 c/c o art. 16, § 2º, inciso I, alínea "b"; e inciso II, alínea "b", da Lei 13.756/2018, às secretarias de esporte ou órgãos equivalentes dos estados e do Distrito Federal, tendo em vista que tais recursos têm a função de suprir os repasses sociais para implementação de políticas públicas e são destinados por lei ao Ministério do Esporte. O fato de a transferência aos órgãos subnacionais ocorrer de forma automática não altera a origem federal dos recursos. 
+Compete ao TCU fiscalizar a aplicação dos recursos de fomento ao desporto, oriundos do produto da arrecadação da loteria de prognósticos numéricos e transferidos, com base nos arts. 6º e 7º da Lei 9.615/1998 c/c o art. 16, § 2º, inciso I, alínea "b"; e inciso II, alínea "b", da Lei 13.756/2018, às secretarias de esporte ou órgãos equivalentes dos estados e do Distrito Federal, tendo em vista que tais recursos têm a função de suprir os repasses sociais para implementação de políticas públicas e são destinados por lei ao Ministério do Esporte. O fato de a transferência aos órgãos subnacionais ocorrer de forma automática não altera a origem federal dos recursos.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -4434,7 +4456,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-Quando o falecimento do responsável ocorre após o término do prazo para o encaminhamento da defesa, tendo ela sido apresentada ou não, considera-se válida a citação e satisfeito o princípio do contraditório e da ampla defesa, sem prejuízo à validade do julgamento das contas do falecido. 
+Quando o falecimento do responsável ocorre após o término do prazo para o encaminhamento da defesa, tendo ela sido apresentada ou não, considera-se válida a citação e satisfeito o princípio do contraditório e da ampla defesa, sem prejuízo à validade do julgamento das contas do falecido.
 
 ## Boletim 416/2022
 
@@ -4472,7 +4494,7 @@ Temas: Licitações, Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A delegação de competência a secretário municipal realizada por portaria é insuficiente para afastar a responsabilidade do prefeito pela utilização de recursos federais. Se não houver lei municipal dispondo diferentemente, o ordenador de despesas é o prefeito, titular máximo da administração pública local. 
+A delegação de competência a secretário municipal realizada por portaria é insuficiente para afastar a responsabilidade do prefeito pela utilização de recursos federais. Se não houver lei municipal dispondo diferentemente, o ordenador de despesas é o prefeito, titular máximo da administração pública local.
 
 ## Boletim 415/2022
 
@@ -4542,7 +4564,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A ocorrência de grave enchente no município, não havendo prova acerca da destruição da documentação arquivada na prefeitura, não comprova, por si só, a impossibilidade ou a dificuldade na prestação de contas dos recursos do convênio, e, portanto, a existência de prejuízo à ampla defesa que justifique que as contas sejam consideradas iliquidáveis. 
+A ocorrência de grave enchente no município, não havendo prova acerca da destruição da documentação arquivada na prefeitura, não comprova, por si só, a impossibilidade ou a dificuldade na prestação de contas dos recursos do convênio, e, portanto, a existência de prejuízo à ampla defesa que justifique que as contas sejam consideradas iliquidáveis.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -4580,7 +4602,7 @@ No caso de falecimento do responsável após o trânsito em julgado da decisão 
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-O termo inicial para a contagem do prazo de prescrição da pretensão punitiva do TCU em se tratando da aplicação de recursos federais captados ao amparo da Lei 8.313/1991 (Lei Rouanet) é a data de cada captação, e não a data da entrega da prestação de contas. 
+O termo inicial para a contagem do prazo de prescrição da pretensão punitiva do TCU em se tratando da aplicação de recursos federais captados ao amparo da Lei 8.313/1991 (Lei Rouanet) é a data de cada captação, e não a data da entrega da prestação de contas.
 
 Temas: Prescrição e Prazos.
 
@@ -4588,7 +4610,7 @@ Temas: Prescrição e Prazos.
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-O desvio de finalidade em convênio, com benefício à comunidade, conduz à imputação de débito ao município convenente e ao julgamento pela irregularidade das contas e aplicação de multa ao gestor. 
+O desvio de finalidade em convênio, com benefício à comunidade, conduz à imputação de débito ao município convenente e ao julgamento pela irregularidade das contas e aplicação de multa ao gestor.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
@@ -4644,7 +4666,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A inobservância do prazo regulamentar para instauração de tomada de contas especial não gera nulidade processual, preclusão em benefício do responsável ou prescrição da pretensão punitiva do TCU. O prazo tem por objetivo atender ao princípio do custo-benefício do controle, permitindo que a autoridade responsável esgote as providências administrativas com vistas à reintegração dos recursos aos cofres públicos, a fim de evitar os custos envolvidos na instauração, processamento e julgamento da tomada de contas especial. 
+A inobservância do prazo regulamentar para instauração de tomada de contas especial não gera nulidade processual, preclusão em benefício do responsável ou prescrição da pretensão punitiva do TCU. O prazo tem por objetivo atender ao princípio do custo-benefício do controle, permitindo que a autoridade responsável esgote as providências administrativas com vistas à reintegração dos recursos aos cofres públicos, a fim de evitar os custos envolvidos na instauração, processamento e julgamento da tomada de contas especial.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -4668,7 +4690,7 @@ Nos casos em que há imputação da multa proporcional ao dano causado ao erári
 
 (Embargos de Declaração, Relator Ministro Antonio Anastasia)
 
-Antes de promover a citação por edital, o TCU, para assegurar a ampla defesa, deve buscar ao máximo outros meios possíveis para localizar e citar o responsável, nos limites da razoabilidade, a exemplo das medidas previstas no art. 6º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="170" ano="2004" >Resolução TCU 170/2004</ato_normativo_tcu>, fazendo juntar aos autos documentação ou informação comprobatória dos diferentes meios experimentados que restaram frustrados, como também da impossibilidade em localizá-lo, demonstrando, quando for o caso, que ele está em lugar ignorado, incerto ou inacessível, procedimento que deve ser adotado mesmo quando for lançada pelos Correios a informação "não procurado" no cartão de aviso de recebimento da comunicação processual remetida ao responsável.
+Antes de promover a citação por edital, o TCU, para assegurar a ampla defesa, deve buscar ao máximo outros meios possíveis para localizar e citar o responsável, nos limites da razoabilidade, a exemplo das medidas previstas no art. 6º, inciso II, da Resolução TCU 170/2004 , fazendo juntar aos autos documentação ou informação comprobatória dos diferentes meios experimentados que restaram frustrados, como também da impossibilidade em localizá-lo, demonstrando, quando for o caso, que ele está em lugar ignorado, incerto ou inacessível, procedimento que deve ser adotado mesmo quando for lançada pelos Correios a informação "não procurado" no cartão de aviso de recebimento da comunicação processual remetida ao responsável.
 
 Temas: Licitações.
 
@@ -4678,13 +4700,13 @@ Temas: Licitações.
 
 (Agravo, Relator Ministro Aroldo Cedraz)
 
-Os recursos contra decisão de natureza cautelar devem ser recebidos sem efeito suspensivo, conforme aplicação subsidiária e supletiva do art. 1.012, § 1º, da Lei 13.105/2015 (CPC). A admissão de efeito suspensivo significaria, na prática, cancelar a medida acautelatória antes mesmo da apreciação dos argumentos apresentados pelos recorrentes. 
+Os recursos contra decisão de natureza cautelar devem ser recebidos sem efeito suspensivo, conforme aplicação subsidiária e supletiva do art. 1.012, § 1º, da Lei 13.105/2015 (CPC). A admissão de efeito suspensivo significaria, na prática, cancelar a medida acautelatória antes mesmo da apreciação dos argumentos apresentados pelos recorrentes.
 
 ### Acórdão 3346/2022 — Primeira Câmara
 
 (Recurso de Reconsideração, Relator Ministro Vital do Rêgo)
 
-A alegação de hipossuficiência financeira não impede a imputação de débito ou a aplicação de multa a responsável, sendo, contudo, possível o parcelamento das dívidas em razão de situação econômica desfavorável do devedor. 
+A alegação de hipossuficiência financeira não impede a imputação de débito ou a aplicação de multa a responsável, sendo, contudo, possível o parcelamento das dívidas em razão de situação econômica desfavorável do devedor.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -4692,7 +4714,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-É desnecessária a reposição ao Fundo Municipal de Saúde, pelo ente da federação respectivo, de valores decorrentes da aplicação de recursos que, a despeito de constituir desvio de objeto à luz das normas vigentes à época do fato, é atualmente autorizada pelo art. 5º, incisos I e II, da <ato_normativo_tcu tipo="Portaria" numero="3.992" ano="2017" >Portaria MS 3.992/2017</ato_normativo_tcu>, a qual reuniu os antigos blocos de financiamento de custeio em um único bloco.
+É desnecessária a reposição ao Fundo Municipal de Saúde, pelo ente da federação respectivo, de valores decorrentes da aplicação de recursos que, a despeito de constituir desvio de objeto à luz das normas vigentes à época do fato, é atualmente autorizada pelo art. 5º, incisos I e II, da Portaria MS 3.992/2017 , a qual reuniu os antigos blocos de financiamento de custeio em um único bloco.
 
 Temas: Saúde.
 
@@ -4708,7 +4730,7 @@ Existe relação de subordinação entre as condutas de não comprovação da ap
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-Em convênio para a realização de evento, celebrado antes da alteração da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-Mtur 153/2009</ato_normativo_tcu> pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
+Em convênio para a realização de evento, celebrado antes da alteração da Portaria-Mtur 153/2009 pela Portaria-MTur 73/2010 , de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Contratos, Orçamento, Finanças e Repasses.
 
@@ -4758,7 +4780,7 @@ A constatação de que a pessoa jurídica se encontrava extinta no momento de su
 
 (Recurso de Reconsideração, Relator Ministro Aroldo Cedraz)
 
-Não é necessário desconsiderar a personalidade jurídica da entidade privada que recebe recursos oriundos da Lei 8.313/1991 (Lei Rouanet) para que seus administradores sejam pessoalmente responsabilizados pelos danos causados ao erário, sendo solidária a responsabilidade deles com a entidade. 
+Não é necessário desconsiderar a personalidade jurídica da entidade privada que recebe recursos oriundos da Lei 8.313/1991 (Lei Rouanet) para que seus administradores sejam pessoalmente responsabilizados pelos danos causados ao erário, sendo solidária a responsabilidade deles com a entidade.
 
 ### Acórdão 2454/2022 — Segunda Câmara
 
@@ -4816,7 +4838,7 @@ A competência para fiscalizar a utilização de recursos oriundos de operação
 
 (Recurso de Reconsideração, Relator Ministro Vital do Rêgo)
 
-Afastada, em etapa recursal, a condenação em débito, o TCU pode manter o julgamento pela irregularidade das contas e alterar o valor e o fundamento legal da multa, se remanescer ato ilegal sobre o qual já se tenha oportunizado ao responsável o exercício do contraditório e da ampla defesa. 
+Afastada, em etapa recursal, a condenação em débito, o TCU pode manter o julgamento pela irregularidade das contas e alterar o valor e o fundamento legal da multa, se remanescer ato ilegal sobre o qual já se tenha oportunizado ao responsável o exercício do contraditório e da ampla defesa.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -4872,7 +4894,7 @@ Temas: Licitações.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A responsabilidade do prefeito sucessor fica caracterizada quando, com recursos garantidos para tal e sem justificativa de inviabilidade, não retomar obra iniciada e não acabada pelo seu antecessor, por implicar desperdício de recursos públicos e contrariar o princípio da continuidade administrativa. 
+A responsabilidade do prefeito sucessor fica caracterizada quando, com recursos garantidos para tal e sem justificativa de inviabilidade, não retomar obra iniciada e não acabada pelo seu antecessor, por implicar desperdício de recursos públicos e contrariar o princípio da continuidade administrativa.
 
 Temas: Obras e Engenharia.
 
@@ -4904,7 +4926,7 @@ No cálculo da multa aplicada pelo TCU, observados os limites fixados na Lei 8.4
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Na contratação de profissional do setor artístico por inexigibilidade de licitação, a apresentação de atestado de exclusividade restrito ao dia e à localidade do evento, em vez do contrato de exclusividade entre o artista e o empresário contratado, caracteriza grave infração à norma legal, ensejando, ainda que não configurado dano ao erário, aplicação de multa e julgamento pela irregularidade das contas, haja vista que o contrato de exclusividade é imprescindível para caracterizar a inviabilidade de competição de que trata o art. 25, inciso III, da Lei 8.666/1993. 
+Na contratação de profissional do setor artístico por inexigibilidade de licitação, a apresentação de atestado de exclusividade restrito ao dia e à localidade do evento, em vez do contrato de exclusividade entre o artista e o empresário contratado, caracteriza grave infração à norma legal, ensejando, ainda que não configurado dano ao erário, aplicação de multa e julgamento pela irregularidade das contas, haja vista que o contrato de exclusividade é imprescindível para caracterizar a inviabilidade de competição de que trata o art. 25, inciso III, da Lei 8.666/1993.
 
 Temas: Licitações, Contratos, Tomada de Contas e Responsabilidade.
 
@@ -4938,7 +4960,7 @@ O cumprimento de determinações do TCU não se encontra sujeito a juízo de con
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-Os pagamentos efetuados no âmbito dos acordos de leniência e de colaboração premiada, a título de ressarcimento de danos, multas de natureza indenizatória ou confiscos, podem ser considerados para amortização dos valores dos débitos imputados pelo TCU contra os responsáveis colaboradores, desde que configurada a identidade dos fatos geradores e do cofre credor. 
+Os pagamentos efetuados no âmbito dos acordos de leniência e de colaboração premiada, a título de ressarcimento de danos, multas de natureza indenizatória ou confiscos, podem ser considerados para amortização dos valores dos débitos imputados pelo TCU contra os responsáveis colaboradores, desde que configurada a identidade dos fatos geradores e do cofre credor.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -5010,7 +5032,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro Antonio Anastasia)
 
-No caso de desvio de objeto no uso de recursos do SUS transferidos fundo a fundo, se a irregularidade tiver ocorrido durante a vigência de plano de saúde plurianual já encerrado, o TCU pode dispensar a devolução dos valores pelo ente federado ao respectivo fundo de saúde, em razão de a exigência ter o potencial de afetar o cumprimento das metas previstas no plano local vigente (art. 20 do Decreto-lei 4.657/1942 - Lindb); cabendo, contudo, a imposição de multa ao gestor responsável e o julgamento pela irregularidade de suas contas, uma vez que a prática de desvio de objeto com recursos da saúde constitui violação à estratégia da política pública da área definida nas leis orçamentárias. 
+No caso de desvio de objeto no uso de recursos do SUS transferidos fundo a fundo, se a irregularidade tiver ocorrido durante a vigência de plano de saúde plurianual já encerrado, o TCU pode dispensar a devolução dos valores pelo ente federado ao respectivo fundo de saúde, em razão de a exigência ter o potencial de afetar o cumprimento das metas previstas no plano local vigente (art. 20 do Decreto-lei 4.657/1942 - Lindb); cabendo, contudo, a imposição de multa ao gestor responsável e o julgamento pela irregularidade de suas contas, uma vez que a prática de desvio de objeto com recursos da saúde constitui violação à estratégia da política pública da área definida nas leis orçamentárias.
 
 Temas: Saúde.
 
@@ -5020,7 +5042,7 @@ Temas: Saúde.
 
 (Agravo, Relator Ministro-Substituto Augusto Sherman)
 
-É cabível a oposição de embargos de declaração contra despacho que autoriza audiência ou citação. 
+É cabível a oposição de embargos de declaração contra despacho que autoriza audiência ou citação.
 
 ## Boletim 389/2022
 
@@ -5036,7 +5058,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Consulta, Relator Ministro-Substituto Augusto Sherman)
 
-Cabe aos estados, Distrito Federal e municípios, na publicação de seus editais, que devem conter preceitos mínimos a serem observados, realizar o procedimento seletivo aplicável à Lei 14.017/2020 (Lei Aldir Blanc) utilizando-se de critérios de seleção ou de avaliação com a observância dos princípios da transparência, da moralidade e da impessoalidade e vedada a aplicação da inexigibilidade de licitação de que trata o art. 25, inciso III, da Lei 8.666/1993, bem como evitando-se situações irregulares de direcionamento ou de concentração de recursos nos mesmos beneficiários, na mesma região geográfica ou em número restrito de trabalhadores da cultura ou de instituições culturais (art. 9º, § 1º, do Decreto 10.464/2020). 
+Cabe aos estados, Distrito Federal e municípios, na publicação de seus editais, que devem conter preceitos mínimos a serem observados, realizar o procedimento seletivo aplicável à Lei 14.017/2020 (Lei Aldir Blanc) utilizando-se de critérios de seleção ou de avaliação com a observância dos princípios da transparência, da moralidade e da impessoalidade e vedada a aplicação da inexigibilidade de licitação de que trata o art. 25, inciso III, da Lei 8.666/1993, bem como evitando-se situações irregulares de direcionamento ou de concentração de recursos nos mesmos beneficiários, na mesma região geográfica ou em número restrito de trabalhadores da cultura ou de instituições culturais (art. 9º, § 1º, do Decreto 10.464/2020).
 
 Temas: Licitações.
 
@@ -5074,7 +5096,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Embargos de Declaração, Relator Ministro Bruno Dantas)
 
-Não há omissão apta ao acolhimento de embargos de declaração em razão de o acórdão simultaneamente desconsiderar a personalidade jurídica de empresa e determinar a citação dos sócios ou administradores, pois o contraditório e a ampla defesa relacionados com a desconsideração da personalidade jurídica serão franqueados por ocasião do chamamento dos responsáveis aos autos para apresentação de suas alegações de defesa. 
+Não há omissão apta ao acolhimento de embargos de declaração em razão de o acórdão simultaneamente desconsiderar a personalidade jurídica de empresa e determinar a citação dos sócios ou administradores, pois o contraditório e a ampla defesa relacionados com a desconsideração da personalidade jurídica serão franqueados por ocasião do chamamento dos responsáveis aos autos para apresentação de suas alegações de defesa.
 
 ## Boletim 387/2022
 
@@ -5096,7 +5118,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Embargos de Declaração, Relator Ministro Augusto Nardes)
 
-Não se conhece de embargos de declaração, por preclusão lógica, opostos por responsável solidário contra decisão que julgou recurso que não foi por ele interposto, ainda que os efeitos do recurso se estendam a todos os responsáveis no processo (art. 281 do Regimento Interno do TCU). 
+Não se conhece de embargos de declaração, por preclusão lógica, opostos por responsável solidário contra decisão que julgou recurso que não foi por ele interposto, ainda que os efeitos do recurso se estendam a todos os responsáveis no processo (art. 281 do Regimento Interno do TCU).
 
 ### Acórdão 26/2022 — Segunda Câmara
 
@@ -5118,7 +5140,7 @@ Não incorre em omissão apta ao acolhimento de embargos de declaração o acór
 
 (Representação, Relator Ministro Walton Alencar Rodrigues)
 
-O uso de demonstrações financeiras inidôneas com a finalidade de demonstrar qualificação econômico-financeira justifica a declaração de inidoneidade da empresa responsável para participar de licitações no âmbito da Administração Pública Federal (art. 46 da Lei 8.443/1992), bem como de licitações realizadas por estados e municípios que contem com o aporte de recursos federais. 
+O uso de demonstrações financeiras inidôneas com a finalidade de demonstrar qualificação econômico-financeira justifica a declaração de inidoneidade da empresa responsável para participar de licitações no âmbito da Administração Pública Federal (art. 46 da Lei 8.443/1992), bem como de licitações realizadas por estados e municípios que contem com o aporte de recursos federais.
 
 ### Acórdão 59/2022 — Plenário
 
@@ -5238,7 +5260,7 @@ A falta de pronunciamento expresso na deliberação quanto a questões trazidas 
 
 (Consulta, Relator Ministro-Substituto Marcos Bemquerer)
 
-Até o posicionamento definitivo do TCU sobre as conclusões da equipe multidisciplinar a que se refere o subitem 9.2 do <acordao_decisao_tcu colegiado="Plenário" numero="2628" ano="2021" >Acórdão 2.628/2021-Plenário</acordao_decisao_tcu>, é obrigação do Exército Brasileiro, quando da utilização de recursos da União para execução de obras em regime de cooperação com órgão federal, devolver os saldos financeiros remanescentes, inclusive os provenientes de receitas obtidas nas aplicações financeiras realizadas, ao repassador dos recursos, conforme entendimento constante do item 9.1.6.7 do <acordao_decisao_tcu colegiado="Plenário" numero="1399" ano="2010" >Acórdão 1.399/2010-Plenário</acordao_decisao_tcu>.
+Até o posicionamento definitivo do TCU sobre as conclusões da equipe multidisciplinar a que se refere o subitem 9.2 do Acórdão 2.628/2021-Plenário , é obrigação do Exército Brasileiro, quando da utilização de recursos da União para execução de obras em regime de cooperação com órgão federal, devolver os saldos financeiros remanescentes, inclusive os provenientes de receitas obtidas nas aplicações financeiras realizadas, ao repassador dos recursos, conforme entendimento constante do item 9.1.6.7 do Acórdão 1.399/2010-Plenário .
 
 Temas: Obras e Engenharia.
 
@@ -5246,7 +5268,7 @@ Temas: Obras e Engenharia.
 
 (Consulta, Relator Ministro-Substituto Marcos Bemquerer)
 
-Até o posicionamento definitivo do TCU sobre as conclusões da equipe multidisciplinar a que se refere o subitem 9.2 do <acordao_decisao_tcu colegiado="Plenário" numero="2628" ano="2021" >Acórdão 2.628/2021-Plenário</acordao_decisao_tcu>, é permitido ao Exército Brasileiro incluir no plano de trabalho de obras em regime de cooperação com órgão federal a aquisição de equipamentos e viaturas para serem utilizados na execução do empreendimento, desde que: i) autorizado pela unidade descentralizadora; ii) conste do plano de trabalho o detalhamento dos valores de depreciação registrados no orçamento, conforme previsto no item 9.3 do <acordao_decisao_tcu colegiado="Plenário" numero="1607" ano="2010" >Acórdão 1.607/2010-Plenário</acordao_decisao_tcu> e no item 9.6.1.3 do <acordao_decisao_tcu colegiado="Plenário" numero="1399" ano="2010" >Acórdão 1.399/2010-Plenário</acordao_decisao_tcu>, assim como a demonstração acerca da insuficiência, inexistência ou impossibilidade de utilização dos recursos do fundo de reequipamento criado pela Lei 4.617/1965, conforme previsto no item 9.1.2 do <acordao_decisao_tcu colegiado="Plenário" numero="1399" ano="2010" >Acordão 1.399/2010-Plenário</acordao_decisao_tcu>; iii) seja demonstrado que o valor final resultante do plano de trabalho não ultrapassa o valor do orçamento de referência da obra. 
+Até o posicionamento definitivo do TCU sobre as conclusões da equipe multidisciplinar a que se refere o subitem 9.2 do Acórdão 2.628/2021-Plenário , é permitido ao Exército Brasileiro incluir no plano de trabalho de obras em regime de cooperação com órgão federal a aquisição de equipamentos e viaturas para serem utilizados na execução do empreendimento, desde que: i) autorizado pela unidade descentralizadora; ii) conste do plano de trabalho o detalhamento dos valores de depreciação registrados no orçamento, conforme previsto no item 9.3 do Acórdão 1.607/2010-Plenário e no item 9.6.1.3 do Acórdão 1.399/2010-Plenário , assim como a demonstração acerca da insuficiência, inexistência ou impossibilidade de utilização dos recursos do fundo de reequipamento criado pela Lei 4.617/1965, conforme previsto no item 9.1.2 do Acordão 1.399/2010-Plenário ; iii) seja demonstrado que o valor final resultante do plano de trabalho não ultrapassa o valor do orçamento de referência da obra.
 
 Temas: Orçamento, Finanças e Repasses, Obras e Engenharia.
 
@@ -5280,7 +5302,7 @@ Os embargos de declaração visam, como regra, dissipar da decisão recorrida ev
 
 (Denúncia, Relator Ministro Raimundo Carreiro)
 
-A cobrança de tarifas bancárias em contas específicas para recebimento de recursos oriundos de parcerias entre a administração pública e organizações da sociedade civil, dentre as quais as parcerias visando ao fomento do desporto e à preparação de atletas tratadas no art. 23 da Lei 13.756/2018, infringe o art. 51 da Lei 13.019/2014. 
+A cobrança de tarifas bancárias em contas específicas para recebimento de recursos oriundos de parcerias entre a administração pública e organizações da sociedade civil, dentre as quais as parcerias visando ao fomento do desporto e à preparação de atletas tratadas no art. 23 da Lei 13.756/2018, infringe o art. 51 da Lei 13.019/2014.
 
 ## Boletim 376/2021
 
@@ -5288,7 +5310,7 @@ A cobrança de tarifas bancárias em contas específicas para recebimento de rec
 
 (Embargos de Declaração, Relator Ministro Augusto Nardes)
 
-Após o término da fase de instrução, que se caracteriza no momento em que o titular da unidade técnica emite o seu parecer conclusivo sobre o processo, exceto na superveniência de fato que altere substancialmente o mérito do feito, documentação entregue pelos responsáveis somente pode ser recebida como memorial (art. 160, §§ 1º e 3º, do Regimento Interno do TCU c/c art. 3º da <ato_normativo_tcu tipo="Resolução" numero="36" ano="1995" >Resolução TCU 36/1995</ato_normativo_tcu>). A ausência do exame de argumentos apresentados em sede de memorial não configura ofensa aos princípios do devido processo legal, do contraditório e da ampla defesa, por não consistir tal peça, dada a sua natureza meramente informativa, em elemento de defesa nos processos do TCU.
+Após o término da fase de instrução, que se caracteriza no momento em que o titular da unidade técnica emite o seu parecer conclusivo sobre o processo, exceto na superveniência de fato que altere substancialmente o mérito do feito, documentação entregue pelos responsáveis somente pode ser recebida como memorial (art. 160, §§ 1º e 3º, do Regimento Interno do TCU c/c art. 3º da Resolução TCU 36/1995 ). A ausência do exame de argumentos apresentados em sede de memorial não configura ofensa aos princípios do devido processo legal, do contraditório e da ampla defesa, por não consistir tal peça, dada a sua natureza meramente informativa, em elemento de defesa nos processos do TCU.
 
 ### Acórdão 2430/2021 — Plenário
 
@@ -5348,7 +5370,7 @@ Temas: Tomada de Contas e Responsabilidade, Saúde.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração. 
+No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração.
 
 Temas: Contratos, Pessoal e Remuneração, Orçamento, Finanças e Repasses, Obras e Engenharia.
 
@@ -5386,7 +5408,7 @@ Não configura contradição apta ao acolhimento de embargos de declaração eve
 
 (Recurso de Reconsideração, Relator Ministro Bruno Dantas)
 
-Em convênio para a realização de evento, celebrado antes da alteração da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-Mtur 153/2009</ato_normativo_tcu> pela <ato_normativo_tcu tipo="Portaria" numero="73" ano="2010" >Portaria-MTur 73/2010</ato_normativo_tcu>, de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
+Em convênio para a realização de evento, celebrado antes da alteração da Portaria-Mtur 153/2009 pela Portaria-MTur 73/2010 , de 30/9/2010, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Contratos, Orçamento, Finanças e Repasses.
 
@@ -5404,7 +5426,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-A partir da edição do Decreto 6.170/2007, afastou-se a obrigatoriedade, por parte das entidades privadas que gerem recursos públicos mediante convênio, contrato de repasse ou termo de execução descentralizada, da observância dos procedimentos licitatórios exigíveis para a Administração Pública direta e indireta. Nas contratações com recursos da União, exige-se-lhes a observância dos princípios da impessoalidade, da moralidade e da economicidade, sendo necessária, no mínimo, a realização de cotação prévia de preços no mercado antes da celebração de contrato (art. 11 do Decreto 6.170/2007). 
+A partir da edição do Decreto 6.170/2007, afastou-se a obrigatoriedade, por parte das entidades privadas que gerem recursos públicos mediante convênio, contrato de repasse ou termo de execução descentralizada, da observância dos procedimentos licitatórios exigíveis para a Administração Pública direta e indireta. Nas contratações com recursos da União, exige-se-lhes a observância dos princípios da impessoalidade, da moralidade e da economicidade, sendo necessária, no mínimo, a realização de cotação prévia de preços no mercado antes da celebração de contrato (art. 11 do Decreto 6.170/2007).
 
 Temas: Licitações, Contratos, Orçamento, Finanças e Repasses.
 
@@ -5500,7 +5522,7 @@ No caso de juntada aos autos, após a realização da citação ou da audiência
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-O entendimento firmado no <acordao_decisao_tcu colegiado="Plenário" numero="1824" ano="2017" >Acórdão 1.824/2017-Plenário</acordao_decisao_tcu> - que veda a aplicação dos recursos decorrentes de complementação da União ao Fundef e ao Fundeb, ainda que oriundos de precatórios, fora das hipóteses previstas nos arts. 21 da Lei 11.494/2007 e 60 do ADCT - é aplicável aos casos ocorridos antes de sua fixação, pois, no julgamento do mencionado acórdão, o TCU apenas deu concretude a conjunto normativo já existente, sem que isso tenha configurado mudança de entendimento anteriormente adotado.
+O entendimento firmado no Acórdão 1.824/2017-Plenário - que veda a aplicação dos recursos decorrentes de complementação da União ao Fundef e ao Fundeb, ainda que oriundos de precatórios, fora das hipóteses previstas nos arts. 21 da Lei 11.494/2007 e 60 do ADCT - é aplicável aos casos ocorridos antes de sua fixação, pois, no julgamento do mencionado acórdão, o TCU apenas deu concretude a conjunto normativo já existente, sem que isso tenha configurado mudança de entendimento anteriormente adotado.
 
 ### Acórdão 1681/2021 — Plenário
 
@@ -5514,7 +5536,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A responsabilidade do prefeito sucessor fica caracterizada quando, com recursos garantidos para tal e sem fundamento técnico de inviabilidade, não retomar obra iniciada e não acabada pelo seu antecessor, por implicar desperdício de recursos públicos e contrariar o princípio da continuidade administrativa. 
+A responsabilidade do prefeito sucessor fica caracterizada quando, com recursos garantidos para tal e sem fundamento técnico de inviabilidade, não retomar obra iniciada e não acabada pelo seu antecessor, por implicar desperdício de recursos públicos e contrariar o princípio da continuidade administrativa.
 
 Temas: Obras e Engenharia.
 
@@ -5546,7 +5568,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Bruno Dantas)
 
-Não há prejuízo ao exercício do contraditório e da ampla defesa em razão da ausência de oportunidade de defesa na fase interna de tomada de contas especial, pois nessa etapa, em que se coletam evidências para fins de apuração dos fatos e das responsabilidades, não há uma relação processual constituída. A garantia ao direito de defesa ocorre na fase externa, com o chamamento do responsável aos autos, a partir da sua citação válida. 
+Não há prejuízo ao exercício do contraditório e da ampla defesa em razão da ausência de oportunidade de defesa na fase interna de tomada de contas especial, pois nessa etapa, em que se coletam evidências para fins de apuração dos fatos e das responsabilidades, não há uma relação processual constituída. A garantia ao direito de defesa ocorre na fase externa, com o chamamento do responsável aos autos, a partir da sua citação válida.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -5560,9 +5582,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 ### Acórdão 8674/2021 — Segunda Câmara
 
-(None, Relator None)
-
-A comprovação de que os atos de gestão do convênio foram praticados por secretário municipal, conforme competência prevista em lei municipal, afasta a responsabilidade do prefeito pela utilização dos recursos transferidos, mesmo que, na condição de agente político, figure como signatário do ajuste. 
+A comprovação de que os atos de gestão do convênio foram praticados por secretário municipal, conforme competência prevista em lei municipal, afasta a responsabilidade do prefeito pela utilização dos recursos transferidos, mesmo que, na condição de agente político, figure como signatário do ajuste.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -5660,9 +5680,7 @@ Não existe amparo constitucional para a destinação de recursos do Fundo Const
 
 ### Acórdão 1318/2021 — Plenário
 
-(None, Relator None)
-
-O ressarcimento de valores ao Fundo Constitucional do Distrito Federal (FCDF), em face de cessões de servidores remunerados com recursos do fundo, abrange os policiais civis, os policiais militares e os bombeiros militares distritais, e deve atender às seguintes regras: i) não é exigível para as cessões feitas a órgãos da União ou por ela custeados; ii) é exigível, desde a publicação do <acordao_decisao_tcu colegiado="Primeira Câmara" numero="1047" ano="2014" >Acórdão 1.047/2014-1ª Câmara</acordao_decisao_tcu> (1º/4/2014) até a véspera da publicação da Lei 13.690/2018 (10/7/2018), nas cessões de servidores da PCDF, PMDF e CBMDF para a Governadoria e a Vice-Governadoria do Distrito Federal, ou à Secretaria de Estado da Segurança Pública e da Paz Social do Distrito Federal; iii) é exigível, para as cessões aos demais entes públicos, distritais, estaduais ou municipais, desde a publicação do <acordao_decisao_tcu colegiado="Primeira Câmara" numero="1047" ano="2014" >Acórdão 1.047/2014-1ª Câmara</acordao_decisao_tcu> (1º/4/2014) até o término da cessão, observando-se que, nos termos da Lei 13.690/2018, não é autorizada a cessão de policiais civis, militares e bombeiros militares do Distrito Federal a entes estaduais nem municipais.
+O ressarcimento de valores ao Fundo Constitucional do Distrito Federal (FCDF), em face de cessões de servidores remunerados com recursos do fundo, abrange os policiais civis, os policiais militares e os bombeiros militares distritais, e deve atender às seguintes regras: i) não é exigível para as cessões feitas a órgãos da União ou por ela custeados; ii) é exigível, desde a publicação do Acórdão 1.047/2014-1ª Câmara (1º/4/2014) até a véspera da publicação da Lei 13.690/2018 (10/7/2018), nas cessões de servidores da PCDF, PMDF e CBMDF para a Governadoria e a Vice-Governadoria do Distrito Federal, ou à Secretaria de Estado da Segurança Pública e da Paz Social do Distrito Federal; iii) é exigível, para as cessões aos demais entes públicos, distritais, estaduais ou municipais, desde a publicação do Acórdão 1.047/2014-1ª Câmara (1º/4/2014) até o término da cessão, observando-se que, nos termos da Lei 13.690/2018, não é autorizada a cessão de policiais civis, militares e bombeiros militares do Distrito Federal a entes estaduais nem municipais.
 
 Temas: Tomada de Contas e Responsabilidade, Pessoal e Remuneração.
 
@@ -5750,13 +5768,13 @@ A omissão no dever de prestar contas fica caracterizada apenas a partir da cita
 
 (Embargos de Declaração, Relator Ministro Jorge Oliveira)
 
-A publicação em pauta de julgamento somente do nome de estagiário de advocacia no rol de representantes do responsável implica nulidade do acórdão proferido, mesmo que exista autorização ou substabelecimento de advogado regularmente constituído, tendo em vista que as normas processuais do TCU exigem expressamente a notificação de advogados constituídos nos autos (art. 179, § 7º, do Regimento Interno do TCU; art. 40 da <ato_normativo_tcu tipo="Resolução" numero="164" ano="2003" >Resolução TCU 164/2003</ato_normativo_tcu>).
+A publicação em pauta de julgamento somente do nome de estagiário de advocacia no rol de representantes do responsável implica nulidade do acórdão proferido, mesmo que exista autorização ou substabelecimento de advogado regularmente constituído, tendo em vista que as normas processuais do TCU exigem expressamente a notificação de advogados constituídos nos autos (art. 179, § 7º, do Regimento Interno do TCU; art. 40 da Resolução TCU 164/2003 ).
 
 ### Acórdão 1118/2021 — Plenário
 
 (Acompanhamento, Relator Ministro-Substituto Marcos Bemquerer)
 
-Os recursos repassados para enfrentamento dos efeitos da pandemia na área cultural pela Lei 14.017/2020 (Lei Aldir Blanc), por se tratar de transferências obrigatórias da União, podem ser utilizados até o final de 2021, mesmo que não tenham sido empenhados e inscritos em restos a pagar em 2020 (art. 8º, parágrafo único da LC 101/2000 - LRF e <acordao_decisao_tcu colegiado="Plenário" numero="4074" ano="2020" >Acórdão 4.074/2020 - Plenário</acordao_decisao_tcu>).
+Os recursos repassados para enfrentamento dos efeitos da pandemia na área cultural pela Lei 14.017/2020 (Lei Aldir Blanc), por se tratar de transferências obrigatórias da União, podem ser utilizados até o final de 2021, mesmo que não tenham sido empenhados e inscritos em restos a pagar em 2020 (art. 8º, parágrafo único da LC 101/2000 - LRF e Acórdão 4.074/2020 - Plenário ).
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -5786,7 +5804,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Walton Alencar Rodrigues)
 
-A realização de saques em espécie diretamente da conta bancária específica não constitui óbice intransponível à comprovação do nexo de causalidade entre as receitas e as despesas realizadas no convênio. Contudo, nessa situação, torna-se necessária a apresentação de provas que permitam, ainda que indiretamente, demonstrar que o destino dos recursos foi realmente aquele previsto na norma ou no ajuste firmado. 
+A realização de saques em espécie diretamente da conta bancária específica não constitui óbice intransponível à comprovação do nexo de causalidade entre as receitas e as despesas realizadas no convênio. Contudo, nessa situação, torna-se necessária a apresentação de provas que permitam, ainda que indiretamente, demonstrar que o destino dos recursos foi realmente aquele previsto na norma ou no ajuste firmado.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -5796,7 +5814,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Embargos de Declaração, Relator Ministro-Substituto Augusto Sherman)
 
-As sanções de declaração de inidoneidade impostas pelo TCU (art. 46 da Lei 8.443/1992) alcançam as licitações e contratações diretas promovidas por estados e municípios cujos objetos sejam custeados por recursos de transferências voluntárias da União. 
+As sanções de declaração de inidoneidade impostas pelo TCU (art. 46 da Lei 8.443/1992) alcançam as licitações e contratações diretas promovidas por estados e municípios cujos objetos sejam custeados por recursos de transferências voluntárias da União.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -5828,7 +5846,7 @@ As entidades do Sistema S devem obedecer ao disposto no art. 202, § 3º, da Con
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-Em convênio para a realização de evento, celebrado antes da edição da <ato_normativo_tcu tipo="Portaria" numero="153" ano="2009" >Portaria-MTur 153/2009</ato_normativo_tcu>, envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
+Em convênio para a realização de evento, celebrado antes da edição da Portaria-MTur 153/2009 , envolvendo a contratação de profissional do setor artístico, não se exige a apresentação de notas fiscais ou recibos emitidos diretamente pelo artista ou por seu representante exclusivo para fim de comprovação do nexo de causalidade entre os recursos repassados e as despesas efetuadas, haja vista que não era exigência prevista nos ajustes ou normativos da época, podendo essa comprovação ser efetuada, se for o caso, mediante a demonstração do pagamento à empresa intermediária contratada pelo convenente.
 
 Temas: Contratos, Orçamento, Finanças e Repasses.
 
@@ -5854,7 +5872,7 @@ Temas: Licitações, Contratos, Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-Na aquisição de medicamentos, a existência de nota fiscal, ainda que atestada, desacompanhada de outras evidências de recebimento dos produtos, é insuficiente para comprovar a regular aplicação dos recursos públicos envolvidos, cabendo a responsabilização solidária da empresa fornecedora caso tenha emitido a nota fiscal sem a indicação dos lotes dos medicamentos (<ato_normativo_tcu tipo="Resolução" numero="430" ano="2020" >Resolução Anvisa - RDC 430/2020</ato_normativo_tcu>). 
+Na aquisição de medicamentos, a existência de nota fiscal, ainda que atestada, desacompanhada de outras evidências de recebimento dos produtos, é insuficiente para comprovar a regular aplicação dos recursos públicos envolvidos, cabendo a responsabilização solidária da empresa fornecedora caso tenha emitido a nota fiscal sem a indicação dos lotes dos medicamentos ( Resolução Anvisa - RDC 430/2020 ).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -5874,7 +5892,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Consulta, Relator Ministro-Substituto Augusto Sherman)
 
-As restrições orçamentárias poderão, eventualmente, com fulcro no art. 65, inciso II, alínea d, da Lei 8.666/1993, fundamentar a revisão de preços de contratos referentes a produtos estratégicos de defesa - PED (art. 2º, inciso II, da Lei 12.598/2012), desde que seja devidamente demonstrado no processo administrativo, cumulativamente, que: a) a restrição orçamentária, previsível ou imprevisível, no caso da EC 95/2016 (teto de gastos), tenha tido contornos e consequências incalculáveis, alheias à vontade das partes e impossíveis de serem precisadas pelo gestor médio quando da celebração do contrato; b) a restrição orçamentária tenha configurado álea econômica extraordinária e extracontratual, não se tratando de risco inerente à álea ordinária e assumido pela contratada quando da apresentação da proposta, a exemplo de variação normal de mercado ou imprecisão do projeto básico, tornando a execução contratual excessivamente onerosa para a contratada, com quebra da equação original do contrato, não devendo ser admitidos pleitos de reequilíbrio econômico-financeiro sob o argumento de compatibilização com os preços de outros contratos firmados pela mesma contratada; c) a quantificação da alteração dos custos tenha sido promovida por meio de documentação hábil, a exemplo de planilhas de composição dos preços contratados, com todos os seus insumos, e dos critérios de apropriação dos custos indiretos da contratada, analisando-se o contrato como um todo, considerando-se o comportamento dos insumos relevantes que possam impactar o valor total do contrato, e não apenas daqueles custos alegados pela contratada; d) tenham sido observadas, relativamente ao projeto estratégico ao qual se refere o contrato em revisão, as disposições dos itens 9.1.2 e 9.1.3 do <acordao_decisao_tcu colegiado="Plenário" numero="1519" ano="2017" >Acórdão 1.519/2017-Plenário</acordao_decisao_tcu>, que dizem respeito à necessidade de estudo atualizado de viabilidade do projeto e de análise dos riscos da alteração de escopo, de prazo ou de custo.
+As restrições orçamentárias poderão, eventualmente, com fulcro no art. 65, inciso II, alínea d, da Lei 8.666/1993, fundamentar a revisão de preços de contratos referentes a produtos estratégicos de defesa - PED (art. 2º, inciso II, da Lei 12.598/2012), desde que seja devidamente demonstrado no processo administrativo, cumulativamente, que: a) a restrição orçamentária, previsível ou imprevisível, no caso da EC 95/2016 (teto de gastos), tenha tido contornos e consequências incalculáveis, alheias à vontade das partes e impossíveis de serem precisadas pelo gestor médio quando da celebração do contrato; b) a restrição orçamentária tenha configurado álea econômica extraordinária e extracontratual, não se tratando de risco inerente à álea ordinária e assumido pela contratada quando da apresentação da proposta, a exemplo de variação normal de mercado ou imprecisão do projeto básico, tornando a execução contratual excessivamente onerosa para a contratada, com quebra da equação original do contrato, não devendo ser admitidos pleitos de reequilíbrio econômico-financeiro sob o argumento de compatibilização com os preços de outros contratos firmados pela mesma contratada; c) a quantificação da alteração dos custos tenha sido promovida por meio de documentação hábil, a exemplo de planilhas de composição dos preços contratados, com todos os seus insumos, e dos critérios de apropriação dos custos indiretos da contratada, analisando-se o contrato como um todo, considerando-se o comportamento dos insumos relevantes que possam impactar o valor total do contrato, e não apenas daqueles custos alegados pela contratada; d) tenham sido observadas, relativamente ao projeto estratégico ao qual se refere o contrato em revisão, as disposições dos itens 9.1.2 e 9.1.3 do Acórdão 1.519/2017-Plenário , que dizem respeito à necessidade de estudo atualizado de viabilidade do projeto e de análise dos riscos da alteração de escopo, de prazo ou de custo.
 
 Temas: Contratos.
 
@@ -5884,7 +5902,7 @@ Temas: Contratos.
 
 (Consulta, Relator Ministro Bruno Dantas)
 
-Aos estados, ao Distrito Federal e aos municípios, em relação aos recursos recebidos da União por meio do Fundo Nacional de Assistência Social (FNAS), via transferência fundo a fundo, destinados ao enfrentamento da Emergência de Saúde Pública decorrente da covid-19: a) é permitido realizar transferência direta a pessoas físicas na modalidade cartão magnético para aquisição restrita de bens alimentícios, sujeitando-se às normas de execução orçamentária e financeira do FNAS, tais como as definidas pelo Decreto 7.788/2012 e pela <ato_normativo_tcu tipo="Portaria" numero="124" ano="2017" >Portaria-SNAS 124/2017</ato_normativo_tcu>, atentando-se, especialmente, para as atribuições do respectivo Conselho de Assistência Social quanto à fiscalização da execução da política de assistência social; e b) é vedado utilizar esse recurso federal para benefício eventual, no sentido de complementação dos recursos para aquisição de cestas de alimentos, nos termos dos arts. 13, inciso I, 14, inciso I, 15, inciso I, e 22 da Lei 8.742/1993.
+Aos estados, ao Distrito Federal e aos municípios, em relação aos recursos recebidos da União por meio do Fundo Nacional de Assistência Social (FNAS), via transferência fundo a fundo, destinados ao enfrentamento da Emergência de Saúde Pública decorrente da covid-19: a) é permitido realizar transferência direta a pessoas físicas na modalidade cartão magnético para aquisição restrita de bens alimentícios, sujeitando-se às normas de execução orçamentária e financeira do FNAS, tais como as definidas pelo Decreto 7.788/2012 e pela Portaria-SNAS 124/2017 , atentando-se, especialmente, para as atribuições do respectivo Conselho de Assistência Social quanto à fiscalização da execução da política de assistência social; e b) é vedado utilizar esse recurso federal para benefício eventual, no sentido de complementação dos recursos para aquisição de cestas de alimentos, nos termos dos arts. 13, inciso I, 14, inciso I, 15, inciso I, e 22 da Lei 8.742/1993.
 
 Temas: Orçamento, Finanças e Repasses, Saúde, Controle, Auditoria e Fiscalização.
 
@@ -5892,13 +5910,13 @@ Temas: Orçamento, Finanças e Repasses, Saúde, Controle, Auditoria e Fiscaliza
 
 (Embargos de Declaração, Relator Ministro Benjamin Zymler)
 
-É possível a aplicação de multa em processos do TCU em razão de embargos de declaração com intuito manifestamente protelatório e, na hipótese de reiteração, a elevação do valor e a exigência de prévio recolhimento da multa para interposição de novos recursos (art. 298 do Regimento Interno do TCU c/c art. 1.026, §§ 2º e 3º, da Lei 13.105/2015). 
+É possível a aplicação de multa em processos do TCU em razão de embargos de declaração com intuito manifestamente protelatório e, na hipótese de reiteração, a elevação do valor e a exigência de prévio recolhimento da multa para interposição de novos recursos (art. 298 do Regimento Interno do TCU c/c art. 1.026, §§ 2º e 3º, da Lei 13.105/2015).
 
 ### Acórdão 3524/2021 — Primeira Câmara
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-O termo de compromisso assumido com o CNPq para financiamento de projeto de pesquisa obriga o recebedor de recursos da entidade a formalizar a prestação de contas e apresentar relatório técnico científico dos trabalhos desenvolvidos, visando a demonstrar a boa e regular aplicação desses recursos, e, no caso de inadimplemento, sujeita o infrator ao julgamento pela irregularidade das contas, com imposição de débito e multa. 
+O termo de compromisso assumido com o CNPq para financiamento de projeto de pesquisa obriga o recebedor de recursos da entidade a formalizar a prestação de contas e apresentar relatório técnico científico dos trabalhos desenvolvidos, visando a demonstrar a boa e regular aplicação desses recursos, e, no caso de inadimplemento, sujeita o infrator ao julgamento pela irregularidade das contas, com imposição de débito e multa.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -5926,7 +5944,7 @@ Temas: Prescrição e Prazos.
 
 (Representação, Relator Ministro Raimundo Carreiro)
 
-Os valores pagos a título de honorários advocatícios de sucumbência nos termos da Lei 13.327/2016 constituem recursos de natureza pública, cuja gestão submete-se aos princípios da Administração Pública, especialmente no que tange às exigências de transparência e controle. (ENTENDIMENTO TORNADO INSUBSISTENTE PELO <acordao_decisao_tcu colegiado="Plenário" numero="2965" ano="2021" >ACÓRDÃO 2965/2021-PLENÁRIO</acordao_decisao_tcu>)
+Os valores pagos a título de honorários advocatícios de sucumbência nos termos da Lei 13.327/2016 constituem recursos de natureza pública, cuja gestão submete-se aos princípios da Administração Pública, especialmente no que tange às exigências de transparência e controle. (ENTENDIMENTO TORNADO INSUBSISTENTE PELO ACÓRDÃO 2965/2021-PLENÁRIO )
 
 ### Acórdão 311/2021 — Plenário
 
@@ -5938,7 +5956,7 @@ Os honorários advocatícios sucumbenciais de que trata a Lei 13.327/2016 consti
 
 (Embargos de Declaração, Relator Ministro-Substituto Marcos Bemquerer)
 
-Antes de promover a citação por edital, o TCU, para assegurar a ampla defesa, deve buscar ao máximo outros meios possíveis para localizar e citar o responsável, nos limites da razoabilidade, a exemplo das medidas previstas no art. 6.º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="170" ano="2004" >Resolução-TCU 170/2004</ato_normativo_tcu>, fazendo juntar aos autos documentação ou informação comprobatória dos diferentes meios experimentados que restaram frustrados, como também da impossibilidade em localizá-lo, demonstrando, quando for o caso, que ele está em lugar ignorado, incerto ou inacessível, procedimento que deve ser adotado mesmo quando for lançada pelos Correios a informação "não procurado" no cartão de aviso de recebimento da comunicação processual remetida ao responsável.
+Antes de promover a citação por edital, o TCU, para assegurar a ampla defesa, deve buscar ao máximo outros meios possíveis para localizar e citar o responsável, nos limites da razoabilidade, a exemplo das medidas previstas no art. 6.º, inciso II, da Resolução-TCU 170/2004 , fazendo juntar aos autos documentação ou informação comprobatória dos diferentes meios experimentados que restaram frustrados, como também da impossibilidade em localizá-lo, demonstrando, quando for o caso, que ele está em lugar ignorado, incerto ou inacessível, procedimento que deve ser adotado mesmo quando for lançada pelos Correios a informação "não procurado" no cartão de aviso de recebimento da comunicação processual remetida ao responsável.
 
 Temas: Licitações.
 
@@ -5956,7 +5974,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-Em recurso de reconsideração, o reconhecimento da boa-fé do responsável enseja a desconstituição do acórdão recorrido para que lhe seja concedido novo e improrrogável prazo para o recolhimento do débito atualizado monetariamente, sem a incidência dos juros de mora (art. 12, §§ 1º e 2º, da Lei 8.443/1992). 
+Em recurso de reconsideração, o reconhecimento da boa-fé do responsável enseja a desconstituição do acórdão recorrido para que lhe seja concedido novo e improrrogável prazo para o recolhimento do débito atualizado monetariamente, sem a incidência dos juros de mora (art. 12, §§ 1º e 2º, da Lei 8.443/1992).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -5996,7 +6014,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A pessoa jurídica de direito privado destinatária de transferências voluntárias de recursos federais responde solidariamente com seus administradores pelos danos causados ao erário na aplicação desses recursos (Súmula TCU 286). Entretanto, no que se refere à responsabilização quanto ao dano relativo à contrapartida, não havendo indícios de locupletamento pelo administrador, o débito deve ser imputado apenas à entidade de direito privado. 
+A pessoa jurídica de direito privado destinatária de transferências voluntárias de recursos federais responde solidariamente com seus administradores pelos danos causados ao erário na aplicação desses recursos (Súmula TCU 286). Entretanto, no que se refere à responsabilização quanto ao dano relativo à contrapartida, não havendo indícios de locupletamento pelo administrador, o débito deve ser imputado apenas à entidade de direito privado.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
@@ -6072,7 +6090,7 @@ Temas: Licitações.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-É caracterizado como desvio de finalidade o patrocínio, pelas entidades do Sistema S, de eventos que não guardam pertinência com os objetivos institucionais das entidades, o que enseja a condenação dos responsáveis ao ressarcimento ao erário. Embora não pertençam à Administração Pública, as entidades do Sistema S devem respeitar seus princípios, entre os quais se insere o princípio da finalidade, principalmente quando se estiver diante da utilização de recursos arrecadados sob a forma de contribuições sociais, revestidos da natureza de tributo. 
+É caracterizado como desvio de finalidade o patrocínio, pelas entidades do Sistema S, de eventos que não guardam pertinência com os objetivos institucionais das entidades, o que enseja a condenação dos responsáveis ao ressarcimento ao erário. Embora não pertençam à Administração Pública, as entidades do Sistema S devem respeitar seus princípios, entre os quais se insere o princípio da finalidade, principalmente quando se estiver diante da utilização de recursos arrecadados sob a forma de contribuições sociais, revestidos da natureza de tributo.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -6080,7 +6098,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Pedido de Reexame, Relator Ministro Raimundo Carreiro)
 
-A instauração do contraditório e da ampla defesa é indispensável caso a decisão em ato sujeito a registro possa resultar na devolução retroativa de valores, porquanto, nesse caso, o TCU firma juízo de valor sobre a dimensão subjetiva da conduta da parte, diferentemente da apreciação da legalidade do ato concessório de aposentadoria, pensão ou reforma, quando há uma relação jurídico-processual exclusiva entre o Tribunal e a Administração Pública. 
+A instauração do contraditório e da ampla defesa é indispensável caso a decisão em ato sujeito a registro possa resultar na devolução retroativa de valores, porquanto, nesse caso, o TCU firma juízo de valor sobre a dimensão subjetiva da conduta da parte, diferentemente da apreciação da legalidade do ato concessório de aposentadoria, pensão ou reforma, quando há uma relação jurídico-processual exclusiva entre o Tribunal e a Administração Pública.
 
 Temas: Pessoal e Remuneração.
 
@@ -6106,7 +6124,7 @@ O falecimento de responsável arrolado em processo de contas antes da realizaç�
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-Quando o fato irregular, ensejador da sanção, tiver ocorrido menos de dez anos antes do início da vigência da Lei 10.406/2002 (novo Código Civil), 11/1/2003, o prazo para a prescrição da pretensão punitiva do TCU (dez anos) é contado a partir dessa data. 
+Quando o fato irregular, ensejador da sanção, tiver ocorrido menos de dez anos antes do início da vigência da Lei 10.406/2002 (novo Código Civil), 11/1/2003, o prazo para a prescrição da pretensão punitiva do TCU (dez anos) é contado a partir dessa data.
 
 Temas: Prescrição e Prazos.
 
@@ -6154,7 +6172,7 @@ Admite-se, excepcionalmente, quando se tratar de municípios pequenos e de baixo
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A imputação de débito pela perda de rendimentos em razão da ausência de aplicação financeira dos recursos de convênio não implica bis in idem com a atualização monetária e os juros de mora incidentes sobre os valores da condenação, desde que não haja superposição dos períodos e quantias considerados como bases de cálculo. 
+A imputação de débito pela perda de rendimentos em razão da ausência de aplicação financeira dos recursos de convênio não implica bis in idem com a atualização monetária e os juros de mora incidentes sobre os valores da condenação, desde que não haja superposição dos períodos e quantias considerados como bases de cálculo.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
@@ -6186,7 +6204,7 @@ Temas: Contratos, Controle, Auditoria e Fiscalização.
 
 (Solicitação do Congresso Nacional, Relator Ministro Bruno Dantas)
 
-Não compete ao TCU fiscalizar atos relacionados diretamente a infrações contra a livre concorrência. Nesses casos, a atuação do TCU é de segunda ordem, incidindo sobre a regularidade dos atos do Conselho Administrativo de Defesa Econômica. 
+Não compete ao TCU fiscalizar atos relacionados diretamente a infrações contra a livre concorrência. Nesses casos, a atuação do TCU é de segunda ordem, incidindo sobre a regularidade dos atos do Conselho Administrativo de Defesa Econômica.
 
 Temas: Licitações.
 
@@ -6222,7 +6240,7 @@ Temas: Obras e Engenharia.
 
 (Embargos de Declaração, Relator Ministro Augusto Nardes)
 
-Não há omissão apta ao acolhimento de embargos de declaração quando a matéria é enfrentada na instrução da unidade técnica que consta do relatório e integra as razões de decidir da deliberação embargada, assim como na hipótese de haver aspectos divergentes entre o encaminhamento proposto pela unidade e o que foi compreendido pelo julgador, quando tais questões são objeto de considerações específicas no voto. 
+Não há omissão apta ao acolhimento de embargos de declaração quando a matéria é enfrentada na instrução da unidade técnica que consta do relatório e integra as razões de decidir da deliberação embargada, assim como na hipótese de haver aspectos divergentes entre o encaminhamento proposto pela unidade e o que foi compreendido pelo julgador, quando tais questões são objeto de considerações específicas no voto.
 
 ## Boletim 331/2020
 
@@ -6238,7 +6256,7 @@ Temas: Pessoal e Remuneração, Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto André de Carvalho)
 
-Os pagamentos efetuados no âmbito dos acordos de leniência e de colaboração premiada, a título de ressarcimento de danos, multas de natureza indenizatória ou confiscos, podem ser considerados para amortização dos valores dos débitos imputados pelo TCU contra os responsáveis colaboradores, desde que configurada a identidade dos fatos geradores e do cofre credor. 
+Os pagamentos efetuados no âmbito dos acordos de leniência e de colaboração premiada, a título de ressarcimento de danos, multas de natureza indenizatória ou confiscos, podem ser considerados para amortização dos valores dos débitos imputados pelo TCU contra os responsáveis colaboradores, desde que configurada a identidade dos fatos geradores e do cofre credor.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -6258,7 +6276,7 @@ Não se conhece de embargos de declaração contra notificação do TCU, pois ta
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-A realização de transferências da conta específica do convênio para contas bancárias de titularidade da prefeitura não é suficiente para demonstrar que o município ou a coletividade se beneficiaram dos recursos federais repassados, e, consequentemente, para ensejar a responsabilidade do ente federado convenente pela não aplicação dos recursos na finalidade pactuada. 
+A realização de transferências da conta específica do convênio para contas bancárias de titularidade da prefeitura não é suficiente para demonstrar que o município ou a coletividade se beneficiaram dos recursos federais repassados, e, consequentemente, para ensejar a responsabilidade do ente federado convenente pela não aplicação dos recursos na finalidade pactuada.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -6266,7 +6284,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Recurso de Reconsideração, Relator Ministro Bruno Dantas)
 
-A celebração de subconvênios com municípios não afasta a responsabilidade do estado signatário do convênio pela execução do objeto pactuado e pela prestação de contas dos recursos federais transferidos. A ocorrência de dano ao erário pelo inadimplemento do subconvenente conduz à responsabilização solidária do estado que celebrou o ajuste com a União e do gestor do município inadimplente. 
+A celebração de subconvênios com municípios não afasta a responsabilidade do estado signatário do convênio pela execução do objeto pactuado e pela prestação de contas dos recursos federais transferidos. A ocorrência de dano ao erário pelo inadimplemento do subconvenente conduz à responsabilização solidária do estado que celebrou o ajuste com a União e do gestor do município inadimplente.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
@@ -6306,7 +6324,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro Bruno Dantas)
 
-O ônus da prova sobre ocorrências ilegais imputadas a terceiros contratados pela Administração Pública cabe ao TCU, o qual deve evidenciar a conduta antijurídica praticada para fins de imputação de débito. A obrigação de demonstrar a boa e regular aplicação de recursos públicos é atribuída ao gestor, e não a terceiros contratados pela Administração Pública. 
+O ônus da prova sobre ocorrências ilegais imputadas a terceiros contratados pela Administração Pública cabe ao TCU, o qual deve evidenciar a conduta antijurídica praticada para fins de imputação de débito. A obrigação de demonstrar a boa e regular aplicação de recursos públicos é atribuída ao gestor, e não a terceiros contratados pela Administração Pública.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -6358,7 +6376,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Embargos de Declaração, Relator Ministro Benjamin Zymler)
 
-A suspeição do relator por motivo de foro íntimo, declarada em razão de causa superveniente a sua atuação, não importa na nulidade dos atos processuais por ele praticados. 
+A suspeição do relator por motivo de foro íntimo, declarada em razão de causa superveniente a sua atuação, não importa na nulidade dos atos processuais por ele praticados.
 
 ## Boletim 327/2020
 
@@ -6380,7 +6398,7 @@ Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização
 
 (Recurso de Reconsideração, Relator Ministro Aroldo Cedraz)
 
-Não há impeditivo à aplicação de nova sanção de inidoneidade ou de inabilitação (arts. 46 e 60 da Lei 8.443/1992), haja vista que o limite cumulativo a ser observado, nos termos dos <acordao_decisao_tcu colegiado="Plenário" numero="348" ano="2016" >Acórdãos 348/2016 e 714/2016 Plenário</acordao_decisao_tcu>, é o do cumprimento da pena, e não o da aplicação da pena em distintos processos pelo TCU.
+Não há impeditivo à aplicação de nova sanção de inidoneidade ou de inabilitação (arts. 46 e 60 da Lei 8.443/1992), haja vista que o limite cumulativo a ser observado, nos termos dos Acórdãos 348/2016 e 714/2016 Plenário , é o do cumprimento da pena, e não o da aplicação da pena em distintos processos pelo TCU.
 
 ### Acórdão 9353/2020 — Primeira Câmara
 
@@ -6398,7 +6416,7 @@ O reconhecimento de oficio de nulidade absoluta não é necessário se os elemen
 
 (Recurso de Reconsideração, Relator Ministro Raimundo Carreiro)
 
-O ofício citatório deve, sob pena de nulidade, apresentar os fatos e as condutas em relação aos quais os responsáveis devem se defender, com vistas a atender a sua função de chamar a parte aos autos e fornecer-lhe os elementos para o exercício da ampla defesa. 
+O ofício citatório deve, sob pena de nulidade, apresentar os fatos e as condutas em relação aos quais os responsáveis devem se defender, com vistas a atender a sua função de chamar a parte aos autos e fornecer-lhe os elementos para o exercício da ampla defesa.
 
 ### Acórdão 9438/2020 — Segunda Câmara
 
@@ -6450,13 +6468,13 @@ Temas: Licitações.
 
 (Agravo, Relator Ministra Ana Arraes)
 
-Para a excepcional concessão de efeito suspensivo a recurso de revisão é imprescindível a comprovação dos requisitos relativos às medidas cautelares no âmbito do TCU, a saber: plausibilidade jurídica do direito, perigo da demora, além do receio de grave lesão ao erário ou ao interesse público ou risco de ineficácia da decisão de mérito. Não são aceitáveis alegações de possível prejuízo a patrimônio particular ou a interesse do recorrente, a exemplo da inscrição do nome no Cadin e na dívida ativa, ou da possibilidade de bloqueio de bens, ou, ainda, de inelegibilidade para eleições municipais. 
+Para a excepcional concessão de efeito suspensivo a recurso de revisão é imprescindível a comprovação dos requisitos relativos às medidas cautelares no âmbito do TCU, a saber: plausibilidade jurídica do direito, perigo da demora, além do receio de grave lesão ao erário ou ao interesse público ou risco de ineficácia da decisão de mérito. Não são aceitáveis alegações de possível prejuízo a patrimônio particular ou a interesse do recorrente, a exemplo da inscrição do nome no Cadin e na dívida ativa, ou da possibilidade de bloqueio de bens, ou, ainda, de inelegibilidade para eleições municipais.
 
 ### Acórdão 2194/2020 — Plenário
 
 (Recurso de Revisão, Relator Ministro Bruno Dantas)
 
-O recurso de revisão constitui instância excepcional, semelhante à ação rescisória no processo civil, destinada a correção de erro de cálculo, falsidade ou insuficiência de documentos ou análise de documentos novos, não se admitindo o mero reexame de argumentos e teses jurídicas expostas no julgamento das contas e no recurso de reconsideração. 
+O recurso de revisão constitui instância excepcional, semelhante à ação rescisória no processo civil, destinada a correção de erro de cálculo, falsidade ou insuficiência de documentos ou análise de documentos novos, não se admitindo o mero reexame de argumentos e teses jurídicas expostas no julgamento das contas e no recurso de reconsideração.
 
 ## Boletim 323/2020
 
@@ -6464,13 +6482,13 @@ O recurso de revisão constitui instância excepcional, semelhante à ação res
 
 (Agravo, Relator Ministro Benjamin Zymler)
 
-Não se conhece de recurso de reconsideração, interposto pelo responsável ou pelo Ministério Público junto ao TCU, contra deliberação que apreciou recurso de reconsideração anterior, em atenção ao princípio recursal da unicidade (art. 278, § 4º, do Regimento Interno do TCU). Não importa que o segundo recurso seja interposto pela parte sucumbente no primeiro, pois as normas processuais do Tribunal garantem oportunidade ao contraditório no duplo grau de jurisdição, tanto ao responsável quanto ao Ministério Público. 
+Não se conhece de recurso de reconsideração, interposto pelo responsável ou pelo Ministério Público junto ao TCU, contra deliberação que apreciou recurso de reconsideração anterior, em atenção ao princípio recursal da unicidade (art. 278, § 4º, do Regimento Interno do TCU). Não importa que o segundo recurso seja interposto pela parte sucumbente no primeiro, pois as normas processuais do Tribunal garantem oportunidade ao contraditório no duplo grau de jurisdição, tanto ao responsável quanto ao Ministério Público.
 
 ### Acórdão 8560/2020 — Primeira Câmara
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-O descumprimento, por bolsista, de termo de compromisso assumido perante o CNPq, embora enseje o julgamento pela irregularidade das contas e a condenação em débito, não sujeita o responsável à aplicação da multa do art. 57 da Lei 8.443/1992. 
+O descumprimento, por bolsista, de termo de compromisso assumido perante o CNPq, embora enseje o julgamento pela irregularidade das contas e a condenação em débito, não sujeita o responsável à aplicação da multa do art. 57 da Lei 8.443/1992.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -6522,7 +6540,7 @@ A inexistência de condenações pretéritas no TCU deve ser considerada como ci
 
 (Representação, Relator Ministra Ana Arraes)
 
-No caso de não aplicação regular dos recursos do Programa de Requalificação de Unidades Básicas de Saúde transferidos aos estados, Distrito Federal e municípios, compete ao Ministério da Saúde adotar as seguintes alternativas: buscar a devolução dos recursos prevista na regulamentação do programa (art. 99, inciso I, da <ato_normativo_tcu tipo="Portaria" numero="6" ano="2017" >Portaria de Consolidação MS 6/2017</ato_normativo_tcu>); esgotar as medidas administrativas de que trata o art. 23, § 1º, do Decreto 7.827/2012, com vistas a realocação de recursos do próprio ente beneficiário para o cumprimento do objeto acordado; instaurar tomada de contas especial, caso não obtenha êxito ao aplicar as alternativas anteriores.
+No caso de não aplicação regular dos recursos do Programa de Requalificação de Unidades Básicas de Saúde transferidos aos estados, Distrito Federal e municípios, compete ao Ministério da Saúde adotar as seguintes alternativas: buscar a devolução dos recursos prevista na regulamentação do programa (art. 99, inciso I, da Portaria de Consolidação MS 6/2017 ); esgotar as medidas administrativas de que trata o art. 23, § 1º, do Decreto 7.827/2012, com vistas a realocação de recursos do próprio ente beneficiário para o cumprimento do objeto acordado; instaurar tomada de contas especial, caso não obtenha êxito ao aplicar as alternativas anteriores.
 
 Temas: Tomada de Contas e Responsabilidade, Saúde.
 
@@ -6562,7 +6580,7 @@ Temas: Saúde.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-É desnecessária a reposição ao Fundo Municipal de Saúde, pelo ente da federação respectivo, de valores decorrentes da aplicação de recursos que, a despeito de constituir desvio de objeto à luz das normas vigentes à época do fato, é atualmente autorizada pelo art. 5º, incisos I e II, da <ato_normativo_tcu tipo="Portaria" numero="3.992" ano="2017" >Portaria MS 3.992/2017</ato_normativo_tcu>, a qual reuniu os antigos blocos de financiamento de custeio em um único bloco.
+É desnecessária a reposição ao Fundo Municipal de Saúde, pelo ente da federação respectivo, de valores decorrentes da aplicação de recursos que, a despeito de constituir desvio de objeto à luz das normas vigentes à época do fato, é atualmente autorizada pelo art. 5º, incisos I e II, da Portaria MS 3.992/2017 , a qual reuniu os antigos blocos de financiamento de custeio em um único bloco.
 
 Temas: Saúde.
 
@@ -6580,7 +6598,7 @@ Temas: Contratos.
 
 (Pedido de Reexame, Relator Ministro Benjamin Zymler)
 
-O secretário municipal de educação, por ser o gestor do sistema de educação da unidade da federação, pode ser responsabilizado pelo TCU por irregularidades ocorridas no cadastramento de dados do censo escolar que levem à majoração indevida de repasses de recursos do FNDE, uma vez que é obrigado a zelar pela veracidade das informações prestadas pelas escolas (art. 2º, § 1º, do Decreto 6.425/2008; art. 4º, inciso II, alínea d, da <ato_normativo_tcu tipo="Portaria" numero="316" ano="2007" >Portaria MEC 316/2007</ato_normativo_tcu> e art. 2º da <ato_normativo_tcu tipo="Portaria" numero="235" ano="2011" >Portaria Inep 235/2011</ato_normativo_tcu>).
+O secretário municipal de educação, por ser o gestor do sistema de educação da unidade da federação, pode ser responsabilizado pelo TCU por irregularidades ocorridas no cadastramento de dados do censo escolar que levem à majoração indevida de repasses de recursos do FNDE, uma vez que é obrigado a zelar pela veracidade das informações prestadas pelas escolas (art. 2º, § 1º, do Decreto 6.425/2008; art. 4º, inciso II, alínea d, da Portaria MEC 316/2007 e art. 2º da Portaria Inep 235/2011 ).
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -6618,7 +6636,7 @@ Temas: Saúde.
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-A multa decorrente de grave infração a norma legal ou regulamentar (art. 58, inciso II, da Lei 8.443/1992) é inaplicável a pessoa jurídica, uma vez que essa pena requer análise da conduta do agente que praticou o ato tido como irregular. Somente é cabível aplicação de multa a pessoa jurídica quando verificada ocorrência de débito (art. 57 da Lei 8.443/1992). 
+A multa decorrente de grave infração a norma legal ou regulamentar (art. 58, inciso II, da Lei 8.443/1992) é inaplicável a pessoa jurídica, uma vez que essa pena requer análise da conduta do agente que praticou o ato tido como irregular. Somente é cabível aplicação de multa a pessoa jurídica quando verificada ocorrência de débito (art. 57 da Lei 8.443/1992).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -6658,7 +6676,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Prestação de Contas, Relator Ministro-Substituto Marcos Bemquerer)
 
-Embora o TCU, em processo de tomada de contas especial, possa julgar contas de terceiros que causem prejuízo ao erário, tal procedimento não é pertinente em processo de prestação de contas anual, no qual se avalia a gestão de responsáveis arrolados, e não a ocorrência de dano isolado. No julgamento de contas anuais, deve o terceiro, se for o caso, ser condenado em débito, com aplicação da multa decorrente, sem ter contas julgadas. 
+Embora o TCU, em processo de tomada de contas especial, possa julgar contas de terceiros que causem prejuízo ao erário, tal procedimento não é pertinente em processo de prestação de contas anual, no qual se avalia a gestão de responsáveis arrolados, e não a ocorrência de dano isolado. No julgamento de contas anuais, deve o terceiro, se for o caso, ser condenado em débito, com aplicação da multa decorrente, sem ter contas julgadas.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -6688,8 +6706,6 @@ Para que o recurso de revisão interposto com base no art. 35, inciso III, da Le
 
 ### Acórdão 1409/2020 — Plenário
 
-(None, Relator None)
-
 A contratação direta de pessoa jurídica que tenha em seu quadro societário cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade até o terceiro grau de gestor responsável pela contração, independentemente do valor do contrato, do benefício à contratada ou da existência de prejuízo aos cofres públicos, caracteriza nepotismo e justifica a aplicação da multa prevista no art. 58, inciso II, da Lei 8.443/1992. Uma vez aperfeiçoada a contratação, nem mesmo a eventual restituição dos valores recebidos pela pessoa jurídica suprime a ilicitude da conduta do agente público.
 
 Temas: Contratos.
@@ -6698,7 +6714,7 @@ Temas: Contratos.
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-Argumentos e teses jurídicas, ainda que inéditos, não são considerados fatos novos para fins de conhecimento de recurso de reconsideração ou de pedido de reexame com base no art. 285, § 2º, c/c art. 286, parágrafo único, do Regimento Interno do TCU (prazo recursal de 180 dias). 
+Argumentos e teses jurídicas, ainda que inéditos, não são considerados fatos novos para fins de conhecimento de recurso de reconsideração ou de pedido de reexame com base no art. 285, § 2º, c/c art. 286, parágrafo único, do Regimento Interno do TCU (prazo recursal de 180 dias).
 
 ### Acórdão 6143/2020 — Segunda Câmara
 
@@ -6726,7 +6742,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-Na aquisição de medicamentos, a existência de nota fiscal, ainda que atestada, desacompanhada de outras evidências de recebimento dos produtos, é insuficiente para comprovar a regular aplicação dos recursos públicos envolvidos, cabendo a responsabilização solidária da empresa fornecedora caso tenha emitido a nota fiscal sem a indicação dos lotes dos medicamentos (<ato_normativo_tcu tipo="Resolução" numero="320" ano="2002" >Resolução Anvisa - RDC 320/2002</ato_normativo_tcu>).
+Na aquisição de medicamentos, a existência de nota fiscal, ainda que atestada, desacompanhada de outras evidências de recebimento dos produtos, é insuficiente para comprovar a regular aplicação dos recursos públicos envolvidos, cabendo a responsabilização solidária da empresa fornecedora caso tenha emitido a nota fiscal sem a indicação dos lotes dos medicamentos ( Resolução Anvisa - RDC 320/2002 ).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -6878,7 +6894,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-Existe relação de subordinação entre as condutas de não comprovação da aplicação dos recursos e de omissão na prestação de contas, sendo a primeira consequência da segunda, o que enseja, na ocorrência das duas irregularidades, afastar a aplicação da multa do art. 58 da Lei 8.443/1992 e fazer prevalecer a multa do art. 57 da mesma lei. 
+Existe relação de subordinação entre as condutas de não comprovação da aplicação dos recursos e de omissão na prestação de contas, sendo a primeira consequência da segunda, o que enseja, na ocorrência das duas irregularidades, afastar a aplicação da multa do art. 58 da Lei 8.443/1992 e fazer prevalecer a multa do art. 57 da mesma lei.
 
 ### Acórdão 4336/2020 — Segunda Câmara
 
@@ -6892,7 +6908,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A omissão do prefeito sucessor em concluir obra paralisada em gestão anterior, havendo recursos financeiros do convênio disponíveis para tal finalidade, ou em adotar as medidas pertinentes para resguardar o erário enseja sua responsabilização solidária por eventual débito decorrente da não conclusão do objeto conveniado. 
+A omissão do prefeito sucessor em concluir obra paralisada em gestão anterior, havendo recursos financeiros do convênio disponíveis para tal finalidade, ou em adotar as medidas pertinentes para resguardar o erário enseja sua responsabilização solidária por eventual débito decorrente da não conclusão do objeto conveniado.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses, Obras e Engenharia.
 
@@ -6902,7 +6918,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses, Ob
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-Não cabe a atribuição de débito solidário ao prefeito que, embora omisso quanto à obrigação de prestar contas em razão de a vigência do convênio adentrar o seu mandato, não geriu qualquer parcela dos recursos transferidos. Nesse caso, as contas do prefeito sucessor são julgadas irregulares, com a aplicação da multa prevista no art. 58, inciso I, da Lei 8.443/1992. 
+Não cabe a atribuição de débito solidário ao prefeito que, embora omisso quanto à obrigação de prestar contas em razão de a vigência do convênio adentrar o seu mandato, não geriu qualquer parcela dos recursos transferidos. Nesse caso, as contas do prefeito sucessor são julgadas irregulares, com a aplicação da multa prevista no art. 58, inciso I, da Lei 8.443/1992.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
@@ -6910,7 +6926,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
 (Embargos de Declaração, Relator Ministro Augusto Nardes)
 
-Afastada, em etapa recursal, a condenação em débito, o TCU pode manter o julgamento pela irregularidade das contas e alterar o valor e o fundamento legal da multa, se remanescer ato ilegal sobre o qual já se tenha oportunizado ao responsável o exercício do contraditório e da ampla defesa. 
+Afastada, em etapa recursal, a condenação em débito, o TCU pode manter o julgamento pela irregularidade das contas e alterar o valor e o fundamento legal da multa, se remanescer ato ilegal sobre o qual já se tenha oportunizado ao responsável o exercício do contraditório e da ampla defesa.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -6958,7 +6974,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Embargos de Declaração, Relator Ministro Aroldo Cedraz)
 
-No âmbito do TCU, diferentemente da disciplina do CPC (art. 1.026), os embargos de declaração suspendem o prazo para a interposição dos demais recursos, não havendo interrupção da contagem (art. 34, § 2º, da Lei 8.443/1992 c/c art. 287, § 3º, do Regimento Interno do TCU). As regras próprias e específicas do processo de controle externo prevalecem sobre as normas processuais comuns. 
+No âmbito do TCU, diferentemente da disciplina do CPC (art. 1.026), os embargos de declaração suspendem o prazo para a interposição dos demais recursos, não havendo interrupção da contagem (art. 34, § 2º, da Lei 8.443/1992 c/c art. 287, § 3º, do Regimento Interno do TCU). As regras próprias e específicas do processo de controle externo prevalecem sobre as normas processuais comuns.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -7042,7 +7058,7 @@ Temas: Licitações, Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministra Ana Arraes)
 
-Nos casos de não comprovação da regular aplicação de recursos repassados mediante convênios ou instrumentos similares, a data limite para entrega da prestação de contas final assinala o marco inicial da contagem do prazo de prescrição da pretensão punitiva do TCU. 
+Nos casos de não comprovação da regular aplicação de recursos repassados mediante convênios ou instrumentos similares, a data limite para entrega da prestação de contas final assinala o marco inicial da contagem do prazo de prescrição da pretensão punitiva do TCU.
 
 Temas: Prescrição e Prazos, Orçamento, Finanças e Repasses.
 
@@ -7126,7 +7142,7 @@ Temas: Licitações, Contratos.
 
 (Auditoria, Relator Ministro Benjamin Zymler)
 
-A contratação de pessoal às expensas de recursos provenientes da Lei 10.264/2001 (Lei Agnelo-Piva) deve ser realizada com observância aos princípios gerais da Administração Pública constantes no art. 37 da Constituição Federal, em especial aos princípios da impessoalidade, da publicidade e da moralidade, cabendo a realização de chamamento público ou processo seletivo congênere, com ampla publicidade e transparência nos critérios de seleção do empregado. 
+A contratação de pessoal às expensas de recursos provenientes da Lei 10.264/2001 (Lei Agnelo-Piva) deve ser realizada com observância aos princípios gerais da Administração Pública constantes no art. 37 da Constituição Federal, em especial aos princípios da impessoalidade, da publicidade e da moralidade, cabendo a realização de chamamento público ou processo seletivo congênere, com ampla publicidade e transparência nos critérios de seleção do empregado.
 
 ### Acórdão 155/2020 — Plenário
 
@@ -7146,7 +7162,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Weder de Oliveira)
 
-A presunção de responsabilidade do secretário municipal de saúde em relação à malversação de recursos do SUS (art. 9º, inciso III c/c art. 32, § 2°, da Lei 8.080/1990) é relativa e deve ser afastada na presença de evidências de que o gestor local de saúde não teve participação efetiva na gestão dos recursos. 
+A presunção de responsabilidade do secretário municipal de saúde em relação à malversação de recursos do SUS (art. 9º, inciso III c/c art. 32, § 2°, da Lei 8.080/1990) é relativa e deve ser afastada na presença de evidências de que o gestor local de saúde não teve participação efetiva na gestão dos recursos.
 
 Temas: Saúde.
 
@@ -7161,8 +7177,6 @@ Temas: Orçamento, Finanças e Repasses.
 ## Boletim 295/2020
 
 ### Acórdão 61/2020 — Plenário
-
-(None, Relator None)
 
 Eventual incompetência do relator não é causa de nulidade dos atos por ele praticados (art. 177 do Regimento Interno do TCU), no entanto, após a identificação do vício, impõe-se o retorno do processo ao relator natural.
 
@@ -7200,7 +7214,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
 (Representação, Relator Ministro Raimundo Carreiro)
 
-A utilização de servidores cedidos em desacordo com o princípio da impessoalidade ou eivada por desvio de função e ocupação indevida de cargo efetivo caracteriza grave infração à norma legal ou regulamentar, sujeitando os responsáveis à multa prevista no art. 58, inciso II, da Lei 8.443/1992. 
+A utilização de servidores cedidos em desacordo com o princípio da impessoalidade ou eivada por desvio de função e ocupação indevida de cargo efetivo caracteriza grave infração à norma legal ou regulamentar, sujeitando os responsáveis à multa prevista no art. 58, inciso II, da Lei 8.443/1992.
 
 Temas: Pessoal e Remuneração.
 
@@ -7236,13 +7250,13 @@ A concessão de efeito suspensivo a recurso de revisão é medida excepcional e 
 
 (Agravo, Relator Ministra Ana Arraes)
 
-O princípio da fungibilidade recursal somente se aplica quando houver dúvida razoável acerca da espécie recursal cabível e quando o recurso impróprio tenha sido interposto dentro do prazo do recurso próprio. 
+O princípio da fungibilidade recursal somente se aplica quando houver dúvida razoável acerca da espécie recursal cabível e quando o recurso impróprio tenha sido interposto dentro do prazo do recurso próprio.
 
 ### Acórdão 2800/2019 — Plenário
 
 (Recurso de Reconsideração, Relator Ministro-Substituto Marcos Bemquerer)
 
-A utilização de empresa de fachada para a realização do objeto do convênio não permite o estabelecimento do necessário nexo entre os recursos repassados e o objeto avençado, ainda que este esteja, comprovadamente, executado. 
+A utilização de empresa de fachada para a realização do objeto do convênio não permite o estabelecimento do necessário nexo entre os recursos repassados e o objeto avençado, ainda que este esteja, comprovadamente, executado.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -7320,7 +7334,7 @@ Temas: Saúde.
 
 (Representação, Relator Ministra Ana Arraes)
 
-Os recursos oriundos dos precatórios do Fundef, além de não estarem submetidos à subvinculação do art. 22 da Lei 11.494/2007, não podem ser utilizados para pagamento de passivos trabalhistas e previdenciários, de remunerações ordinárias ou outras denominações de mesma natureza ou decorrentes destas. 
+Os recursos oriundos dos precatórios do Fundef, além de não estarem submetidos à subvinculação do art. 22 da Lei 11.494/2007, não podem ser utilizados para pagamento de passivos trabalhistas e previdenciários, de remunerações ordinárias ou outras denominações de mesma natureza ou decorrentes destas.
 
 ## Boletim 287/2019
 
@@ -7346,13 +7360,13 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Representação, Relator Ministro Raimundo Carreiro)
 
-Os bancos estatais federais podem conceder empréstimos ou financiamentos a entes subnacionais sem garantia da União e com vinculação de recursos do Fundo de Participação dos Municípios (FPM) ou do Fundo de Participação dos Estados e do Distrito Federal (FPE), uma vez que tais recursos, após transferidos para os entes federativos, no procedimento de repartição de receitas tributárias, passam a ser considerados como receitas próprias, não se subsumindo à regra geral de não afetação de impostos inserta no art. 167, inciso IV, da Constituição Federal. 
+Os bancos estatais federais podem conceder empréstimos ou financiamentos a entes subnacionais sem garantia da União e com vinculação de recursos do Fundo de Participação dos Municípios (FPM) ou do Fundo de Participação dos Estados e do Distrito Federal (FPE), uma vez que tais recursos, após transferidos para os entes federativos, no procedimento de repartição de receitas tributárias, passam a ser considerados como receitas próprias, não se subsumindo à regra geral de não afetação de impostos inserta no art. 167, inciso IV, da Constituição Federal.
 
 ### Acórdão 2442/2019 — Plenário
 
 (Recurso de Reconsideração, Relator Ministro Walton Alencar Rodrigues)
 
-Alegações de hipossuficiência financeira, idade avançada e doença grave não impedem a imputação de débito ou a aplicação de multa a responsável. No âmbito do TCU, é possível o parcelamento das dívidas em razão de situação econômica desfavorável do devedor. 
+Alegações de hipossuficiência financeira, idade avançada e doença grave não impedem a imputação de débito ou a aplicação de multa a responsável. No âmbito do TCU, é possível o parcelamento das dívidas em razão de situação econômica desfavorável do devedor.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -7360,7 +7374,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Pedido de Reexame, Relator Ministro Bruno Dantas)
 
-O andamento de negociação para a celebração de acordo de leniência no âmbito da CGU não é motivo para o sobrestamento de processo no TCU em que se analisa a possibilidade de aplicação da pena de declaração de inidoneidade (art. 46 da Lei 8.443/1992), porquanto trata-se do exercício de competência constitucional do controle externo e de sanção que tem contorno de incidência distinto das aplicadas pelos próprios órgãos administrativos ou pelo controle interno com fundamento no 87 da Lei 8.666/1993. 
+O andamento de negociação para a celebração de acordo de leniência no âmbito da CGU não é motivo para o sobrestamento de processo no TCU em que se analisa a possibilidade de aplicação da pena de declaração de inidoneidade (art. 46 da Lei 8.443/1992), porquanto trata-se do exercício de competência constitucional do controle externo e de sanção que tem contorno de incidência distinto das aplicadas pelos próprios órgãos administrativos ou pelo controle interno com fundamento no 87 da Lei 8.666/1993.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -7382,7 +7396,7 @@ Argumentos e teses jurídicas, ainda que inéditos, não são considerados fatos
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-Quando o fato irregular, ensejador da sanção, tiver ocorrido menos de dez anos antes do início da vigência da Lei 10.406/2002 (novo Código Civil), 11/1/2003, o prazo de dez anos para a prescrição da pretensão punitiva do TCU é contado a partir dessa data (art. 2.028 da mesma lei), e não a partir do fato irregular. 
+Quando o fato irregular, ensejador da sanção, tiver ocorrido menos de dez anos antes do início da vigência da Lei 10.406/2002 (novo Código Civil), 11/1/2003, o prazo de dez anos para a prescrição da pretensão punitiva do TCU é contado a partir dessa data (art. 2.028 da mesma lei), e não a partir do fato irregular.
 
 Temas: Prescrição e Prazos.
 
@@ -7390,7 +7404,7 @@ Temas: Prescrição e Prazos.
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-Os valores captados com amparo na Lei 8.313/1991 (Lei Rouanet) são recursos públicos federais originários de renúncia tributária da União, o que faz incidir sobre o captador dos recursos o dever de prestar contas do seu uso, consoante o art. 70, parágrafo único, da Constituição Federal. 
+Os valores captados com amparo na Lei 8.313/1991 (Lei Rouanet) são recursos públicos federais originários de renúncia tributária da União, o que faz incidir sobre o captador dos recursos o dever de prestar contas do seu uso, consoante o art. 70, parágrafo único, da Constituição Federal.
 
 ## Boletim 284/2019
 
@@ -7464,13 +7478,13 @@ Sócios que não exercem atividade gerencial em pessoa jurídica que recebe recu
 
 (Embargos de Declaração, Relator Ministro Bruno Dantas)
 
-Não caracteriza omissão apta ao acolhimento de embargos de declaração a ausência de pronunciamento em relação a pedido de retirada de processo de pauta, pois não há direito subjetivo processual da parte quanto à designação de outra data para julgamento. O deferimento do pleito é de caráter facultativo e deve ser sopesado com os princípios da celeridade e da economia processual. 
+Não caracteriza omissão apta ao acolhimento de embargos de declaração a ausência de pronunciamento em relação a pedido de retirada de processo de pauta, pois não há direito subjetivo processual da parte quanto à designação de outra data para julgamento. O deferimento do pleito é de caráter facultativo e deve ser sopesado com os princípios da celeridade e da economia processual.
 
 ### Acórdão 7738/2019 — Segunda Câmara
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-É irregular a alteração de beneficiários de convênios celebrados para a construção ou reforma de unidades habitacionais sem prévia permissão do órgão concedente, por implicar quebra da regra ajustada, comprometendo a regular aplicação dos recursos públicos aportados. 
+É irregular a alteração de beneficiários de convênios celebrados para a construção ou reforma de unidades habitacionais sem prévia permissão do órgão concedente, por implicar quebra da regra ajustada, comprometendo a regular aplicação dos recursos públicos aportados.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -7486,7 +7500,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Consulta, Relator Ministro Vital do Rêgo)
 
-A desvinculação do superávit financeiro de órgãos da Administração Pública Federal a que se refere o art. 45, § 3º, da Lei 9.478/1997 (Lei do Petróleo) não se aplica: i) aos recursos vinculados a fundos especiais, que é o caso do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT) e do Fundo Social (FS), a menos que a lei criadora desse tipo de fundo autorize a transferência de superávit financeiro ao Tesouro Nacional (Leis 11.540/2007 e 12.351/2010, c/c o disposto no art. 73 da Lei 4.320/1964); ii) aos recursos vinculados às áreas de saúde e educação, por força da Lei 12.858/2013. Em relação ao superávit financeiro da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP), tal desvinculação pode ser aplicada, desde que garantidas as necessidades operacionais da agência, consignadas no orçamento aprovado, a teor do art. 15, inciso II, da Lei 9.478/1997. 
+A desvinculação do superávit financeiro de órgãos da Administração Pública Federal a que se refere o art. 45, § 3º, da Lei 9.478/1997 (Lei do Petróleo) não se aplica: i) aos recursos vinculados a fundos especiais, que é o caso do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT) e do Fundo Social (FS), a menos que a lei criadora desse tipo de fundo autorize a transferência de superávit financeiro ao Tesouro Nacional (Leis 11.540/2007 e 12.351/2010, c/c o disposto no art. 73 da Lei 4.320/1964); ii) aos recursos vinculados às áreas de saúde e educação, por força da Lei 12.858/2013. Em relação ao superávit financeiro da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP), tal desvinculação pode ser aplicada, desde que garantidas as necessidades operacionais da agência, consignadas no orçamento aprovado, a teor do art. 15, inciso II, da Lei 9.478/1997.
 
 Temas: Orçamento, Finanças e Repasses, Saúde.
 
@@ -7500,7 +7514,7 @@ A desvinculação do superávit financeiro de órgãos da Administração Públi
 
 (Consulta, Relator Ministro Vital do Rêgo)
 
-A proibição de pagamento de despesas com dívida e pessoal com recursos das compensações financeiras (art. 8º da Lei 7.990/1989) abrange tanto os recursos arrecadados no exercício como aqueles repassados para o exercício financeiro seguinte (superávit financeiro), independentemente de terem sido transferidos ao Tesouro Nacional por força do art. 45, § 3º, da Lei 9.478/1997. Essa vedação abrange apenas os recursos referentes à parcela de royalties, sejam eles devidos nos percentuais mínimos de 5%, a qual ainda é regulada pela Lei 7.990/1989, sejam eles devidos em percentuais excedentes, conforme estabelecido pelas Leis 9.478/1997 e 12.351/2010. 
+A proibição de pagamento de despesas com dívida e pessoal com recursos das compensações financeiras (art. 8º da Lei 7.990/1989) abrange tanto os recursos arrecadados no exercício como aqueles repassados para o exercício financeiro seguinte (superávit financeiro), independentemente de terem sido transferidos ao Tesouro Nacional por força do art. 45, § 3º, da Lei 9.478/1997. Essa vedação abrange apenas os recursos referentes à parcela de royalties, sejam eles devidos nos percentuais mínimos de 5%, a qual ainda é regulada pela Lei 7.990/1989, sejam eles devidos em percentuais excedentes, conforme estabelecido pelas Leis 9.478/1997 e 12.351/2010.
 
 ### Acórdão 2027/2019 — Plenário
 
@@ -7540,8 +7554,6 @@ Padece de nulidade, por erro de procedimento (error in procedendo), acórdão qu
 
 ### Acórdão 1927/2019 — Plenário
 
-(None, Relator None)
-
 Deve ser imputado débito, de forma solidária, à empresa contratada para a realização de eventos no caso de o TCU não reconhecer a execução do objeto conveniado. É inerente às contratações celebradas sob o regime jurídico administrativo a necessidade de a contratada que recebe recursos federais manter, sob sua guarda, documentação comprobatória da execução avençada, considerando a possibilidade de vir a ser exigida pelo Tribunal.
 
 Temas: Contratos, Tomada de Contas e Responsabilidade.
@@ -7552,15 +7564,13 @@ Temas: Contratos, Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-Os juros moratórios incidem sobre o valor do débito imputado pelo TCU a partir da ocorrência do fato gerador do prejuízo, configurada no momento em que os responsáveis utilizam os recursos públicos indevidamente. 
+Os juros moratórios incidem sobre o valor do débito imputado pelo TCU a partir da ocorrência do fato gerador do prejuízo, configurada no momento em que os responsáveis utilizam os recursos públicos indevidamente.
 
 Temas: Tomada de Contas e Responsabilidade.
 
 ### Acórdão 1895/2019 — Plenário
 
-(None, Relator None)
-
-É irregular o pagamento, com recursos do Fundo Constitucional do Distrito Federal (FCDF), de pensões e aposentadorias instituídas em favor de servidores das áreas de saúde e educação do Distrito Federal, por estar em desacordo com os arts. 21, inciso XIV, da Constituição Federal e 1º da Lei 10.633/2002. 
+É irregular o pagamento, com recursos do Fundo Constitucional do Distrito Federal (FCDF), de pensões e aposentadorias instituídas em favor de servidores das áreas de saúde e educação do Distrito Federal, por estar em desacordo com os arts. 21, inciso XIV, da Constituição Federal e 1º da Lei 10.633/2002.
 
 Temas: Pessoal e Remuneração, Saúde.
 
@@ -7584,7 +7594,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Representação, Relator Ministro Bruno Dantas)
 
-A ausência de encaminhamento, à Secretaria do Tesouro Nacional (STN), do Relatório de Gestão Fiscal (RGF) e do Relatório Resumido de Execução Orçamentária (RREO) por prefeito municipal não atrai a competência do TCU, porque essa ocorrência não envolve gestão de recursos públicos da União, e sim procedimentos cadastrais da STN atinentes à cautela e à responsabilidade na gestão fiscal (LRF). 
+A ausência de encaminhamento, à Secretaria do Tesouro Nacional (STN), do Relatório de Gestão Fiscal (RGF) e do Relatório Resumido de Execução Orçamentária (RREO) por prefeito municipal não atrai a competência do TCU, porque essa ocorrência não envolve gestão de recursos públicos da União, e sim procedimentos cadastrais da STN atinentes à cautela e à responsabilidade na gestão fiscal (LRF).
 
 ### Acórdão 7064/2019 — Primeira Câmara
 
@@ -7600,7 +7610,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Bruno Dantas)
 
-O TCU deve julgar o mérito de tomada de contas especial remetida ao Tribunal por órgão ou entidade da Administração Pública, ainda que afastado o indício de dano ao erário que motivou a sua instauração, não havendo previsão regimental de converter o processo em representação caso subsista a ocorrência de ato de gestão irregular, a fim de se aplicar multa, sem a necessidade de realizar julgamento de contas. 
+O TCU deve julgar o mérito de tomada de contas especial remetida ao Tribunal por órgão ou entidade da Administração Pública, ainda que afastado o indício de dano ao erário que motivou a sua instauração, não havendo previsão regimental de converter o processo em representação caso subsista a ocorrência de ato de gestão irregular, a fim de se aplicar multa, sem a necessidade de realizar julgamento de contas.
 
 Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização.
 
@@ -7608,7 +7618,7 @@ Temas: Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização
 
 (Recurso de Reconsideração, Relator Ministro Augusto Nardes)
 
-Declarações e fotografias não têm pleno valor probatório, sobretudo quando desacompanhadas de documentos capazes de estabelecer o nexo causal entre os recursos recebidos da União e as despesas incorridas na execução do objeto do convênio. 
+Declarações e fotografias não têm pleno valor probatório, sobretudo quando desacompanhadas de documentos capazes de estabelecer o nexo causal entre os recursos recebidos da União e as despesas incorridas na execução do objeto do convênio.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -7618,7 +7628,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Solicitação do Congresso Nacional, Relator Ministro Augusto Nardes)
 
-Os recursos recebidos a título de complementação da União no Fundef, reconhecidos judicialmente, além de não estarem submetidos à subvinculação de 60%, prevista no art. 22 da Lei 11.494/2007, não podem ser utilizados para pagamentos de rateios, abonos indenizatórios, passivos trabalhistas ou previdenciários, remunerações ordinárias, ou de outras denominações de mesma natureza, aos profissionais da educação. 
+Os recursos recebidos a título de complementação da União no Fundef, reconhecidos judicialmente, além de não estarem submetidos à subvinculação de 60%, prevista no art. 22 da Lei 11.494/2007, não podem ser utilizados para pagamentos de rateios, abonos indenizatórios, passivos trabalhistas ou previdenciários, remunerações ordinárias, ou de outras denominações de mesma natureza, aos profissionais da educação.
 
 ### Acórdão 5936/2019 — Primeira Câmara
 
@@ -7632,7 +7642,7 @@ Temas: Tomada de Contas e Responsabilidade, Saúde.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto André de Carvalho)
 
-Havendo a extinção da pessoa jurídica antes do trânsito em julgado da decisão sancionatória, a multa aplicada deve ser declarada, de ofício, inexistente, diante da perda de objeto dessa sanção, aplicando-se, por analogia, o art. 3º, § 2º, da <ato_normativo_tcu tipo="Resolução" numero="178" ano="2005" >Resolução-TCU 178/2005</ato_normativo_tcu>, que trata da revisão de acórdão em que houver sido aplicada multa a gestor que tenha falecido antes do trânsito em julgado da deliberação. 
+Havendo a extinção da pessoa jurídica antes do trânsito em julgado da decisão sancionatória, a multa aplicada deve ser declarada, de ofício, inexistente, diante da perda de objeto dessa sanção, aplicando-se, por analogia, o art. 3º, § 2º, da Resolução-TCU 178/2005 , que trata da revisão de acórdão em que houver sido aplicada multa a gestor que tenha falecido antes do trânsito em julgado da deliberação.
 
 ## Boletim 274/2019
 
@@ -7648,7 +7658,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Raimundo Carreiro)
 
-O reconhecimento da prescrição de ações de ressarcimento ao erário no julgamento do Recurso Extraordinário 669.069/MG (Repercussão Geral 666) não atinge os processos de controle externo, uma vez que a decisão do STF se aplica apenas a ações de reparação de danos à Fazenda Pública decorrente de ilícito civil, ou seja, circunscreve-se à prática de atos danosos ao erário que violem normas de Direito Privado. 
+O reconhecimento da prescrição de ações de ressarcimento ao erário no julgamento do Recurso Extraordinário 669.069/MG (Repercussão Geral 666) não atinge os processos de controle externo, uma vez que a decisão do STF se aplica apenas a ações de reparação de danos à Fazenda Pública decorrente de ilícito civil, ou seja, circunscreve-se à prática de atos danosos ao erário que violem normas de Direito Privado.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos, Controle, Auditoria e Fiscalização.
 
@@ -7672,15 +7682,13 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Recurso de Reconsideração, Relator Ministro Aroldo Cedraz)
 
-Na contratação de profissional do setor artístico por inexigibilidade de licitação, a apresentação de atestado de exclusividade restrito aos dias e à localidade do evento, em vez do contrato de exclusividade entre o artista e o empresário contratado, caracteriza grave infração à norma legal e regulamentar, ensejando, ainda que não configurado dano ao erário, condenação em multa e julgamento pela irregularidade das contas, haja vista que o contrato de exclusividade é imprescindível para caracterizar a inviabilidade de competição de que trata o art. 25, inciso III, da Lei 8.666/1993. 
+Na contratação de profissional do setor artístico por inexigibilidade de licitação, a apresentação de atestado de exclusividade restrito aos dias e à localidade do evento, em vez do contrato de exclusividade entre o artista e o empresário contratado, caracteriza grave infração à norma legal e regulamentar, ensejando, ainda que não configurado dano ao erário, condenação em multa e julgamento pela irregularidade das contas, haja vista que o contrato de exclusividade é imprescindível para caracterizar a inviabilidade de competição de que trata o art. 25, inciso III, da Lei 8.666/1993.
 
 Temas: Licitações, Contratos, Tomada de Contas e Responsabilidade.
 
 ## Boletim 273/2019
 
 ### Acórdão 1592/2019 — Plenário
-
-(None, Relator None)
 
 A declaração de inidoneidade para participar de licitação na Administração Pública Federal (art. 46 da Lei 8.443/1992) não pode ser aplicada a sócios e administradores de empresas licitantes, por falta de previsão legal, sendo recomendável, entretanto, que, caso nova sociedade empresária tenha sido constituída, com o mesmo objeto, por qualquer um dos sócios ou administradores de empresas declaradas inidôneas, após a aplicação da sanção e no prazo de sua vigência, a Administração adote as providências necessárias à inibição de participação dessa empresa em licitações, em processo administrativo específico, assegurando o contraditório e a ampla defesa a todos os interessados.
 
@@ -7742,7 +7750,7 @@ A ausência, no ofício de citação ou de audiência, de menção à sanção a
 
 (Recurso de Reconsideração, Relator Ministro Vital do Rêgo)
 
-Para fins de responsabilização perante o TCU, pode ser tipificada como erro grosseiro (art. 28 do Decreto-lei 4.657/1942 - Lei de Introdução às Normas do Direito Brasileiro) a prestação de contas dos recursos oriundos do Fundo Nacional de Assistência Social, regulada pela Lei 9.604/1998 e pela <ato_normativo_tcu tipo="Portaria" numero="625" ano="2010" >Portaria MDS 625/2010</ato_normativo_tcu>, desacompanhada do parecer do Conselho Municipal de Assistência Social (CMAS).
+Para fins de responsabilização perante o TCU, pode ser tipificada como erro grosseiro (art. 28 do Decreto-lei 4.657/1942 - Lei de Introdução às Normas do Direito Brasileiro) a prestação de contas dos recursos oriundos do Fundo Nacional de Assistência Social, regulada pela Lei 9.604/1998 e pela Portaria MDS 625/2010 , desacompanhada do parecer do Conselho Municipal de Assistência Social (CMAS).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -7804,7 +7812,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A ausência do parecer do Conselho de Alimentação Escolar (CAE) acerca da prestação de contas impede a comprovação da lisura na gestão dos recursos recebidos à conta do Programa Nacional de Alimentação Escolar (Pnae). 
+A ausência do parecer do Conselho de Alimentação Escolar (CAE) acerca da prestação de contas impede a comprovação da lisura na gestão dos recursos recebidos à conta do Programa Nacional de Alimentação Escolar (Pnae).
 
 ### Acórdão 3871/2019 — Segunda Câmara
 
@@ -7850,8 +7858,6 @@ O efeito da revelia no âmbito do TCU difere daquele previsto no Código de Proc
 
 ### Acórdão 1217/2019 — Plenário
 
-(None, Relator None)
-
 A apresentação extemporânea da prestação de contas, sem atenuantes que justifiquem o atraso, porém com elementos que comprovem a boa e regular aplicação dos recursos, permite a exclusão do débito, mas não elide a omissão inicial, cabendo o julgamento pela irregularidade das contas com aplicação de multa.
 
 Temas: Tomada de Contas e Responsabilidade.
@@ -7882,7 +7888,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A nulidade da citação não implica a nulidade do despacho que ordenou sua realização, permanecendo válida, portanto, a causa de interrupção da prescrição. 
+A nulidade da citação não implica a nulidade do despacho que ordenou sua realização, permanecendo válida, portanto, a causa de interrupção da prescrição.
 
 Temas: Prescrição e Prazos.
 
@@ -7892,13 +7898,13 @@ Temas: Prescrição e Prazos.
 
 (Auditoria, Relator Ministro Aroldo Cedraz)
 
-A análise do cumprimento de determinação exarada pelo TCU não se insere entre as atribuições da instância recursal, pois extrapola a extensão do efeito devolutivo dos recursos. 
+A análise do cumprimento de determinação exarada pelo TCU não se insere entre as atribuições da instância recursal, pois extrapola a extensão do efeito devolutivo dos recursos.
 
 ### Acórdão 1077/2019 — Plenário
 
 (Auditoria, Relator Ministra Ana Arraes)
 
-Nas licitações para contratação de serviços de gerenciamento de manutenção de veículos, devem ser considerados nos cálculos da estimativa de custos, entre outros elementos intrínsecos às características do objeto, o tipo e a idade da frota, bem como a previsão de distância a ser percorrida pelos veículos, com vistas à alocação de recursos suficientes e necessários para prestação dos serviços durante todo o período contratual (art. 8º, caput, da Lei 8.666/1993). 
+Nas licitações para contratação de serviços de gerenciamento de manutenção de veículos, devem ser considerados nos cálculos da estimativa de custos, entre outros elementos intrínsecos às características do objeto, o tipo e a idade da frota, bem como a previsão de distância a ser percorrida pelos veículos, com vistas à alocação de recursos suficientes e necessários para prestação dos serviços durante todo o período contratual (art. 8º, caput, da Lei 8.666/1993).
 
 Temas: Contratos.
 
@@ -7922,7 +7928,7 @@ Temas: Licitações.
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-A existência de processos no Poder Judiciário e no TCU com idêntico objeto não caracteriza repetição de sanção sobre mesmo fato (bis in idem) nem litispendência. No ordenamento jurídico brasileiro, com exceção da sentença penal absolutória negando a existência do fato ou da autoria (art. 935 do Código Civil), vigora o princípio da independência das instâncias, em razão do qual podem ocorrer condenações simultâneas nas diferentes esferas jurídicas (cível, criminal e administrativa). O recolhimento do débito, em um ou outro processo, serve para comprovação de quitação e sana a dívida. 
+A existência de processos no Poder Judiciário e no TCU com idêntico objeto não caracteriza repetição de sanção sobre mesmo fato (bis in idem) nem litispendência. No ordenamento jurídico brasileiro, com exceção da sentença penal absolutória negando a existência do fato ou da autoria (art. 935 do Código Civil), vigora o princípio da independência das instâncias, em razão do qual podem ocorrer condenações simultâneas nas diferentes esferas jurídicas (cível, criminal e administrativa). O recolhimento do débito, em um ou outro processo, serve para comprovação de quitação e sana a dívida.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -7938,7 +7944,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses, Ob
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A imputação de débito pela perda de rendimentos em razão da ausência de aplicação financeira dos recursos de convênio não implica bis in idem com a atualização monetária e os juros de mora incidentes sobre os valores da condenação, desde que não haja superposição dos períodos e quantias considerados como bases de cálculo. 
+A imputação de débito pela perda de rendimentos em razão da ausência de aplicação financeira dos recursos de convênio não implica bis in idem com a atualização monetária e os juros de mora incidentes sobre os valores da condenação, desde que não haja superposição dos períodos e quantias considerados como bases de cálculo.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
@@ -7946,7 +7952,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-Quando o falecimento do responsável ocorre após a apresentação da defesa, considera-se válida a citação e satisfeito o princípio do contraditório e ampla defesa, sem prejuízos à validade do julgamento das contas do falecido. O espólio ou os sucessores, caso tenha havido a partilha, passam a ocupar a posição do de cujus no processo de tomada de contas especial, respondendo pelo ressarcimento do dano ao erário, de natureza indenizatória, até o limite do patrimônio transferido. As consequências jurídicas sancionatórias, no entanto, são exclusivas do gestor, não se transferindo aos sucessores do falecido dada sua natureza personalíssima. 
+Quando o falecimento do responsável ocorre após a apresentação da defesa, considera-se válida a citação e satisfeito o princípio do contraditório e ampla defesa, sem prejuízos à validade do julgamento das contas do falecido. O espólio ou os sucessores, caso tenha havido a partilha, passam a ocupar a posição do de cujus no processo de tomada de contas especial, respondendo pelo ressarcimento do dano ao erário, de natureza indenizatória, até o limite do patrimônio transferido. As consequências jurídicas sancionatórias, no entanto, são exclusivas do gestor, não se transferindo aos sucessores do falecido dada sua natureza personalíssima.
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -7988,7 +7994,7 @@ Para fins de aplicação de regras de finanças públicas, a conceituação de e
 
 (Embargos de Declaração, Relator Ministro-Substituto Augusto Sherman)
 
-Não cabe ao TCU determinar, a pedido do responsável, a realização de diligência, perícia ou inspeção para a obtenção de provas, uma vez que constitui obrigação da parte apresentar os elementos que entender necessários para a sua defesa. 
+Não cabe ao TCU determinar, a pedido do responsável, a realização de diligência, perícia ou inspeção para a obtenção de provas, uma vez que constitui obrigação da parte apresentar os elementos que entender necessários para a sua defesa.
 
 ## Boletim 261/2019
 
@@ -7996,7 +8002,7 @@ Não cabe ao TCU determinar, a pedido do responsável, a realização de diligê
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-A publicação em pauta de julgamento somente do nome de estagiário de advocacia no rol de representantes do responsável implica nulidade do acórdão proferido, mesmo que exista autorização ou substabelecimento de advogado regularmente constituído, tendo em vista que as normas processuais do TCU exigem expressamente a notificação de advogados constituídos nos autos (art. 179, § 7º, do Regimento Interno do TCU; art. 40 da <ato_normativo_tcu tipo="Resolução" numero="164" ano="2003" >Resolução TCU 164/2003</ato_normativo_tcu>).
+A publicação em pauta de julgamento somente do nome de estagiário de advocacia no rol de representantes do responsável implica nulidade do acórdão proferido, mesmo que exista autorização ou substabelecimento de advogado regularmente constituído, tendo em vista que as normas processuais do TCU exigem expressamente a notificação de advogados constituídos nos autos (art. 179, § 7º, do Regimento Interno do TCU; art. 40 da Resolução TCU 164/2003 ).
 
 ## Boletim 260/2019
 
@@ -8068,7 +8074,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
 (Embargos de Declaração, Relator Ministro Vital do Rêgo)
 
-É possível aplicação de multa em razão da oposição de embargos de declaração com intuito manifestamente protelatório, com fundamento no art. 58, caput, da Lei 8.443/1992 c/c os arts. 15 e 1.026, § 2º, da Lei 13.105/2015 (CPC). Nessa situação, os embargos são recepcionados como mera petição, sem efeito suspensivo. 
+É possível aplicação de multa em razão da oposição de embargos de declaração com intuito manifestamente protelatório, com fundamento no art. 58, caput, da Lei 8.443/1992 c/c os arts. 15 e 1.026, § 2º, da Lei 13.105/2015 (CPC). Nessa situação, os embargos são recepcionados como mera petição, sem efeito suspensivo.
 
 ### Acórdão 699/2019 — Plenário
 
@@ -8088,7 +8094,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses.
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-Na contratação de profissional do setor artístico com recursos de convênio, é indevida a exigência de recibo ou documento congênere que comprove o efetivo recebimento do cachê pelo artista ou seu representante exclusivo como condição para o reconhecimento do nexo de causalidade, quando o termo de convênio não contempla tal exigência. 
+Na contratação de profissional do setor artístico com recursos de convênio, é indevida a exigência de recibo ou documento congênere que comprove o efetivo recebimento do cachê pelo artista ou seu representante exclusivo como condição para o reconhecimento do nexo de causalidade, quando o termo de convênio não contempla tal exigência.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -8118,7 +8124,7 @@ A multa do art. 57 da Lei 8.443/1992 não é aplicável a pessoa jurídica de di
 
 (Representação, Relator Ministro-Substituto André de Carvalho)
 
-A aplicação da sanção de suspensão temporária de participação em licitação e impedimento de contratar com a Administração (art. 87, inciso III, da Lei 8.666/1993) por um dos Comandos das Forças Armadas (Marinha, Exército ou Aeronáutica) produz efeitos nos certames licitatórios conduzidos pelos demais, em observância ao princípio da unidade administrativa no âmbito do Ministério da Defesa (art. 20 da LC 97/1999 c/c art. 142 da Constituição Federal) 
+A aplicação da sanção de suspensão temporária de participação em licitação e impedimento de contratar com a Administração (art. 87, inciso III, da Lei 8.666/1993) por um dos Comandos das Forças Armadas (Marinha, Exército ou Aeronáutica) produz efeitos nos certames licitatórios conduzidos pelos demais, em observância ao princípio da unidade administrativa no âmbito do Ministério da Defesa (art. 20 da LC 97/1999 c/c art. 142 da Constituição Federal)
 
 Temas: Licitações.
 
@@ -8144,7 +8150,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A celebração de convênio, que tenha por objeto evento com data fixada, sem tempo hábil para a liberação dos recursos necessários à operacionalização do ajuste é irregularidade passível de multa ao parecerista técnico e ao signatário do convênio do órgão concedente, pois gera o repasse financeiro de forma extemporânea, que inviabiliza a execução da despesa em conformidade com as normas que regem a matéria, e coloca em risco o erário, na medida em que torna inexequível qualquer ação de controle concomitante à realização do objeto por parte do concedente. 
+A celebração de convênio, que tenha por objeto evento com data fixada, sem tempo hábil para a liberação dos recursos necessários à operacionalização do ajuste é irregularidade passível de multa ao parecerista técnico e ao signatário do convênio do órgão concedente, pois gera o repasse financeiro de forma extemporânea, que inviabiliza a execução da despesa em conformidade com as normas que regem a matéria, e coloca em risco o erário, na medida em que torna inexequível qualquer ação de controle concomitante à realização do objeto por parte do concedente.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -8182,7 +8188,7 @@ O cumprimento de determinações e diligências do TCU não se encontra sujeito 
 
 (Recurso de Reconsideração, Relator Ministro Vital do Rêgo)
 
-Eventuais dificuldades do gestor na obtenção dos documentos necessários à prestação de contas dos recursos geridos, inclusive as derivadas de ordem política, se não resolvidas administrativamente, devem ser por ele levadas ao conhecimento do Poder Judiciário por meio de ação própria, uma vez que a responsabilidade pela comprovação da boa e regular aplicação dos recursos públicos é pessoal. 
+Eventuais dificuldades do gestor na obtenção dos documentos necessários à prestação de contas dos recursos geridos, inclusive as derivadas de ordem política, se não resolvidas administrativamente, devem ser por ele levadas ao conhecimento do Poder Judiciário por meio de ação própria, uma vez que a responsabilidade pela comprovação da boa e regular aplicação dos recursos públicos é pessoal.
 
 ### Acórdão 1304/2019 — Segunda Câmara
 
@@ -8198,7 +8204,7 @@ Temas: Orçamento, Finanças e Repasses, Obras e Engenharia.
 
 (Auditoria, Relator Ministro-Substituto Augusto Sherman)
 
-Nos repasses de recursos do Fundo Nacional de Saúde, na modalidade fundo a fundo, quando o desvio de objeto ou finalidade é identificado em processos originários da atuação do TCU, deve-se, preliminarmente à conversão dos autos em tomada de contas especial, fixar prazo para que o ente beneficiário recomponha o fundo de saúde local, com recursos do próprio tesouro. 
+Nos repasses de recursos do Fundo Nacional de Saúde, na modalidade fundo a fundo, quando o desvio de objeto ou finalidade é identificado em processos originários da atuação do TCU, deve-se, preliminarmente à conversão dos autos em tomada de contas especial, fixar prazo para que o ente beneficiário recomponha o fundo de saúde local, com recursos do próprio tesouro.
 
 Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses, Saúde.
 
@@ -8222,7 +8228,7 @@ Os efeitos da sanção de impedimento de licitar e contratar prevista no art. 7�
 
 (Consulta, Relator Ministro Vital do Rêgo)
 
-Quando os produtos controlados nacionais tratados pelo Decreto 3.665/2000, pela <ato_normativo_tcu tipo="Portaria" numero="620" ano="2006" >Portaria Normativa-MD 620/2006</ato_normativo_tcu> ou pela <ato_normativo_tcu tipo="Portaria" numero="18" ano="2006" >Portaria-DLOG/EB/MD 18/2006</ato_normativo_tcu> tiverem seus preços 25% maiores do que seus similares estrangeiros, considerados todos os custos de importação, não deverão ser adquiridos pela Administração Pública, em observância ao art. 3°, § 8°, da Lei 8.666/1993, aplicável às aquisições de produtos controlados. Nesse caso, deve ser adquirido o similar estrangeiro, desde que atendidos os critérios técnicos mínimos de admissibilidade.
+Quando os produtos controlados nacionais tratados pelo Decreto 3.665/2000, pela Portaria Normativa-MD 620/2006 ou pela Portaria-DLOG/EB/MD 18/2006 tiverem seus preços 25% maiores do que seus similares estrangeiros, considerados todos os custos de importação, não deverão ser adquiridos pela Administração Pública, em observância ao art. 3°, § 8°, da Lei 8.666/1993, aplicável às aquisições de produtos controlados. Nesse caso, deve ser adquirido o similar estrangeiro, desde que atendidos os critérios técnicos mínimos de admissibilidade.
 
 ### Acórdão 1409/2019 — Primeira Câmara
 
@@ -8250,13 +8256,11 @@ No âmbito do TCU, a dosimetria da pena tem como balizadores o nível de gravida
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-O pagamento tempestivo do débito na fase de citação, atualizado monetariamente, opera sua quitação, não cabendo a incidência de juros quando do julgamento do processo. Todavia, caso não reste caracterizada a boa-fé do responsável ou na subsistência de outras irregularidades, as contas serão julgadas irregulares com aplicação da multa prevista no art. 58, inciso I, da Lei 8.443/1992. 
+O pagamento tempestivo do débito na fase de citação, atualizado monetariamente, opera sua quitação, não cabendo a incidência de juros quando do julgamento do processo. Todavia, caso não reste caracterizada a boa-fé do responsável ou na subsistência de outras irregularidades, as contas serão julgadas irregulares com aplicação da multa prevista no art. 58, inciso I, da Lei 8.443/1992.
 
 Temas: Tomada de Contas e Responsabilidade.
 
 ### Acórdão 563/2019 — Segunda Câmara
-
-(None, Relator None)
 
 A comprovação de que os atos de gestão do convênio foram praticados por secretário municipal, conforme competência prevista em lei municipal, afasta a responsabilidade do prefeito pela utilização dos recursos transferidos, mesmo que, na condição de agente político, figure como signatário do ajuste.
 

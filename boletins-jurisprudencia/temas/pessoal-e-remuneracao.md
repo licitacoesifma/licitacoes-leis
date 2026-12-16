@@ -1,6 +1,16 @@
 # Pessoal e Remuneração — Boletins de Jurisprudência do TCU (2019–2026)
 
-616 enunciados.
+617 enunciados.
+
+## Boletim 613/2026
+
+### Acórdão 3156/2026 — Plenário
+
+(Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
+
+O TCU pode rever de ofício acórdão para tornar insubsistente a sanção de inabilitação para o exercício de cargo em comissão ou função de confiança aplicada a responsável falecido antes do trânsito em julgado da deliberação, mediante aplicação, por analogia, do art. 3º, § 2º, da Resolução TCU 178/2005 , uma vez que tanto a multa, objeto do referido dispositivo, quanto a inabilitação têm caráter personalíssimo e não se transmitem aos sucessores (art. 5º, inciso XLV, da Constituição Federal).
+
+Temas: Processo, Recursos e Sanções.
 
 ## Boletim 611/2026
 
@@ -14,13 +24,13 @@
 
 (Aposentadoria, Relator Ministro Benjamin Zymler)
 
-O servidor aposentado com proventos proporcionais ao tempo de serviço que, após a promulgação da EC 103/2019, for considerado inválido por junta médica oficial em decorrência de moléstia especificada em lei não faz jus à integralização de proventos em razão de invalidez superveniente na inatividade (arts. 186, § 1º, e 190 da Lei 8.112/1990), uma vez que, a partir da citada emenda, o texto constitucional deixou de prever proventos integrais para aposentados por incapacidade permanente decorrente de doença grave não ocupacional. 
+O servidor aposentado com proventos proporcionais ao tempo de serviço que, após a promulgação da EC 103/2019, for considerado inválido por junta médica oficial em decorrência de moléstia especificada em lei não faz jus à integralização de proventos em razão de invalidez superveniente na inatividade (arts. 186, § 1º, e 190 da Lei 8.112/1990), uma vez que, a partir da citada emenda, o texto constitucional deixou de prever proventos integrais para aposentados por incapacidade permanente decorrente de doença grave não ocupacional.
 
 ### Acórdão 5416/2026 — Segunda Câmara
 
 (Aposentadoria, Relator Ministro Jhonatan de Jesus)
 
-É possível o registro com ressalva de ato de aposentadoria que contenha irregularidade (art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="353" ano="2023" >Resolução TCU 353/2023</ato_normativo_tcu>), considerando-se a idade avançada e a ausência de má-fé do interessado, aliadas ao longo tempo decorrido entre a publicação do ato e sua apreciação pelo TCU, em atenção aos princípios da segurança jurídica, da confiança legítima e da razoável duração do processo.
+É possível o registro com ressalva de ato de aposentadoria que contenha irregularidade (art. 7º, inciso II, da Resolução TCU 353/2023 ), considerando-se a idade avançada e a ausência de má-fé do interessado, aliadas ao longo tempo decorrido entre a publicação do ato e sua apreciação pelo TCU, em atenção aos princípios da segurança jurídica, da confiança legítima e da razoável duração do processo.
 
 ## Boletim 609/2026
 
@@ -44,7 +54,7 @@ O exame de legalidade, para fins de registro, de ato de alteração de aposentad
 
 (Tomada de Contas Especial, Relator Ministro Jorge Oliveira)
 
-Em caso de concessão fraudulenta de benefício previdenciário de natureza continuada, o termo inicial para a contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU em relação ao servidor responsável pela concessão é a data da ciência formal da irregularidade pelo INSS (art. 4º, inciso IV, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), e não a data do último pagamento do benefício (inciso V do mesmo dispositivo), pois a conduta do servidor é de natureza instantânea, ainda que produza efeitos permanentes.
+Em caso de concessão fraudulenta de benefício previdenciário de natureza continuada, o termo inicial para a contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU em relação ao servidor responsável pela concessão é a data da ciência formal da irregularidade pelo INSS (art. 4º, inciso IV, da Resolução TCU 344/2022 ), e não a data do último pagamento do benefício (inciso V do mesmo dispositivo), pois a conduta do servidor é de natureza instantânea, ainda que produza efeitos permanentes.
 
 Temas: Prescrição e Prazos.
 
@@ -124,13 +134,13 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Aposentadoria, Relator Ministro-Substituto Augusto Sherman)
 
-A restrição de averbação, para fins de aposentadoria, de tempo de aluno-aprendiz sem vínculo empregatício com as instituições de ensino públicas apenas para períodos exercidos até 26/2/1967, véspera da publicação do Decreto-Lei 200, e para servidores que tenham sido regidos pela Lei 1.711/1952 somente se aplica a aposentadorias concedidas após a publicação do <acordao_decisao_tcu colegiado="Plenário" numero="2477" ano="2023" >Acórdão 2477/2023-Plenário</acordao_decisao_tcu>.
+A restrição de averbação, para fins de aposentadoria, de tempo de aluno-aprendiz sem vínculo empregatício com as instituições de ensino públicas apenas para períodos exercidos até 26/2/1967, véspera da publicação do Decreto-Lei 200, e para servidores que tenham sido regidos pela Lei 1.711/1952 somente se aplica a aposentadorias concedidas após a publicação do Acórdão 2477/2023-Plenário .
 
 ### Acórdão 4336/2026 — Segunda Câmara
 
 (Aposentadoria, Relator Ministro Jhonatan de Jesus)
 
-As parcelas de quintos ou décimos incorporadas por servidores do Poder Judiciário da União em razão de funções comissionadas exercidas entre 8/4/1998 e 4/9/2001, caso não amparadas por decisão judicial transitada em julgado, devem ser absorvidas pelo reajuste aplicado em 1º/2/2023, estabelecido no art. 1º, inciso I, da Lei 14.523/2023. 
+As parcelas de quintos ou décimos incorporadas por servidores do Poder Judiciário da União em razão de funções comissionadas exercidas entre 8/4/1998 e 4/9/2001, caso não amparadas por decisão judicial transitada em julgado, devem ser absorvidas pelo reajuste aplicado em 1º/2/2023, estabelecido no art. 1º, inciso I, da Lei 14.523/2023.
 
 ## Boletim 597/2026
 
@@ -156,7 +166,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Aposentadoria, Relator Ministro-Substituto Weder de Oliveira)
 
-Em situações em que se verifica reduzido tempo de contribuição faltante para implementação do requisito temporal para aposentadoria, e que a irregularidade decorreu exclusivamente de erro da Administração, tendo o interessado agido de boa-fé, o TCU pode registrar o ato com ressalva (art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="353" ano="2023" >Resolução TCU 353/2023</ato_normativo_tcu>), considerando-se que os custos administrativos decorrentes e a ausência de utilidade prática de eventual retorno à atividade do servidor aposentado não recomendam o desfazimento do ato concessório, em observância aos princípios da razoabilidade, da proporcionalidade, da eficiência administrativa, da segurança jurídica e da boa-fé.
+Em situações em que se verifica reduzido tempo de contribuição faltante para implementação do requisito temporal para aposentadoria, e que a irregularidade decorreu exclusivamente de erro da Administração, tendo o interessado agido de boa-fé, o TCU pode registrar o ato com ressalva (art. 7º, inciso II, da Resolução TCU 353/2023 ), considerando-se que os custos administrativos decorrentes e a ausência de utilidade prática de eventual retorno à atividade do servidor aposentado não recomendam o desfazimento do ato concessório, em observância aos princípios da razoabilidade, da proporcionalidade, da eficiência administrativa, da segurança jurídica e da boa-fé.
 
 ### Acórdão 4049/2026 — Primeira Câmara
 
@@ -167,8 +177,6 @@ Em situações em que se verifica reduzido tempo de contribuição faltante para
 ## Boletim 594/2026
 
 ### Acórdão 1869/2026 — Plenário
-
-(None, Relator None)
 
 A remuneração do cargo efetivo e a retribuição pelo exercício de função de confiança ou cargo em comissão (art. 37, inciso V, da Constituição Federal), quando decorrentes do desempenho concomitante de atribuições materialmente distintas, devem ser consideradas separadamente para fins de incidência do teto remuneratório (art. 37, inciso XI, da Constituição Federal), assegurando-se a preservação de sua natureza remuneratória.
 
@@ -208,7 +216,7 @@ Temas: Tomada de Contas e Responsabilidade, Orçamento, Finanças e Repasses, Ob
 
 (Pensão Civil, Relator Ministro Jorge Oliveira)
 
-É lícita a percepção de quintos ou décimos calculados com base na função transformada quando a função originária da incorporação tiver sido transformada, reclassificada ou reestruturada antes da edição da Lei 9.527/1997, que extinguiu a incorporação de quintos/décimos e converteu as parcelas já incorporadas em VPNI, e desde que preservada a correspondência entre a função transformada e aquela efetivamente exercida pelo servidor. 
+É lícita a percepção de quintos ou décimos calculados com base na função transformada quando a função originária da incorporação tiver sido transformada, reclassificada ou reestruturada antes da edição da Lei 9.527/1997, que extinguiu a incorporação de quintos/décimos e converteu as parcelas já incorporadas em VPNI, e desde que preservada a correspondência entre a função transformada e aquela efetivamente exercida pelo servidor.
 
 ### Acórdão 2797/2026 — Segunda Câmara
 
@@ -234,7 +242,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Aposentadoria, Relator Ministro Jorge Oliveira)
 
-Diante de exíguo tempo faltante para implementação do requisito temporal para aposentadoria e considerando os custos administrativos decorrentes de eventual retorno à atividade do servidor já aposentado, o TCU pode, em caráter excepcional, ordenar o registro com ressalva do ato de concessão (art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="353" ano="2023" >Resolução TCU 353/2023</ato_normativo_tcu>), em observância aos princípios da racionalidade administrativa, da economia processual e do interesse público. 
+Diante de exíguo tempo faltante para implementação do requisito temporal para aposentadoria e considerando os custos administrativos decorrentes de eventual retorno à atividade do servidor já aposentado, o TCU pode, em caráter excepcional, ordenar o registro com ressalva do ato de concessão (art. 7º, inciso II, da Resolução TCU 353/2023 ), em observância aos princípios da racionalidade administrativa, da economia processual e do interesse público.
 
 ## Boletim 587/2026
 
@@ -272,7 +280,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Pedido de Reexame, Relator Ministro Bruno Dantas)
 
-É legal o cômputo do tempo residual de exercício de funções comissionadas existente em 10/11/1997, não empregado para a concessão de quintos, para incorporação de um décimo de função, com termo final na data em que o servidor completar o interstício de doze meses (art. 5º da Lei 9.624/1998), mesmo que isso ocorra após a edição da MP 2.225-45/2001. 
+É legal o cômputo do tempo residual de exercício de funções comissionadas existente em 10/11/1997, não empregado para a concessão de quintos, para incorporação de um décimo de função, com termo final na data em que o servidor completar o interstício de doze meses (art. 5º da Lei 9.624/1998), mesmo que isso ocorra após a edição da MP 2.225-45/2001.
 
 ### Acórdão 2053/2026 — Segunda Câmara
 
@@ -286,7 +294,7 @@ O baixo valor de parcela incluída irregularmente em ato de concessão de aposen
 
 (Tomada de Contas Especial, Relator Ministro Bruno Dantas)
 
-Em caso de acumulação irregular de proventos com remuneração de cargo público, não se aplicam as regras de prescrição estabelecidas no Decreto 20.910/1932, pois os respectivos pagamentos não ocorreram em decorrência de erro da Administração, mas da omissão do responsável quanto ao dever de informar à fonte pagadora dos proventos sua posse no novo cargo. Nessa hipótese, não configurada a prescrição nos termos da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>, o débito deve ser cobrado em sua integralidade, desde o início da irregularidade.
+Em caso de acumulação irregular de proventos com remuneração de cargo público, não se aplicam as regras de prescrição estabelecidas no Decreto 20.910/1932, pois os respectivos pagamentos não ocorreram em decorrência de erro da Administração, mas da omissão do responsável quanto ao dever de informar à fonte pagadora dos proventos sua posse no novo cargo. Nessa hipótese, não configurada a prescrição nos termos da Resolução TCU 344/2022 , o débito deve ser cobrado em sua integralidade, desde o início da irregularidade.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -296,7 +304,7 @@ Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
 (Denúncia, Relator Ministro-Substituto Weder de Oliveira)
 
-No âmbito dos conselhos profissionais, são irregulares situações de exoneração de ocupante de cargo em comissão seguida de sua nova nomeação, por caracterizarem hipótese de "rescisão seguida de recontratação" (art. 312 da <ato_normativo_tcu tipo="Portaria" numero="671" ano="2021" >Portaria MTP 671/2021</ato_normativo_tcu>), além de submeterem a entidade a riscos de imagem e de questionamentos judiciais, podendo resultar desse procedimento a configuração de atos de gestão antieconômicos, passíveis de persecuções ressarcitória e sancionatória.
+No âmbito dos conselhos profissionais, são irregulares situações de exoneração de ocupante de cargo em comissão seguida de sua nova nomeação, por caracterizarem hipótese de "rescisão seguida de recontratação" (art. 312 da Portaria MTP 671/2021 ), além de submeterem a entidade a riscos de imagem e de questionamentos judiciais, podendo resultar desse procedimento a configuração de atos de gestão antieconômicos, passíveis de persecuções ressarcitória e sancionatória.
 
 Temas: Contratos.
 
@@ -318,7 +326,7 @@ Em processo de Solicitação de Solução Consensual aberto para definir a forma
 
 (Pensão Militar, Relator Ministro Jorge Oliveira)
 
-Não cabe ressalva no registro de ato de aposentadoria, reforma ou pensão apenas para fazer constar que os proventos ou benefícios do interessado devem continuar a ser calculados do mesmo modo que foram submetidos à análise do TCU. A ressalva é cabível quando existe alguma irregularidade, mas não é possível sua correção em face da existência de decisão judicial apta a sustentar, em caráter permanente, seus efeitos financeiros ou de outro motivo que impossibilite ou não recomende o desfazimento do ato (art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="353" ano="2023" >Resolução TCU 353/2023</ato_normativo_tcu>).
+Não cabe ressalva no registro de ato de aposentadoria, reforma ou pensão apenas para fazer constar que os proventos ou benefícios do interessado devem continuar a ser calculados do mesmo modo que foram submetidos à análise do TCU. A ressalva é cabível quando existe alguma irregularidade, mas não é possível sua correção em face da existência de decisão judicial apta a sustentar, em caráter permanente, seus efeitos financeiros ou de outro motivo que impossibilite ou não recomende o desfazimento do ato (art. 7º, inciso II, da Resolução TCU 353/2023 ).
 
 ### Acórdão 1016/2026 — Plenário
 
@@ -376,7 +384,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Consulta, Relator Ministro Augusto Nardes)
 
-As regras de aposentadoria estabelecidas pelos arts. 4º e 20 da EC 103/2019 não asseguram ao magistrado ou ao servidor público da União que ingressaram no serviço público em cargo efetivo até 31/12/2003 e que não optaram pelo regime de previdência complementar o direito de escolher a forma de cálculo dos proventos de aposentadoria, por se enquadrarem, estritamente, ou no art. 4º, § 6º, inciso I, ou no art. 20, § 2º, inciso I. Tais agentes públicos, no entanto, podem ter seus proventos de aposentadoria calculados em conformidade com o art. 26 da EC 103/2019 (média aritmética simples dos salários e remunerações de contribuição), desde que preencham, integralmente, os requisitos de outra regra de aposentadoria que garanta o benefício inicial calculado segundo esse critério, como a estabelecida pelo art. 10 da mesma emenda. 
+As regras de aposentadoria estabelecidas pelos arts. 4º e 20 da EC 103/2019 não asseguram ao magistrado ou ao servidor público da União que ingressaram no serviço público em cargo efetivo até 31/12/2003 e que não optaram pelo regime de previdência complementar o direito de escolher a forma de cálculo dos proventos de aposentadoria, por se enquadrarem, estritamente, ou no art. 4º, § 6º, inciso I, ou no art. 20, § 2º, inciso I. Tais agentes públicos, no entanto, podem ter seus proventos de aposentadoria calculados em conformidade com o art. 26 da EC 103/2019 (média aritmética simples dos salários e remunerações de contribuição), desde que preencham, integralmente, os requisitos de outra regra de aposentadoria que garanta o benefício inicial calculado segundo esse critério, como a estabelecida pelo art. 10 da mesma emenda.
 
 ### Acórdão 1267/2026 — Primeira Câmara
 
@@ -450,7 +458,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Pensão Civil, Relator Ministro Augusto Nardes)
 
-Na hipótese de pensão não regida pela regra da paridade, não cabe determinação para absorção de parcelas de quintos incorporados entre 8/4/1998 e 4/9/2001 - nos termos da modulação estabelecida pelo STF no RE 638.115 - que compuseram a base de cálculo do benefício, pois, na ausência de paridade, não há reajustes futuros de carreira ou aumentos reais capazes de promover tal absorção, mas apenas atualizações pelos índices do Regime Geral de Previdência Social, destinadas meramente à preservação do valor real da pensão, protegendo sua irredutibilidade nominal. Assim, diante de irregularidade cuja correção se revela inviável em razão da dinâmica atuarial do benefício, o ato deve ser registrado com ressalva (art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="353" ano="2023" >Resolução TCU 353/2023</ato_normativo_tcu>).
+Na hipótese de pensão não regida pela regra da paridade, não cabe determinação para absorção de parcelas de quintos incorporados entre 8/4/1998 e 4/9/2001 - nos termos da modulação estabelecida pelo STF no RE 638.115 - que compuseram a base de cálculo do benefício, pois, na ausência de paridade, não há reajustes futuros de carreira ou aumentos reais capazes de promover tal absorção, mas apenas atualizações pelos índices do Regime Geral de Previdência Social, destinadas meramente à preservação do valor real da pensão, protegendo sua irredutibilidade nominal. Assim, diante de irregularidade cuja correção se revela inviável em razão da dinâmica atuarial do benefício, o ato deve ser registrado com ressalva (art. 7º, inciso II, da Resolução TCU 353/2023 ).
 
 ## Boletim 571/2026
 
@@ -478,7 +486,7 @@ Temas: Contratos, Obras e Engenharia.
 
 (Tomada de Contas Especial, Relator Ministro Aroldo Cedraz)
 
-A penalidade de inabilitação para o exercício de cargo em comissão ou função de confiança no âmbito da Administração Pública (art. 60 da Lei 8.443/1992) não configura bis in idem com a pena de rescisão do contrato de trabalho de empregado público por justa causa. 
+A penalidade de inabilitação para o exercício de cargo em comissão ou função de confiança no âmbito da Administração Pública (art. 60 da Lei 8.443/1992) não configura bis in idem com a pena de rescisão do contrato de trabalho de empregado público por justa causa.
 
 Temas: Contratos.
 
@@ -494,7 +502,7 @@ Não há impeditivo à aplicação de múltiplas sanções de inabilitação par
 
 (Aposentadoria, Relator Ministro Bruno Dantas)
 
-Na hipótese de alteração de ato de aposentadoria com vistas a averbação de tempo de serviço prestado por servidor público que exerceu, como celetista, no serviço público, atividades insalubres, penosas e perigosas, em período anterior à vigência da Lei 8.112/1990, o marco inicial de contagem da prescrição quinquenal do fundo de direito para a promoção de melhoria no ato de concessão (arts. 1º e 2º do Decreto 20.910/1932 c/c art. 110, inciso I, da Lei 8.112/1990) é 6/11/2006, data de publicação do <acordao_decisao_tcu colegiado="Plenário" numero="2008" ano="2006" >Acórdão 2.008/2006-Plenário</acordao_decisao_tcu>, por meio do qual o TCU, em sede de consulta, passou a reconhecer a possibilidade desse direito, e não a data de vigência do ato de aposentadoria inicial, pois somente a partir daquele precedente surgiu pretensão exercitável.
+Na hipótese de alteração de ato de aposentadoria com vistas a averbação de tempo de serviço prestado por servidor público que exerceu, como celetista, no serviço público, atividades insalubres, penosas e perigosas, em período anterior à vigência da Lei 8.112/1990, o marco inicial de contagem da prescrição quinquenal do fundo de direito para a promoção de melhoria no ato de concessão (arts. 1º e 2º do Decreto 20.910/1932 c/c art. 110, inciso I, da Lei 8.112/1990) é 6/11/2006, data de publicação do Acórdão 2.008/2006-Plenário , por meio do qual o TCU, em sede de consulta, passou a reconhecer a possibilidade desse direito, e não a data de vigência do ato de aposentadoria inicial, pois somente a partir daquele precedente surgiu pretensão exercitável.
 
 Temas: Prescrição e Prazos, Controle, Auditoria e Fiscalização.
 
@@ -540,7 +548,7 @@ Temas: Licitações.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A sanção de inabilitação para o exercício de cargo em comissão ou função de confiança (art. 60 da Lei 8.443/1992) não se restringe a atos de fraude à licitação ou desvio de dinheiro público, podendo ser aplicada em caso de grave descumprimento de responsabilidades inerentes ao desempenho de funções de alta gerência, inclusive decorrentes de atividades de planejamento e de supervisão que resultem no emprego temerário de recursos públicos, pois o mencionado dispositivo legal não estabeleceu rol taxativo de situações a serem consideradas para sua aplicação. 
+A sanção de inabilitação para o exercício de cargo em comissão ou função de confiança (art. 60 da Lei 8.443/1992) não se restringe a atos de fraude à licitação ou desvio de dinheiro público, podendo ser aplicada em caso de grave descumprimento de responsabilidades inerentes ao desempenho de funções de alta gerência, inclusive decorrentes de atividades de planejamento e de supervisão que resultem no emprego temerário de recursos públicos, pois o mencionado dispositivo legal não estabeleceu rol taxativo de situações a serem consideradas para sua aplicação.
 
 Temas: Licitações, Processo, Recursos e Sanções.
 
@@ -570,7 +578,7 @@ As parcelas de quintos ou décimos incorporadas por servidores do Poder Judiciá
 
 (Aposentadoria, Relator Ministro Jhonatan de Jesus)
 
-No cálculo dos proventos de aposentadoria pela média das maiores remunerações (art. 40, §§ 3º e 17, da Constituição Federal e art. 2º da EC 41/2003), deve-se considerar 80% das remunerações de todo o período contributivo desde julho de 1994 ou desde o início da contribuição, se posterior àquela competência, incluído eventual período em que houve vínculo ao Regime Geral de Previdência Social (art. 1º da Lei 10.887/2004) e excluído eventual período posterior a novembro de 2019, por se tratar de concessão de aposentadoria regida por regras anteriores à EC 103/2019. 
+No cálculo dos proventos de aposentadoria pela média das maiores remunerações (art. 40, §§ 3º e 17, da Constituição Federal e art. 2º da EC 41/2003), deve-se considerar 80% das remunerações de todo o período contributivo desde julho de 1994 ou desde o início da contribuição, se posterior àquela competência, incluído eventual período em que houve vínculo ao Regime Geral de Previdência Social (art. 1º da Lei 10.887/2004) e excluído eventual período posterior a novembro de 2019, por se tratar de concessão de aposentadoria regida por regras anteriores à EC 103/2019.
 
 ### Acórdão 6109/2025 — Segunda Câmara
 
@@ -590,7 +598,7 @@ No cálculo dos proventos de aposentadoria pela média das maiores remuneraçõe
 
 (Reforma, Relator Ministro Antonio Anastasia)
 
-O baixo valor de parcela incluída irregularmente em ato de concessão de aposentadoria, reforma ou pensão pode ensejar o registro com ressalva do ato (parte final do art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="353" ano="2023" >Resolução TCU 353/2023</ato_normativo_tcu>, com a redação dada pela <ato_normativo_tcu tipo="Resolução" numero="377" ano="2025" >Resolução TCU 377/2025</ato_normativo_tcu>), em observância aos princípios da insignificância, da razoabilidade, da eficiência e da economicidade, com determinação ao órgão de origem para a regularização financeira da falha.
+O baixo valor de parcela incluída irregularmente em ato de concessão de aposentadoria, reforma ou pensão pode ensejar o registro com ressalva do ato (parte final do art. 7º, inciso II, da Resolução TCU 353/2023 , com a redação dada pela Resolução TCU 377/2025 ), em observância aos princípios da insignificância, da razoabilidade, da eficiência e da economicidade, com determinação ao órgão de origem para a regularização financeira da falha.
 
 ## Boletim 561/2025
 
@@ -598,7 +606,7 @@ O baixo valor de parcela incluída irregularmente em ato de concessão de aposen
 
 (Aposentadoria, Relator Ministro-Substituto Augusto Sherman)
 
-A posterior alteração da função exercida pelo servidor não implica a modificação do valor da função já incorporada como quintos. Os quintos são calculados sobre a remuneração da função comissionada efetivamente exercida ao tempo da incorporação. 
+A posterior alteração da função exercida pelo servidor não implica a modificação do valor da função já incorporada como quintos. Os quintos são calculados sobre a remuneração da função comissionada efetivamente exercida ao tempo da incorporação.
 
 ### Acórdão 5979/2025 — Segunda Câmara
 
@@ -620,7 +628,7 @@ Temas: Saúde.
 
 (Reforma, Relator Ministro Antonio Anastasia)
 
-O tempo laborado em atividade privada pode ser computado pelo militar para fins de contagem de tempo para a reserva, mas não para a concessão da vantagem prevista na redação original do art. 50, inciso II, da Lei 6.880/1980 (remuneração na inatividade correspondente ao grau hierárquico superior, ou sua melhoria), por falta de previsão legal. 
+O tempo laborado em atividade privada pode ser computado pelo militar para fins de contagem de tempo para a reserva, mas não para a concessão da vantagem prevista na redação original do art. 50, inciso II, da Lei 6.880/1980 (remuneração na inatividade correspondente ao grau hierárquico superior, ou sua melhoria), por falta de previsão legal.
 
 ## Boletim 559/2025
 
@@ -644,7 +652,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Consulta, Relator Ministro Jhonatan de Jesus)
 
-Em caso de acumulação de pensão com remuneração, soldo ou outros benefícios previdenciários, a aplicação do teto remuneratório (art. 37, inciso XI, da Constituição Federal) deve observar o seguinte: i) na acumulação de duas pensões por morte, o beneficiário pode, sempre que possível, optar pelo benefício sobre o qual recairá o desconto a título de abate-teto; ii) na acumulação de pensão por morte com remuneração, o desconto a título de abate-teto deve recair sobre o benefício previdenciário, afastando a referida redução da remuneração do cargo em exercício, se esta, isoladamente, já não tiver ultrapassado o limite constitucional; iii) na acumulação de pensão por morte com proventos de aposentadoria, deve-se assegurar o direito de opção do beneficiário, na forma do item "i" supra; iv) na acumulação de duas pensões por morte com remuneração ou proventos de aposentadoria, deve-se considerar o somatório dos três rendimentos para fins de incidência do teto constitucional, podendo até dois benefícios ser zerados para ajustar a renda total ao referido limite; v) na acumulação de pensão por morte com mais de um cargo, emprego, posto ou graduação militar acumuláveis, o limite remuneratório deve incidir sobre a soma da pensão com a remuneração ou provento do vínculo de maior valor, nos termos do art. 6º da <ato_normativo_tcu tipo="Portaria" numero="4.975" ano="2021" >Portaria SGP/SEDGG/ME 4.975/2021</ato_normativo_tcu>, com a alteração promovida pela <ato_normativo_tcu tipo="Portaria" numero="10.928" ano="2022" >Portaria SGP/SEDGG/ME 10.928/2022</ato_normativo_tcu>; vi) não há óbice a que o desconto a título de abate-teto recaia sobre o benefício líquido menos vantajoso, isto é, aquele, por exemplo, que possua alíquota superior de contribuição previdenciária, observando-se, sempre que possível, o direito de opção do beneficiário pelo rendimento sobre o qual recairá o desconto; vii) o marco inicial para aplicação da tese de repercussão geral fixada pelo Supremo Tribunal Federal para o Tema 359 é 21/8/2020, data da publicação de sua ata.
+Em caso de acumulação de pensão com remuneração, soldo ou outros benefícios previdenciários, a aplicação do teto remuneratório (art. 37, inciso XI, da Constituição Federal) deve observar o seguinte: i) na acumulação de duas pensões por morte, o beneficiário pode, sempre que possível, optar pelo benefício sobre o qual recairá o desconto a título de abate-teto; ii) na acumulação de pensão por morte com remuneração, o desconto a título de abate-teto deve recair sobre o benefício previdenciário, afastando a referida redução da remuneração do cargo em exercício, se esta, isoladamente, já não tiver ultrapassado o limite constitucional; iii) na acumulação de pensão por morte com proventos de aposentadoria, deve-se assegurar o direito de opção do beneficiário, na forma do item "i" supra; iv) na acumulação de duas pensões por morte com remuneração ou proventos de aposentadoria, deve-se considerar o somatório dos três rendimentos para fins de incidência do teto constitucional, podendo até dois benefícios ser zerados para ajustar a renda total ao referido limite; v) na acumulação de pensão por morte com mais de um cargo, emprego, posto ou graduação militar acumuláveis, o limite remuneratório deve incidir sobre a soma da pensão com a remuneração ou provento do vínculo de maior valor, nos termos do art. 6º da Portaria SGP/SEDGG/ME 4.975/2021 , com a alteração promovida pela Portaria SGP/SEDGG/ME 10.928/2022 ; vi) não há óbice a que o desconto a título de abate-teto recaia sobre o benefício líquido menos vantajoso, isto é, aquele, por exemplo, que possua alíquota superior de contribuição previdenciária, observando-se, sempre que possível, o direito de opção do beneficiário pelo rendimento sobre o qual recairá o desconto; vii) o marco inicial para aplicação da tese de repercussão geral fixada pelo Supremo Tribunal Federal para o Tema 359 é 21/8/2020, data da publicação de sua ata.
 
 ### Acórdão 2105/2025 — Plenário
 
@@ -656,7 +664,7 @@ Em caso de acumulação de pensão especial de montepio civil com outros benefí
 
 (Aposentadoria, Relator Ministro Jhonatan de Jesus)
 
-A revisão de ofício de atos de aposentadorias, reformas ou pensões flagrantemente inconstitucionais não está sujeita ao prazo de cinco anos estabelecido no art. 260, § 2º, do Regimento Interno do TCU, pois não incide decadência em atos administrativos que violam diretamente a Constituição Federal, a exemplo de aposentadoria de servidor oriundo de empresa pública extinta que foi, com base na Lei 8.878/1994, anistiado e reintegrado com transposição do regime de trabalho, de celetista para estatutário, ato que viola o dispositivo constitucional que exige a aprovação em concurso público para a ocupação de cargo público (art. 37, inciso II), conforme entendimento do STF nos MS 34.948/DF e 35.320/DF. 
+A revisão de ofício de atos de aposentadorias, reformas ou pensões flagrantemente inconstitucionais não está sujeita ao prazo de cinco anos estabelecido no art. 260, § 2º, do Regimento Interno do TCU, pois não incide decadência em atos administrativos que violam diretamente a Constituição Federal, a exemplo de aposentadoria de servidor oriundo de empresa pública extinta que foi, com base na Lei 8.878/1994, anistiado e reintegrado com transposição do regime de trabalho, de celetista para estatutário, ato que viola o dispositivo constitucional que exige a aprovação em concurso público para a ocupação de cargo público (art. 37, inciso II), conforme entendimento do STF nos MS 34.948/DF e 35.320/DF.
 
 ## Boletim 556/2025
 
@@ -686,7 +694,7 @@ O cálculo do benefício especial previsto na Lei 12.618/2012 deve ser realizado
 
 (Consulta, Relator Ministro Aroldo Cedraz)
 
-Para fins de cálculo do benefício especial previsto na Lei 12.618/2012, o teto remuneratório do Regime Geral de Previdência Social a ser utilizado será o valor vigente à data da opção pelo regime de previdência complementar formalizada pelo servidor (art. 40, § 16, da Constituição Federal), não cabendo a atualização futura do teto em comento, uma vez que, após a apuração do benefício especial, o valor obtido será atualizado pelo mesmo índice aplicável ao benefício de aposentadoria ou pensão mantido pelo Regime Geral de Previdência Social até a data da aposentadoria ou do óbito do servidor, se falecido na ativa, e o valor atualizado do benefício especial será pago ao inativo ou pensionista juntamente com os proventos de aposentadoria ou pensão, estes limitados ao teto do RGPS em vigor à data da inativação ou do óbito. 
+Para fins de cálculo do benefício especial previsto na Lei 12.618/2012, o teto remuneratório do Regime Geral de Previdência Social a ser utilizado será o valor vigente à data da opção pelo regime de previdência complementar formalizada pelo servidor (art. 40, § 16, da Constituição Federal), não cabendo a atualização futura do teto em comento, uma vez que, após a apuração do benefício especial, o valor obtido será atualizado pelo mesmo índice aplicável ao benefício de aposentadoria ou pensão mantido pelo Regime Geral de Previdência Social até a data da aposentadoria ou do óbito do servidor, se falecido na ativa, e o valor atualizado do benefício especial será pago ao inativo ou pensionista juntamente com os proventos de aposentadoria ou pensão, estes limitados ao teto do RGPS em vigor à data da inativação ou do óbito.
 
 ### Acórdão 5331/2025 — Segunda Câmara
 
@@ -736,15 +744,13 @@ A pensão militar para a qual contribuiu ex-militar que perdeu posto e patente (
 
 ### Acórdão 1840/2025 — Plenário
 
-(None, Relator None)
-
 A aplicação analógica da LC 142/2013, por força de mandado de injunção, para fins de concessão de aposentaria especial a servidor portador de deficiência (art. 40, § 4º, inciso I, da Constituição Federal, incluído pela EC 47/2005) implica o cálculo dos proventos pela média das remunerações de contribuição (Lei 10.887/2004), sendo ilegal a adoção da integralidade e da paridade, uma vez que: o regime paradigma (RGPS) prevê o cálculo pela média (art. 8º da LC 142/2013 c/c art. 29 da Lei 8.213/1991, e art. 40, § 12, da Constituição Federal); o cálculo pela média é a norma geral estabelecida no art. 40, § 1º, da Carta Magna; e a previsão constitucional de aposentadoria especial para portadores de deficiência física foi instituída pela EC 47/2005, quando a regra geral de cálculo dos proventos era pela média, e não mais pela integralidade da última remuneração.
 
 ### Acórdão 5839/2025 — Primeira Câmara
 
 (Aposentadoria, Relator Ministro-Substituto Augusto Sherman)
 
-É vedado o cômputo de tempo ficto decorrente de trabalho em atividade insalubre para fins de concessão da aposentadoria especial de policial (LC 51/1985), pois esta já é concedida com tempo reduzido. A contagem de tempo com aplicação de fator de conversão objetiva converter tempo de serviço prestado em condições especiais em tempo de serviço comum, para fins de concessão da aposentadoria comum. 
+É vedado o cômputo de tempo ficto decorrente de trabalho em atividade insalubre para fins de concessão da aposentadoria especial de policial (LC 51/1985), pois esta já é concedida com tempo reduzido. A contagem de tempo com aplicação de fator de conversão objetiva converter tempo de serviço prestado em condições especiais em tempo de serviço comum, para fins de concessão da aposentadoria comum.
 
 ## Boletim 552/2025
 
@@ -812,7 +818,7 @@ Os efeitos de decisão judicial sobre atos sujeitos a registro em caso de ingres
 
 (Pensão Civil, Relator Ministro Benjamin Zymler)
 
-Na hipótese de pensões instituídas após a EC 103/2019, não é admissível a acumulação de mais de dois benefícios previdenciários quando, entre eles, constar uma pensão, independentemente do regime de previdência responsável pelo pagamento, salvo: i) a percepção de duas pensões decorrentes do exercício de cargos acumuláveis na forma prevista no art. 37, inciso XVI, da Constituição Federal com pensão de outro regime ou com aposentadoria de qualquer regime; ou ii) a percepção de duas aposentadorias decorrentes do exercício de cargos acumuláveis na forma prevista no art. 37, inciso XVI, da Constituição Federal com pensão de qualquer regime. 
+Na hipótese de pensões instituídas após a EC 103/2019, não é admissível a acumulação de mais de dois benefícios previdenciários quando, entre eles, constar uma pensão, independentemente do regime de previdência responsável pelo pagamento, salvo: i) a percepção de duas pensões decorrentes do exercício de cargos acumuláveis na forma prevista no art. 37, inciso XVI, da Constituição Federal com pensão de outro regime ou com aposentadoria de qualquer regime; ou ii) a percepção de duas aposentadorias decorrentes do exercício de cargos acumuláveis na forma prevista no art. 37, inciso XVI, da Constituição Federal com pensão de qualquer regime.
 
 ## Boletim 545/2025
 
@@ -852,7 +858,7 @@ O servidor público federal aposentado com fundamento no art. 20 da EC 103/2019,
 
 (Pedido de Reexame, Relator Ministro Benjamin Zymler)
 
-É ilegal o cômputo, para fins de aposentadoria especial de professor, de tempo referente a afastamento para curso de pós-graduação. O redutor de idade de cinco anos (art. 40, § 5º, da Constituição Federal) somente pode ser aplicado nos casos em que o professor comprove exclusivamente tempo de efetivo exercício das funções de magistério, termo que inclui, além do exercício da docência, funções de direção, coordenação e assessoramento pedagógico (art. 67, § 2º, da Lei 9.394/1996). 
+É ilegal o cômputo, para fins de aposentadoria especial de professor, de tempo referente a afastamento para curso de pós-graduação. O redutor de idade de cinco anos (art. 40, § 5º, da Constituição Federal) somente pode ser aplicado nos casos em que o professor comprove exclusivamente tempo de efetivo exercício das funções de magistério, termo que inclui, além do exercício da docência, funções de direção, coordenação e assessoramento pedagógico (art. 67, § 2º, da Lei 9.394/1996).
 
 ### Acórdão 3719/2025 — Primeira Câmara
 
@@ -968,7 +974,7 @@ Temas: Contratos, Controle, Auditoria e Fiscalização.
 
 (Tomada de Contas Especial, Relator Ministro Jhonatan de Jesus)
 
-Sob pena de responsabilização pelos prejuízos causados por concessão irregular de aposentadoria, cabe aos agentes do órgão previdenciário adotar as cautelas necessárias em caso de anotações suspeitas na Carteira de Trabalho e Previdência Social (CTPS), entre elas a de provocar os setores competentes para averiguações complementares, considerando as circunstâncias do caso concreto, uma vez que a presunção de veracidade das anotações é apenas relativa (Súmula STF 225 e Súmula TST 12). 
+Sob pena de responsabilização pelos prejuízos causados por concessão irregular de aposentadoria, cabe aos agentes do órgão previdenciário adotar as cautelas necessárias em caso de anotações suspeitas na Carteira de Trabalho e Previdência Social (CTPS), entre elas a de provocar os setores competentes para averiguações complementares, considerando as circunstâncias do caso concreto, uma vez que a presunção de veracidade das anotações é apenas relativa (Súmula STF 225 e Súmula TST 12).
 
 Temas: Tomada de Contas e Responsabilidade.
 
@@ -976,7 +982,7 @@ Temas: Tomada de Contas e Responsabilidade.
 
 (Tomada de Contas Especial, Relator Ministro Antonio Anastasia)
 
-Não configurada a prescrição em caso de irregularidade permanente ou continuada, cujo prazo somente começa a fluir a partir da data em que cessa a irregularidade (art. 4º, inciso V, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>), a exemplo do recebimento indevido de pensão decorrente de fraude, a imputação de débito deve abranger a totalidade dos valores impugnados, não se limitando ao montante recebido nos cinco anos anteriores à primeira interrupção da prescrição.
+Não configurada a prescrição em caso de irregularidade permanente ou continuada, cujo prazo somente começa a fluir a partir da data em que cessa a irregularidade (art. 4º, inciso V, da Resolução TCU 344/2022 ), a exemplo do recebimento indevido de pensão decorrente de fraude, a imputação de débito deve abranger a totalidade dos valores impugnados, não se limitando ao montante recebido nos cinco anos anteriores à primeira interrupção da prescrição.
 
 Temas: Tomada de Contas e Responsabilidade, Prescrição e Prazos.
 
@@ -1062,7 +1068,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Tomada de Contas Especial, Relator Ministro Benjamin Zymler)
 
-A ocorrência de desfalque aos cofres de instituição financeira oficial, por meio de fraude cometida por empregado, enseja não só o julgamento pela irregularidade da tomada de contas especial instaurada, com imputação de débito e cominação de multa, como também a declaração de inabilitação do responsável para o exercício de cargo em comissão ou função de confiança no âmbito da Administração Pública Federal (art. 60 da Lei 8.443/1992). 
+A ocorrência de desfalque aos cofres de instituição financeira oficial, por meio de fraude cometida por empregado, enseja não só o julgamento pela irregularidade da tomada de contas especial instaurada, com imputação de débito e cominação de multa, como também a declaração de inabilitação do responsável para o exercício de cargo em comissão ou função de confiança no âmbito da Administração Pública Federal (art. 60 da Lei 8.443/1992).
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -1072,7 +1078,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Pedido de Reexame, Relator Ministro Walton Alencar Rodrigues)
 
-Considera-se ilegal ato de admissão efetuado posteriormente ao prazo de validade do concurso público estabelecido no edital, ainda que em obediência a decisão judicial, cabendo ao TCU, excepcionalmente, conceder o registro, caso a decisão judicial esteja protegida pelo trânsito em julgado (art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="353" ano="2023" >Resolução TCU 353/2023</ato_normativo_tcu>).
+Considera-se ilegal ato de admissão efetuado posteriormente ao prazo de validade do concurso público estabelecido no edital, ainda que em obediência a decisão judicial, cabendo ao TCU, excepcionalmente, conceder o registro, caso a decisão judicial esteja protegida pelo trânsito em julgado (art. 7º, inciso II, da Resolução TCU 353/2023 ).
 
 Temas: Licitações.
 
@@ -1140,7 +1146,7 @@ O servidor público federal aposentado com fundamento no art. 20 da EC 103/2019 
 
 (Pensão Civil, Relator Ministro Antonio Anastasia)
 
-Para servidores integrantes das carreiras do Poder Judiciário da União, considera-se ilegal e autoriza-se, em caráter excepcional, o registro de ato de aposentadoria ou pensão que contemple incorporação, decorrente de decisão administrativa ou judicial não transitada em julgado, de quintos ou décimos pelo exercício de função comissionada entre 8/4/1998 e 4/9/2001, em virtude de o art. 11, parágrafo único, da Lei 11.416/2006, com redação dada pela Lei 14.687/2023, vedar a absorção de vantagens pessoais nominalmente identificadas de caráter permanente, inclusive as derivadas de quintos ou décimos de função comissionada. A superveniência da nova lei gerou consequência semelhante à de uma decisão judicial transitada em julgado que garante a continuidade de pagamentos considerados ilegais pelo TCU, hipótese prevista no art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="353" ano="2023" >Resolução TCU 353/2023</ato_normativo_tcu>.
+Para servidores integrantes das carreiras do Poder Judiciário da União, considera-se ilegal e autoriza-se, em caráter excepcional, o registro de ato de aposentadoria ou pensão que contemple incorporação, decorrente de decisão administrativa ou judicial não transitada em julgado, de quintos ou décimos pelo exercício de função comissionada entre 8/4/1998 e 4/9/2001, em virtude de o art. 11, parágrafo único, da Lei 11.416/2006, com redação dada pela Lei 14.687/2023, vedar a absorção de vantagens pessoais nominalmente identificadas de caráter permanente, inclusive as derivadas de quintos ou décimos de função comissionada. A superveniência da nova lei gerou consequência semelhante à de uma decisão judicial transitada em julgado que garante a continuidade de pagamentos considerados ilegais pelo TCU, hipótese prevista no art. 7º, inciso II, da Resolução TCU 353/2023 .
 
 ## Boletim 518/2024
 
@@ -1174,7 +1180,7 @@ Temas: Prescrição e Prazos.
 
 (Administrativo, Relator Ministro Jhonatan de Jesus)
 
-SÚMULA TCU 290: É vedado o pagamento das vantagens oriundas do art. 193 da Lei 8.112/1990, inclusive o pagamento parcial da remuneração do cargo em comissão ('opção'), aos servidores que implementaram os requisitos de aposentadoria após 16/12/1998, data de publicação da EC 20/1998, que limitou o valor dos proventos à remuneração do cargo efetivo no qual se deu a aposentadoria. 
+SÚMULA TCU 290: É vedado o pagamento das vantagens oriundas do art. 193 da Lei 8.112/1990, inclusive o pagamento parcial da remuneração do cargo em comissão ('opção'), aos servidores que implementaram os requisitos de aposentadoria após 16/12/1998, data de publicação da EC 20/1998, que limitou o valor dos proventos à remuneração do cargo efetivo no qual se deu a aposentadoria.
 
 ### Acórdão 7640/2024 — Segunda Câmara
 
@@ -1187,8 +1193,6 @@ Temas: Processo, Recursos e Sanções.
 ## Boletim 517/2024
 
 ### Acórdão 2266/2024 — Plenário
-
-(None, Relator None)
 
 As parcelas de quintos ou décimos incorporadas por servidores do Poder Judiciário da União em razão de funções comissionadas exercidas entre 8/4/1998 e 4/9/2001, caso não amparadas por decisão judicial transitada em julgado, devem ser absorvidas pelo reajuste aplicado em 1º/2/2023, estabelecido no art. 1º, inciso I, da Lei 14.523/2023.
 
@@ -1216,7 +1220,7 @@ O ingresso no mercado de trabalho por beneficiário de pensão por invalidez imp
 
 (Acompanhamento, Relator Ministro Aroldo Cedraz)
 
-Sempre que pensão militar instituída antes ou depois da publicação da EC 103/2019 (13/11/2019) for percebida em conjunto com pensão por morte de cônjuge ou companheiro falecido a partir dessa data, além das restrições do art. 29, inciso II, da Lei 3.765/1960 (acumulável apenas com a pensão de outro regime, exceto para os casos de manutenção do benefício da dupla acumulação de pensão militar, ao amparo do art. 31 da mencionada lei, para o militar que manteve o benefício com a contribuição específica de 1,5% das parcelas constantes do art. 10 da MP 2.215-10/2001), é assegurada a percepção do valor integral do benefício mais vantajoso e de uma parte de cada um dos demais benefícios, apurada cumulativamente em cada um destes, de acordo com as faixas previstas no art. 24, § 2º, da EC 103/2019 (art. 24, §§ 1º e 4º, da EC 103/2019 e art. 165, §§ 6º, inciso I, e 7º, da <ato_normativo_tcu tipo="Portaria" numero="1.467" ano="2022" >Portaria MTP 1.467/2022</ato_normativo_tcu>).
+Sempre que pensão militar instituída antes ou depois da publicação da EC 103/2019 (13/11/2019) for percebida em conjunto com pensão por morte de cônjuge ou companheiro falecido a partir dessa data, além das restrições do art. 29, inciso II, da Lei 3.765/1960 (acumulável apenas com a pensão de outro regime, exceto para os casos de manutenção do benefício da dupla acumulação de pensão militar, ao amparo do art. 31 da mencionada lei, para o militar que manteve o benefício com a contribuição específica de 1,5% das parcelas constantes do art. 10 da MP 2.215-10/2001), é assegurada a percepção do valor integral do benefício mais vantajoso e de uma parte de cada um dos demais benefícios, apurada cumulativamente em cada um destes, de acordo com as faixas previstas no art. 24, § 2º, da EC 103/2019 (art. 24, §§ 1º e 4º, da EC 103/2019 e art. 165, §§ 6º, inciso I, e 7º, da Portaria MTP 1.467/2022 ).
 
 ### Acórdão 2003/2024 — Plenário
 
@@ -1272,7 +1276,7 @@ Temas: Contratos.
 
 (Pedido de Reexame, Relator Ministro Vital do Rêgo)
 
-No caso de redução no valor do benefício de pensão civil ou de aposentadoria pela aplicação da EC 70/2012, caberá atribuição de Vantagem Pessoal Nominalmente Identificada (VPNI), sujeita apenas aos reajustes gerais dos servidores públicos federais, a ser paulatinamente absorvida sempre que houver reorganização ou reestruturação dos cargos e das carreiras, ou das remunerações previstas em lei, até sua completa extinção. 
+No caso de redução no valor do benefício de pensão civil ou de aposentadoria pela aplicação da EC 70/2012, caberá atribuição de Vantagem Pessoal Nominalmente Identificada (VPNI), sujeita apenas aos reajustes gerais dos servidores públicos federais, a ser paulatinamente absorvida sempre que houver reorganização ou reestruturação dos cargos e das carreiras, ou das remunerações previstas em lei, até sua completa extinção.
 
 ## Boletim 510/2024
 
@@ -1340,7 +1344,7 @@ O valor insignificante de parcela irregular, garantida por decisão judicial sem
 
 (Pedido de Reexame, Relator Ministro Jorge Oliveira)
 
-Desconstituída decisão judicial que assegurava a servidor ou pensionista o pagamento de vantagem considerada irregular pelo TCU, e não havendo determinação em contrário na deliberação definitiva do Poder Judiciário, cabe à Administração promover a restituição dos valores pagos em cumprimento à decisão rescindida, mediante instauração de processo administrativo por parte do órgão jurisdicionado para apuração dos valores devidos (art. 46, § 3º, da Lei 8.112/1990), no qual se assegure ao interessado o direito ao contraditório e à ampla defesa. 
+Desconstituída decisão judicial que assegurava a servidor ou pensionista o pagamento de vantagem considerada irregular pelo TCU, e não havendo determinação em contrário na deliberação definitiva do Poder Judiciário, cabe à Administração promover a restituição dos valores pagos em cumprimento à decisão rescindida, mediante instauração de processo administrativo por parte do órgão jurisdicionado para apuração dos valores devidos (art. 46, § 3º, da Lei 8.112/1990), no qual se assegure ao interessado o direito ao contraditório e à ampla defesa.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -1412,7 +1416,7 @@ Temas: Contratos.
 
 (Tomada de Contas Especial, Relator Ministro Augusto Nardes)
 
-Não é cabível a instauração de tomada de contas especial com vistas à devolução de valores recebidos por servidor ou pensionista mediante antecipação de tutela posteriormente revogada, por não se tratar de desfalque ou desvio de recursos, tampouco prática de ato ilegal, ilegítimo ou antieconômico por parte do beneficiado, que recebeu as quantias por determinação de legítima decisão judicial. Compete à AGU adotar as medidas cabíveis no sentido de obter a devolução, para a União, dos valores recebidos por força da decisão revogada, e ao Poder Judiciário decidir sobre o ressarcimento (art. 302, inciso I e parágrafo único, do CPC). 
+Não é cabível a instauração de tomada de contas especial com vistas à devolução de valores recebidos por servidor ou pensionista mediante antecipação de tutela posteriormente revogada, por não se tratar de desfalque ou desvio de recursos, tampouco prática de ato ilegal, ilegítimo ou antieconômico por parte do beneficiado, que recebeu as quantias por determinação de legítima decisão judicial. Compete à AGU adotar as medidas cabíveis no sentido de obter a devolução, para a União, dos valores recebidos por força da decisão revogada, e ao Poder Judiciário decidir sobre o ressarcimento (art. 302, inciso I e parágrafo único, do CPC).
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -1422,7 +1426,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Consulta, Relator Ministro Vital do Rêgo)
 
-Em termos orçamentários, contábeis e fiscais na esfera da União, despesas como "licença-prêmio convertida em pecúnia", "férias não gozadas", "abono constitucional de férias", "abono pecuniário de férias" e "abono permanência" devem ser computadas no total das despesas com pessoal para todos os fins da LC 101/2000, por não terem o objetivo de promover a recomposição patrimonial do servidor em face de eventuais gastos assumidos ou realizados por ele no desempenho de suas atribuições funcionais. As despesas de natureza indenizatória que não possuam a natureza típica de recomposição patrimonial devem ser computadas no total das despesas com pessoal para todos os fins da LC 101/2000. 
+Em termos orçamentários, contábeis e fiscais na esfera da União, despesas como "licença-prêmio convertida em pecúnia", "férias não gozadas", "abono constitucional de férias", "abono pecuniário de férias" e "abono permanência" devem ser computadas no total das despesas com pessoal para todos os fins da LC 101/2000, por não terem o objetivo de promover a recomposição patrimonial do servidor em face de eventuais gastos assumidos ou realizados por ele no desempenho de suas atribuições funcionais. As despesas de natureza indenizatória que não possuam a natureza típica de recomposição patrimonial devem ser computadas no total das despesas com pessoal para todos os fins da LC 101/2000.
 
 ## Boletim 490/2024
 
@@ -1452,13 +1456,13 @@ Não configura má-fé pedido de concessão de pensão fundado em documentos id�
 
 (Aposentadoria, Relator Ministro Jhonatan de Jesus)
 
-É legal o cômputo do tempo residual de exercício de funções comissionadas existente em 10/11/1997, não empregado para a concessão de quintos, para incorporação de parcela de décimo, com termo final na data em que o servidor completar o interstício de doze meses (art. 5º da Lei 9.624/1998), mesmo que isso ocorra após a edição da MP 2.225-45/2001. O entendimento firmado pelo STF no RE 638.115 (Tema 395 da Repercussão Geral) abrange, tão somente, a incorporação de quintos decorrentes do exercício de funções comissionadas ou gratificadas, nada dispondo sobre o termo final para incorporação do décimo residual. 
+É legal o cômputo do tempo residual de exercício de funções comissionadas existente em 10/11/1997, não empregado para a concessão de quintos, para incorporação de parcela de décimo, com termo final na data em que o servidor completar o interstício de doze meses (art. 5º da Lei 9.624/1998), mesmo que isso ocorra após a edição da MP 2.225-45/2001. O entendimento firmado pelo STF no RE 638.115 (Tema 395 da Repercussão Geral) abrange, tão somente, a incorporação de quintos decorrentes do exercício de funções comissionadas ou gratificadas, nada dispondo sobre o termo final para incorporação do décimo residual.
 
 ### Acórdão 2399/2024 — Primeira Câmara
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-O termo inicial para a contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU, no caso de percepção de remuneração sem a respectiva contraprestação laboral, é a data do último pagamento efetuado, por se tratar de irregularidade permanente ou continuada (art. 4º, inciso V, da <ato_normativo_tcu tipo="Resolução" numero="344" ano="2022" >Resolução TCU 344/2022</ato_normativo_tcu>).
+O termo inicial para a contagem do prazo de prescrição das pretensões punitiva e ressarcitória do TCU, no caso de percepção de remuneração sem a respectiva contraprestação laboral, é a data do último pagamento efetuado, por se tratar de irregularidade permanente ou continuada (art. 4º, inciso V, da Resolução TCU 344/2022 ).
 
 Temas: Prescrição e Prazos.
 
@@ -1482,13 +1486,13 @@ A posterior alteração da função exercida pelo servidor não implica a modifi
 
 (Aposentadoria, Relator Ministro Aroldo Cedraz)
 
-É irregular a incidência dos reajustes autorizados pelas Leis 12.779/2012 e 13.302/2016 sobre as parcelas de VPNI de quintos e décimos incorporados, pois essas normas não se caracterizam como leis de revisão geral da remuneração dos servidores públicos federais (art. 15, § 1º, da Lei 9.527/1997). Contudo, em respeito à segurança jurídica, admite-se o destaque, na mencionada VPNI, dos valores correspondentes aos reajustes decorrentes das Leis 12.779/2012 e 13.302/2016, ficando tais parcelas sujeitas à absorção por reajustes remuneratórios posteriores a 23/10/2020, data de publicação do <acordao_decisao_tcu colegiado="Primeira Câmara" numero="11833" ano="2020" >Acórdão 11.833/2020-1ª Câmara</acordao_decisao_tcu>.
+É irregular a incidência dos reajustes autorizados pelas Leis 12.779/2012 e 13.302/2016 sobre as parcelas de VPNI de quintos e décimos incorporados, pois essas normas não se caracterizam como leis de revisão geral da remuneração dos servidores públicos federais (art. 15, § 1º, da Lei 9.527/1997). Contudo, em respeito à segurança jurídica, admite-se o destaque, na mencionada VPNI, dos valores correspondentes aos reajustes decorrentes das Leis 12.779/2012 e 13.302/2016, ficando tais parcelas sujeitas à absorção por reajustes remuneratórios posteriores a 23/10/2020, data de publicação do Acórdão 11.833/2020-1ª Câmara .
 
 ### Acórdão 471/2024 — Plenário
 
 (Pedido de Reexame, Relator Ministro Walton Alencar Rodrigues)
 
-É ilegal o pagamento da Gratificação de Atividade Judiciária (GAJ) e do Adicional por Tempo de Serviço (ATS) aos notários e oficiais de registro de serventias extrajudiciais do Distrito Federal, que devem perceber exclusivamente a remuneração do cargo em comissão (art. 8º, § 2º, da Lei 10.475/2002; art. 13, § 2º, da Lei 11.416/2006; e art. 67 da Lei 8.112/1990). 
+É ilegal o pagamento da Gratificação de Atividade Judiciária (GAJ) e do Adicional por Tempo de Serviço (ATS) aos notários e oficiais de registro de serventias extrajudiciais do Distrito Federal, que devem perceber exclusivamente a remuneração do cargo em comissão (art. 8º, § 2º, da Lei 10.475/2002; art. 13, § 2º, da Lei 11.416/2006; e art. 67 da Lei 8.112/1990).
 
 ## Boletim 484/2024
 
@@ -1496,7 +1500,7 @@ A posterior alteração da função exercida pelo servidor não implica a modifi
 
 (Auditoria, Relator Ministro Antonio Anastasia)
 
-A inabilitação para o exercício de cargo em comissão ou função de confiança é reservada para condutas cuja gravidade é considerada extrema, como as que envolvam fraude à licitação, atos dolosos ou de corrupção que causem prejuízo ao erário ou infringência aos princípios constitucionais, ou atos culposos de consequências extremamente gravosas. 
+A inabilitação para o exercício de cargo em comissão ou função de confiança é reservada para condutas cuja gravidade é considerada extrema, como as que envolvam fraude à licitação, atos dolosos ou de corrupção que causem prejuízo ao erário ou infringência aos princípios constitucionais, ou atos culposos de consequências extremamente gravosas.
 
 Temas: Licitações.
 
@@ -1518,7 +1522,7 @@ Temas: Licitações.
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Augusto Sherman)
 
-O saque de proventos depositados em conta bancária de beneficiário falecido constitui conduta de alta gravidade, praticada mediante dolo do responsável de desviar as verbas em benefício próprio, locupletando-se à custa do erário, o que justifica a sua inabilitação para o exercício de cargo em comissão ou função de confiança na Administração Pública Federal (art. 60 da Lei 8.443/1992). 
+O saque de proventos depositados em conta bancária de beneficiário falecido constitui conduta de alta gravidade, praticada mediante dolo do responsável de desviar as verbas em benefício próprio, locupletando-se à custa do erário, o que justifica a sua inabilitação para o exercício de cargo em comissão ou função de confiança na Administração Pública Federal (art. 60 da Lei 8.443/1992).
 
 ## Boletim 482/2024
 
@@ -1574,7 +1578,7 @@ Eventual irregularidade em ato de aposentadoria registrado pelo TCU pode ser nov
 
 (Aposentadoria, Relator Ministro Augusto Nardes)
 
-É ilegal a contagem em dobro, para fins de aposentadoria, dos períodos aquisitivos residuais de licença-prêmio por assiduidade (fração LPA), resguardado o direito ao cômputo desse tempo de serviço residual para efeitos de concessão da licença capacitação (art. 7º da Lei 9.527/1997). 
+É ilegal a contagem em dobro, para fins de aposentadoria, dos períodos aquisitivos residuais de licença-prêmio por assiduidade (fração LPA), resguardado o direito ao cômputo desse tempo de serviço residual para efeitos de concessão da licença capacitação (art. 7º da Lei 9.527/1997).
 
 ## Boletim 479/2024
 
@@ -1582,13 +1586,13 @@ Eventual irregularidade em ato de aposentadoria registrado pelo TCU pode ser nov
 
 (Pedido de Reexame, Relator Ministro Benjamin Zymler)
 
-A pensão especial de que trata o art. 30 da Lei 4.242/1963, concedida a ex-combatente incapacitado ou a seus dependentes, ante sua natureza assistencial, não é acumulável com benefícios previdenciários ou com qualquer outra importância percebida dos cofres públicos e requer do beneficiário a condição de ser incapaz de prover os próprios meios de subsistência. 
+A pensão especial de que trata o art. 30 da Lei 4.242/1963, concedida a ex-combatente incapacitado ou a seus dependentes, ante sua natureza assistencial, não é acumulável com benefícios previdenciários ou com qualquer outra importância percebida dos cofres públicos e requer do beneficiário a condição de ser incapaz de prover os próprios meios de subsistência.
 
 ### Acórdão 46/2024 — Segunda Câmara
 
 (Pensão Civil, Relator Ministro Aroldo Cedraz)
 
-O valor insignificante de parcela incluída irregularmente em ato de concessão de aposentadoria ou pensão pode ensejar em caráter excepcional a apreciação pela legalidade do ato, com o devido registro, em observância aos princípios da razoabilidade, da eficiência e da economicidade, desde que adotada medida para a regularização financeira da falha. 
+O valor insignificante de parcela incluída irregularmente em ato de concessão de aposentadoria ou pensão pode ensejar em caráter excepcional a apreciação pela legalidade do ato, com o devido registro, em observância aos princípios da razoabilidade, da eficiência e da economicidade, desde que adotada medida para a regularização financeira da falha.
 
 ## Boletim 476/2024
 
@@ -1608,13 +1612,13 @@ O ônus da prova para imputar eventual percepção indevida de remuneração ou 
 
 (Monitoramento, Relator Ministro Benjamin Zymler)
 
-O tempo de aluno-aprendiz sem vínculo empregatício com as instituições de ensino públicas somente pode ser considerado, para fins de aposentadoria estatutária, se exercido até 26/2/1967, véspera da publicação do Decreto-Lei 200/1967, e apenas para servidores que tenham sido regidos pela Lei 1.711/1952; entendimento aplicável às aposentadorias concedidas a partir da publicação do <acordao_decisao_tcu colegiado="Plenário" numero="2477" ano="2023" >Acórdão 2.477/2023 Plenário</acordao_decisao_tcu>, sem prejuízo das diretrizes estabelecidas no <acordao_decisao_tcu colegiado="Plenário" numero="2024" ano="2005" >Acórdão 2.024/2005 Plenário</acordao_decisao_tcu>, aplicáveis a todos os atos de aposentadoria emitidos e não apreciados até então. Independentemente da data da aposentação, é indispensável a comprovação do efetivo labor na execução de encomendas para demonstrar a condição de aluno-aprendiz.
+O tempo de aluno-aprendiz sem vínculo empregatício com as instituições de ensino públicas somente pode ser considerado, para fins de aposentadoria estatutária, se exercido até 26/2/1967, véspera da publicação do Decreto-Lei 200/1967, e apenas para servidores que tenham sido regidos pela Lei 1.711/1952; entendimento aplicável às aposentadorias concedidas a partir da publicação do Acórdão 2.477/2023 Plenário , sem prejuízo das diretrizes estabelecidas no Acórdão 2.024/2005 Plenário , aplicáveis a todos os atos de aposentadoria emitidos e não apreciados até então. Independentemente da data da aposentação, é indispensável a comprovação do efetivo labor na execução de encomendas para demonstrar a condição de aluno-aprendiz.
 
 ### Acórdão 2477/2023 — Plenário
 
 (Monitoramento, Relator Ministro Benjamin Zymler)
 
-A averbação de tempo de aluno-aprendiz com vínculo de emprego com a Administração Pública requer comprovação mediante apresentação da Carteira de Trabalho e Previdência Social (CTPS) devidamente assinada pela instituição de ensino pública e somente é aceitável se decorrente de serviço prestado até a promulgação da Constituição Federal, que estendeu a todos os cargos e empregos públicos a exigência de prévia aprovação em concurso público; entendimento aplicável às aposentadorias concedidas a partir da publicação do <acordao_decisao_tcu colegiado="Plenário" numero="2477" ano="2023" >Acórdão 2.477/2023 Plenário</acordao_decisao_tcu>, sem prejuízo das diretrizes estabelecidas no <acordao_decisao_tcu colegiado="Plenário" numero="2024" ano="2005" >Acórdão 2.024/2005 Plenário</acordao_decisao_tcu>, aplicáveis a todos os atos de aposentadoria emitidos e não apreciados até então.
+A averbação de tempo de aluno-aprendiz com vínculo de emprego com a Administração Pública requer comprovação mediante apresentação da Carteira de Trabalho e Previdência Social (CTPS) devidamente assinada pela instituição de ensino pública e somente é aceitável se decorrente de serviço prestado até a promulgação da Constituição Federal, que estendeu a todos os cargos e empregos públicos a exigência de prévia aprovação em concurso público; entendimento aplicável às aposentadorias concedidas a partir da publicação do Acórdão 2.477/2023 Plenário , sem prejuízo das diretrizes estabelecidas no Acórdão 2.024/2005 Plenário , aplicáveis a todos os atos de aposentadoria emitidos e não apreciados até então.
 
 ## Boletim 475/2023
 
@@ -1642,7 +1646,7 @@ A pensão especial devida aos ex-combatentes da Segunda Guerra Mundial e a seus 
 
 (Pedido de Reexame, Relator Ministro Benjamin Zymler)
 
-É ilegal a inclusão nos proventos de servidor público estatutário de vantagem decorrente de decisão judicial proferida pela Justiça do Trabalho no âmbito do regime celetista, por se tratar de vantagem incompatível com o regime jurídico dos servidores públicos da União, das autarquias e das fundações instituído por força da Lei 8.112/1990 (Súmula TCU 241). Os efeitos da coisa julgada estão adstritos à relação jurídica vigente à época em que proferida a decisão judicial, não estendendo os seus efeitos à nova relação jurídica instituída. 
+É ilegal a inclusão nos proventos de servidor público estatutário de vantagem decorrente de decisão judicial proferida pela Justiça do Trabalho no âmbito do regime celetista, por se tratar de vantagem incompatível com o regime jurídico dos servidores públicos da União, das autarquias e das fundações instituído por força da Lei 8.112/1990 (Súmula TCU 241). Os efeitos da coisa julgada estão adstritos à relação jurídica vigente à época em que proferida a decisão judicial, não estendendo os seus efeitos à nova relação jurídica instituída.
 
 ### Acórdão 10741/2023 — Segunda Câmara
 
@@ -1662,13 +1666,13 @@ A exoneração a pedido do servidor é ato voluntário que acarreta a extinção
 
 (Consulta, Relator Ministro-Substituto Augusto Sherman)
 
-A contagem em dobro, para fins de aposentadoria em cargo federal, de licença-prêmio não usufruída e adquirida antes de 15/10/1996 em órgãos e entidades da administração direta, autárquica e fundacional de outros entes da Federação, tendo em vista o disposto nos arts. 117 da Lei 1.711/1952, 1º da Lei 6.936/1981 e 7º da Lei 9.527/1997, bem como no <acordao_decisao_tcu colegiado="Plenário" numero="44" ano="2006" >Acórdão 44/2006-Plenário</acordao_decisao_tcu>, somente é possível se a aquisição tiver ocorrido na vigência da Lei 1.711/1952 e desde que: i) o servidor tenha ingressado no serviço público federal anteriormente à vigência da Lei 8.112/1990; e ii) o tempo regulado na legislação local tenha correspondência em normas que regulem a contagem do tempo de serviço público federal.
+A contagem em dobro, para fins de aposentadoria em cargo federal, de licença-prêmio não usufruída e adquirida antes de 15/10/1996 em órgãos e entidades da administração direta, autárquica e fundacional de outros entes da Federação, tendo em vista o disposto nos arts. 117 da Lei 1.711/1952, 1º da Lei 6.936/1981 e 7º da Lei 9.527/1997, bem como no Acórdão 44/2006-Plenário , somente é possível se a aquisição tiver ocorrido na vigência da Lei 1.711/1952 e desde que: i) o servidor tenha ingressado no serviço público federal anteriormente à vigência da Lei 8.112/1990; e ii) o tempo regulado na legislação local tenha correspondência em normas que regulem a contagem do tempo de serviço público federal.
 
 ### Acórdão 2280/2023 — Plenário
 
 (Consulta, Relator Ministro-Substituto Augusto Sherman)
 
-A contagem em dobro, para fins de aposentadoria em cargo federal, de licença-prêmio não usufruída e adquirida antes de 15/10/1996, no caso dos servidores da Polícia Civil do Distrito Federal, somente é possível se a aquisição tiver ocorrido na vigência da Lei 1.711/1952 e o ingresso no serviço público federal for anterior à vigência da Lei 8.112/1990, tendo em vista o disposto nos arts. 117 da Lei 1.711/1952, 1º da Lei 6.936/1981, 7º da Lei 9.527/1997 e 62 da Lei 4.878/1965, bem como no <acordao_decisao_tcu colegiado="Plenário" numero="44" ano="2006" >Acórdão 44/2006-Plenário</acordao_decisao_tcu>.
+A contagem em dobro, para fins de aposentadoria em cargo federal, de licença-prêmio não usufruída e adquirida antes de 15/10/1996, no caso dos servidores da Polícia Civil do Distrito Federal, somente é possível se a aquisição tiver ocorrido na vigência da Lei 1.711/1952 e o ingresso no serviço público federal for anterior à vigência da Lei 8.112/1990, tendo em vista o disposto nos arts. 117 da Lei 1.711/1952, 1º da Lei 6.936/1981, 7º da Lei 9.527/1997 e 62 da Lei 4.878/1965, bem como no Acórdão 44/2006-Plenário .
 
 ## Boletim 472/2023
 
@@ -1676,7 +1680,7 @@ A contagem em dobro, para fins de aposentadoria em cargo federal, de licença-pr
 
 (Pedido de Reexame, Relator Ministro Jorge Oliveira)
 
-Os efeitos de decisão judicial sobre atos sujeitos a registro em caso de ingresso de associação como litisconsorte ativo em mandado de segurança individual somente alcançam os referentes a servidores que já se encontravam filiados à época do protocolo da ação e que, expressamente, autorizaram a entidade a representá-los na demanda. 
+Os efeitos de decisão judicial sobre atos sujeitos a registro em caso de ingresso de associação como litisconsorte ativo em mandado de segurança individual somente alcançam os referentes a servidores que já se encontravam filiados à época do protocolo da ação e que, expressamente, autorizaram a entidade a representá-los na demanda.
 
 ## Boletim 470/2023
 
@@ -1718,7 +1722,7 @@ Não incide a decadência administrativa de que cuida o art. 54 da Lei 9.784/199
 
 (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
 
-No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração. 
+No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração.
 
 Temas: Contratos, Orçamento, Finanças e Repasses, Obras e Engenharia, Processo, Recursos e Sanções.
 
@@ -1728,7 +1732,7 @@ Temas: Contratos, Orçamento, Finanças e Repasses, Obras e Engenharia, Processo
 
 (Pedido de Reexame, Relator Ministro Jorge Oliveira)
 
-O direito à reversão da pensão especial de ex-combatente (art. 30 da Lei 4.242/1963) é regido pela lei vigente à época do falecimento do instituidor, ainda que a reversão tenha ocorrido na vigência de outras normas. 
+O direito à reversão da pensão especial de ex-combatente (art. 30 da Lei 4.242/1963) é regido pela lei vigente à época do falecimento do instituidor, ainda que a reversão tenha ocorrido na vigência de outras normas.
 
 ### Acórdão 10705/2023 — Primeira Câmara
 
@@ -1748,7 +1752,7 @@ As decisões judiciais acerca da incorporação de parcela incidente sobre venci
 
 (Admissão, Relator Ministro Benjamin Zymler)
 
-Considera-se ilegal ato de admissão efetuado posteriormente ao prazo de validade do concurso público estabelecido no edital, ainda que em obediência a decisão judicial, cabendo ao TCU: i) negar o respectivo registro, assegurando-se, contudo, a produção dos efeitos da admissão enquanto subsistir a sentença favorável ao interessado; ou ii) conceder o registro, caso a decisão judicial esteja protegida pelo trânsito em julgado (art. 7º, inciso II, da <ato_normativo_tcu tipo="Resolução" numero="353" ano="2023" >Resolução TCU 353/2023</ato_normativo_tcu>). 
+Considera-se ilegal ato de admissão efetuado posteriormente ao prazo de validade do concurso público estabelecido no edital, ainda que em obediência a decisão judicial, cabendo ao TCU: i) negar o respectivo registro, assegurando-se, contudo, a produção dos efeitos da admissão enquanto subsistir a sentença favorável ao interessado; ou ii) conceder o registro, caso a decisão judicial esteja protegida pelo trânsito em julgado (art. 7º, inciso II, da Resolução TCU 353/2023 ).
 
 Temas: Licitações.
 
@@ -1756,7 +1760,7 @@ Temas: Licitações.
 
 (Aposentadoria, Relator Ministro Antonio Anastasia)
 
-É irregular a incidência do reajuste autorizado pela Lei 12.774/2012 sobre as parcelas de VPNI de quintos e décimos incorporados, pois essa norma é aplicável apenas a servidores do Poder Judiciário e as mencionadas parcelas somente podem receber atualização de valores em decorrência de lei que contemple revisão geral da remuneração dos servidores públicos federais (art. 62-A, parágrafo único, da Lei 8.112/1990). 
+É irregular a incidência do reajuste autorizado pela Lei 12.774/2012 sobre as parcelas de VPNI de quintos e décimos incorporados, pois essa norma é aplicável apenas a servidores do Poder Judiciário e as mencionadas parcelas somente podem receber atualização de valores em decorrência de lei que contemple revisão geral da remuneração dos servidores públicos federais (art. 62-A, parágrafo único, da Lei 8.112/1990).
 
 ## Boletim 463/2023
 
@@ -1770,7 +1774,7 @@ O servidor em licença para tratar de interesses particulares não pode ocupar c
 
 (Consulta, Relator Ministro Jhonatan de Jesus)
 
-Cabe à Administração Pública, no exercício do seu poder discricionário, eleger o meio pelo qual proporcionará assistência à saúde do servidor público, ativo ou inativo, e de sua família, considerando os limites estipulados no art. 230 da Lei 8.112/1990 e os critérios de oportunidade e conveniência. Compete aos órgãos e às entidades da Administração Pública a regulamentação da prestação de assistência suplementar de saúde dos servidores a eles vinculados, inclusive, se for o caso, da prestação de auxílio-saúde (a exemplo das condições, dos requisitos e das questões operacionais), desde que respeitados os limites legais, em razão do poder regulamentar conferido no art. 230, caput in fine, da Lei 8.112/1990. O auxílio-saúde se destina a reembolso parcial das despesas de beneficiários com planos ou seguros privados de assistência à saúde, estando o ressarcimento limitado ao total dessas despesas, consoante o disposto no art. 230, caput e § 5º, da Lei 8.112/1990. 
+Cabe à Administração Pública, no exercício do seu poder discricionário, eleger o meio pelo qual proporcionará assistência à saúde do servidor público, ativo ou inativo, e de sua família, considerando os limites estipulados no art. 230 da Lei 8.112/1990 e os critérios de oportunidade e conveniência. Compete aos órgãos e às entidades da Administração Pública a regulamentação da prestação de assistência suplementar de saúde dos servidores a eles vinculados, inclusive, se for o caso, da prestação de auxílio-saúde (a exemplo das condições, dos requisitos e das questões operacionais), desde que respeitados os limites legais, em razão do poder regulamentar conferido no art. 230, caput in fine, da Lei 8.112/1990. O auxílio-saúde se destina a reembolso parcial das despesas de beneficiários com planos ou seguros privados de assistência à saúde, estando o ressarcimento limitado ao total dessas despesas, consoante o disposto no art. 230, caput e § 5º, da Lei 8.112/1990.
 
 Temas: Tomada de Contas e Responsabilidade, Saúde.
 
@@ -1818,7 +1822,7 @@ A divulgação de peças publicitárias, ainda que em redes ou mídias sociais e
 
 (Consulta, Relator Ministro Antonio Anastasia)
 
-O servidor em atividade que tenha cumprido os requisitos para a aposentadoria especial, inclusive a decorrente de efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, tem direito ao abono de permanência enquanto permanecer no cargo, independentemente de a aquisição do direito haver ocorrido antes ou depois da promulgação da EC 103/2019. 
+O servidor em atividade que tenha cumprido os requisitos para a aposentadoria especial, inclusive a decorrente de efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, tem direito ao abono de permanência enquanto permanecer no cargo, independentemente de a aquisição do direito haver ocorrido antes ou depois da promulgação da EC 103/2019.
 
 Temas: Saúde.
 
@@ -1826,7 +1830,7 @@ Temas: Saúde.
 
 (Consulta, Relator Ministro Antonio Anastasia)
 
-O recebimento do abono de permanência pelo servidor que cumpriu todos os requisitos para obtenção da aposentadoria voluntária em qualquer regra, incluindo a modalidade especial decorrente de efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, não constitui impedimento à futura concessão de aposentadoria sob outro fundamento que o segurado entender mais vantajoso, desde que cumpridos os requisitos necessários à concessão, o que abrange as hipóteses do art. 4º, § 6º, inciso I, c/c § 7º, inciso I; e do art. 20, § 2º, inciso I, c/c § 3º, inciso I, da EC 103/2019 (integralidade e paridade de proventos). 
+O recebimento do abono de permanência pelo servidor que cumpriu todos os requisitos para obtenção da aposentadoria voluntária em qualquer regra, incluindo a modalidade especial decorrente de efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, não constitui impedimento à futura concessão de aposentadoria sob outro fundamento que o segurado entender mais vantajoso, desde que cumpridos os requisitos necessários à concessão, o que abrange as hipóteses do art. 4º, § 6º, inciso I, c/c § 7º, inciso I; e do art. 20, § 2º, inciso I, c/c § 3º, inciso I, da EC 103/2019 (integralidade e paridade de proventos).
 
 Temas: Saúde.
 
@@ -1850,9 +1854,7 @@ A hora extra judicial é vantagem própria do regime celetista e, por isso, inco
 
 ### Acórdão 1479/2023 — Plenário
 
-(None, Relator None)
-
-O ressarcimento de valores ao Fundo Constitucional do Distrito Federal (FCDF), em face de cessões de servidores remunerados com recursos do fundo, abrange os policiais civis, os policiais militares e os bombeiros militares distritais, e deve atender às seguintes regras: i) não é exigível para as cessões feitas a órgãos da União ou por ela custeados; ii) é exigível, desde a publicação do <acordao_decisao_tcu colegiado="Plenário" numero="1774" ano="2017" >Acórdão 1774/2017-Plenário</acordao_decisao_tcu> até a véspera da publicação da Lei 13.690/2018, nas cessões de servidores da PCDF, PMDF e CBMDF para a Governadoria e a Vice-Governadoria do Distrito Federal, ou à Secretaria de Estado da Segurança Pública e da Paz Social do Distrito Federal; iii) é exigível, para as cessões aos demais entes públicos, distritais, estaduais ou municipais, desde a publicação do <acordao_decisao_tcu colegiado="Plenário" numero="1774" ano="2017" >Acórdão 1774/2017-Plenário</acordao_decisao_tcu> até o término da cessão, observando-se que, nos termos da Lei 13.690/2018, não é autorizada a cessão de policiais civis, militares e bombeiros militares do Distrito Federal a entes estaduais nem municipais.
+O ressarcimento de valores ao Fundo Constitucional do Distrito Federal (FCDF), em face de cessões de servidores remunerados com recursos do fundo, abrange os policiais civis, os policiais militares e os bombeiros militares distritais, e deve atender às seguintes regras: i) não é exigível para as cessões feitas a órgãos da União ou por ela custeados; ii) é exigível, desde a publicação do Acórdão 1774/2017-Plenário até a véspera da publicação da Lei 13.690/2018, nas cessões de servidores da PCDF, PMDF e CBMDF para a Governadoria e a Vice-Governadoria do Distrito Federal, ou à Secretaria de Estado da Segurança Pública e da Paz Social do Distrito Federal; iii) é exigível, para as cessões aos demais entes públicos, distritais, estaduais ou municipais, desde a publicação do Acórdão 1774/2017-Plenário até o término da cessão, observando-se que, nos termos da Lei 13.690/2018, não é autorizada a cessão de policiais civis, militares e bombeiros militares do Distrito Federal a entes estaduais nem municipais.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -1876,7 +1878,7 @@ Os ocupantes do cargo de juiz classista que se aposentaram ou cumpriram os requi
 
 (Aposentadoria, Relator Ministro Aroldo Cedraz)
 
-É ilegal a contagem, para fins de aposentadoria, de tempo de afastamento do servidor para exercício de mandato eletivo quando não há recolhimento de contribuição previdenciária (art. 94, § 1º, da Lei 8.112/1990). 
+É ilegal a contagem, para fins de aposentadoria, de tempo de afastamento do servidor para exercício de mandato eletivo quando não há recolhimento de contribuição previdenciária (art. 94, § 1º, da Lei 8.112/1990).
 
 ### Acórdão 5235/2023 — Segunda Câmara
 
@@ -1908,13 +1910,13 @@ Temas: Licitações, Controle, Auditoria e Fiscalização.
 
 (Administrativo, Relator Ministro Augusto Nardes)
 
-A hipótese excepcional de remoção prevista no art. 36, parágrafo único, inciso III, alínea a, da Lei 8.112/1990 - remoção a pedido, independentemente do interesse da Administração, para acompanhar cônjuge ou companheiro, também servidor público, que foi deslocado no interesse da Administração - só se encontra legalmente justificada quando o cônjuge ou companheiro tiver sido removido na hipótese do inciso I do mesmo dispositivo, ou seja, de ofício, para atender ao interesse da Administração e independentemente de sua vontade. 
+A hipótese excepcional de remoção prevista no art. 36, parágrafo único, inciso III, alínea a, da Lei 8.112/1990 - remoção a pedido, independentemente do interesse da Administração, para acompanhar cônjuge ou companheiro, também servidor público, que foi deslocado no interesse da Administração - só se encontra legalmente justificada quando o cônjuge ou companheiro tiver sido removido na hipótese do inciso I do mesmo dispositivo, ou seja, de ofício, para atender ao interesse da Administração e independentemente de sua vontade.
 
 ### Acórdão 4655/2023 — Primeira Câmara
 
 (Aposentadoria, Relator Ministro Jorge Oliveira)
 
-Para fins de contagem de tempo para aposentadoria no RPPS, o período de licença para tratar de interesse particular somente é computável caso sejam recolhidas as contribuições previdenciárias sobre a remuneração do servidor do mês de competência, como se na atividade estivesse (art. 183, § 3º, da Lei 8.112/1990). 
+Para fins de contagem de tempo para aposentadoria no RPPS, o período de licença para tratar de interesse particular somente é computável caso sejam recolhidas as contribuições previdenciárias sobre a remuneração do servidor do mês de competência, como se na atividade estivesse (art. 183, § 3º, da Lei 8.112/1990).
 
 ## Boletim 451/2023
 
@@ -1944,13 +1946,13 @@ Os servidores que tenham satisfeito os pressupostos temporais estabelecidos no a
 
 (Aposentadoria, Relator Ministro Walton Alencar Rodrigues)
 
-É irregular a incidência dos reajustes autorizados pelas Leis 12.779/2012 e 13.302/2016 sobre as parcelas de VPNI de quintos e décimos incorporados, pois essas normas não se caracterizam como leis de revisão geral da remuneração dos servidores públicos federais (art. 15, § 1º, da Lei 9.527/1997). Contudo, em respeito à segurança jurídica, admite-se o destaque, na mencionada VPNI, dos valores correspondentes aos reajustes decorrentes das Leis 12.779/2012 e 13.302/2016, ficando tais parcelas sujeitas à absorção por reajustes remuneratórios posteriores a 23/10/2020, data de publicação do <acordao_decisao_tcu colegiado="Primeira Câmara" numero="11833" ano="2020" >Acórdão 11.833/2020-1ª Câmara</acordao_decisao_tcu>. 
+É irregular a incidência dos reajustes autorizados pelas Leis 12.779/2012 e 13.302/2016 sobre as parcelas de VPNI de quintos e décimos incorporados, pois essas normas não se caracterizam como leis de revisão geral da remuneração dos servidores públicos federais (art. 15, § 1º, da Lei 9.527/1997). Contudo, em respeito à segurança jurídica, admite-se o destaque, na mencionada VPNI, dos valores correspondentes aos reajustes decorrentes das Leis 12.779/2012 e 13.302/2016, ficando tais parcelas sujeitas à absorção por reajustes remuneratórios posteriores a 23/10/2020, data de publicação do Acórdão 11.833/2020-1ª Câmara .
 
 ### Acórdão 4007/2023 — Primeira Câmara
 
 (Aposentadoria, Relator Ministro Jorge Oliveira)
 
-O valor insignificante de parcela incluída irregularmente em ato de concessão de aposentadoria ou pensão pode ensejar em caráter excepcional o julgamento pela legalidade do ato, com o devido registro, em observância aos princípios da razoabilidade, da eficiência e da economicidade, desde que adotada medida para a regularização financeira da falha. 
+O valor insignificante de parcela incluída irregularmente em ato de concessão de aposentadoria ou pensão pode ensejar em caráter excepcional o julgamento pela legalidade do ato, com o devido registro, em observância aos princípios da razoabilidade, da eficiência e da economicidade, desde que adotada medida para a regularização financeira da falha.
 
 ## Boletim 448/2023
 
@@ -1974,7 +1976,7 @@ Temas: Processo, Recursos e Sanções.
 
 (Aposentadoria, Relator Ministro Antonio Anastasia)
 
-O tempo de serviço público efetivo prestado à União, aos estados ou aos municípios, em cargo ou função civil ou militar, na vigência do Decreto 31.922/1952, ainda que tenha havido rompimento do vínculo jurídico do servidor com a Administração Pública, pode ser computado para fins de concessão de adicional de tempo de serviço, se o servidor ingressou no serviço público federal ainda na vigência da Lei 1.711/1952, sendo a este regime vinculado. 
+O tempo de serviço público efetivo prestado à União, aos estados ou aos municípios, em cargo ou função civil ou militar, na vigência do Decreto 31.922/1952, ainda que tenha havido rompimento do vínculo jurídico do servidor com a Administração Pública, pode ser computado para fins de concessão de adicional de tempo de serviço, se o servidor ingressou no serviço público federal ainda na vigência da Lei 1.711/1952, sendo a este regime vinculado.
 
 ### Acórdão 3482/2023 — Segunda Câmara
 
@@ -2016,7 +2018,7 @@ A pensão especial de que trata o art. 30 da Lei 4.242/1963, concedida a ex-comb
 
 (Aposentadoria, Relator Ministro Augusto Nardes)
 
-Os servidores que tenham satisfeito os pressupostos temporais estabelecidos no art. 193 da Lei 8.112/1990 até 18/1/1995 e os requisitos para aposentadoria até o advento da EC 20/1998 podem acrescer aos seus proventos de inatividade o pagamento parcial da remuneração do cargo em comissão ("opção"), de forma não cumulativa com a vantagem dos quintos/décimos/VPNI, em razão da vedação contida no art. 193, § 2º, da Lei 8.112/1990. A concessão de ambas as vantagens cumulativamente constitui bis in idem, por remunerar duplamente o servidor pelo exercício de função comissionada. 
+Os servidores que tenham satisfeito os pressupostos temporais estabelecidos no art. 193 da Lei 8.112/1990 até 18/1/1995 e os requisitos para aposentadoria até o advento da EC 20/1998 podem acrescer aos seus proventos de inatividade o pagamento parcial da remuneração do cargo em comissão ("opção"), de forma não cumulativa com a vantagem dos quintos/décimos/VPNI, em razão da vedação contida no art. 193, § 2º, da Lei 8.112/1990. A concessão de ambas as vantagens cumulativamente constitui bis in idem, por remunerar duplamente o servidor pelo exercício de função comissionada.
 
 ## Boletim 443/2023
 
@@ -2088,7 +2090,7 @@ A concessão do adicional de atividade penosa (arts. 61, inciso IV, 70 e 71 da L
 
 (Aposentadoria, Relator Ministro Walton Alencar Rodrigues)
 
-É legal a acumulação de proventos decorrentes de duas aposentadorias de professor em regime de dedicação exclusiva quando o exercício do segundo cargo tenha ocorrido após a aposentação no primeiro, uma vez que, nessa hipótese, resta observado o requisito da compatibilidade de horários (art. 37, inciso XVI, da Constituição Federal). 
+É legal a acumulação de proventos decorrentes de duas aposentadorias de professor em regime de dedicação exclusiva quando o exercício do segundo cargo tenha ocorrido após a aposentação no primeiro, uma vez que, nessa hipótese, resta observado o requisito da compatibilidade de horários (art. 37, inciso XVI, da Constituição Federal).
 
 ## Boletim 438/2023
 
@@ -2166,7 +2168,7 @@ O teto constitucional (art. 37, inciso XI, da Constituição Federal) incide sob
 
 (Aposentadoria, Relator Ministro Vital do Rêgo)
 
-Passados cinco anos, contados de forma ininterrupta, a partir da entrada de ato de concessão inicial de aposentadoria, reforma ou pensão no TCU, sem sua apreciação, o ato será considerado registrado tacitamente, abrindo-se, a partir daí, a possibilidade de revisão, nos termos do art. 54 da Lei 9.784/1999 (RE 636.553 - Tema 445 da Repercussão Geral) c/c art. 260, § 2º, do Regimento Interno do TCU. 
+Passados cinco anos, contados de forma ininterrupta, a partir da entrada de ato de concessão inicial de aposentadoria, reforma ou pensão no TCU, sem sua apreciação, o ato será considerado registrado tacitamente, abrindo-se, a partir daí, a possibilidade de revisão, nos termos do art. 54 da Lei 9.784/1999 (RE 636.553 - Tema 445 da Repercussão Geral) c/c art. 260, § 2º, do Regimento Interno do TCU.
 
 ## Boletim 433/2023
 
@@ -2188,7 +2190,7 @@ A empresa estatal com déficit significativo de empregados portadores de defici�
 
 (Aposentadoria, Relator Ministro Aroldo Cedraz)
 
-A percepção de parcela decorrente de decisão judicial referente aos 28,86% (diferença entre o reajuste de remuneração concedido aos servidores públicos federais e o concedido aos servidores militares por meio da Lei 8.622/1993) é ilegal, pois configura pagamento em duplicidade, uma vez que a diferença foi estendida aos servidores públicos civis pela MP 1.704/1998, reeditada pela MP 2.169-43/2001. 
+A percepção de parcela decorrente de decisão judicial referente aos 28,86% (diferença entre o reajuste de remuneração concedido aos servidores públicos federais e o concedido aos servidores militares por meio da Lei 8.622/1993) é ilegal, pois configura pagamento em duplicidade, uma vez que a diferença foi estendida aos servidores públicos civis pela MP 1.704/1998, reeditada pela MP 2.169-43/2001.
 
 ### Acórdão 21/2023 — Plenário
 
@@ -2226,7 +2228,7 @@ A existência de pais com algum tipo de renda não afasta, por si só, a presun�
 
 (Aposentadoria, Relator Ministro Antonio Anastasia)
 
-É irregular a incidência do reajuste autorizado pela Lei 13.323/2016 sobre as parcelas de VPNI de quintos e décimos incorporados, pois essa norma não se caracteriza como lei de revisão geral da remuneração dos servidores públicos federais (art. 15, § 1º, da Lei 9.527/1997). Contudo, em respeito à segurança jurídica, admite-se o destaque, na mencionada VPNI, do valor correspondente ao reajuste decorrente da Lei 13.323/2016, ficando tal parcela sujeita à absorção por reajustes remuneratórios posteriores a 23/10/2020, data de publicação do <acordao_decisao_tcu colegiado="Primeira Câmara" numero="11833" ano="2020" >Acórdão 11.833/2020-1ª Câmara</acordao_decisao_tcu>.
+É irregular a incidência do reajuste autorizado pela Lei 13.323/2016 sobre as parcelas de VPNI de quintos e décimos incorporados, pois essa norma não se caracteriza como lei de revisão geral da remuneração dos servidores públicos federais (art. 15, § 1º, da Lei 9.527/1997). Contudo, em respeito à segurança jurídica, admite-se o destaque, na mencionada VPNI, do valor correspondente ao reajuste decorrente da Lei 13.323/2016, ficando tal parcela sujeita à absorção por reajustes remuneratórios posteriores a 23/10/2020, data de publicação do Acórdão 11.833/2020-1ª Câmara .
 
 ## Boletim 429/2022
 
@@ -2234,7 +2236,7 @@ A existência de pais com algum tipo de renda não afasta, por si só, a presun�
 
 (Representação, Relator Ministro Benjamin Zymler)
 
-O servidor que optou pela limitação do benefício previdenciário do RPPS no valor equivalente ao teto do RGPS, nos termos do art. 40, § 16, da Constituição Federal (CF): i) não deve sofrer a tributação da contribuição social sobre o pagamento do benefício especial instituído por meio da Lei 12.618/2012; ii) vindo a falecer em atividade ou na inatividade, terá como base de cálculo da pensão civil a mesma base de cálculo prevista constitucionalmente para todos os servidores vinculados ao RPPS, sendo limitada, para fins de pagamento, no valor máximo dos benefícios do RGPS, devendo, ainda, o pensionista perceber o benefício especial instituído por meio da Lei 12.618/2012 em sua integralidade, cujo valor será pago com a pensão por morte enquanto perdurar o benefício (pensão) pago por esse regime, inclusive junto com a gratificação natalina, nos termos do art. 3º, § 5º da Lei 12.618/2012; iii) terá direito ao pagamento cumulativo dos proventos de aposentadoria ou pensão do RPPS limitado ao teto do RGPS, bem como ao benefício especial previsto na Lei 12.618/2012, cuja soma deverá ser limitada pelo teto constitucional previsto no art. 37, inciso XI, da CF; iv) terá direito ao pagamento cumulativo dos proventos de aposentadoria ou pensão do RPPS limitado ao teto do RGPS, bem como ao benefício especial previsto na Lei 12.618/2012, cuja soma não será limitada pela última remuneração do servidor no cargo efetivo em que se der a aposentadoria; v) terá direito ao percebimento da aposentadoria ou pensão do RPPS calculada na forma do art. 26, §1º, da EC 103/2019, que limita a média aritmética das remunerações históricas ao teto vigente para o RGPS e sobre a qual incidirá a proporcionalidade prevista para o referido benefício; o benefício especial, por sua vez, deverá ser calculado na estrita forma prevista na Lei 12.618/2012, admitindo-se a incidência apenas e exclusivamente da proporcionalidade prevista em seu art. 3º, § 3º, ou seja, do fator de conversão, não incidindo sobre o benefício especial qualquer outra proporcionalidade não prevista em lei ou prevista para o benefício de aposentadoria ou pensão do RPPS limitado no teto do RGPS, com o qual ele não se confunde; vi) terá direito a utilizar todos os fundamentos de aposentadoria previstos nas regras de transição da EC 103/2019, assim como as regras constitucionais referentes às aposentadorias especiais; vii) terá direito a utilizar tempo de contribuição de outros entes dos regimes próprios dos Estados, do Distrito Federal ou dos Municípios de que trata o art. 40 da CF para fins de percepção do benefício especial instituído por meio da Lei 12.618/2012, tendo em vista a existência de expressa autorização legal nesse sentido, após a edição da Lei 14.463/2022; e viii) terá direito ao abono de permanência calculado nos termos do art. 40, § 19, da CF, ou seja, no valor equivalente ao de sua contribuição previdenciária para o regime próprio. 
+O servidor que optou pela limitação do benefício previdenciário do RPPS no valor equivalente ao teto do RGPS, nos termos do art. 40, § 16, da Constituição Federal (CF): i) não deve sofrer a tributação da contribuição social sobre o pagamento do benefício especial instituído por meio da Lei 12.618/2012; ii) vindo a falecer em atividade ou na inatividade, terá como base de cálculo da pensão civil a mesma base de cálculo prevista constitucionalmente para todos os servidores vinculados ao RPPS, sendo limitada, para fins de pagamento, no valor máximo dos benefícios do RGPS, devendo, ainda, o pensionista perceber o benefício especial instituído por meio da Lei 12.618/2012 em sua integralidade, cujo valor será pago com a pensão por morte enquanto perdurar o benefício (pensão) pago por esse regime, inclusive junto com a gratificação natalina, nos termos do art. 3º, § 5º da Lei 12.618/2012; iii) terá direito ao pagamento cumulativo dos proventos de aposentadoria ou pensão do RPPS limitado ao teto do RGPS, bem como ao benefício especial previsto na Lei 12.618/2012, cuja soma deverá ser limitada pelo teto constitucional previsto no art. 37, inciso XI, da CF; iv) terá direito ao pagamento cumulativo dos proventos de aposentadoria ou pensão do RPPS limitado ao teto do RGPS, bem como ao benefício especial previsto na Lei 12.618/2012, cuja soma não será limitada pela última remuneração do servidor no cargo efetivo em que se der a aposentadoria; v) terá direito ao percebimento da aposentadoria ou pensão do RPPS calculada na forma do art. 26, §1º, da EC 103/2019, que limita a média aritmética das remunerações históricas ao teto vigente para o RGPS e sobre a qual incidirá a proporcionalidade prevista para o referido benefício; o benefício especial, por sua vez, deverá ser calculado na estrita forma prevista na Lei 12.618/2012, admitindo-se a incidência apenas e exclusivamente da proporcionalidade prevista em seu art. 3º, § 3º, ou seja, do fator de conversão, não incidindo sobre o benefício especial qualquer outra proporcionalidade não prevista em lei ou prevista para o benefício de aposentadoria ou pensão do RPPS limitado no teto do RGPS, com o qual ele não se confunde; vi) terá direito a utilizar todos os fundamentos de aposentadoria previstos nas regras de transição da EC 103/2019, assim como as regras constitucionais referentes às aposentadorias especiais; vii) terá direito a utilizar tempo de contribuição de outros entes dos regimes próprios dos Estados, do Distrito Federal ou dos Municípios de que trata o art. 40 da CF para fins de percepção do benefício especial instituído por meio da Lei 12.618/2012, tendo em vista a existência de expressa autorização legal nesse sentido, após a edição da Lei 14.463/2022; e viii) terá direito ao abono de permanência calculado nos termos do art. 40, § 19, da CF, ou seja, no valor equivalente ao de sua contribuição previdenciária para o regime próprio.
 
 ## Boletim 428/2022
 
@@ -2280,7 +2282,7 @@ O saque de proventos depositados em conta bancária de beneficiário falecido co
 
 (Aposentadoria, Relator Ministro Jorge Oliveira)
 
-É irregular a incidência do reajuste autorizado pela Lei 12.774/2012 sobre as parcelas de VPNI de quintos e décimos incorporados, pois essa norma é aplicável apenas a servidores do Poder Judiciário e as mencionadas parcelas somente podem receber atualização de valores em decorrência de lei que contemple revisão geral da remuneração dos servidores públicos federais (art. 62-A, parágrafo único, da Lei 8.112/1990). 
+É irregular a incidência do reajuste autorizado pela Lei 12.774/2012 sobre as parcelas de VPNI de quintos e décimos incorporados, pois essa norma é aplicável apenas a servidores do Poder Judiciário e as mencionadas parcelas somente podem receber atualização de valores em decorrência de lei que contemple revisão geral da remuneração dos servidores públicos federais (art. 62-A, parágrafo único, da Lei 8.112/1990).
 
 ### Acórdão 7724/2022 — Primeira Câmara
 
@@ -2302,7 +2304,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Pensão Civil, Relator Ministro Benjamin Zymler)
 
-É ilegal a inclusão nos proventos de servidor público estatutário de vantagem decorrente de decisão judicial proferida pela Justiça do Trabalho no âmbito do regime celetista, por se tratar de vantagem incompatível com o regime jurídico dos servidores públicos da União, das autarquias e das fundações instituído por força da Lei 8.112/1990. Os efeitos da coisa julgada estão adstritos à relação jurídica vigente à época em que proferida a decisão judicial, não estendendo os seus efeitos à nova relação jurídica instituída. 
+É ilegal a inclusão nos proventos de servidor público estatutário de vantagem decorrente de decisão judicial proferida pela Justiça do Trabalho no âmbito do regime celetista, por se tratar de vantagem incompatível com o regime jurídico dos servidores públicos da União, das autarquias e das fundações instituído por força da Lei 8.112/1990. Os efeitos da coisa julgada estão adstritos à relação jurídica vigente à época em que proferida a decisão judicial, não estendendo os seus efeitos à nova relação jurídica instituída.
 
 ### Acórdão 7349/2022 — Primeira Câmara
 
@@ -2352,7 +2354,7 @@ A incorporação aos proventos de aposentadoria do pagamento parcial da remunera
 
 (Pedido de Reexame, Relator Ministro Antonio Anastasia)
 
-Para o cumprimento do requisito de tempo mínimo de carreira para fins de aposentadoria, não se admite a soma dos tempos de serviço prestados em cargos cujas investiduras requeiram aprovação em concursos públicos distintos. 
+Para o cumprimento do requisito de tempo mínimo de carreira para fins de aposentadoria, não se admite a soma dos tempos de serviço prestados em cargos cujas investiduras requeiram aprovação em concursos públicos distintos.
 
 ## Boletim 418/2022
 
@@ -2360,7 +2362,7 @@ Para o cumprimento do requisito de tempo mínimo de carreira para fins de aposen
 
 (Pensão Militar, Relator Ministro-Substituto Marcos Bemquerer)
 
-O tempo laborado em atividade privada pode ser computado pelo militar para fins de contagem de tempo para a reserva, mas não para a concessão da vantagem prevista na redação original do art. 50, inciso II, da Lei 6.880/1980 (remuneração na inatividade correspondente ao grau hierárquico superior, ou sua melhoria), por falta de previsão legal. 
+O tempo laborado em atividade privada pode ser computado pelo militar para fins de contagem de tempo para a reserva, mas não para a concessão da vantagem prevista na redação original do art. 50, inciso II, da Lei 6.880/1980 (remuneração na inatividade correspondente ao grau hierárquico superior, ou sua melhoria), por falta de previsão legal.
 
 ### Acórdão 5004/2022 — Segunda Câmara
 
@@ -2442,7 +2444,7 @@ Passados cinco anos, contados de forma ininterrupta, a partir da entrada de ato 
 
 (Pensão Militar, Relator Ministro Walton Alencar Rodrigues)
 
-No caso de acumulação de proventos ou remunerações com pensão por morte, ante situação jurídica surgida em data posterior à EC 19/1998, cabível é considerar, para efeito de teto (art. 37, inciso XI, da Constituição Federal), o somatório de valores percebidos a título de remuneração, proventos e pensão. 
+No caso de acumulação de proventos ou remunerações com pensão por morte, ante situação jurídica surgida em data posterior à EC 19/1998, cabível é considerar, para efeito de teto (art. 37, inciso XI, da Constituição Federal), o somatório de valores percebidos a título de remuneração, proventos e pensão.
 
 ## Boletim 410/2022
 
@@ -2450,7 +2452,7 @@ No caso de acumulação de proventos ou remunerações com pensão por morte, an
 
 (Pedido de Reexame, Relator Ministro Antonio Anastasia)
 
-É legal, para fins de aposentadoria de magistrado, a contagem do tempo exercido como advogado antes do advento da EC 20/1998, independentemente do recolhimento das contribuições previdenciárias, desde que comprovada por meio de certidão da OAB. 
+É legal, para fins de aposentadoria de magistrado, a contagem do tempo exercido como advogado antes do advento da EC 20/1998, independentemente do recolhimento das contribuições previdenciárias, desde que comprovada por meio de certidão da OAB.
 
 ### Acórdão 1618/2022 — Plenário
 
@@ -2462,7 +2464,7 @@ Decisão prolatada após cinco anos da entrada do ato de aposentadoria no TCU e 
 
 (Aposentadoria, Relator Ministro-Substituto Marcos Bemquerer)
 
-É regular a contagem, para fins de anuênios, do tempo de serviço prestado por servidores públicos da União regidos pelo regime celetista antes da edição da Lei 8.112/1990, desde que tenham permanecido sob o regime da mencionada lei, em algum momento, no período entre 12/12/1990 e 10/12/1997, no caso de serviços prestados a sociedades de economia mista e a empresas públicas federais, ou entre 12/12/1990 e 8/3/1999, na hipótese de serviços prestados à União, a autarquias e a fundações públicas federais. 
+É regular a contagem, para fins de anuênios, do tempo de serviço prestado por servidores públicos da União regidos pelo regime celetista antes da edição da Lei 8.112/1990, desde que tenham permanecido sob o regime da mencionada lei, em algum momento, no período entre 12/12/1990 e 10/12/1997, no caso de serviços prestados a sociedades de economia mista e a empresas públicas federais, ou entre 12/12/1990 e 8/3/1999, na hipótese de serviços prestados à União, a autarquias e a fundações públicas federais.
 
 ## Boletim 409/2022
 
@@ -2498,19 +2500,19 @@ Não cabe ao Poder Judiciário substituir o Tribunal de Contas da União na apre
 
 (Consulta, Relator Ministro Augusto Nardes)
 
-Não há amparo legal para o pagamento de resíduo de licença prêmio já adquirida e reconhecida na primeira aposentadoria, tornada sem efeito por ato de renúncia, e após nova inativação, ante a impossibilidade de se conferir efeitos retroativos ao ato de renúncia. Até o julgamento dos RE 381.367, 827.833 e 661.256, pelo STF, a averbação de tempo de serviço em outro órgão do serviço público federal, em decorrência de renúncia à aposentadoria, era possível, não podendo, entretanto, produzir direitos de caráter personalíssimo, remuneratório ou não (como quintos, adicional por tempo de serviço, licença prêmio por assiduidade etc.), fundados em normas já revogadas à época do novo pedido de aposentadoria. 
+Não há amparo legal para o pagamento de resíduo de licença prêmio já adquirida e reconhecida na primeira aposentadoria, tornada sem efeito por ato de renúncia, e após nova inativação, ante a impossibilidade de se conferir efeitos retroativos ao ato de renúncia. Até o julgamento dos RE 381.367, 827.833 e 661.256, pelo STF, a averbação de tempo de serviço em outro órgão do serviço público federal, em decorrência de renúncia à aposentadoria, era possível, não podendo, entretanto, produzir direitos de caráter personalíssimo, remuneratório ou não (como quintos, adicional por tempo de serviço, licença prêmio por assiduidade etc.), fundados em normas já revogadas à época do novo pedido de aposentadoria.
 
 ### Acórdão 1342/2022 — Plenário
 
 (Consulta, Relator Ministro Augusto Nardes)
 
-A partir do <acordao_decisao_tcu colegiado="Plenário" numero="193" ano="2022" >Acórdão 193/2022-Plenário</acordao_decisao_tcu>, em face do entendimento firmado pelo STF nos RE 381.367, 827.833 e 661.256, não é possível renúncia a aposentadoria vinculada a regime próprio de previdência com objetivo de contagem de tempo de contribuição já utilizado, em outro benefício, seja vinculado a regime próprio, seja vinculado ao regime geral, por não haver previsão legal do direito à desaposentação para os servidores públicos; ressalvada a possibilidade de renúncia formal à aposentadoria estatutária nos casos em que o servidor não houver usufruído efetivamente a condição de aposentado no cargo anterior (recebimento de proventos sem a contraprestação laboral), sejam os cargos acumuláveis ou não, nos termos da Constituição Federal. 
+A partir do Acórdão 193/2022-Plenário , em face do entendimento firmado pelo STF nos RE 381.367, 827.833 e 661.256, não é possível renúncia a aposentadoria vinculada a regime próprio de previdência com objetivo de contagem de tempo de contribuição já utilizado, em outro benefício, seja vinculado a regime próprio, seja vinculado ao regime geral, por não haver previsão legal do direito à desaposentação para os servidores públicos; ressalvada a possibilidade de renúncia formal à aposentadoria estatutária nos casos em que o servidor não houver usufruído efetivamente a condição de aposentado no cargo anterior (recebimento de proventos sem a contraprestação laboral), sejam os cargos acumuláveis ou não, nos termos da Constituição Federal.
 
 ### Acórdão 1342/2022 — Plenário
 
 (Consulta, Relator Ministro Augusto Nardes)
 
-O período residual para contagem de licença prêmio passou a ser considerado para concessão de licença capacitação a partir da Lei 9.527/1997, por força da disposição constante do parágrafo único do art. 7º da mesma lei, sendo ilegal, a partir de então, a contagem de tempo fracionado de licença prêmio, referente ao cumprimento de parte do período aquisitivo, para fins de aposentadoria. 
+O período residual para contagem de licença prêmio passou a ser considerado para concessão de licença capacitação a partir da Lei 9.527/1997, por força da disposição constante do parágrafo único do art. 7º da mesma lei, sendo ilegal, a partir de então, a contagem de tempo fracionado de licença prêmio, referente ao cumprimento de parte do período aquisitivo, para fins de aposentadoria.
 
 ### Acórdão 3232/2022 — Primeira Câmara
 
@@ -2526,7 +2528,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Pedido de Reexame, Relator Ministro Vital do Rêgo)
 
-No âmbito dos conselhos de fiscalização profissional, o auxílio de representação (art. 2º, § 3º, da Lei 11.000/2004): i) destina-se à indenização dos custos incorridos pelo profissional para a execução de atividades de interesse do conselho indelegáveis a terceiros; ii) não pode configurar gratificação ou retribuição pelo exercício de atividade; iii) deve ter seu valor fixado com moderação, de forma a não se converter em remuneração nem implicar descumprimento dos princípios da moralidade, da economicidade e da razoabilidade. (ALTERA ENTENDIMENTO DO <acordao_decisao_tcu colegiado="Plenário" numero="1925" ano="2019" >ACÓRDÃO 1925/2019-PLENÁRIO</acordao_decisao_tcu>)
+No âmbito dos conselhos de fiscalização profissional, o auxílio de representação (art. 2º, § 3º, da Lei 11.000/2004): i) destina-se à indenização dos custos incorridos pelo profissional para a execução de atividades de interesse do conselho indelegáveis a terceiros; ii) não pode configurar gratificação ou retribuição pelo exercício de atividade; iii) deve ter seu valor fixado com moderação, de forma a não se converter em remuneração nem implicar descumprimento dos princípios da moralidade, da economicidade e da razoabilidade. (ALTERA ENTENDIMENTO DO ACÓRDÃO 1925/2019-PLENÁRIO )
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -2536,7 +2538,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Admissão, Relator Ministro-Substituto André de Carvalho)
 
-Considera-se ilegal, negando-lhe o registro, o ato de admissão efetuado em cumprimento a decisão judicial quando a ação é ajuizada após a expiração da validade do concurso público, mesmo que se trate de decisão transitada em julgado em ação de escopo restrito, devendo, no entanto, ser assegurada a produção dos efeitos da admissão. 
+Considera-se ilegal, negando-lhe o registro, o ato de admissão efetuado em cumprimento a decisão judicial quando a ação é ajuizada após a expiração da validade do concurso público, mesmo que se trate de decisão transitada em julgado em ação de escopo restrito, devendo, no entanto, ser assegurada a produção dos efeitos da admissão.
 
 ## Boletim 402/2022
 
@@ -2580,7 +2582,7 @@ Para fins de averbação de tempo de contribuição, o órgão deve exigir dos s
 
 (Pedido de Reexame, Relator Ministro Benjamin Zymler)
 
-Eventual irregularidade em ato de reforma registrado pelo TCU, sem possibilidade de revisão de ofício (art. 260, § 2º, do Regimento Interno do TCU), pode ser objeto de nova análise de legalidade na apreciação da pensão militar decorrente, pois a concessão da pensão é ato novo, também complexo, que somente se aperfeiçoa após a análise realizada pelo Tribunal no exercício da competência prevista no art. 71, inciso III, da Constituição Federal. 
+Eventual irregularidade em ato de reforma registrado pelo TCU, sem possibilidade de revisão de ofício (art. 260, § 2º, do Regimento Interno do TCU), pode ser objeto de nova análise de legalidade na apreciação da pensão militar decorrente, pois a concessão da pensão é ato novo, também complexo, que somente se aperfeiçoa após a análise realizada pelo Tribunal no exercício da competência prevista no art. 71, inciso III, da Constituição Federal.
 
 ## Boletim 398/2022
 
@@ -2594,7 +2596,7 @@ Eventual irregularidade em ato de reforma registrado pelo TCU, sem possibilidade
 
 (Aposentadoria, Relator Ministro Benjamin Zymler)
 
-É ilegal o aproveitamento de tempo residual de exercício de funções comissionadas existente em 10/11/1997 para a incorporação de nova parcela de décimos (art. 5º da Lei 9.624/1998) após a edição da MP 2.225-45/2001, pois não há como compatibilizar o art. 62-A da Lei 8.112/1990, incluído pela MP, com novas incorporações, uma vez que este artigo transformou definitivamente as frações já incorporadas em VPNI e restringiu os reajustes dessa vantagem às revisões gerais de remuneração dos servidores públicos federais. Assim, incorporações ulteriores, ao guardar correspondência com o valor corrente da função, além de desobedecerem a lei, ofendem o princípio da isonomia. 
+É ilegal o aproveitamento de tempo residual de exercício de funções comissionadas existente em 10/11/1997 para a incorporação de nova parcela de décimos (art. 5º da Lei 9.624/1998) após a edição da MP 2.225-45/2001, pois não há como compatibilizar o art. 62-A da Lei 8.112/1990, incluído pela MP, com novas incorporações, uma vez que este artigo transformou definitivamente as frações já incorporadas em VPNI e restringiu os reajustes dessa vantagem às revisões gerais de remuneração dos servidores públicos federais. Assim, incorporações ulteriores, ao guardar correspondência com o valor corrente da função, além de desobedecerem a lei, ofendem o princípio da isonomia.
 
 ### Acórdão 1766/2022 — Segunda Câmara
 
@@ -2708,7 +2710,7 @@ Os servidores que tenham satisfeito os pressupostos temporais estabelecidos no a
 
 (Aposentadoria, Relator Ministro-Substituto Marcos Bemquerer)
 
-A posterior alteração da função exercida pelo servidor não implica a modificação do valor da função já incorporada como quintos. Os quintos são calculados sobre a remuneração da função comissionada efetivamente exercida ao tempo da incorporação. 
+A posterior alteração da função exercida pelo servidor não implica a modificação do valor da função já incorporada como quintos. Os quintos são calculados sobre a remuneração da função comissionada efetivamente exercida ao tempo da incorporação.
 
 ## Boletim 391/2022
 
@@ -2730,7 +2732,7 @@ Ainda que o ato de aposentadoria não possa mais ser objeto de revisão de ofíc
 
 (Pedido de Reexame, Relator Ministro Benjamin Zymler)
 
-A redução de proventos de aposentadoria, com a exclusão de parcela concedida em desacordo com a lei, não ofende o princípio da irredutibilidade de vencimentos. 
+A redução de proventos de aposentadoria, com a exclusão de parcela concedida em desacordo com a lei, não ofende o princípio da irredutibilidade de vencimentos.
 
 ### Acórdão 672/2022 — Segunda Câmara
 
@@ -2770,7 +2772,7 @@ Temas: Prescrição e Prazos.
 
 (Embargos de Declaração, Relator Ministro Vital do Rêgo)
 
-A partir do <acordao_decisao_tcu colegiado="Plenário" numero="193" ano="2022" >Acórdão 193/2022-TCU-Plenário</acordao_decisao_tcu>, não é possível renúncia a aposentadoria vinculada a regime próprio de previdência com objetivo de contagem de tempo de contribuição já utilizado, em outro benefício, seja vinculado a regime próprio, seja vinculado ao regime geral, em razão de não haver previsão legal do direito à desaposentação para os servidores públicos. Constitui ressalva a essa regra a renúncia formal à aposentadoria estatutária nos casos em que o servidor não houver usufruído efetivamente a condição de aposentado no cargo anterior (recebimento de proventos sem a contraprestação laboral), sejam os cargos acumuláveis ou não, nos termos da Constituição Federal. (ALTERA RESPOSTA A CONSULTA CONTIDA NO <acordao_decisao_tcu colegiado="Plenário" numero="2126" ano="2018" >ACÓRDÃO 2126/2018-PLENÁRIO</acordao_decisao_tcu>)
+A partir do Acórdão 193/2022-TCU-Plenário , não é possível renúncia a aposentadoria vinculada a regime próprio de previdência com objetivo de contagem de tempo de contribuição já utilizado, em outro benefício, seja vinculado a regime próprio, seja vinculado ao regime geral, em razão de não haver previsão legal do direito à desaposentação para os servidores públicos. Constitui ressalva a essa regra a renúncia formal à aposentadoria estatutária nos casos em que o servidor não houver usufruído efetivamente a condição de aposentado no cargo anterior (recebimento de proventos sem a contraprestação laboral), sejam os cargos acumuláveis ou não, nos termos da Constituição Federal. (ALTERA RESPOSTA A CONSULTA CONTIDA NO ACÓRDÃO 2126/2018-PLENÁRIO )
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -2816,7 +2818,7 @@ Temas: Contratos.
 
 (Administrativo, Relator Ministro Augusto Nardes)
 
-É assegurado, para fins de aposentadoria, concedida sob qualquer fundamento constitucional, ao magistrado, membro do Ministério Público ou de Tribunal de Contas, se homem, o acréscimo de 17% ao tempo de serviço prestado até a vigência da EC 20/1998 (art. 8º, § 3º), pois essa norma obteve eficácia imediata, esgotou-se com a concessão do acréscimo e gerou aos destinatários direito adquirido. 
+É assegurado, para fins de aposentadoria, concedida sob qualquer fundamento constitucional, ao magistrado, membro do Ministério Público ou de Tribunal de Contas, se homem, o acréscimo de 17% ao tempo de serviço prestado até a vigência da EC 20/1998 (art. 8º, § 3º), pois essa norma obteve eficácia imediata, esgotou-se com a concessão do acréscimo e gerou aos destinatários direito adquirido.
 
 ## Boletim 384/2022
 
@@ -2846,7 +2848,7 @@ O servidor público faz jus a receber concomitantemente vencimentos ou proventos
 
 (Aposentadoria, Relator Ministro-Substituto Marcos Bemquerer)
 
-No cálculo dos proventos de aposentadoria pela média das maiores remunerações (art. 40, §§ 3º e 17, da Constituição Federal), a inclusão de parcelas de planos econômicos (Collor, URV, URP e outros) depende da existência de sentenças judiciais que lhes deem suporte jurídico, devendo ser considerado apenas o período em que foram legalmente recebidas. 
+No cálculo dos proventos de aposentadoria pela média das maiores remunerações (art. 40, §§ 3º e 17, da Constituição Federal), a inclusão de parcelas de planos econômicos (Collor, URV, URP e outros) depende da existência de sentenças judiciais que lhes deem suporte jurídico, devendo ser considerado apenas o período em que foram legalmente recebidas.
 
 ## Boletim 382/2021
 
@@ -2884,7 +2886,7 @@ A pensão especial devida aos ex-combatentes da Segunda Guerra Mundial e a seus 
 
 (Representação, Relator Ministro Raimundo Carreiro)
 
-A fiscalização de atos de magistrados no exercício da prestação jurisdicional não se insere no rol de competências do TCU. O poder de fiscalização dos tribunais de contas sobre membros do Poder Judiciário restringe-se aos atos administrativos. 
+A fiscalização de atos de magistrados no exercício da prestação jurisdicional não se insere no rol de competências do TCU. O poder de fiscalização dos tribunais de contas sobre membros do Poder Judiciário restringe-se aos atos administrativos.
 
 Temas: Controle, Auditoria e Fiscalização.
 
@@ -2908,7 +2910,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Admissão, Relator Ministro-Substituto André de Carvalho)
 
-A posse, a celebração do contrato de trabalho ou o efetivo exercício não precisam ocorrer dentro do prazo de validade do concurso público, mas apenas a convocação do aprovado, nos termos do art. 37, inciso IV, da Constituição Federal. 
+A posse, a celebração do contrato de trabalho ou o efetivo exercício não precisam ocorrer dentro do prazo de validade do concurso público, mas apenas a convocação do aprovado, nos termos do art. 37, inciso IV, da Constituição Federal.
 
 Temas: Contratos.
 
@@ -2918,7 +2920,7 @@ Temas: Contratos.
 
 (Pedido de Reexame, Relator Ministro Raimundo Carreiro)
 
-Em contratos de supervisão de obras celebrados sob a égide da Lei 8.666/1993 que tenham previsão de pagamento por homem-mês ou relacionado à mera permanência de mão de obra ou disponibilização de equipamentos, caso seja necessária a prorrogação de ajuste que se encontre aquém do limite legal de aditamento contratual, deve ser promovida alteração unilateral quantitativa do objeto com vistas a suprimir postos de trabalho, com base no art. 65, inciso I, alínea b, da Lei 8.666/1993 ou, ainda, repactuação da forma de pagamento avençada (art. 65, inciso II, alínea c, da referida lei), a fim de manter o equilíbrio econômico-financeiro do ajuste para diminuir ou suprimir a remuneração da contratada, de acordo com a mão de obra mínima necessária para prestação dos serviços. Se, ainda assim, tais providências se mostrarem infrutíferas para evitar aditamentos contratuais além do limite legal (art. 65, §§ 1º e 2º, da Lei 8.666/1993), deve ser realizado novo procedimento licitatório, ressalvada a inequívoca comprovação de sua desvantajosidade. 
+Em contratos de supervisão de obras celebrados sob a égide da Lei 8.666/1993 que tenham previsão de pagamento por homem-mês ou relacionado à mera permanência de mão de obra ou disponibilização de equipamentos, caso seja necessária a prorrogação de ajuste que se encontre aquém do limite legal de aditamento contratual, deve ser promovida alteração unilateral quantitativa do objeto com vistas a suprimir postos de trabalho, com base no art. 65, inciso I, alínea b, da Lei 8.666/1993 ou, ainda, repactuação da forma de pagamento avençada (art. 65, inciso II, alínea c, da referida lei), a fim de manter o equilíbrio econômico-financeiro do ajuste para diminuir ou suprimir a remuneração da contratada, de acordo com a mão de obra mínima necessária para prestação dos serviços. Se, ainda assim, tais providências se mostrarem infrutíferas para evitar aditamentos contratuais além do limite legal (art. 65, §§ 1º e 2º, da Lei 8.666/1993), deve ser realizado novo procedimento licitatório, ressalvada a inequívoca comprovação de sua desvantajosidade.
 
 Temas: Licitações, Contratos, Obras e Engenharia.
 
@@ -2934,7 +2936,7 @@ No cálculo de proventos de aposentadoria pela média aritmética das maiores re
 
 (Aposentadoria, Relator Ministro Vital do Rêgo)
 
-É irregular a incidência do reajuste autorizado pela Lei 13.302/2016 sobre as parcelas de VPNI de quintos e décimos incorporados, pois essa norma não se caracteriza como lei de revisão geral da remuneração dos servidores públicos federais. O art. 15, § 1º, da Lei 9.527/1997 autoriza a atualização de valores da mencionada vantagem exclusivamente nessa circunstância. 
+É irregular a incidência do reajuste autorizado pela Lei 13.302/2016 sobre as parcelas de VPNI de quintos e décimos incorporados, pois essa norma não se caracteriza como lei de revisão geral da remuneração dos servidores públicos federais. O art. 15, § 1º, da Lei 9.527/1997 autoriza a atualização de valores da mencionada vantagem exclusivamente nessa circunstância.
 
 ## Boletim 375/2021
 
@@ -2950,7 +2952,7 @@ Não há direito subjetivo de órgão ou entidade, estatal ou não, de participa
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração. 
+No caso de execução parcial do objeto do convênio, sem alcance dos seus objetivos, o gestor convenente responde pelo total dos recursos repassados. A empresa contratada, por outro lado, somente deve ressarcir ao erário o montante correspondente ao valor recebido e não executado, porquanto ela não tem a responsabilidade de assegurar o cumprimento dos objetivos do convênio, mas de realizar a obra. Havendo a empreiteira executado serviços para os quais foi contratada, deve receber a respectiva remuneração.
 
 Temas: Contratos, Orçamento, Finanças e Repasses, Obras e Engenharia, Processo, Recursos e Sanções.
 
@@ -2990,7 +2992,7 @@ Ainda que o tempo de serviço rural, com base em certidão emitida pelo INSS, te
 
 (Pensão Civil, Relator Ministro-Substituto Marcos Bemquerer)
 
-A acumulação de proventos de aposentadoria de cargo exercido em regime de dedicação exclusiva com proventos de outro cargo só é lícita se ambos os cargos se enquadrarem em uma das hipóteses do art. 37, inciso XVI, da Constituição Federal e tiverem sido exercidos em períodos distintos, haja vista a previsão constitucional de compatibilidade de horários para a acumulação lícita de cargos e a imposição legal de o regime de dedicação exclusiva impedir o seu titular de exercer outro cargo, emprego ou função no âmbito da Administração Pública (art. 14 do Decreto 94.664/1987). 
+A acumulação de proventos de aposentadoria de cargo exercido em regime de dedicação exclusiva com proventos de outro cargo só é lícita se ambos os cargos se enquadrarem em uma das hipóteses do art. 37, inciso XVI, da Constituição Federal e tiverem sido exercidos em períodos distintos, haja vista a previsão constitucional de compatibilidade de horários para a acumulação lícita de cargos e a imposição legal de o regime de dedicação exclusiva impedir o seu titular de exercer outro cargo, emprego ou função no âmbito da Administração Pública (art. 14 do Decreto 94.664/1987).
 
 ### Acórdão 11551/2021 — Primeira Câmara
 
@@ -3040,13 +3042,13 @@ A remuneração de servidor ocupante de cargo de auxiliar de fiscal tributário 
 
 (Consulta, Relator Ministro Benjamin Zymler)
 
-A pensão deixada por servidor público federal tem como base de cálculo a remuneração ou os proventos efetivamente devidos ao instituidor na data do óbito, ou seja, já deduzida a parcela eventualmente excedente ao limite remuneratório estabelecido no art. 37, inciso XI, da Constituição Federal. 
+A pensão deixada por servidor público federal tem como base de cálculo a remuneração ou os proventos efetivamente devidos ao instituidor na data do óbito, ou seja, já deduzida a parcela eventualmente excedente ao limite remuneratório estabelecido no art. 37, inciso XI, da Constituição Federal.
 
 ### Acórdão 9746/2021 — Segunda Câmara
 
 (Aposentadoria, Relator Ministro-Substituto Marcos Bemquerer)
 
-É assegurado, nos termos do art. 5º da Lei 9.624/1998, o cômputo do tempo residual de exercício de funções comissionadas existente em 10/11/1997, não empregado para a concessão de quintos, para incorporação de parcela de décimo, com termo final, a qualquer tempo, na data em que o servidor completar o interstício de doze meses, de acordo com a sistemática definida na redação original do art. 3º da Lei 8.911/1994. 
+É assegurado, nos termos do art. 5º da Lei 9.624/1998, o cômputo do tempo residual de exercício de funções comissionadas existente em 10/11/1997, não empregado para a concessão de quintos, para incorporação de parcela de décimo, com termo final, a qualquer tempo, na data em que o servidor completar o interstício de doze meses, de acordo com a sistemática definida na redação original do art. 3º da Lei 8.911/1994.
 
 ### Acórdão 9755/2021 — Segunda Câmara
 
@@ -3060,13 +3062,13 @@ Os servidores que tenham satisfeito os pressupostos temporais estabelecidos no a
 
 (Aposentadoria, Relator Ministro Jorge Oliveira)
 
-O valor insignificante de parcela incluída irregularmente em ato de concessão de aposentadoria ou pensão pode ensejar em caráter excepcional o julgamento pela legalidade do ato, com o devido registro, em observância aos princípios da razoabilidade, da eficiência e da economicidade, desde que adotada medida para a regularização financeira da falha. 
+O valor insignificante de parcela incluída irregularmente em ato de concessão de aposentadoria ou pensão pode ensejar em caráter excepcional o julgamento pela legalidade do ato, com o devido registro, em observância aos princípios da razoabilidade, da eficiência e da economicidade, desde que adotada medida para a regularização financeira da falha.
 
 ### Acórdão 9453/2021 — Primeira Câmara
 
 (Pensão Civil, Relator Ministro-Substituto Augusto Sherman)
 
-Os servidores que tenham satisfeito os pressupostos temporais estabelecidos no art. 193 da Lei 8.112/1990 até 18/1/1995 e os requisitos para aposentadoria até o advento da EC 20/1998 podem acrescer aos seus proventos de inatividade o pagamento parcial da remuneração do cargo em comissão ("opção"), de forma não cumulativa com a vantagem dos quintos/décimos/VPNI, em razão da vedação contida no art. 193, § 2˚, da Lei 8.112/1990. 
+Os servidores que tenham satisfeito os pressupostos temporais estabelecidos no art. 193 da Lei 8.112/1990 até 18/1/1995 e os requisitos para aposentadoria até o advento da EC 20/1998 podem acrescer aos seus proventos de inatividade o pagamento parcial da remuneração do cargo em comissão ("opção"), de forma não cumulativa com a vantagem dos quintos/décimos/VPNI, em razão da vedação contida no art. 193, § 2˚, da Lei 8.112/1990.
 
 ## Boletim 363/2021
 
@@ -3098,7 +3100,7 @@ Temas: Orçamento, Finanças e Repasses.
 
 (Aposentadoria, Relator Ministro-Substituto Augusto Sherman)
 
-A parcela referente ao pagamento da incorporação de quintos a servidor do Senado Federal sem designação formal para o exercício de função, em desconformidade com os artigos 62 e 62-A da Lei 8.112/1990, 3º da Lei 8.911/1994 e 15 da Lei 9.527/1997, deve ser transformada em parcela compensatória, em nome da garantia constitucional de irredutibilidade remuneratória, somente passível de atualização pelos índices gerais de reajuste aplicáveis às remunerações dos servidores públicos, a ser absorvida por ocasião da concessão de reajuste ou vantagem de qualquer natureza. 
+A parcela referente ao pagamento da incorporação de quintos a servidor do Senado Federal sem designação formal para o exercício de função, em desconformidade com os artigos 62 e 62-A da Lei 8.112/1990, 3º da Lei 8.911/1994 e 15 da Lei 9.527/1997, deve ser transformada em parcela compensatória, em nome da garantia constitucional de irredutibilidade remuneratória, somente passível de atualização pelos índices gerais de reajuste aplicáveis às remunerações dos servidores públicos, a ser absorvida por ocasião da concessão de reajuste ou vantagem de qualquer natureza.
 
 ### Acórdão 8314/2021 — Segunda Câmara
 
@@ -3122,9 +3124,7 @@ A mera atuação presencial de servidor em outro órgão público não caracteri
 
 ### Acórdão 1318/2021 — Plenário
 
-(None, Relator None)
-
-O ressarcimento de valores ao Fundo Constitucional do Distrito Federal (FCDF), em face de cessões de servidores remunerados com recursos do fundo, abrange os policiais civis, os policiais militares e os bombeiros militares distritais, e deve atender às seguintes regras: i) não é exigível para as cessões feitas a órgãos da União ou por ela custeados; ii) é exigível, desde a publicação do <acordao_decisao_tcu colegiado="Primeira Câmara" numero="1047" ano="2014" >Acórdão 1.047/2014-1ª Câmara</acordao_decisao_tcu> (1º/4/2014) até a véspera da publicação da Lei 13.690/2018 (10/7/2018), nas cessões de servidores da PCDF, PMDF e CBMDF para a Governadoria e a Vice-Governadoria do Distrito Federal, ou à Secretaria de Estado da Segurança Pública e da Paz Social do Distrito Federal; iii) é exigível, para as cessões aos demais entes públicos, distritais, estaduais ou municipais, desde a publicação do <acordao_decisao_tcu colegiado="Primeira Câmara" numero="1047" ano="2014" >Acórdão 1.047/2014-1ª Câmara</acordao_decisao_tcu> (1º/4/2014) até o término da cessão, observando-se que, nos termos da Lei 13.690/2018, não é autorizada a cessão de policiais civis, militares e bombeiros militares do Distrito Federal a entes estaduais nem municipais.
+O ressarcimento de valores ao Fundo Constitucional do Distrito Federal (FCDF), em face de cessões de servidores remunerados com recursos do fundo, abrange os policiais civis, os policiais militares e os bombeiros militares distritais, e deve atender às seguintes regras: i) não é exigível para as cessões feitas a órgãos da União ou por ela custeados; ii) é exigível, desde a publicação do Acórdão 1.047/2014-1ª Câmara (1º/4/2014) até a véspera da publicação da Lei 13.690/2018 (10/7/2018), nas cessões de servidores da PCDF, PMDF e CBMDF para a Governadoria e a Vice-Governadoria do Distrito Federal, ou à Secretaria de Estado da Segurança Pública e da Paz Social do Distrito Federal; iii) é exigível, para as cessões aos demais entes públicos, distritais, estaduais ou municipais, desde a publicação do Acórdão 1.047/2014-1ª Câmara (1º/4/2014) até o término da cessão, observando-se que, nos termos da Lei 13.690/2018, não é autorizada a cessão de policiais civis, militares e bombeiros militares do Distrito Federal a entes estaduais nem municipais.
 
 Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
@@ -3132,7 +3132,7 @@ Temas: Tomada de Contas e Responsabilidade, Processo, Recursos e Sanções.
 
 (Admissão, Relator Ministro Raimundo Carreiro)
 
-Admite-se, diante de circunstâncias excepcionais devidamente motivadas e em atenção aos princípios da segurança jurídica, da boa-fé e da proporcionalidade, a nomeação, ainda que sem previsão no edital do certame, de candidato aprovado em concurso público realizado por outro órgão ou entidade, desde que observados os demais requisitos de aproveitamento estabelecidos no <acordao_decisao_tcu colegiado="Plenário" numero="1618" ano="2018" >Acórdão 1618/2018-Plenário</acordao_decisao_tcu>.
+Admite-se, diante de circunstâncias excepcionais devidamente motivadas e em atenção aos princípios da segurança jurídica, da boa-fé e da proporcionalidade, a nomeação, ainda que sem previsão no edital do certame, de candidato aprovado em concurso público realizado por outro órgão ou entidade, desde que observados os demais requisitos de aproveitamento estabelecidos no Acórdão 1618/2018-Plenário .
 
 Temas: Licitações.
 
@@ -3190,7 +3190,7 @@ A não comprovação da dependência econômica de um dos genitores em relação
 
 (Prestação de Contas, Relator Ministro Vital do Rêgo)
 
-A remuneração do pessoal das entidades fechadas de previdência complementar de que trata a Lei 12.618/2012, fundações públicas de direito privado (art. 4º, § 1º), inclusive dos membros da diretoria executiva e dos servidores cedidos de órgãos e entidades da Administração Pública, submete-se ao teto remuneratório constitucional (art. 37, inciso XI), excluindo-se deste apenas as verbas taxativamente elencadas no art. 13 do Decreto 9.144/2017, computando-se todas as outras, de forma cumulativa e em conjunto, para fins dessa apuração, em atenção ao art. 5º, § 8º, da Lei 12.618/2012. 
+A remuneração do pessoal das entidades fechadas de previdência complementar de que trata a Lei 12.618/2012, fundações públicas de direito privado (art. 4º, § 1º), inclusive dos membros da diretoria executiva e dos servidores cedidos de órgãos e entidades da Administração Pública, submete-se ao teto remuneratório constitucional (art. 37, inciso XI), excluindo-se deste apenas as verbas taxativamente elencadas no art. 13 do Decreto 9.144/2017, computando-se todas as outras, de forma cumulativa e em conjunto, para fins dessa apuração, em atenção ao art. 5º, § 8º, da Lei 12.618/2012.
 
 ### Acórdão 7633/2021 — Primeira Câmara
 
@@ -3210,7 +3210,7 @@ A remuneração do pessoal das entidades fechadas de previdência complementar d
 
 (Tomada de Contas Especial, Relator Ministro-Substituto Marcos Bemquerer)
 
-A percepção de benefício previdenciário, pelo representante legal de beneficiário já falecido, com base em documentação inidônea constitui conduta de alta gravidade, praticada mediante dolo, o que justifica a inabilitação do responsável para o exercício de cargo em comissão ou função de confiança no âmbito da Administração Pública Federal (art. 60 da Lei 8.443/1992). 
+A percepção de benefício previdenciário, pelo representante legal de beneficiário já falecido, com base em documentação inidônea constitui conduta de alta gravidade, praticada mediante dolo, o que justifica a inabilitação do responsável para o exercício de cargo em comissão ou função de confiança no âmbito da Administração Pública Federal (art. 60 da Lei 8.443/1992).
 
 ## Boletim 352/2021
 
@@ -3224,19 +3224,19 @@ A percepção de benefício previdenciário, pelo representante legal de benefic
 
 (Pedido de Reexame, Relator Ministro Raimundo Carreiro)
 
-A competência do TCU no que se refere às admissões de pessoal e às concessões de aposentadorias, reformas e pensões, para fins de registro, limita-se à aferição da legalidade dos respectivos atos, à luz dos elementos que os suportam, não cabendo ao Tribunal efetuar qualquer alteração nos títulos jurídicos emitidos pelos órgãos de origem. 
+A competência do TCU no que se refere às admissões de pessoal e às concessões de aposentadorias, reformas e pensões, para fins de registro, limita-se à aferição da legalidade dos respectivos atos, à luz dos elementos que os suportam, não cabendo ao Tribunal efetuar qualquer alteração nos títulos jurídicos emitidos pelos órgãos de origem.
 
 ### Acórdão 851/2021 — Plenário
 
 (Consulta, Relator Ministro Raimundo Carreiro)
 
-A indenização de férias prevista no art. 78, §§ 3º e 4º, da Lei 8.112/1990 é devida somente quando do rompimento do vínculo do servidor com a Administração Pública Federal, como ocorre na aposentação ou na exoneração de servidor efetivo e na exoneração de ocupante de cargo em comissão que não seja servidor efetivo, devendo ser calculada com base na remuneração do mês em que for publicado o ato de rompimento de vínculo com a Administração Pública Federal. 
+A indenização de férias prevista no art. 78, §§ 3º e 4º, da Lei 8.112/1990 é devida somente quando do rompimento do vínculo do servidor com a Administração Pública Federal, como ocorre na aposentação ou na exoneração de servidor efetivo e na exoneração de ocupante de cargo em comissão que não seja servidor efetivo, devendo ser calculada com base na remuneração do mês em que for publicado o ato de rompimento de vínculo com a Administração Pública Federal.
 
 ### Acórdão 852/2021 — Plenário
 
 (Consulta, Relator Ministro Raimundo Carreiro)
 
-É possível alterar, mediante ato administrativo, as áreas de atividade dos cargos efetivos vagos das carreiras dos servidores do Poder Judiciário da União de que trata a Lei 11.416/2006 (área judiciária, área de apoio especializado e área administrativa), desde que tais áreas não tenham sido definidas nas leis de criação dos cargos. Tal possibilidade deve ser entendida como a migração do cargo vago de uma área de atividade para outra, dentro daquelas já previstas no art. 3º da mencionada lei, observado o disposto no art. 6º do Anexo I da <ato_normativo_tcu tipo="Portaria" numero="3" ano="2007" >Portaria Conjunta STF/STJ/TST/STM/TJDFT 3, de 31/5/2007</ato_normativo_tcu>.
+É possível alterar, mediante ato administrativo, as áreas de atividade dos cargos efetivos vagos das carreiras dos servidores do Poder Judiciário da União de que trata a Lei 11.416/2006 (área judiciária, área de apoio especializado e área administrativa), desde que tais áreas não tenham sido definidas nas leis de criação dos cargos. Tal possibilidade deve ser entendida como a migração do cargo vago de uma área de atividade para outra, dentro daquelas já previstas no art. 3º da mencionada lei, observado o disposto no art. 6º do Anexo I da Portaria Conjunta STF/STJ/TST/STM/TJDFT 3, de 31/5/2007 .
 
 ## Boletim 351/2021
 
@@ -3244,7 +3244,7 @@ A indenização de férias prevista no art. 78, §§ 3º e 4º, da Lei 8.112/199
 
 (Admissão, Relator Ministro-Substituto André de Carvalho)
 
-Aplica-se aos atos de admissão de pessoal, por analogia, a decisão do STF no RE 636.553 (Tema 445 da Repercussão Geral), segundo a qual passados cinco anos, contados de forma ininterrupta, a partir da entrada de ato de concessão inicial de aposentadoria, reforma ou pensão no TCU, sem sua apreciação, o ato será considerado registrado tacitamente, abrindo-se, a partir daí, a possibilidade de revisão, nos termos do art. 54 da Lei 9.784/1999 c/c o art. 260, § 2º, do Regimento Interno do TCU. 
+Aplica-se aos atos de admissão de pessoal, por analogia, a decisão do STF no RE 636.553 (Tema 445 da Repercussão Geral), segundo a qual passados cinco anos, contados de forma ininterrupta, a partir da entrada de ato de concessão inicial de aposentadoria, reforma ou pensão no TCU, sem sua apreciação, o ato será considerado registrado tacitamente, abrindo-se, a partir daí, a possibilidade de revisão, nos termos do art. 54 da Lei 9.784/1999 c/c o art. 260, § 2º, do Regimento Interno do TCU.
 
 ## Boletim 350/2021
 
@@ -3356,7 +3356,7 @@ Passados cinco anos, contados de forma ininterrupta, a partir da entrada de ato 
 
 (Aposentadoria, Relator Ministro Vital do Rêgo)
 
-É irregular a incidência do reajuste autorizado pela Lei 13.323/2016 sobre as parcelas de VPNI de quintos e décimos incorporados, pois essa norma não se caracteriza como lei de revisão geral da remuneração dos servidores públicos federais. O art. 15, § 1º, da Lei 9.527/1997 autoriza a atualização de valores da mencionada vantagem exclusivamente nessa circunstância. 
+É irregular a incidência do reajuste autorizado pela Lei 13.323/2016 sobre as parcelas de VPNI de quintos e décimos incorporados, pois essa norma não se caracteriza como lei de revisão geral da remuneração dos servidores públicos federais. O art. 15, § 1º, da Lei 9.527/1997 autoriza a atualização de valores da mencionada vantagem exclusivamente nessa circunstância.
 
 ### Acórdão 53/2021 — Primeira Câmara
 
@@ -3384,7 +3384,7 @@ O falecimento do interessado não leva à perda de objeto na apreciação do ato
 
 (Representação, Relator Ministro-Substituto André de Carvalho)
 
-É vedada a fixação de remuneração mínima de mão de obra no edital quando os serviços prestados pelo contratado devam ser medidos e pagos por resultados. 
+É vedada a fixação de remuneração mínima de mão de obra no edital quando os serviços prestados pelo contratado devam ser medidos e pagos por resultados.
 
 Temas: Licitações, Obras e Engenharia.
 
@@ -3398,7 +3398,7 @@ Temas: Licitações, Obras e Engenharia.
 
 (Pedido de Reexame, Relator Ministro Raimundo Carreiro)
 
-A instauração do contraditório e da ampla defesa é indispensável caso a decisão em ato sujeito a registro possa resultar na devolução retroativa de valores, porquanto, nesse caso, o TCU firma juízo de valor sobre a dimensão subjetiva da conduta da parte, diferentemente da apreciação da legalidade do ato concessório de aposentadoria, pensão ou reforma, quando há uma relação jurídico-processual exclusiva entre o Tribunal e a Administração Pública. 
+A instauração do contraditório e da ampla defesa é indispensável caso a decisão em ato sujeito a registro possa resultar na devolução retroativa de valores, porquanto, nesse caso, o TCU firma juízo de valor sobre a dimensão subjetiva da conduta da parte, diferentemente da apreciação da legalidade do ato concessório de aposentadoria, pensão ou reforma, quando há uma relação jurídico-processual exclusiva entre o Tribunal e a Administração Pública.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -3422,7 +3422,7 @@ O rol de doenças graves, contagiosas ou incuráveis que permitem a concessão d
 
 (Aposentadoria, Relator Ministro Benjamin Zymler)
 
-Os efeitos de decisão judicial em ação ordinária movida por associação civil sobre atos sujeitos a registro somente alcançam os referentes a servidores que já se encontravam filiados à entidade até a data de propositura da demanda, constantes da relação jurídica juntada à inicial do processo de conhecimento (RE 61.2043 - Tema 499 da Repercussão Geral). 
+Os efeitos de decisão judicial em ação ordinária movida por associação civil sobre atos sujeitos a registro somente alcançam os referentes a servidores que já se encontravam filiados à entidade até a data de propositura da demanda, constantes da relação jurídica juntada à inicial do processo de conhecimento (RE 61.2043 - Tema 499 da Repercussão Geral).
 
 ### Acórdão 12507/2020 — Primeira Câmara
 
@@ -3474,7 +3474,7 @@ Ressalvadas as exceções previstas na EC 47/2005 e na EC 70/2012, as pensões c
 
 (Aposentadoria, Relator Ministra Ana Arraes)
 
-Para o cumprimento do requisito de tempo mínimo de carreira para fins de aposentadoria, não se admite a soma dos tempos de serviço prestados em cargos cujas investiduras requeiram aprovação em concursos públicos distintos. 
+Para o cumprimento do requisito de tempo mínimo de carreira para fins de aposentadoria, não se admite a soma dos tempos de serviço prestados em cargos cujas investiduras requeiram aprovação em concursos públicos distintos.
 
 ## Boletim 334/2020
 
@@ -3488,7 +3488,7 @@ Não é competência do TCU examinar suposta ofensa a direito subjetivo de servi
 
 (Admissão, Relator Ministro Bruno Dantas)
 
-O aproveitamento de candidatos aprovados em concursos púbicos por outros órgãos e entidades: (i) requer previsão expressa no edital do concurso de onde serão aproveitados os candidatos; (ii) deve observar a ordem de classificação, a finalidade ou a destinação prevista no edital; (iii) deve ser devidamente motivado; (iv) deve se restringir a órgãos/entidades do mesmo Poder; (v) deve ser voltado ao provimento de cargo idêntico àquele para o qual foi realizado o concurso (mesma denominação e mesmos requisitos de habilitação acadêmica e profissional, atribuições, competências, direitos e deveres) ; (vi) somente poderá alcançar cargos que tenham seu exercício previsto para as mesmas localidades em que tenham exercício os servidores do órgão/entidade promotor do certame. 
+O aproveitamento de candidatos aprovados em concursos púbicos por outros órgãos e entidades: (i) requer previsão expressa no edital do concurso de onde serão aproveitados os candidatos; (ii) deve observar a ordem de classificação, a finalidade ou a destinação prevista no edital; (iii) deve ser devidamente motivado; (iv) deve se restringir a órgãos/entidades do mesmo Poder; (v) deve ser voltado ao provimento de cargo idêntico àquele para o qual foi realizado o concurso (mesma denominação e mesmos requisitos de habilitação acadêmica e profissional, atribuições, competências, direitos e deveres) ; (vi) somente poderá alcançar cargos que tenham seu exercício previsto para as mesmas localidades em que tenham exercício os servidores do órgão/entidade promotor do certame.
 
 Temas: Licitações.
 
@@ -3570,7 +3570,7 @@ A base de cálculo do adicional por tempo de serviço é o vencimento básico (a
 
 (Admissão, Relator Ministro Walton Alencar Rodrigues)
 
-Admite-se, diante de circunstâncias excepcionais devidamente motivadas, a nomeação de candidato aprovado em concurso público realizado por outro órgão ou entidade para exercício em localidade distinta daquela em que tenham exercício os servidores do promotor do certame, desde que observados os demais requisitos de aproveitamento estabelecidos no <acordao_decisao_tcu colegiado="Plenário" numero="1618" ano="2018" >Acórdão 1618/2018-Plenário</acordao_decisao_tcu>.
+Admite-se, diante de circunstâncias excepcionais devidamente motivadas, a nomeação de candidato aprovado em concurso público realizado por outro órgão ou entidade para exercício em localidade distinta daquela em que tenham exercício os servidores do promotor do certame, desde que observados os demais requisitos de aproveitamento estabelecidos no Acórdão 1618/2018-Plenário .
 
 Temas: Licitações.
 
@@ -3620,7 +3620,7 @@ A escritura pública declaratória de união estável, assim como a sentença de
 
 (Aposentadoria, Relator Ministro Bruno Dantas)
 
-Diante da constatação de exíguo tempo faltante para implementação do requisito temporal para aposentadoria, com vistas a evitar o retorno à atividade de ex-servidores já aposentados há longo tempo, o TCU pode, excepcionalmente, decidir pela legalidade do ato, em homenagem aos princípios da razoabilidade, da eficiência e da segurança jurídica. 
+Diante da constatação de exíguo tempo faltante para implementação do requisito temporal para aposentadoria, com vistas a evitar o retorno à atividade de ex-servidores já aposentados há longo tempo, o TCU pode, excepcionalmente, decidir pela legalidade do ato, em homenagem aos princípios da razoabilidade, da eficiência e da segurança jurídica.
 
 ## Boletim 321/2020
 
@@ -3634,7 +3634,7 @@ Diante da constatação de exíguo tempo faltante para implementação do requis
 
 (Pedido de Reexame, Relator Ministro Raimundo Carreiro)
 
-A aplicação do princípio da segurança jurídica, para fins de manutenção excepcional dos efeitos financeiros de atos de concessão ilegais, deve cingir-se àquelas hipóteses em que for irreversível a situação fática do interessado ou insuportável o prejuízo a ele causado, relacionadas em regra: i) à impossibilidade de reversão do servidor à atividade para complementar tempo de serviço considerado ilegal; ii) à supressão dos meios de subsistência condigna; iii) ao estado de saúde do beneficiário; ou iv) à absoluta impossibilidade de preenchimento de algum requisito legal para aposentadoria. 
+A aplicação do princípio da segurança jurídica, para fins de manutenção excepcional dos efeitos financeiros de atos de concessão ilegais, deve cingir-se àquelas hipóteses em que for irreversível a situação fática do interessado ou insuportável o prejuízo a ele causado, relacionadas em regra: i) à impossibilidade de reversão do servidor à atividade para complementar tempo de serviço considerado ilegal; ii) à supressão dos meios de subsistência condigna; iii) ao estado de saúde do beneficiário; ou iv) à absoluta impossibilidade de preenchimento de algum requisito legal para aposentadoria.
 
 Temas: Saúde.
 
@@ -3644,7 +3644,7 @@ Temas: Saúde.
 
 (Aposentadoria, Relator Ministro-Substituto Marcos Bemquerer)
 
-Deve-se considerar legal o ato de aposentadoria cujo implemento de condições não se dera até a data de concessão, mas ocorreu antes da apreciação do ato pelo TCU, em respeito aos princípios da eficiência e da economia processual, pois, se obrigado a retornar à atividade, o beneficiário pode requerer nova aposentadoria, sob o mesmo fundamento. 
+Deve-se considerar legal o ato de aposentadoria cujo implemento de condições não se dera até a data de concessão, mas ocorreu antes da apreciação do ato pelo TCU, em respeito aos princípios da eficiência e da economia processual, pois, se obrigado a retornar à atividade, o beneficiário pode requerer nova aposentadoria, sob o mesmo fundamento.
 
 ## Boletim 319/2020
 
@@ -3704,7 +3704,7 @@ Temas: Controle, Auditoria e Fiscalização.
 
 (Aposentadoria, Relator Ministro Bruno Dantas)
 
-É irregular a averbação de tempo de atividade privada para fins de aposentadoria no serviço público (contagem recíproca) sem a comprovação do recolhimento das contribuições previdenciárias correspondentes, mesmo que fundamentada em certidão emitida pelo INSS em cumprimento a decisão judicial. 
+É irregular a averbação de tempo de atividade privada para fins de aposentadoria no serviço público (contagem recíproca) sem a comprovação do recolhimento das contribuições previdenciárias correspondentes, mesmo que fundamentada em certidão emitida pelo INSS em cumprimento a decisão judicial.
 
 ### Acórdão 6351/2020 — Segunda Câmara
 
@@ -3774,7 +3774,7 @@ Na contratação de prestação de serviços em que, pelas características do o
 
 (Consulta, Relator Ministro Augusto Nardes)
 
-É possível a contratação da execução indireta da prestação dos serviços acessórios ou complementares realizados por servidores efetivos da área técnica da Fundação Nacional da Saúde, nos termos da IN MPDG 5/2017 e do Decreto 9.507/2018, desde não estejam presentes, na relação entre o pessoal da prestadora de serviço e a Administração Pública, as características da pessoalidade e da subordinação, próprias da relação empregatícia, e não se incorra nas vedações do art. 3º do mencionado decreto, de modo que, entre outras, não constituam atividade inerente às categorias funcionais abrangidas pelo plano de cargos da entidade, salvo disposição legal em contrário ou quando se tratar de cargo extinto, total ou parcialmente, ou em extinção. 
+É possível a contratação da execução indireta da prestação dos serviços acessórios ou complementares realizados por servidores efetivos da área técnica da Fundação Nacional da Saúde, nos termos da IN MPDG 5/2017 e do Decreto 9.507/2018, desde não estejam presentes, na relação entre o pessoal da prestadora de serviço e a Administração Pública, as características da pessoalidade e da subordinação, próprias da relação empregatícia, e não se incorra nas vedações do art. 3º do mencionado decreto, de modo que, entre outras, não constituam atividade inerente às categorias funcionais abrangidas pelo plano de cargos da entidade, salvo disposição legal em contrário ou quando se tratar de cargo extinto, total ou parcialmente, ou em extinção.
 
 Temas: Saúde.
 
@@ -3878,7 +3878,7 @@ A incorporação de quintos deve observar rigorosamente a sequência cronológic
 
 (Tomada de Contas Especial, Relator Ministro Raimundo Carreiro)
 
-Compete ao TCU julgar as contas de pessoas físicas ou jurídicas de direito privado que causarem dano ao erário, independentemente da coparticipação de servidor, empregado ou agente público, desde que as ações do particular contrárias ao interesse público derivem de ato, contrato administrativo ou instrumento congênere sujeito ao controle externo (arts. 70, parágrafo único, e 71, inciso II, da Constituição Federal c/c os arts. 5º, inciso II, 16, § 2º, e 19 da Lei 8.443/1992 e o art. 209, § 6º, do Regimento Interno do TCU). 
+Compete ao TCU julgar as contas de pessoas físicas ou jurídicas de direito privado que causarem dano ao erário, independentemente da coparticipação de servidor, empregado ou agente público, desde que as ações do particular contrárias ao interesse público derivem de ato, contrato administrativo ou instrumento congênere sujeito ao controle externo (arts. 70, parágrafo único, e 71, inciso II, da Constituição Federal c/c os arts. 5º, inciso II, 16, § 2º, e 19 da Lei 8.443/1992 e o art. 209, § 6º, do Regimento Interno do TCU).
 
 Temas: Contratos, Tomada de Contas e Responsabilidade, Controle, Auditoria e Fiscalização.
 
@@ -3930,7 +3930,7 @@ A revisão de ofício prevista no art. 2º da EC 70/2012 tem caráter impositivo
 
 (Embargos de Declaração, Relator Ministro-Substituto Marcos Bemquerer)
 
-Não se admite o ingresso de sindicato como substituto processual quando o TCU determina a órgão jurisdicionado a adoção de providências para o exato cumprimento da lei (art. 71, inciso IX, da Constituição Federal), de caráter abstrato, geral e impessoal, pois, nessas situações, embora os servidores possam ser reflexamente atingidos pela decisão, não fazem parte da relação jurídico-processual instaurada, a qual se estabelece apenas entre o Tribunal e o órgão fiscalizado. 
+Não se admite o ingresso de sindicato como substituto processual quando o TCU determina a órgão jurisdicionado a adoção de providências para o exato cumprimento da lei (art. 71, inciso IX, da Constituição Federal), de caráter abstrato, geral e impessoal, pois, nessas situações, embora os servidores possam ser reflexamente atingidos pela decisão, não fazem parte da relação jurídico-processual instaurada, a qual se estabelece apenas entre o Tribunal e o órgão fiscalizado.
 
 ## Boletim 296/2020
 
@@ -3954,7 +3954,7 @@ A vantagem prevista no art. 1º da Lei 3.067/1956 - seja em relação ao fato ge
 
 (Representação, Relator Ministro Raimundo Carreiro)
 
-A utilização de servidores cedidos em desacordo com o princípio da impessoalidade ou eivada por desvio de função e ocupação indevida de cargo efetivo caracteriza grave infração à norma legal ou regulamentar, sujeitando os responsáveis à multa prevista no art. 58, inciso II, da Lei 8.443/1992. 
+A utilização de servidores cedidos em desacordo com o princípio da impessoalidade ou eivada por desvio de função e ocupação indevida de cargo efetivo caracteriza grave infração à norma legal ou regulamentar, sujeitando os responsáveis à multa prevista no art. 58, inciso II, da Lei 8.443/1992.
 
 Temas: Processo, Recursos e Sanções.
 
@@ -3978,7 +3978,7 @@ O art. 5º da Lei 9.717/1998 não derrogou do regime próprio de previdência so
 
 (Admissão, Relator Ministro Benjamin Zymler)
 
-A transformação, por lei, de emprego público em cargo estatutário, embora modifique a natureza do vínculo estabelecido entre o servidor e a Administração, não caracteriza novo ingresso no serviço público, passível de registro pelo TCU (art. 71, inciso III, da Constituição Federal), porquanto não se confundem a admissão no serviço público e o regime jurídico a que se encontra submetido o servidor. 
+A transformação, por lei, de emprego público em cargo estatutário, embora modifique a natureza do vínculo estabelecido entre o servidor e a Administração, não caracteriza novo ingresso no serviço público, passível de registro pelo TCU (art. 71, inciso III, da Constituição Federal), porquanto não se confundem a admissão no serviço público e o regime jurídico a que se encontra submetido o servidor.
 
 ### Acórdão 2863/2019 — Plenário
 
@@ -3990,7 +3990,7 @@ A revisão de ofício de atos de aposentadorias, reformas ou pensões flagrantem
 
 (Pedido de Reexame, Relator Ministro Walton Alencar Rodrigues)
 
-Para que o tempo de serviço prestado como aluno-aprendiz seja computado para fins de aposentadoria, a certidão que o fundamenta deve, em observância à Súmula TCU 96, fazer referência, simultaneamente, a (i) retribuição em prestação pecuniária ou em auxílios materiais (ii) à conta do Orçamento, (iii) à título de contraprestação por labor (iv) na execução de bens e serviços destinados a terceiros, (v) em montante correspondente a uma fração da renda auferida com a execução das encomendas. 
+Para que o tempo de serviço prestado como aluno-aprendiz seja computado para fins de aposentadoria, a certidão que o fundamenta deve, em observância à Súmula TCU 96, fazer referência, simultaneamente, a (i) retribuição em prestação pecuniária ou em auxílios materiais (ii) à conta do Orçamento, (iii) à título de contraprestação por labor (iv) na execução de bens e serviços destinados a terceiros, (v) em montante correspondente a uma fração da renda auferida com a execução das encomendas.
 
 Temas: Orçamento, Finanças e Repasses.
 
@@ -4003,8 +4003,6 @@ O valor insignificante de parcela incluída irregularmente em ato de concessão 
 ## Boletim 291/2019
 
 ### Acórdão 2775/2019 — Plenário
-
-(None, Relator None)
 
 A aplicação do instituto da remoção (art. 36 da Lei 8.112/1990) não enseja o deslocamento do cargo efetivo do servidor, por ausência de previsão legal, ainda que se trate de movimentação entre órgãos mencionados no art. 20 da Lei 11.416/2006.
 
@@ -4088,7 +4086,7 @@ Eventual irregularidade em ato de aposentadoria registrado pelo TCU, sem possibi
 
 (Aposentadoria, Relator Ministro Vital do Rêgo)
 
-Para que o tempo de serviço prestado como aluno-aprendiz seja computado para fins de aposentadoria, a certidão que o fundamenta deve comprovar o labor do então estudante na execução de encomendas recebidas pela escola e deve expressamente mencionar o período trabalhado, bem assim a remuneração percebida. Na contagem desse tempo, consideram-se apenas os períodos nos quais o aluno efetivamente laborou, ou seja, despreza-se o cômputo do período de férias escolares. 
+Para que o tempo de serviço prestado como aluno-aprendiz seja computado para fins de aposentadoria, a certidão que o fundamenta deve comprovar o labor do então estudante na execução de encomendas recebidas pela escola e deve expressamente mencionar o período trabalhado, bem assim a remuneração percebida. Na contagem desse tempo, consideram-se apenas os períodos nos quais o aluno efetivamente laborou, ou seja, despreza-se o cômputo do período de férias escolares.
 
 ### Acórdão 11484/2019 — Primeira Câmara
 
@@ -4130,7 +4128,7 @@ A aplicação do art. 57 da Lei 8.213/1991 (Lei do Regime Geral da Previdência 
 
 (Aposentadoria, Relator Ministro Benjamin Zymler)
 
-A remuneração por subsídio deve ocorrer por meio de parcela única (art. 39, § 4º, da Constituição Federal), ressalvadas as verbas de caráter indenizatório, entre as quais não se incluem as decorrentes da incorporação de quintos ou décimos e do pagamento da vantagem "opção". 
+A remuneração por subsídio deve ocorrer por meio de parcela única (art. 39, § 4º, da Constituição Federal), ressalvadas as verbas de caráter indenizatório, entre as quais não se incluem as decorrentes da incorporação de quintos ou décimos e do pagamento da vantagem "opção".
 
 ### Acórdão 10438/2019 — Primeira Câmara
 
@@ -4170,7 +4168,7 @@ A dependência econômica do beneficiário de pensão civil não deve ser analis
 
 (Pensão Civil, Relator Ministro Bruno Dantas)
 
-É regular a incorporação de quintos de função comissionada com base nos critérios definidos pela <ato_normativo_tcu tipo="Portaria" numero="474" ano="1987" >Portaria MEC 474/1987</ato_normativo_tcu>. Contudo, é ilegítima a inclusão, na base de cálculo da vantagem, dos reajustes e rubricas criados posteriormente à Lei 8.168/1991. Assim, para os servidores que não ajuizaram ações judiciais (ou para os que o fizeram, mas não lograram êxito, em decisão transitada em julgado) e que tenham iniciado o exercício da função comissionada até 31/10/1991, as parcelas de quintos com amparo naquela <ato_normativo_tcu tipo="Portaria" numero="1" ano="1991" >portaria devem ser pagas sob a forma de VPNI, ajustando-se o valor da parcela ao que era devido em 1º/11/1991</ato_normativo_tcu>, data de eficácia da Lei 8.168/1991, devidamente atualizado, desde então, exclusivamente pelos reajustes gerais concedidos ao funcionalismo. Para os servidores que obtiveram decisões judiciais favoráveis transitadas em julgado, os quintos de função comissionada devem ser calculados adequando-se o valor nominal às condições deferidas na sentença, de modo que a quantia inicial seja apurada na data da publicação do primeiro provimento jurisdicional e, a partir daí, transformada em VPNI, atualizada exclusivamente pelos reajustes gerais concedidos ao funcionalismo, conforme preceitua o art. 15, § 1º, da Lei 9.527/1997.
+É regular a incorporação de quintos de função comissionada com base nos critérios definidos pela Portaria MEC 474/1987 . Contudo, é ilegítima a inclusão, na base de cálculo da vantagem, dos reajustes e rubricas criados posteriormente à Lei 8.168/1991. Assim, para os servidores que não ajuizaram ações judiciais (ou para os que o fizeram, mas não lograram êxito, em decisão transitada em julgado) e que tenham iniciado o exercício da função comissionada até 31/10/1991, as parcelas de quintos com amparo naquela portaria devem ser pagas sob a forma de VPNI, ajustando-se o valor da parcela ao que era devido em 1º/11/1991 , data de eficácia da Lei 8.168/1991, devidamente atualizado, desde então, exclusivamente pelos reajustes gerais concedidos ao funcionalismo. Para os servidores que obtiveram decisões judiciais favoráveis transitadas em julgado, os quintos de função comissionada devem ser calculados adequando-se o valor nominal às condições deferidas na sentença, de modo que a quantia inicial seja apurada na data da publicação do primeiro provimento jurisdicional e, a partir daí, transformada em VPNI, atualizada exclusivamente pelos reajustes gerais concedidos ao funcionalismo, conforme preceitua o art. 15, § 1º, da Lei 9.527/1997.
 
 ### Acórdão 8814/2019 — Primeira Câmara
 
@@ -4210,9 +4208,7 @@ Verificada a ocorrência superveniente de condição resolutiva do direito ao re
 
 ### Acórdão 1895/2019 — Plenário
 
-(None, Relator None)
-
-É irregular o pagamento, com recursos do Fundo Constitucional do Distrito Federal (FCDF), de pensões e aposentadorias instituídas em favor de servidores das áreas de saúde e educação do Distrito Federal, por estar em desacordo com os arts. 21, inciso XIV, da Constituição Federal e 1º da Lei 10.633/2002. 
+É irregular o pagamento, com recursos do Fundo Constitucional do Distrito Federal (FCDF), de pensões e aposentadorias instituídas em favor de servidores das áreas de saúde e educação do Distrito Federal, por estar em desacordo com os arts. 21, inciso XIV, da Constituição Federal e 1º da Lei 10.633/2002.
 
 Temas: Saúde, Processo, Recursos e Sanções.
 
@@ -4228,7 +4224,7 @@ Temas: Licitações.
 
 (Aposentadoria, Relator Ministro-Substituto André de Carvalho)
 
-É indevida a percepção de duas aposentadorias em cargos não acumuláveis (EC 20/1998), podendo o interessado exercer a opção pelo melhor benefício previdenciário, nos termos do art. 133 da Lei 8.112/1990. 
+É indevida a percepção de duas aposentadorias em cargos não acumuláveis (EC 20/1998), podendo o interessado exercer a opção pelo melhor benefício previdenciário, nos termos do art. 133 da Lei 8.112/1990.
 
 ## Boletim 277/2019
 
@@ -4250,7 +4246,7 @@ Os proventos de aposentadoria proporcional de professores públicos que exerçam
 
 (Representação, Relator Ministro Raimundo Carreiro)
 
-É lícito aos órgãos e entidades da Administração Pública Federal definir a jornada de trabalho dos ocupantes de cargos em comissão e de função de confiança dentro do intervalo de seis a oito horas diárias, pois a legislação não sujeita os ocupantes de cargo em comissão ou de função de confiança necessariamente à jornada máxima de quarenta horas semanais, não havendo equivalência entre os termos legais "integral dedicação ao serviço" e "cumprimento da jornada máxima de trabalho" (art. 19 da Lei 8.112/1990). 
+É lícito aos órgãos e entidades da Administração Pública Federal definir a jornada de trabalho dos ocupantes de cargos em comissão e de função de confiança dentro do intervalo de seis a oito horas diárias, pois a legislação não sujeita os ocupantes de cargo em comissão ou de função de confiança necessariamente à jornada máxima de quarenta horas semanais, não havendo equivalência entre os termos legais "integral dedicação ao serviço" e "cumprimento da jornada máxima de trabalho" (art. 19 da Lei 8.112/1990).
 
 ### Acórdão 6598/2019 — Primeira Câmara
 
@@ -4276,7 +4272,7 @@ O desligamento por invalidez permanente (art. 40, § 1º, inciso I, da Constitui
 
 (Aposentadoria, Relator Ministro Benjamin Zymler)
 
-O servidor estável no serviço público, no exercício de cargo no qual ainda não tenha aperfeiçoado a titularidade, pode se aposentar no cargo que ocupava anteriormente, desde que haja sua recondução ao cargo primitivo - o que implica a necessária exoneração do cargo em que o servidor estiver cumprindo o estágio probatório (arts. 29, inciso I, e 34, parágrafo único, da Lei Lei 8.112/1990) -, pois o pressuposto da aposentadoria estatutária é que o servidor esteja no exercício do cargo público em que se dará a aposentação. 
+O servidor estável no serviço público, no exercício de cargo no qual ainda não tenha aperfeiçoado a titularidade, pode se aposentar no cargo que ocupava anteriormente, desde que haja sua recondução ao cargo primitivo - o que implica a necessária exoneração do cargo em que o servidor estiver cumprindo o estágio probatório (arts. 29, inciso I, e 34, parágrafo único, da Lei Lei 8.112/1990) -, pois o pressuposto da aposentadoria estatutária é que o servidor esteja no exercício do cargo público em que se dará a aposentação.
 
 ### Acórdão 5552/2019 — Primeira Câmara
 
@@ -4298,7 +4294,7 @@ A existência de vínculo empregatício, ao denotar a capacidade laboral do bene
 
 (Denúncia, Relator Ministro-Substituto Augusto Sherman)
 
-Em licitações que tenham por objeto a prestação de serviço de fornecimento de vale-alimentação ou vale-refeição, não deve ser proibida a apresentação de proposta de preço com taxa de administração zero ou negativa, porquanto a remuneração das empresas prestadoras desse serviço não se limita ao recebimento da taxa de administração, mas decorre também da cobrança realizada aos estabelecimentos credenciados e dos rendimentos das aplicações financeiras sobre os repasses dos contratantes, a partir do seu recebimento até o efetivo pagamento à rede conveniada. 
+Em licitações que tenham por objeto a prestação de serviço de fornecimento de vale-alimentação ou vale-refeição, não deve ser proibida a apresentação de proposta de preço com taxa de administração zero ou negativa, porquanto a remuneração das empresas prestadoras desse serviço não se limita ao recebimento da taxa de administração, mas decorre também da cobrança realizada aos estabelecimentos credenciados e dos rendimentos das aplicações financeiras sobre os repasses dos contratantes, a partir do seu recebimento até o efetivo pagamento à rede conveniada.
 
 Temas: Contratos, Orçamento, Finanças e Repasses.
 
@@ -4311,8 +4307,6 @@ A gratificação de raios X pode ser incorporada aos proventos daqueles que impl
 ## Boletim 270/2019
 
 ### Acórdão 1435/2019 — Plenário
-
-(None, Relator None)
 
 É legal, para fins de aposentadoria de magistrado, a contagem do tempo exercido como advogado, independentemente do recolhimento das contribuições previdenciárias, desde que comprovado por meio de certidão da OAB, apenas para os interessados que ingressaram na carreira antes do advento da EC 20, de 16/12/1998.
 
@@ -4352,9 +4346,7 @@ A paridade prevista no art. 3º, parágrafo único, da EC 47/2005 não contempla
 
 ### Acórdão 3973/2019 — Primeira Câmara
 
-(None, Relator None)
-
-A comprovação do recolhimento das contribuições previdenciárias para averbação de tempo de atividade rural para fins de aposentadoria no serviço público é exigível desde a promulgação da Constituição Federal (art. 202, § 2º, na redação original, e art. 201, § 9º, na redação atual), e não a partir da edição da MP 1.523/1996. 
+A comprovação do recolhimento das contribuições previdenciárias para averbação de tempo de atividade rural para fins de aposentadoria no serviço público é exigível desde a promulgação da Constituição Federal (art. 202, § 2º, na redação original, e art. 201, § 9º, na redação atual), e não a partir da edição da MP 1.523/1996.
 
 ## Boletim 266/2019
 
@@ -4362,13 +4354,13 @@ A comprovação do recolhimento das contribuições previdenciárias para averba
 
 (Embargos de Declaração, Relator Ministro Bruno Dantas)
 
-O valor referente ao pagamento da remuneração do pessoal que exerce atividade-fim de ente público nas organizações sociais deve, de acordo com o Manual de Demonstrativos Fiscais da STN (8ª e 9ª edições) e com a <ato_normativo_tcu tipo="Portaria" numero="233" ano="2019" >Portaria 233/2019</ato_normativo_tcu> do Ministério da Economia, ser incluído no total apurado para verificação dos limites de gastos com pessoal estipulados na LRF (Lei Complementar 101/2000).
+O valor referente ao pagamento da remuneração do pessoal que exerce atividade-fim de ente público nas organizações sociais deve, de acordo com o Manual de Demonstrativos Fiscais da STN (8ª e 9ª edições) e com a Portaria 233/2019 do Ministério da Economia, ser incluído no total apurado para verificação dos limites de gastos com pessoal estipulados na LRF (Lei Complementar 101/2000).
 
 ### Acórdão 3467/2019 — Segunda Câmara
 
 (Admissão, Relator Ministro Raimundo Carreiro)
 
-A posse, a celebração do contrato de trabalho ou o efetivo exercício não precisam ocorrer dentro do prazo de validade do concurso público, mas apenas a convocação do aprovado, nos termos do art. 37, inciso IV, da Constituição Federal. 
+A posse, a celebração do contrato de trabalho ou o efetivo exercício não precisam ocorrer dentro do prazo de validade do concurso público, mas apenas a convocação do aprovado, nos termos do art. 37, inciso IV, da Constituição Federal.
 
 Temas: Contratos.
 
@@ -4392,7 +4384,7 @@ Na hipótese de acumulação de proventos de aposentadoria com a remuneração d
 
 (Recurso de Reconsideração, Relator Ministro Benjamin Zymler)
 
-No âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), a condição de produtor rural não pode coexistir com a de servidor público, não apenas em função da não disponibilidade do fator tempo, mas também em razão de a fonte de renda principal do indivíduo não ser originária da produção rural familiar. 
+No âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), a condição de produtor rural não pode coexistir com a de servidor público, não apenas em função da não disponibilidade do fator tempo, mas também em razão de a fonte de renda principal do indivíduo não ser originária da produção rural familiar.
 
 ### Acórdão 3588/2019 — Primeira Câmara
 
@@ -4544,7 +4536,7 @@ A ausência de registro do ato inicial de concessão de pensão, por si só, imp
 
 (Tomada de Contas Especial, Relator Ministra Ana Arraes)
 
-Aplicam-se as regras de limitação temporal para cumulação de sanções de declaração de inidoneidade, definidas no <acordao_decisao_tcu colegiado="Plenário" numero="348" ano="2016" >Acórdão 348/2016-Plenário</acordao_decisao_tcu>, com as modificações feitas pelo <acordao_decisao_tcu colegiado="Plenário" numero="2702" ano="2018" >Acórdão 2.702/2018-Plenário</acordao_decisao_tcu>, às sanções de inabilitação para o exercício de cargo em comissão e função de confiança no âmbito da Administração Pública Federal (art. 60 da Lei 8.443/1992), a serem cumpridas sucessivamente, observando-se o limite temporal de oito anos.
+Aplicam-se as regras de limitação temporal para cumulação de sanções de declaração de inidoneidade, definidas no Acórdão 348/2016-Plenário , com as modificações feitas pelo Acórdão 2.702/2018-Plenário , às sanções de inabilitação para o exercício de cargo em comissão e função de confiança no âmbito da Administração Pública Federal (art. 60 da Lei 8.443/1992), a serem cumpridas sucessivamente, observando-se o limite temporal de oito anos.
 
 ### Acórdão 178/2019 — Primeira Câmara
 
