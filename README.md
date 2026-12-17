@@ -4,7 +4,7 @@ Repositório enxuto com as normas federais de licitações e contratos
 em vigor, em Markdown, para que o Claude (ou outro LLM) consulte o
 texto direto, sem carregar um acervo inteiro.
 
-**Estado atual: 77 normas, 18 arquivos de acórdãos do TCU (15.313 acórdãos), 15 arquivos de Boletins de Jurisprudência do TCU (3.480 enunciados, 2019-2026) e 4 manuais oficiais, ~62 MB, 116 arquivos** (verificado em 16/12/2026).
+**Estado atual: 77 normas, acórdãos do TCU 2021-2026 limpos (15.988 de controle: 11.224 do Plenário e 4.764 das Câmaras, + índice completo de 147.934 oficializados; conversão antiga 2020-jun/2026 mantida na raiz de `acordaos-tcu/`), Boletins de Jurisprudência do TCU até o 613/2026 (3.490 enunciados limpos, 2019-2026) e 4 manuais oficiais, ~198 MB, 172 arquivos** (verificado em 16/12/2026).
 Repositório público:
 https://github.com/licitacoesifma/licitacoes-leis
 
@@ -63,7 +63,7 @@ texto compilado estão marcados com `~~tachado~~`.
 | `leis-complementares/` | LC 123/2006 (ME/EPP) |
 | `decretos/` | Decretos que regulamentam a 14.133 e correlatos |
 | `instrucoes-normativas/` | INs SEGES/MGI (e SGD, SLTI/MP) vigentes |
-| `acordaos-tcu/` | Acórdãos do TCU de 2020 a junho de 2026, em Markdown, por ano (ver "Jurisprudência — Acórdãos do TCU") |
+| `acordaos-tcu/` | Acórdãos do TCU 2021-2026 limpos, Plenário e Câmaras em pastas separadas + índice completo por ano; conversão antiga 2020-jun/2026 na raiz (ver `acordaos-tcu/README.md`) |
 | `boletins-jurisprudencia/` | Boletins de Jurisprudência do TCU 2019-2026 por tema, em Markdown, + JSONL compacto (ver "Jurisprudência — Boletins de Jurisprudência do TCU") |
 | `manuais/` | Manuais oficiais selecionados, em Markdown (ver "Manuais") |
 | `baixar.sh` | Script para baixar novamente leis/decretos/LC da fonte `ctresb/leis` (não cobre INs, 14.133 nem normas buscadas no Planalto) |
@@ -195,7 +195,23 @@ ficaram em "Excluídas" ou "Fora do recorte" abaixo.
 
 ## Jurisprudência — Acórdãos do TCU
 
-Acórdãos do Tribunal de Contas da União de **2020 a junho de 2026**,
+**Base nova (16/12/2026) — use esta para 2021-2026:** acórdãos limpos
+direto dos CSVs oficiais do TCU, só tipos de controle (representação,
+denúncia, auditoria, monitoramento, consulta, levantamento, recurso;
+tomada de contas especial fora), **Plenário e Câmaras em pastas
+separadas** (`acordaos-tcu/AAAA/plenario/` e `acordaos-tcu/AAAA/camaras/`),
+marca `Tema licitação/contrato: sim/não` em cada acórdão e **índice
+completo do ano** (`acordaos-tcu/AAAA/indice-AAAA-parteN.jsonl`, todos os
+oficializados) como ponte de busca. Total: **15.988 acórdãos de controle**
+(11.224 Plenário + 4.764 Câmaras) e **147.934 oficializados no índice**.
+Critério, números por ano e o método de consulta em etapas (enunciado
+encontra → índice liga → enxuto confirma) estão em
+[`acordaos-tcu/README.md`](acordaos-tcu/README.md).
+
+**Base antiga (mantida):** os arquivos `acordao-completo-AAAA_partN.md`
+na raiz de `acordaos-tcu/` são a conversão anterior, só Plenário e 13
+campos. Para 2021-2026 ela está superada pela base nova; continua sendo
+a única fonte aqui para **2020**. Descrição original dela:
 em Markdown, divididos por ano e em partes (cada parte com cerca de
 1.100 acórdãos), para consulta de jurisprudência sobre licitações e
 contratos. Fonte: repositório
@@ -236,15 +252,19 @@ Total: **15.313 acórdãos** (2020: 2.858; 2021: 2.665; 2022: 2.319;
 
 ## Jurisprudência — Boletins de Jurisprudência do TCU
 
-Boletins de Jurisprudência do TCU de 2019 a 2026 (247/2019 a 611/2026),
-3.480 enunciados em 365 boletins, em Markdown por tema, para consulta
-rápida de teses. Fonte: arquivo boletim-jurisprudencia.csv dos dados
-abertos do TCU (6.163 enunciados, 611 boletins, 2013-2026), filtrado
-para 2019-2026.
+Boletins de Jurisprudência do TCU de 2019 a 2026 (247/2019 a 613/2026),
+3.490 enunciados limpos em 366 boletins, em Markdown por tema, para
+consulta rápida de teses. Fonte: arquivo boletim-jurisprudencia.csv dos
+dados abertos do TCU (6.183 enunciados, 613 boletins, 2013-2026),
+filtrado para 2019-2026, com duplicados removidos (10) e a tag XML do
+acórdão estruturada em campos. Atualizado em 16/12/2026
+(`boletins-jurisprudencia/relatorio-limpeza.md`). Enunciado não é resumo
+oficial da deliberação: ele encontra a tese, a confirmação é no acórdão
+(ver `acordaos-tcu/README.md`).
 
 Cada entrada traz boletim, acórdão, colegiado, tipo, relator e o
 enunciado completo. Um enunciado pode estar em mais de um tema, por
-isso a soma dos temas é maior que 3.480.
+isso a soma dos temas é maior que 3.490.
 
 Ponto de entrada: `boletins-jurisprudencia/temas/indice-temas.md`.
 Para processar em lote, use
@@ -257,15 +277,15 @@ para regenerar os temas.
 
 | Tema | Enunciados | Arquivo |
 |---|---:|---|
-| Processo, Recursos e Sanções | 1.058 | `temas/processo-recursos-e-sancoes.md` |
-| Tomada de Contas e Responsabilidade | 662 | `temas/tomada-de-contas-e-responsabilidade.md` |
-| Licitações | 653 | `temas/licitacoes.md` |
-| Pessoal e Remuneração | 616 | `temas/pessoal-e-remuneracao.md` |
+| Processo, Recursos e Sanções | 1.062 | `temas/processo-recursos-e-sancoes.md` |
+| Tomada de Contas e Responsabilidade | 663 | `temas/tomada-de-contas-e-responsabilidade.md` |
+| Licitações | 657 | `temas/licitacoes.md` |
+| Pessoal e Remuneração | 617 | `temas/pessoal-e-remuneracao.md` |
 | Outros | 510 | `temas/outros.md` |
 | Contratos | 435 | `temas/contratos.md` |
 | Orçamento, Finanças e Repasses | 361 | `temas/orcamento-financas-e-repasses.md` |
-| Controle, Auditoria e Fiscalização | 284 | `temas/controle-auditoria-e-fiscalizacao.md` |
-| Prescrição e Prazos | 252 | `temas/prescricao-e-prazos.md` |
+| Controle, Auditoria e Fiscalização | 286 | `temas/controle-auditoria-e-fiscalizacao.md` |
+| Prescrição e Prazos | 254 | `temas/prescricao-e-prazos.md` |
 | Obras e Engenharia | 189 | `temas/obras-e-engenharia.md` |
 | Saúde | 84 | `temas/saude.md` |
 
@@ -409,3 +429,8 @@ as cobre.
   Procedimentos de Contratação de Obras e Serviços de Engenharia
   AGU/MGI (2023, 186 p.), em
   `manuais/instrumento-padronizacao-procedimentos-contratacao-obras-servicos-engenharia-agu-mgi-2023.md`.
+- **16/12/2026** — base nova de acórdãos do TCU 2021-2026 limpa dos
+  CSVs oficiais (15.988 de controle: 11.224 Plenário + 4.764 Câmaras,
+  pastas separadas por ano, índice completo de 147.934 oficializados) e
+  Boletins de Jurisprudência atualizados até o 613/2026 (3.490
+  enunciados limpos). Ver `acordaos-tcu/README.md`.
