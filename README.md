@@ -4,7 +4,7 @@ Repositório enxuto com as normas federais de licitações e contratos
 em vigor, em Markdown, para que o Claude (ou outro LLM) consulte o
 texto direto, sem carregar um acervo inteiro.
 
-**Estado atual: 77 normas, acórdãos do TCU 2021-2026 limpos (15.988 de controle: 11.224 do Plenário e 4.764 das Câmaras, + índice completo de 147.934 oficializados; conversão antiga 2020-jun/2026 mantida na raiz de `acordaos-tcu/`), Boletins de Jurisprudência do TCU até o 613/2026 (3.490 enunciados limpos, 2019-2026) e 4 manuais oficiais, ~198 MB, 172 arquivos** (verificado em 16/12/2026).
+**Estado atual: 77 normas, acórdãos do TCU 2021-2026 limpos (15.988 de controle: 11.224 do Plenário e 4.764 das Câmaras, + índice completo de 147.934 oficializados), Boletins de Jurisprudência do TCU até o 613/2026 (3.490 enunciados limpos, 2019-2026) e 4 manuais oficiais, ~146 MB, 154 arquivos** (verificado em 16/12/2026).
 Repositório público:
 https://github.com/licitacoesifma/licitacoes-leis
 
@@ -63,7 +63,7 @@ texto compilado estão marcados com `~~tachado~~`.
 | `leis-complementares/` | LC 123/2006 (ME/EPP) |
 | `decretos/` | Decretos que regulamentam a 14.133 e correlatos |
 | `instrucoes-normativas/` | INs SEGES/MGI (e SGD, SLTI/MP) vigentes |
-| `acordaos-tcu/` | Acórdãos do TCU 2021-2026 limpos, Plenário e Câmaras em pastas separadas + índice completo por ano; conversão antiga 2020-jun/2026 na raiz (ver `acordaos-tcu/README.md`) |
+| `acordaos-tcu/` | Acórdãos do TCU 2021-2026 limpos, Plenário e Câmaras em pastas separadas + índice completo por ano (ver `acordaos-tcu/README.md`) |
 | `boletins-jurisprudencia/` | Boletins de Jurisprudência do TCU 2019-2026 por tema, em Markdown, + JSONL compacto (ver "Jurisprudência — Boletins de Jurisprudência do TCU") |
 | `manuais/` | Manuais oficiais selecionados, em Markdown (ver "Manuais") |
 | `baixar.sh` | Script para baixar novamente leis/decretos/LC da fonte `ctresb/leis` (não cobre INs, 14.133 nem normas buscadas no Planalto) |
@@ -195,7 +195,7 @@ ficaram em "Excluídas" ou "Fora do recorte" abaixo.
 
 ## Jurisprudência — Acórdãos do TCU
 
-**Base nova (16/12/2026) — use esta para 2021-2026:** acórdãos limpos
+Acórdãos limpos
 direto dos CSVs oficiais do TCU, só tipos de controle (representação,
 denúncia, auditoria, monitoramento, consulta, levantamento, recurso;
 tomada de contas especial fora), **Plenário e Câmaras em pastas
@@ -207,48 +207,6 @@ oficializados) como ponte de busca. Total: **15.988 acórdãos de controle**
 Critério, números por ano e o método de consulta em etapas (enunciado
 encontra → índice liga → enxuto confirma) estão em
 [`acordaos-tcu/README.md`](acordaos-tcu/README.md).
-
-**Base antiga (mantida):** os arquivos `acordao-completo-AAAA_partN.md`
-na raiz de `acordaos-tcu/` são a conversão anterior, só Plenário e 13
-campos. Para 2021-2026 ela está superada pela base nova; continua sendo
-a única fonte aqui para **2020**. Descrição original dela:
-em Markdown, divididos por ano e em partes (cada parte com cerca de
-1.100 acórdãos), para consulta de jurisprudência sobre licitações e
-contratos. Fonte: repositório
-[licitacoesifma/acordaos-tcu](https://github.com/licitacoesifma/acordaos-tcu)
-("Acórdãos do TCU para licitações e contratos - base de 2020 a junho
-de 2026"), baixados em 06/12/2026 com o tamanho conferido arquivo a
-arquivo.
-
-Cada arquivo começa com o total de acórdãos do ano e traz um acórdão
-por seção (`## ACÓRDÃO N/ANO ...`), com os campos: chave (KEY), tipo,
-título, número do acórdão, ano, colegiado, relator, acórdãos
-relacionados, tipo de processo, entidade, assunto, sumário e o texto
-da decisão. Não trazem relatório nem voto — só o sumário e a decisão.
-
-| Arquivo | Ano | Acórdãos | Tamanho |
-|---|---|---|---|
-| `acordaos-tcu/acordao-completo-2020_part1.md` | 2020 | 1.098 | 3,6 MB |
-| `acordaos-tcu/acordao-completo-2020_part2.md` | 2020 | 1.081 | 3,5 MB |
-| `acordaos-tcu/acordao-completo-2020_part3.md` | 2020 | 679 | 2,3 MB |
-| `acordaos-tcu/acordao-completo-2021_part1.md` | 2021 | 1.071 | 3,5 MB |
-| `acordaos-tcu/acordao-completo-2021_part2.md` | 2021 | 1.115 | 3,6 MB |
-| `acordaos-tcu/acordao-completo-2021_part3.md` | 2021 | 479 | 1,5 MB |
-| `acordaos-tcu/acordao-completo-2022_part1.md` | 2022 | 1.086 | 3,6 MB |
-| `acordaos-tcu/acordao-completo-2022_part2.md` | 2022 | 1.088 | 3,5 MB |
-| `acordaos-tcu/acordao-completo-2022_part3.md` | 2022 | 145 | 537 KB |
-| `acordaos-tcu/acordao-completo-2023_part1.md` | 2023 | 1.082 | 3,6 MB |
-| `acordaos-tcu/acordao-completo-2023_part2.md` | 2023 | 1.050 | 3,4 MB |
-| `acordaos-tcu/acordao-completo-2024_part1.md` | 2024 | 1.033 | 3,6 MB |
-| `acordaos-tcu/acordao-completo-2024_part2.md` | 2024 | 1.023 | 3,6 MB |
-| `acordaos-tcu/acordao-completo-2024_part3.md` | 2024 | 148 | 479 KB |
-| `acordaos-tcu/acordao-completo-2025_part1.md` | 2025 | 932 | 3,6 MB |
-| `acordaos-tcu/acordao-completo-2025_part2.md` | 2025 | 934 | 3,6 MB |
-| `acordaos-tcu/acordao-completo-2025_part3.md` | 2025 | 638 | 2,3 MB |
-| `acordaos-tcu/acordao-completo-2026.md` | 2026 (até junho) | 631 | 2,6 MB |
-
-Total: **15.313 acórdãos** (2020: 2.858; 2021: 2.665; 2022: 2.319;
-2023: 2.132; 2024: 2.204; 2025: 2.504; 2026: 631).
 
 ## Jurisprudência — Boletins de Jurisprudência do TCU
 
@@ -434,3 +392,7 @@ as cobre.
   pastas separadas por ano, índice completo de 147.934 oficializados) e
   Boletins de Jurisprudência atualizados até o 613/2026 (3.490
   enunciados limpos). Ver `acordaos-tcu/README.md`.
+- **16/12/2026** — remoção da base antiga de acórdãos da raiz de
+  `acordaos-tcu/` (18 arquivos `acordao-completo-AAAA_partN.md`,
+  2020-jun/2026, só Plenário), superada pela base 2021-2026. O ano de
+  2020 saiu do recorte do repositório.

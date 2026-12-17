@@ -66,9 +66,6 @@ Enxuto total: **15.988 acórdãos** de controle (2021–2026).
    fundamentar — relatório e voto não estão nesta base, de propósito
    (volume de tokens).
 
-## Base antiga nesta pasta
-
-Os arquivos `acordao-completo-AAAA_partN.md` na raiz desta pasta são a
-conversão anterior (2020–jun/2026, só Plenário, 13 campos, sem Câmaras e sem
-índice). Para 2021–2026, use as pastas por ano acima; a conversão antiga só
-continua sendo a única fonte aqui para **2020**.
+A conversão antiga (2020–jun/2026, só Plenário, na raiz desta pasta)
+foi removida em 16/12/2026, superada por esta base. O ano de 2020 está
+fora do recorte atual (2021–2026).
