@@ -1,0 +1,41 @@
+name: Acórdãos do TCU (manual, por ano)
+
+# Botão manual: aba Actions -> este workflow -> Run workflow -> ano.
+# Baixa o CSV do ano direto do TCU (~400 MB), limpa no critério aprovado
+# (tipos de controle, Plenário e Câmaras separados, tema como marca),
+# fatia os arquivos e commita em acordaos-tcu/<ano>/.
+on:
+  workflow_dispatch:
+    inputs:
+      ano:
+        description: "Ano dos acórdãos"
+        required: true
+        default: "2026"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  limpar-acordaos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Baixar e limpar acórdãos do ano
+        run: |
+          python programas/limpador_acordaos_tcu.py --ano "${{ inputs.ano }}" --saida /tmp/acordaos-limpos
+          python programas/montar_pacote.py acordaos /tmp/acordaos-limpos "${{ inputs.ano }}"
+      - name: Commitar resultado
+        run: |
+          git config user.name "licitacoesifma"
+          git config user.email "licitacoes@ifma.edu.br"
+          git add "acordaos-tcu/${{ inputs.ano }}/"
+          if git diff --cached --quiet; then
+            echo "Nada mudou para ${{ inputs.ano }}. Nada a commitar."
+          else
+            git commit -m "Acórdãos TCU ${{ inputs.ano }} limpos: Plenário e Câmaras + índice completo (automático)"
+            git push
+          fi
