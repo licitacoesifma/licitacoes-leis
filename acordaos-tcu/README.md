@@ -66,6 +66,4 @@ Enxuto total: **15.988 acórdãos** de controle (2021–2026).
    fundamentar — relatório e voto não estão nesta base, de propósito
    (volume de tokens).
 
-A conversão antiga (2020–jun/2026, só Plenário, na raiz desta pasta)
-foi removida em 16/12/2026, superada por esta base. O ano de 2020 está
-fora do recorte atual (2021–2026).
+O recorte desta base é 2021–2026.

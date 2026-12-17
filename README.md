@@ -392,7 +392,3 @@ as cobre.
   pastas separadas por ano, índice completo de 147.934 oficializados) e
   Boletins de Jurisprudência atualizados até o 613/2026 (3.490
   enunciados limpos). Ver `acordaos-tcu/README.md`.
-- **16/12/2026** — remoção da base antiga de acórdãos da raiz de
-  `acordaos-tcu/` (18 arquivos `acordao-completo-AAAA_partN.md`,
-  2020-jun/2026, só Plenário), superada pela base 2021-2026. O ano de
-  2020 saiu do recorte do repositório.
