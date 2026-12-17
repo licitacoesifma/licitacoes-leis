@@ -1,0 +1,38 @@
+name: Boletins de Jurisprudência do TCU (semanal)
+
+# Toda sexta 09:00 (America/Fortaleza = 12:00 UTC) baixa o CSV oficial
+# dos boletins, limpa no critério aprovado e commita se houver mudança.
+# Também pode ser rodado manualmente na aba Actions.
+on:
+  schedule:
+    - cron: "0 12 * * 5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar-boletins:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Baixar e limpar boletins do TCU
+        run: |
+          ANO=$(date +%Y)
+          python programas/limpador_boletins_tcu.py --baixar --de 2019 --ate "$ANO" --saida /tmp/boletins-limpos
+          python programas/montar_pacote.py boletins /tmp/boletins-limpos
+      - name: Commitar se houver boletim novo
+        run: |
+          git config user.name "licitacoesifma"
+          git config user.email "licitacoes@ifma.edu.br"
+          git add boletins-jurisprudencia/
+          if git diff --cached --quiet; then
+            echo "Sem boletim novo nesta semana. Nada a commitar."
+          else
+            RECENTE=$(python -c "import json; print(json.load(open('/tmp/boletins-limpos/relatorio.json'))['boletim_mais_recente'])")
+            git commit -m "Boletins de Jurisprudência do TCU atualizados até o $RECENTE (automático)"
+            git push
+          fi
