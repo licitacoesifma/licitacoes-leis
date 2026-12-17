@@ -66,6 +66,7 @@ texto compilado estão marcados com `~~tachado~~`.
 | `acordaos-tcu/` | Acórdãos do TCU 2021-2026 limpos, Plenário e Câmaras em pastas separadas + índice completo por ano (ver `acordaos-tcu/README.md`) |
 | `boletins-jurisprudencia/` | Boletins de Jurisprudência do TCU 2019-2026 por tema, em Markdown, + JSONL compacto (ver "Jurisprudência — Boletins de Jurisprudência do TCU") |
 | `manuais/` | Manuais oficiais selecionados, em Markdown (ver "Manuais") |
+| `programas/` | Limpadores do TCU (acórdãos e boletins) + workflows do GitHub Actions que atualizam as bases (ver `programas/README.md`) |
 | `baixar.sh` | Script para baixar novamente leis/decretos/LC da fonte `ctresb/leis` (não cobre INs, 14.133 nem normas buscadas no Planalto) |
 
 Cada arquivo de norma tem um cabeçalho YAML com título, tipo,
@@ -226,7 +227,7 @@ isso a soma dos temas é maior que 3.490.
 
 Ponto de entrada: `boletins-jurisprudencia/temas/indice-temas.md`.
 Para processar em lote, use
-`boletins-jurisprudencia/boletim-jurisprudencia-2019-2026.jsonl` (um
+`boletins-jurisprudencia/boletim-jurisprudencia.jsonl` (um
 enunciado por linha, campos boletim, ano_boletim, enunciado, acordao,
 colegiado, tipo, relator). A classificação é por palavra-chave no
 enunciado, definida no dicionário TEMAS em
@@ -392,3 +393,8 @@ as cobre.
   pastas separadas por ano, índice completo de 147.934 oficializados) e
   Boletins de Jurisprudência atualizados até o 613/2026 (3.490
   enunciados limpos). Ver `acordaos-tcu/README.md`.
+- **17/12/2026** — programas limpadores publicados em `programas/` e
+  automação no GitHub Actions: boletins toda sexta às 09:00
+  (Fortaleza), acórdãos por botão manual informando o ano. Arquivos
+  dos boletins com nome fixo (`boletim-jurisprudencia.jsonl`,
+  `indice-boletins.json`).
