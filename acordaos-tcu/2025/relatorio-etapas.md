@@ -36,4 +36,4 @@
 - RELATÓRIO DE AUDITORIA (RA): 13
 - RELATÓRIO DE MONITORAMENTO (RMON): 2
 
-Fora do corte: 206 TCE do Plenário e 568 das Câmaras com tema licitação/contrato.
+Fora do corte: tomada de contas especial não entra, mesmo com tema licitação/contrato — 206 TCE do Plenário e 568 TCE das Câmaras têm a marca de tema e ficaram fora das pastas. Eles permanecem no índice completo do ano.

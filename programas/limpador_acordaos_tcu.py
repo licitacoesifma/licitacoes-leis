@@ -383,9 +383,12 @@ def limpar(entrada, pasta_saida, log=print, progresso=None):
     for grupo in ("plenario", "camaras"):
         md.append(f"\n## Tipos de processo — {rotulos[grupo]}\n")
         md += [f"- {t}: {n}" for t, n in tipos_sel[grupo].most_common()]
-    md.append(f"\nFora do corte: {tce_com_tema['plenario']} TCE do Plenário e "
-              f"{tce_com_tema['camaras']} das Câmaras com tema "
-              f"licitação/contrato.")
+    md.append(f"\nFora do corte: tomada de contas especial não entra, "
+              f"mesmo com tema licitação/contrato — "
+              f"{tce_com_tema['plenario']} TCE do Plenário e "
+              f"{tce_com_tema['camaras']} TCE das Câmaras têm a marca de "
+              f"tema e ficaram fora das pastas. Eles permanecem no índice "
+              f"completo do ano.")
     (saida / "relatorio-etapas.md").write_text("\n".join(md) + "\n",
                                                encoding="utf-8")
     total_sel = len(selecionados["plenario"]) + len(selecionados["camaras"])

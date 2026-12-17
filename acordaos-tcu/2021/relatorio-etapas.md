@@ -37,4 +37,4 @@
 - RELATÓRIO DE MONITORAMENTO (RMON): 2
 - CONSULTA (CONS): 1
 
-Fora do corte: 152 TCE do Plenário e 436 das Câmaras com tema licitação/contrato.
+Fora do corte: tomada de contas especial não entra, mesmo com tema licitação/contrato — 152 TCE do Plenário e 436 TCE das Câmaras têm a marca de tema e ficaram fora das pastas. Eles permanecem no índice completo do ano.

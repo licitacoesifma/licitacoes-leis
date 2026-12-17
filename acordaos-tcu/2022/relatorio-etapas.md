@@ -36,4 +36,4 @@
 - RELATÓRIO DE AUDITORIA (RA): 4
 - RELATÓRIO DE LEVANTAMENTO (RL): 1
 
-Fora do corte: 144 TCE do Plenário e 411 das Câmaras com tema licitação/contrato.
+Fora do corte: tomada de contas especial não entra, mesmo com tema licitação/contrato — 144 TCE do Plenário e 411 TCE das Câmaras têm a marca de tema e ficaram fora das pastas. Eles permanecem no índice completo do ano.
