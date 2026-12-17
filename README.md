@@ -231,8 +231,8 @@ Para processar em lote, use
 enunciado por linha, campos boletim, ano_boletim, enunciado, acordao,
 colegiado, tipo, relator). A classificação é por palavra-chave no
 enunciado, definida no dicionário TEMAS em
-`boletins-jurisprudencia/gerar_temas.py` — edite-o e rode o script
-para regenerar os temas.
+`programas/limpador_boletins_tcu.py` — edite-o que o workflow semanal
+regenera os temas na próxima sexta (ou rode o limpador localmente).
 
 | Tema | Enunciados | Arquivo |
 |---|---:|---|
