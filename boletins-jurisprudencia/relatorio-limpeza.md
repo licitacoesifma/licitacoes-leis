@@ -25,3 +25,10 @@
 - Prescrição e Prazos: 254
 - Obras e Engenharia: 189
 - Saúde: 84
+
+## Enunciados sem correspondência no índice (2021 em diante)
+
+- Acórdão 2455/2021 — Plenário (Boletim 377/2021)
+- Acórdão 311/2021 — Plenário (Boletim 345/2021)
+- Acórdão 311/2021 — Plenário (Boletim 345/2021)
+- Acórdão 233/2021 — Plenário (Boletim 344/2021)

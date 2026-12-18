@@ -16,6 +16,7 @@ Valida contagens mínimas e falha (sem montar nada) se a base vier
 quebrada — melhor o workflow falhar do que publicar base errada.
 """
 import json
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -66,6 +67,58 @@ def fatiar_indice(origem: Path, destino_dir: Path, ano: str) -> int:
     return len(registros)
 
 
+
+def resolver_boletins(destino: Path):
+    """M3: liga cada enunciado ao acórdão pela chave do índice.
+
+    Acrescenta key_acordao (KEY do índice ou null) e na_base_enxuta
+    (true/false) a cada registro do JSONL e lista os enunciados de
+    2021 em diante sem correspondência no relatorio-limpeza.md.
+    """
+    indice = {}
+    for f in sorted(RAIZ.glob("acordaos-tcu/*/indice-*.jsonl")):
+        for linha in f.read_text(encoding="utf-8").splitlines():
+            r = json.loads(linha)
+            chave = (str(r["NUMACORDAO"]), str(r["ANOACORDAO"]),
+                     str(r["COLEGIADO"]).lower())
+            indice[chave] = r.get("KEY")
+    base = set()
+    for f in sorted(RAIZ.glob("acordaos-tcu/*/*/*.md")):
+        for m in re.finditer(r"^## ACÓRDÃO (?:DE RELAÇÃO )?(\d+)/(\d{4}) "
+                             r"ATA .*? - (.+)$",
+                             f.read_text(encoding="utf-8"), re.M):
+            base.add((m.group(1), m.group(2), m.group(3).strip().lower()))
+    caminho = destino / "boletim-jurisprudencia.jsonl"
+    registros = [json.loads(l) for l in
+                 caminho.read_text(encoding="utf-8").splitlines() if l.strip()]
+    sem = []
+    for r in registros:
+        n, a = r["acordao"].split("/")
+        chave = (n, a, str(r.get("colegiado", "")).lower())
+        r["key_acordao"] = indice.get(chave)
+        r["na_base_enxuta"] = chave in base
+        if int(a) >= 2021 and r["key_acordao"] is None:
+            sem.append(r)
+    caminho.write_text("\n".join(json.dumps(r, ensure_ascii=False)
+                                 for r in registros) + "\n",
+                       encoding="utf-8")
+    rel = destino / "relatorio-limpeza.md"
+    texto = rel.read_text(encoding="utf-8") if rel.exists() else ""
+    texto = re.split(r"\n## Enunciados sem correspondência.*", texto,
+                     flags=re.S)[0].rstrip() + "\n"
+    texto += ("\n## Enunciados sem correspondência no índice "
+              "(2021 em diante)\n\n")
+    if sem:
+        texto += "\n".join(
+            f"- Acórdão {r['acordao']} — {r.get('colegiado', '')} "
+            f"(Boletim {r['boletim']}/{r['ano_boletim']})" for r in sem) + "\n"
+    else:
+        texto += "Nenhum.\n"
+    rel.write_text(texto, encoding="utf-8")
+    print(f"boletins resolvidos: {len(registros)} enunciados, "
+          f"{len(sem)} sem correspondência (2021+)")
+
+
 def montar_boletins(saida: Path):
     rel = json.loads((saida / "relatorio.json").read_text(encoding="utf-8"))
     enunciados = rel.get("etapas", {}).get("4_enunciados_limpos", 0)
@@ -81,6 +134,7 @@ def montar_boletins(saida: Path):
     indice = next(saida.glob("indice-boletins-*.json"))
     shutil.copy(indice, destino / "indice-boletins.json")
     shutil.copy(saida / "relatorio.md", destino / "relatorio-limpeza.md")
+    resolver_boletins(destino)
     print(f"boletins montados: {enunciados} enunciados")
 
 
