@@ -255,7 +255,8 @@ regenera os temas na próxima sexta (ou rode o limpador localmente).
 Manuais oficiais selecionados pelo mantenedor, em Markdown, para
 consulta junto às normas e à jurisprudência. Manual é orientação,
 não norma: em caso de divergência, prevalecem a lei, o decreto e a
-IN vigentes.
+IN vigentes. Divergências dos manuais conferidas em fonte oficial
+ficam em `manuais/erratas.md` (o texto dos manuais não é editado).
 
 | Arquivo | Manual | Tamanho |
 |---|---|---|
