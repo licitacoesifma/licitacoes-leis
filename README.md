@@ -4,7 +4,9 @@ Repositório enxuto com as normas federais de licitações e contratos
 em vigor, em Markdown, para que o Claude (ou outro LLM) consulte o
 texto direto, sem carregar um acervo inteiro.
 
-**Estado atual: 77 normas, acórdãos do TCU 2021-2026 limpos (15.988 de controle: 11.224 do Plenário e 4.764 das Câmaras, + índice completo de 147.934 oficializados), Boletins de Jurisprudência do TCU até o 613/2026 (3.490 enunciados limpos, 2019-2026) e 4 manuais oficiais, ~146 MB, 154 arquivos** (verificado em 16/12/2026).
+<!-- estado:inicio -->
+**Estado atual: 77 normas, acórdãos do TCU 2021-2026 limpos (15.988 na base enxuta, + índice completo de 147.934 oficializados), Boletins de Jurisprudência do TCU até o 613/2026 (3.490 enunciados limpos) e 4 manuais oficiais, ~154 MB, 161 arquivos** (contagem de todos os arquivos do repositório, incluindo programas e workflows; bloco gerado por `programas/gerar_catalogo.py`, mapa completo em `catalogo.json`).
+<!-- estado:fim -->
 Repositório público:
 https://github.com/licitacoesifma/licitacoes-leis
 
