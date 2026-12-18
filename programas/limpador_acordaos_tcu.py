@@ -16,10 +16,14 @@ Também funciona por linha de comando (sem janela):
     python limpador_acordaos_tcu.py --ano 2026 --saida pasta
     python limpador_acordaos_tcu.py --csv acordao-completo-2026.csv --saida pasta
 
-Critério aprovado (16/12/2026):
+Critério aprovado (16/12/2026; itens A1/A2/A4 em 18/12/2026):
   - fora SIGILOSO e INVALIDADO;
-  - só tipos de controle (representação, denúncia, auditoria,
-    monitoramento, consulta, levantamento, recurso);
+  - tipos de controle (representação, denúncia, auditoria,
+    monitoramento, consulta, levantamento, recurso, acompanhamento
+    e desestatização);
+  - acórdãos citados em Boletins de Jurisprudência entram mesmo fora
+    dos tipos acima, EXCETO tomada de contas especial (TCE não
+    entra, decisão do mantenedor em 18/12/2026);
   - Plenário e Câmaras em PASTAS SEPARADAS (colegiado é prioridade
     de busca, não corte: acórdão de Câmara também decide licitação);
   - palavra-chave de licitação/contrato NÃO corta: vira a marca
@@ -51,7 +55,8 @@ URL_ANO = ("https://sites.tcu.gov.br/dados-abertos/jurisprudencia/"
            "arquivos/acordao-completo/acordao-completo-{ano}.csv")
 
 TIPOS_CONTROLE = ("REPRESENTAÇÃO", "DENÚNCIA", "AUDITORIA", "MONITORAMENTO",
-                  "CONSULTA", "LEVANTAMENTO", "RECURSO")
+                  "CONSULTA", "LEVANTAMENTO", "RECURSO",
+                  "ACOMPANHAMENTO", "DESESTATIZAÇÃO")
 
 KW = re.compile(
     r"licita|pregão|contrat|edital|dispensa|inexigibilidade|"
@@ -215,9 +220,33 @@ def limpar_decisao(texto):
     return re.sub(r"\n{3,}", "\n\n", "\n".join(linhas)).strip()
 
 
+def marca_tema_licitacao(row):
+    """'sim' (sumário/assunto), 'sim (pela decisão)' ou 'não' (A4)."""
+    if KW.search((row.get("SUMARIO") or "") + " " +
+                 (row.get("ASSUNTO") or "")):
+        return "sim"
+    if KW.search(row.get("ACORDAO") or ""):
+        return "sim (pela decisão)"
+    return "não"
+
+
 def tem_tema_licitacao(row):
-    return bool(KW.search((row.get("SUMARIO") or "") + " " +
-                          (row.get("ASSUNTO") or "")))
+    return marca_tema_licitacao(row) != "não"
+
+
+def citados_em_boletins(caminho):
+    """Mapa (número, ano, colegiado) -> 'Boletim NNN/AAAA' (item A1)."""
+    citados = {}
+    if not caminho or not Path(caminho).exists():
+        return citados
+    for linha in Path(caminho).read_text(encoding="utf-8").splitlines():
+        if not linha.strip():
+            continue
+        r = json.loads(linha)
+        n, a = r["acordao"].split("/")
+        chave = (n, a, str(r.get("colegiado", "")).lower())
+        citados.setdefault(chave, f"Boletim {r['boletim']}/{r['ano_boletim']}")
+    return citados
 
 
 def escrever_acordao(f, row, secoes):
@@ -226,8 +255,9 @@ def escrever_acordao(f, row, secoes):
         v = " ".join(html_para_md(row.get(campo, ""))[0].split())
         if v:
             f.write(f"- **{rotulo}:** {v}\n")
-    f.write(f"- **Tema licitação/contrato:** "
-            f"{'sim' if tem_tema_licitacao(row) else 'não'}\n")
+    f.write(f"- **Tema licitação/contrato:** {marca_tema_licitacao(row)}\n")
+    if row.get("_INCLUIDO_POR"):
+        f.write(f"- **Incluído por:** {row['_INCLUIDO_POR']}\n")
     citacoes = []
     for campo, rotulo in secoes:
         texto, cits = html_para_md(row.get(campo, ""))
@@ -276,7 +306,7 @@ def baixar_ano(ano, destino, log=print, progresso=None):
     return destino
 
 
-def limpar(entrada, pasta_saida, log=print, progresso=None):
+def limpar(entrada, pasta_saida, log=print, progresso=None, boletins=None):
     """Limpeza por etapas. Retorna o dicionário do relatório."""
     entrada, pasta_saida = Path(entrada), Path(pasta_saida)
     m = re.search(r"(\d{4})", entrada.name)
@@ -292,6 +322,9 @@ def limpar(entrada, pasta_saida, log=print, progresso=None):
     selecionados = {"plenario": [], "camaras": []}
     tema = {"plenario": Counter(), "camaras": Counter()}
     tce_com_tema = Counter()
+    citados = citados_em_boletins(boletins)
+    citados_incluidos = Counter()
+    tce_citados_fora = Counter()
     tamanho = entrada.stat().st_size
 
     log(f"Lendo {entrada.name} ({tamanho/1e6:.0f} MB)…")
@@ -324,14 +357,25 @@ def limpar(entrada, pasta_saida, log=print, progresso=None):
                 ["KEY", "TITULO", "NUMACORDAO", "ANOACORDAO", "COLEGIADO",
                  "DATASESSAO", "RELATOR", "PROC", "TIPOPROCESSO", "ENTIDADE"]
             } | {"SUMARIO": limpar_campo(row.get("SUMARIO", ""))[:600],
-                 "TEMA_LICITACAO": tem_tema_licitacao(row)})
+                 "TEMA_LICITACAO": marca_tema_licitacao(row)})
             grupo = "plenario" if row.get("COLEGIADO") == "Plenário" else "camaras"
             etapas[f"2_{grupo}"] += 1
             tp = row.get("TIPOPROCESSO", "").upper()
             if "TOMADA DE CONTAS ESPECIAL" in tp and tem_tema_licitacao(row):
                 tce_com_tema[grupo] += 1
+            eh_tce = "TOMADA DE CONTAS ESPECIAL" in tp
+            chave_citado = (limpar_campo(row.get("NUMACORDAO", "")),
+                            limpar_campo(row.get("ANOACORDAO", "")),
+                            row.get("COLEGIADO", "").lower())
+            boletim_citante = citados.get(chave_citado)
+            if boletim_citante and eh_tce:
+                # TCE não entra, mesmo citado em boletim (18/12/2026)
+                tce_citados_fora[grupo] += 1
             if not any(t in tp for t in TIPOS_CONTROLE):
-                continue
+                if not boletim_citante or eh_tce:
+                    continue
+                row["_INCLUIDO_POR"] = boletim_citante
+                citados_incluidos[grupo] += 1
             etapas[f"3_selecionados_{grupo}"] += 1
             tema[grupo]["com" if tem_tema_licitacao(row) else "sem"] += 1
             tipos_sel[grupo][row.get("TIPOPROCESSO", "")] += 1
@@ -353,6 +397,8 @@ def limpar(entrada, pasta_saida, log=print, progresso=None):
             "sem_tema_licitacao": tema["plenario"]["sem"],
             "tipos_processo": dict(tipos_sel["plenario"].most_common()),
             "tce_com_tema_fora_do_corte": tce_com_tema["plenario"],
+            "citados_em_boletins_incluidos": citados_incluidos["plenario"],
+            "tce_citados_em_boletins_fora": tce_citados_fora["plenario"],
         },
         "camaras": {
             "selecionados": len(selecionados["camaras"]),
@@ -360,6 +406,8 @@ def limpar(entrada, pasta_saida, log=print, progresso=None):
             "sem_tema_licitacao": tema["camaras"]["sem"],
             "tipos_processo": dict(tipos_sel["camaras"].most_common()),
             "tce_com_tema_fora_do_corte": tce_com_tema["camaras"],
+            "citados_em_boletins_incluidos": citados_incluidos["camaras"],
+            "tce_citados_em_boletins_fora": tce_citados_fora["camaras"],
         },
         "colegiados": dict(colegiados),
         "tipos_processo_todos": dict(tipos_todos.most_common()),
@@ -411,6 +459,12 @@ def limpar(entrada, pasta_saida, log=print, progresso=None):
     for grupo in ("plenario", "camaras"):
         md.append(f"\n## Tipos de processo — {rotulos[grupo]}\n")
         md += [f"- {t}: {n}" for t, n in tipos_sel[grupo].most_common()]
+    md.append(f"\nCitados em boletins incluídos fora dos tipos de "
+              f"controle (item A1): {citados_incluidos['plenario']} do "
+              f"Plenário e {citados_incluidos['camaras']} das Câmaras. "
+              f"TCE citados em boletins continuam fora: "
+              f"{tce_citados_fora['plenario']} do Plenário e "
+              f"{tce_citados_fora['camaras']} das Câmaras.")
     md.append(f"\nFora do corte: tomada de contas especial não entra, "
               f"mesmo com tema licitação/contrato — "
               f"{tce_com_tema['plenario']} TCE do Plenário e "
@@ -543,6 +597,9 @@ def main():
     ap.add_argument("--csv", help="limpar um CSV já baixado")
     ap.add_argument("--saida", default=str(Path.home() / "acordaos-tcu-limpos"),
                     help="pasta de saída")
+    ap.add_argument("--boletins",
+                    default="boletins-jurisprudencia/boletim-jurisprudencia.jsonl",
+                    help="JSONL dos boletins p/ incluir citados (exceto TCE)")
     args = ap.parse_args()
 
     if not args.ano and not args.csv:
@@ -555,7 +612,7 @@ def main():
             baixar_ano(args.ano, csv_path)
     else:
         csv_path = Path(args.csv).expanduser()
-    limpar(csv_path, saida)
+    limpar(csv_path, saida, boletins=args.boletins)
 
 
 if __name__ == "__main__":

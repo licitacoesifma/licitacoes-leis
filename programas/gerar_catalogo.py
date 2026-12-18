@@ -47,6 +47,8 @@ def catalogar_normas():
     for pasta in PASTAS_NORMAS:
         for f in sorted((RAIZ / pasta).glob("*.md")):
             y = ler_yaml(f)
+            if not y.get("titulo"):
+                continue  # arquivo auxiliar (ex.: valores-vigentes.md)
             ano = str(y.get("data", ""))[:4]
             normas.append({
                 "id": id_curto(f, y),

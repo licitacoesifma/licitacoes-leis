@@ -5,7 +5,7 @@ em vigor, em Markdown, para que o Claude (ou outro LLM) consulte o
 texto direto, sem carregar um acervo inteiro.
 
 <!-- estado:inicio -->
-**Estado atual: 77 normas, acórdãos do TCU 2021-2026 limpos (15.988 na base enxuta, + índice completo de 147.934 oficializados), Boletins de Jurisprudência do TCU até o 613/2026 (3.490 enunciados limpos) e 4 manuais oficiais, ~154 MB, 161 arquivos** (contagem de todos os arquivos do repositório, incluindo programas e workflows; bloco gerado por `programas/gerar_catalogo.py`, mapa completo em `catalogo.json`).
+**Estado atual: 77 normas, acórdãos do TCU 2021-2026 limpos (17.587 na base enxuta, + índice completo de 147.934 oficializados), Boletins de Jurisprudência do TCU até o 613/2026 (3.490 enunciados limpos) e 4 manuais oficiais, ~157 MB, 179 arquivos** (contagem de todos os arquivos do repositório, incluindo programas e workflows; bloco gerado por `programas/gerar_catalogo.py`, mapa completo em `catalogo.json`).
 <!-- estado:fim -->
 Repositório público:
 https://github.com/licitacoesifma/licitacoes-leis
@@ -199,14 +199,19 @@ ficaram em "Excluídas" ou "Fora do recorte" abaixo.
 ## Jurisprudência — Acórdãos do TCU
 
 Acórdãos limpos
-direto dos CSVs oficiais do TCU, só tipos de controle (representação,
-denúncia, auditoria, monitoramento, consulta, levantamento, recurso;
-tomada de contas especial fora), **Plenário e Câmaras em pastas
-separadas** (`acordaos-tcu/AAAA/plenario/` e `acordaos-tcu/AAAA/camaras/`),
-marca `Tema licitação/contrato: sim/não` em cada acórdão e **índice
-completo do ano** (`acordaos-tcu/AAAA/indice-AAAA-parteN.jsonl`, todos os
-oficializados) como ponte de busca. Total: **15.988 acórdãos de controle**
-(11.224 Plenário + 4.764 Câmaras) e **147.934 oficializados no índice**.
+direto dos CSVs oficiais do TCU, tipos de controle (representação,
+denúncia, auditoria, monitoramento, consulta, levantamento, recurso,
+acompanhamento e desestatização) mais os citados em Boletins de
+Jurisprudência — **tomada de contas especial não entra em hipótese
+alguma** (decisão do mantenedor em 18/12/2026), **Plenário e Câmaras
+em pastas separadas** (`acordaos-tcu/AAAA/plenario/` e
+`acordaos-tcu/AAAA/camaras/`), marca `Tema licitação/contrato: sim`,
+`sim (pela decisão)` (palavra-chave só no texto da decisão) ou `não`
+em cada acórdão e **índice completo do ano**
+(`acordaos-tcu/AAAA/indice-AAAA-parteN.jsonl`, todos os
+oficializados) como ponte de busca. Total: **17.587 acórdãos na base
+enxuta** (12.463 Plenário + 5.124 Câmaras) e **147.934 oficializados
+no índice**.
 Critério, números por ano e o método de consulta em etapas (enunciado
 encontra → índice liga → enxuto confirma) estão em
 [`acordaos-tcu/README.md`](acordaos-tcu/README.md).

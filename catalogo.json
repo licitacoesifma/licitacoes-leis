@@ -926,95 +926,125 @@
   }
  ],
  "acordaos": {
-  "total_base_enxuta": 15988,
+  "total_base_enxuta": 17587,
   "total_indice": 147934,
   "arquivos": [
    {
-    "caminho": "acordaos-tcu/2021/camaras/acordaos-2021-camaras-enxuto.md",
+    "caminho": "acordaos-tcu/2021/camaras/acordaos-2021-camaras-enxuto-parte1.md",
     "ano": 2021,
     "colegiado": "camaras",
-    "quantidade": 965,
-    "menor_numero": 2,
+    "quantidade": 792,
+    "menor_numero": 5462,
     "maior_numero": 19120,
-    "primeira_sessao": "2021-01-26",
+    "primeira_sessao": "2021-03-30",
     "ultima_sessao": "2021-11-30"
+   },
+   {
+    "caminho": "acordaos-tcu/2021/camaras/acordaos-2021-camaras-enxuto-parte2.md",
+    "ano": 2021,
+    "colegiado": "camaras",
+    "quantidade": 240,
+    "menor_numero": 2,
+    "maior_numero": 5928,
+    "primeira_sessao": "2021-01-26",
+    "ultima_sessao": "2021-03-30"
    },
    {
     "caminho": "acordaos-tcu/2021/plenario/acordaos-2021-plenario-enxuto-parte1.md",
     "ano": 2021,
     "colegiado": "plenario",
-    "quantidade": 845,
-    "menor_numero": 1852,
+    "quantidade": 635,
+    "menor_numero": 2294,
     "maior_numero": 3260,
-    "primeira_sessao": "2021-08-04",
+    "primeira_sessao": "2021-09-29",
     "ultima_sessao": "2021-12-15"
    },
    {
     "caminho": "acordaos-tcu/2021/plenario/acordaos-2021-plenario-enxuto-parte2.md",
     "ano": 2021,
     "colegiado": "plenario",
-    "quantidade": 902,
-    "menor_numero": 578,
-    "maior_numero": 1900,
-    "primeira_sessao": "2021-03-24",
-    "ultima_sessao": "2021-08-04"
+    "quantidade": 705,
+    "menor_numero": 1385,
+    "maior_numero": 2372,
+    "primeira_sessao": "2021-06-16",
+    "ultima_sessao": "2021-09-29"
    },
    {
     "caminho": "acordaos-tcu/2021/plenario/acordaos-2021-plenario-enxuto-parte3.md",
     "ano": 2021,
     "colegiado": "plenario",
-    "quantidade": 444,
-    "menor_numero": 2,
-    "maior_numero": 617,
-    "primeira_sessao": "2021-01-20",
-    "ultima_sessao": "2021-03-24"
+    "quantidade": 721,
+    "menor_numero": 339,
+    "maior_numero": 1434,
+    "primeira_sessao": "2021-03-03",
+    "ultima_sessao": "2021-06-16"
    },
    {
-    "caminho": "acordaos-tcu/2022/camaras/acordaos-2022-camaras-enxuto.md",
+    "caminho": "acordaos-tcu/2021/plenario/acordaos-2021-plenario-enxuto-parte4.md",
+    "ano": 2021,
+    "colegiado": "plenario",
+    "quantidade": 340,
+    "menor_numero": 2,
+    "maior_numero": 444,
+    "primeira_sessao": "2021-01-20",
+    "ultima_sessao": "2021-03-03"
+   },
+   {
+    "caminho": "acordaos-tcu/2022/camaras/acordaos-2022-camaras-enxuto-parte1.md",
     "ano": 2022,
     "colegiado": "camaras",
-    "quantidade": 817,
-    "menor_numero": 18,
+    "quantidade": 789,
+    "menor_numero": 677,
     "maior_numero": 10596,
-    "primeira_sessao": "2022-01-25",
+    "primeira_sessao": "2022-02-15",
     "ultima_sessao": "2022-12-13"
+   },
+   {
+    "caminho": "acordaos-tcu/2022/camaras/acordaos-2022-camaras-enxuto-parte2.md",
+    "ano": 2022,
+    "colegiado": "camaras",
+    "quantidade": 100,
+    "menor_numero": 18,
+    "maior_numero": 975,
+    "primeira_sessao": "2022-01-25",
+    "ultima_sessao": "2022-02-15"
    },
    {
     "caminho": "acordaos-tcu/2022/plenario/acordaos-2022-plenario-enxuto-parte1.md",
     "ano": 2022,
     "colegiado": "plenario",
-    "quantidade": 853,
-    "menor_numero": 1486,
+    "quantidade": 686,
+    "menor_numero": 1855,
     "maior_numero": 2904,
-    "primeira_sessao": "2022-06-29",
+    "primeira_sessao": "2022-08-17",
     "ultima_sessao": "2022-12-13"
    },
    {
     "caminho": "acordaos-tcu/2022/plenario/acordaos-2022-plenario-enxuto-parte2.md",
     "ano": 2022,
     "colegiado": "plenario",
-    "quantidade": 875,
-    "menor_numero": 144,
-    "maior_numero": 1542,
-    "primeira_sessao": "2022-02-02",
-    "ultima_sessao": "2022-06-29"
+    "quantidade": 627,
+    "menor_numero": 964,
+    "maior_numero": 1919,
+    "primeira_sessao": "2022-05-04",
+    "ultima_sessao": "2022-08-17"
    },
    {
     "caminho": "acordaos-tcu/2022/plenario/acordaos-2022-plenario-enxuto-parte3.md",
     "ano": 2022,
     "colegiado": "plenario",
-    "quantidade": 128,
+    "quantidade": 730,
     "menor_numero": 2,
-    "maior_numero": 224,
+    "maior_numero": 991,
     "primeira_sessao": "2022-01-19",
-    "ultima_sessao": "2022-02-02"
+    "ultima_sessao": "2022-05-04"
    },
    {
     "caminho": "acordaos-tcu/2023/camaras/acordaos-2023-camaras-enxuto.md",
     "ano": 2023,
     "colegiado": "camaras",
-    "quantidade": 645,
-    "menor_numero": 10,
+    "quantidade": 712,
+    "menor_numero": 6,
     "maior_numero": 14078,
     "primeira_sessao": "2023-01-24",
     "ultima_sessao": "2023-12-05"
@@ -1023,28 +1053,38 @@
     "caminho": "acordaos-tcu/2023/plenario/acordaos-2023-plenario-enxuto-parte1.md",
     "ano": 2023,
     "colegiado": "plenario",
-    "quantidade": 843,
-    "menor_numero": 1233,
+    "quantidade": 673,
+    "menor_numero": 1638,
     "maior_numero": 2749,
-    "primeira_sessao": "2023-06-21",
+    "primeira_sessao": "2023-08-09",
     "ultima_sessao": "2023-12-13"
    },
    {
     "caminho": "acordaos-tcu/2023/plenario/acordaos-2023-plenario-enxuto-parte2.md",
     "ano": 2023,
     "colegiado": "plenario",
-    "quantidade": 805,
+    "quantidade": 688,
+    "menor_numero": 611,
+    "maior_numero": 1647,
+    "primeira_sessao": "2023-04-05",
+    "ultima_sessao": "2023-08-09"
+   },
+   {
+    "caminho": "acordaos-tcu/2023/plenario/acordaos-2023-plenario-enxuto-parte3.md",
+    "ano": 2023,
+    "colegiado": "plenario",
+    "quantidade": 483,
     "menor_numero": 1,
-    "maior_numero": 1262,
+    "maior_numero": 679,
     "primeira_sessao": "2023-01-18",
-    "ultima_sessao": "2023-06-21"
+    "ultima_sessao": "2023-04-05"
    },
    {
     "caminho": "acordaos-tcu/2024/camaras/acordaos-2024-camaras-enxuto.md",
     "ano": 2024,
     "colegiado": "camaras",
-    "quantidade": 751,
-    "menor_numero": 186,
+    "quantidade": 826,
+    "menor_numero": 5,
     "maior_numero": 10489,
     "primeira_sessao": "2024-01-23",
     "ultima_sessao": "2024-12-03"
@@ -1053,111 +1093,151 @@
     "caminho": "acordaos-tcu/2024/plenario/acordaos-2024-plenario-enxuto-parte1.md",
     "ano": 2024,
     "colegiado": "plenario",
-    "quantidade": 811,
-    "menor_numero": 1348,
+    "quantidade": 644,
+    "menor_numero": 1722,
     "maior_numero": 2682,
-    "primeira_sessao": "2024-07-10",
+    "primeira_sessao": "2024-08-28",
     "ultima_sessao": "2024-12-04"
    },
    {
     "caminho": "acordaos-tcu/2024/plenario/acordaos-2024-plenario-enxuto-parte2.md",
     "ano": 2024,
     "colegiado": "plenario",
-    "quantidade": 795,
-    "menor_numero": 1,
-    "maior_numero": 1346,
-    "primeira_sessao": "2024-01-17",
-    "ultima_sessao": "2024-07-10"
+    "quantidade": 656,
+    "menor_numero": 688,
+    "maior_numero": 1803,
+    "primeira_sessao": "2024-04-17",
+    "ultima_sessao": "2024-08-28"
    },
    {
-    "caminho": "acordaos-tcu/2025/camaras/acordaos-2025-camaras-enxuto.md",
+    "caminho": "acordaos-tcu/2024/plenario/acordaos-2024-plenario-enxuto-parte3.md",
+    "ano": 2024,
+    "colegiado": "plenario",
+    "quantidade": 489,
+    "menor_numero": 1,
+    "maior_numero": 774,
+    "primeira_sessao": "2024-01-17",
+    "ultima_sessao": "2024-04-17"
+   },
+   {
+    "caminho": "acordaos-tcu/2025/camaras/acordaos-2025-camaras-enxuto-parte1.md",
     "ano": 2025,
     "colegiado": "camaras",
-    "quantidade": 752,
-    "menor_numero": 7,
+    "quantidade": 742,
+    "menor_numero": 449,
     "maior_numero": 8544,
-    "primeira_sessao": "2025-01-28",
+    "primeira_sessao": "2025-02-04",
     "ultima_sessao": "2025-12-02"
+   },
+   {
+    "caminho": "acordaos-tcu/2025/camaras/acordaos-2025-camaras-enxuto-parte2.md",
+    "ano": 2025,
+    "colegiado": "camaras",
+    "quantidade": 57,
+    "menor_numero": 7,
+    "maior_numero": 898,
+    "primeira_sessao": "2025-01-28",
+    "ultima_sessao": "2025-02-04"
    },
    {
     "caminho": "acordaos-tcu/2025/plenario/acordaos-2025-plenario-enxuto-parte1.md",
     "ano": 2025,
     "colegiado": "plenario",
-    "quantidade": 751,
-    "menor_numero": 1733,
+    "quantidade": 581,
+    "menor_numero": 2117,
     "maior_numero": 3034,
-    "primeira_sessao": "2025-08-06",
+    "primeira_sessao": "2025-09-17",
     "ultima_sessao": "2025-12-08"
    },
    {
     "caminho": "acordaos-tcu/2025/plenario/acordaos-2025-plenario-enxuto-parte2.md",
     "ano": 2025,
     "colegiado": "plenario",
-    "quantidade": 774,
-    "menor_numero": 538,
-    "maior_numero": 1829,
-    "primeira_sessao": "2025-03-19",
-    "ultima_sessao": "2025-08-06"
+    "quantidade": 634,
+    "menor_numero": 1222,
+    "maior_numero": 2197,
+    "primeira_sessao": "2025-06-04",
+    "ultima_sessao": "2025-09-17"
    },
    {
     "caminho": "acordaos-tcu/2025/plenario/acordaos-2025-plenario-enxuto-parte3.md",
     "ano": 2025,
     "colegiado": "plenario",
-    "quantidade": 315,
+    "quantidade": 629,
+    "menor_numero": 299,
+    "maior_numero": 1277,
+    "primeira_sessao": "2025-02-19",
+    "ultima_sessao": "2025-06-04"
+   },
+   {
+    "caminho": "acordaos-tcu/2025/plenario/acordaos-2025-plenario-enxuto-parte4.md",
+    "ano": 2025,
+    "colegiado": "plenario",
+    "quantidade": 226,
     "menor_numero": 3,
-    "maior_numero": 613,
+    "maior_numero": 383,
     "primeira_sessao": "2025-01-22",
-    "ultima_sessao": "2025-03-19"
+    "ultima_sessao": "2025-02-19"
    },
    {
     "caminho": "acordaos-tcu/2026/camaras/acordaos-2026-camaras-enxuto-parte1.md",
     "ano": 2026,
     "colegiado": "camaras",
-    "quantidade": 817,
-    "menor_numero": 9,
+    "quantidade": 676,
+    "menor_numero": 1028,
     "maior_numero": 6326,
-    "primeira_sessao": "2026-01-27",
+    "primeira_sessao": "2026-03-10",
     "ultima_sessao": "2026-12-01"
    },
    {
     "caminho": "acordaos-tcu/2026/camaras/acordaos-2026-camaras-enxuto-parte2.md",
     "ano": 2026,
     "colegiado": "camaras",
-    "quantidade": 17,
-    "menor_numero": 136,
-    "maior_numero": 380,
+    "quantidade": 190,
+    "menor_numero": 9,
+    "maior_numero": 1247,
     "primeira_sessao": "2026-01-27",
-    "ultima_sessao": "2026-01-27"
+    "ultima_sessao": "2026-03-10"
    },
    {
     "caminho": "acordaos-tcu/2026/plenario/acordaos-2026-plenario-enxuto-parte1.md",
     "ano": 2026,
     "colegiado": "plenario",
-    "quantidade": 726,
-    "menor_numero": 2124,
+    "quantidade": 577,
+    "menor_numero": 2479,
     "maior_numero": 3406,
-    "primeira_sessao": "2026-08-19",
+    "primeira_sessao": "2026-09-16",
     "ultima_sessao": "2026-12-02"
    },
    {
     "caminho": "acordaos-tcu/2026/plenario/acordaos-2026-plenario-enxuto-parte2.md",
     "ano": 2026,
     "colegiado": "plenario",
-    "quantidade": 712,
-    "menor_numero": 1018,
-    "maior_numero": 2218,
-    "primeira_sessao": "2026-04-29",
-    "ultima_sessao": "2026-08-19"
+    "quantidade": 583,
+    "menor_numero": 1601,
+    "maior_numero": 2557,
+    "primeira_sessao": "2026-06-24",
+    "ultima_sessao": "2026-09-16"
    },
    {
     "caminho": "acordaos-tcu/2026/plenario/acordaos-2026-plenario-enxuto-parte3.md",
     "ano": 2026,
     "colegiado": "plenario",
-    "quantidade": 645,
+    "quantidade": 606,
+    "menor_numero": 759,
+    "maior_numero": 1688,
+    "primeira_sessao": "2026-04-01",
+    "ultima_sessao": "2026-06-24"
+   },
+   {
+    "caminho": "acordaos-tcu/2026/plenario/acordaos-2026-plenario-enxuto-parte4.md",
+    "ano": 2026,
+    "colegiado": "plenario",
+    "quantidade": 550,
     "menor_numero": 1,
-    "maior_numero": 1082,
+    "maior_numero": 815,
     "primeira_sessao": "2026-01-21",
-    "ultima_sessao": "2026-04-29"
+    "ultima_sessao": "2026-04-01"
    }
   ]
  },
@@ -1174,7 +1254,7 @@
   "manuais/manual-tcu-licitacoes-contratos-5ed-v4-2026.md"
  ],
  "totais": {
-  "arquivos": 161,
-  "tamanho_mb_aprox": 154
+  "arquivos": 179,
+  "tamanho_mb_aprox": 157
  }
 }

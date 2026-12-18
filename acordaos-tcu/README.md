@@ -4,20 +4,24 @@ Acórdãos do Tribunal de Contas da União convertidos dos CSVs oficiais de
 dados abertos (`acordao-completo-AAAA.csv`, em
 https://sites.tcu.gov.br/dados-abertos/jurisprudencia/) para Markdown enxuto
 (metadados + sumário + decisão), com índice completo pesquisável por ano.
-Gerado em 16/12/2026.
+Gerado em 16/12/2026; regenerado em 18/12/2026 (itens A1/A2/A4).
 
 ## Critério de limpeza
 
 - Fora acórdãos **sigilosos e invalidados**;
-- Só **tipos de controle**: representação, denúncia, auditoria, monitoramento,
-  consulta, levantamento e recurso. **Tomada de contas especial fica fora**
-  (é débito/ressarcimento, não tese sobre cláusula);
+- **Tipos de controle**: representação, denúncia, auditoria, monitoramento,
+  consulta, levantamento, recurso, acompanhamento e desestatização;
+- Acórdãos **citados em Boletins de Jurisprudência** entram mesmo fora dos
+  tipos acima, marcados com `Incluído por: Boletim NNN/AAAA` — **exceto
+  tomada de contas especial, que não entra em hipótese alguma** (decisão
+  do mantenedor em 18/12/2026; é débito/ressarcimento, não tese sobre
+  cláusula). Foram 468 incluídos por citação em boletim;
 - **Plenário e Câmaras em pastas separadas** — colegiado é prioridade de
   busca, não corte: acórdão de Câmara também decide licitação;
 - Palavra-chave de licitação/contrato **não corta**: vira a marca
-  `Tema licitação/contrato: sim/não` em cada acórdão. Atenção: em anos mais
-  antigos muitos acórdãos não têm sumário no CSV, então "não" pode significar
-  apenas "não deu para saber pelo sumário".
+  `Tema licitação/contrato` em cada acórdão — `sim` quando aparece no
+  sumário/assunto, `sim (pela decisão)` quando só aparece no texto da
+  decisão, `não` nos demais casos.
 
 ## Estrutura
 
@@ -33,22 +37,23 @@ acordaos-tcu/
       acordaos-AAAA-camaras-enxuto(-parteN).md
 ```
 
-Arquivos grandes são partidos em partes de até ~3,5 MB, cortadas entre
+Arquivos grandes são partidos em partes de até ~2,7 MB, cortadas entre
 acórdãos (nunca no meio de um).
 
 ## Números
 
 | Ano | Oficializados (índice) | Plenário | com tema | Câmaras | com tema |
 |---|---:|---:|---:|---:|---:|
-| 2021 | 41.371 | 2.191 | 516 | 965 | 75 |
-| 2022 | 22.443 | 1.856 | 379 | 817 | 79 |
-| 2023 | 28.485 | 1.648 | 429 | 645 | 126 |
-| 2024 | 21.632 | 1.606 | 776 | 751 | 417 |
-| 2025 | 18.478 | 1.840 | 916 | 752 | 434 |
-| 2026 | 15.525 | 2.083 | 1.051 | 834 | 510 |
-| **Total** | **147.934** | **11.224** | **4.067** | **4.764** | **1.641** |
+| 2021 | 41.371 | 2.401 | 1.297 | 1.032 | 473 |
+| 2022 | 22.443 | 2.043 | 1.106 | 889 | 466 |
+| 2023 | 28.485 | 1.844 | 1.137 | 712 | 463 |
+| 2024 | 21.632 | 1.789 | 1.144 | 826 | 564 |
+| 2025 | 18.478 | 2.070 | 1.398 | 799 | 580 |
+| 2026 | 15.525 | 2.316 | 1.623 | 866 | 670 |
+| **Total** | **147.934** | **12.463** | **7.705** | **5.124** | **3.216** |
 
-Enxuto total: **15.988 acórdãos** de controle (2021–2026).
+Enxuto total: **17.587 acórdãos** (2021–2026), dos quais 10.921 com a
+marca de tema (`sim` ou `sim (pela decisão)`).
 
 ## Como consultar (verificação de edital em etapas)
 
