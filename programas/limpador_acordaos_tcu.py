@@ -189,6 +189,32 @@ def html_para_md(s):
     return p.resultado(), citacoes
 
 
+
+def limpar_decisao(texto):
+    """Limpa restos da conversão HTML na seção da decisão (item A3).
+
+    Remove a linha de título repetida, os asteriscos soltos que
+    embrulhavam itens da decisão e as linhas 1.1-1.7 dos acórdãos
+    de relação (dados já presentes nos metadados). Não toca nas
+    orientações (1.8 em diante) nem nos itens 9.x.
+    """
+    linhas = []
+    for linha in texto.splitlines():
+        if re.match(r"^ACÓRDÃO Nº .*\*\*$", linha.strip()):
+            continue
+        # só linhas de metadados da relação; orientações decisórias
+        # podem começar em 1.6/1.7 e são preservadas
+        if re.match(r"^1\.[1-7]\. (Unidade|Órgão/Entidade|Entidade|"
+                    r"Relator|Representante do Ministério Público|"
+                    r"Unidade Técnica|Representação legal|Responsável|"
+                    r"Interessados?|Advogados?)\b", linha.strip()):
+            continue
+        linha = re.sub(r"^\*(?=[\d\"])", "", linha)
+        linha = re.sub(r"(?<![*])\*\s*$", "", linha)
+        linhas.append(linha.rstrip())
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(linhas)).strip()
+
+
 def tem_tema_licitacao(row):
     return bool(KW.search((row.get("SUMARIO") or "") + " " +
                           (row.get("ASSUNTO") or "")))
@@ -205,6 +231,8 @@ def escrever_acordao(f, row, secoes):
     citacoes = []
     for campo, rotulo in secoes:
         texto, cits = html_para_md(row.get(campo, ""))
+        if campo == "ACORDAO":
+            texto = limpar_decisao(texto)
         citacoes += cits
         if texto:
             f.write(f"\n### {rotulo}\n\n{texto}\n")

@@ -11,7 +11,7 @@ Uso (a partir da raiz do repositório):
 - Boletins: copia temas/*.md e grava JSONL/índice com nome fixo
   (sem período no nome, para a automação não quebrar na virada do ano).
 - Acórdãos: fatia o enxuto de plenario/ e camaras/ e o índice completo
-  em partes de até ~3,5 MB, cortadas entre acórdãos/registros.
+  em partes de até ~2,7 MB, cortadas entre acórdãos/registros.
 Valida contagens mínimas e falha (sem montar nada) se a base vier
 quebrada — melhor o workflow falhar do que publicar base errada.
 """
@@ -20,7 +20,7 @@ import shutil
 import sys
 from pathlib import Path
 
-LIMITE = 3_500_000
+LIMITE = 2_700_000  # abaixo do limite de upload do conector GitHub (~2,79 MB)
 RAIZ = Path.cwd()
 
 
