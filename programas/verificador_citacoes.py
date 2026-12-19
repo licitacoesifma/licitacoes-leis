@@ -16,7 +16,8 @@ Uso:
 Código de saída: 0 = nenhuma citação bloqueante; 1 = há citação com
 status bloqueante; 2 = erro de uso/leitura.
 
-Status (seis, desenho aprovado pelo mantenedor em 19/12/2026):
+Status (sete; desenho aprovado pelo mantenedor em 19/12/2026, com o
+status de decisão acrescentado no mesmo dia):
     confere                                fonte localizada e tema compatível
     vigente                                norma localizada, vigente na base
     existe, mas não trata disso            fonte existe, tema incompatível [bloqueia]
@@ -26,6 +27,11 @@ Status (seis, desenho aprovado pelo mantenedor em 19/12/2026):
                                            especial — TCE) — sinaliza, não bloqueia
     outro tribunal, fora do escopo         Tribunal de Contas do Estado, STF,
                                            STJ, parecer da AGU — sinaliza, não
+                                           acusa invenção, não bloqueia
+    decisão do TCU, fora da base de        "Decisão N/AAAA-Colegiado" do TCU:
+    acórdãos — conferir na fonte oficial   a base é de acórdãos 2021-2026, não
+                                           de decisões — sinaliza para
+                                           conferência na fonte oficial, não
                                            acusa invenção, não bloqueia
 
 Regras da base respeitadas aqui:
@@ -55,9 +61,12 @@ Limitações honestas:
     - A extração é por expressões regulares: citação fora dos formatos
       usuais (ex.: "art. 75" sem dizer de qual lei) não é extraída.
       "Decisão N/AAAA-Colegiado" do TCU (ex.: Decisão 215/1999-Plenário)
-      também não é reconhecida como citação e passa sem aviso — a base
-      é de acórdãos, não de decisões; tratar isso aguarda decisão do
-      mantenedor (registrado em 19/12/2026).
+      é reconhecida e sinalizada sem bloquear (status próprio, desde
+      19/12/2026), mas a base não confirma decisões: quando a decisão
+      aparece citada num enunciado de boletim, o detalhe diz em qual;
+      fora isso, a conferência é na fonte oficial do TCU. Para não
+      capturar a palavra comum "decisão", a extração exige número/ano
+      acompanhado de colegiado (Plenário/Câmara) ou de "TCU".
     - A checagem temática é lexical, não semântica: ela pega o erro
       grosseiro (citar acórdão de outro assunto), não valida a tese.
 """
@@ -75,6 +84,7 @@ NAO_TRATA = "existe, mas não trata disso"
 NAO_ENCONTRADO = "não encontrado"
 FORA_ENXUTA = "existe no índice, fora da base enxuta"
 FORA_ESCOPO = "outro tribunal, fora do escopo"
+DECISAO_FORA_BASE = "decisão do TCU, fora da base de acórdãos — conferir na fonte oficial"
 BLOQUEANTES = {NAO_TRATA, NAO_ENCONTRADO}
 
 PALAVRAS_VAZIAS = {
@@ -131,6 +141,15 @@ RE_ACORDAO = re.compile(
     r"[Aa]c[óo]rd[ãa]o\s+(?:n[ºo°.]?\s*)?(\d{1,6})\s*/\s*(\d{4})"
     r"(?:\s*(?:[-–—,]|do|da|de)\s*(?:TCU\s*[-–—,]?\s*)?"
     r"(Plen[áa]rio|Primeira\s+C[âa]mara|Segunda\s+C[âa]mara|1[ªa]\s*C[âa]mara|2[ªa]\s*C[âa]mara))?",
+)
+# "Decisão N/AAAA-Colegiado" do TCU. Exige número/ano acompanhado de
+# colegiado ou de "TCU", para a palavra comum "decisão" em texto corrido
+# (ex.: "a decisão 12/2026 da comissão") não virar citação.
+RE_DECISAO = re.compile(
+    r"[Dd]ecis[ãa]o\s+(?:do\s+TCU\s+)?(?:n[ºo°.]?\s*)?(\d{1,6})\s*/\s*(\d{4})"
+    r"(?:\s*(?:[-–—,]|do|da|de)\s*(?:TCU\s*[-–—,]?\s*)?"
+    r"(Plen[áa]rio|Primeira\s+C[âa]mara|Segunda\s+C[âa]mara|1[ªa]\s*C[âa]mara|2[ªa]\s*C[âa]mara)"
+    r"|\s*(?:[-–—,]\s*)?(?:do\s+|da\s+)?TCU\b)",
 )
 RE_BOLETIM = re.compile(
     r"[Bb]oletim\s+de\s+Jurisprud[êe]ncia\s+(?:n[ºo°.]?\s*)?(\d{1,4})\s*/\s*(\d{4})"
@@ -200,6 +219,11 @@ def extrair_citacoes(texto):
         registrar("outro_tribunal", m, {"fonte": m.group(0)})
     for m in RE_ACORDAO.finditer(texto):
         registrar("acordao_tcu", m, {
+            "numero": int(m.group(1)), "ano": int(m.group(2)),
+            "colegiado": colegiado_canonico(m.group(3)),
+        })
+    for m in RE_DECISAO.finditer(texto):
+        registrar("decisao_tcu", m, {
             "numero": int(m.group(1)), "ano": int(m.group(2)),
             "colegiado": colegiado_canonico(m.group(3)),
         })
@@ -467,6 +491,34 @@ def conferir_norma(base, cit, sem_tema):
             "fonte": norma["caminho"]}
 
 
+def conferir_decisao(base, cit, sem_tema):
+    """Decisão do TCU: a base é de acórdãos 2021-2026, não de decisões.
+
+    Nunca "não encontrado" (acusaria invenção sem prova) e nunca
+    bloqueia: sinaliza para conferência na fonte oficial. Se a decisão
+    aparece citada num enunciado de boletim da base, o detalhe aponta
+    o boletim — é a confirmação parcial que a base permite.
+    """
+    numero, ano, colegiado = cit["numero"], cit["ano"], cit["colegiado"]
+    rotulo = f"Decisão {numero}/{ano}" + (f" - {colegiado}" if colegiado else "")
+    padrao = re.compile(
+        rf"[Dd]ecis[ãa]o\s+(?:n[ºo°.]?\s*)?{numero}\s*/\s*{ano}\b")
+    citados = [b for b in base.boletins()
+               if padrao.search(b.get("enunciado") or "")]
+    detalhe = (f"{rotulo} é decisão do TCU; esta base guarda acórdãos "
+               f"2021-2026, não decisões, então ela não confirma nem "
+               f"refuta a citação. Sinalizado, sem bloquear: confira "
+               f"número, ano, colegiado e tese na fonte oficial do TCU.")
+    resultado = {"status": DECISAO_FORA_BASE, "detalhe": detalhe}
+    if citados:
+        b = citados[0]
+        resultado["detalhe"] += (
+            f" A decisão aparece citada em enunciado do Boletim de "
+            f"Jurisprudência {b['boletim']}/{b['ano_boletim']} desta base.")
+        resultado["fonte"] = "boletins-jurisprudencia/boletim-jurisprudencia.jsonl"
+    return resultado
+
+
 def conferir_boletim(base, cit, sem_tema):
     achados = [b for b in base.boletins()
                if b.get("boletim") == cit["numero"]
@@ -498,6 +550,8 @@ def verificar(texto, base, sem_tema=False):
             }
         elif cit["tipo"] == "acordao_tcu":
             resultado = conferir_acordao(base, cit, sem_tema)
+        elif cit["tipo"] == "decisao_tcu":
+            resultado = conferir_decisao(base, cit, sem_tema)
         elif cit["tipo"] == "boletim":
             resultado = conferir_boletim(base, cit, sem_tema)
         else:

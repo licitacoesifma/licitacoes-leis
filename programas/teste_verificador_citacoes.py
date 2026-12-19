@@ -89,11 +89,33 @@ CASOS = [
     ("boletim inexistente",
      "A tese consta do Boletim de Jurisprudência nº 999/2026 do TCU.",
      vc.NAO_ENCONTRADO, True),
+    # Decisão do TCU: a base é de acórdãos 2021-2026, não de decisões.
+    # Sinaliza para conferência na fonte oficial, sem bloquear e sem
+    # acusar invenção (autorizado pelo mantenedor em 19/12/2026).
+    ("decisão do TCU sinalizada sem bloquear",
+     "As exigências são as da Decisão 215/1999-Plenário do TCU.",
+     vc.DECISAO_FORA_BASE, False),
+    ("decisão do TCU em variação de formato",
+     "Conforme a Decisão nº 215/1999 – Plenário, a alteração é possível.",
+     vc.DECISAO_FORA_BASE, False),
+    ("decisão do TCU sem colegiado, com contexto TCU",
+     "Nos termos da Decisão 215/1999 do TCU, a alteração é possível.",
+     vc.DECISAO_FORA_BASE, False),
     ("acórdão real citado para assunto estranho",
      "A emergência decorrente de enchente, desabamento, soterramento e "
      "isolamento de comunidades ribeirinhas autoriza a medida, conforme o "
      "Acórdão 3138/2026 - Plenário.",
      vc.NAO_TRATA, True),
+]
+
+
+# Textos sem citação: a palavra comum "decisão", mesmo com número/ano,
+# não pode virar citação do TCU sem colegiado ou contexto TCU.
+CASOS_SEM_CITACAO = [
+    ("decisão comum com número/ano não é citação",
+     "A decisão 12/2026 da comissão de licitação foi publicada no mural."),
+    ("decisão comum sem número não é citação",
+     "A decisão sobre o recurso será tomada na próxima reunião."),
 ]
 
 
@@ -134,10 +156,17 @@ def main():
             print(f"      esperado status={esperado!r} bloqueia={bloqueia}")
             print(f"      detalhe: {r['detalhe']}")
             falhas += 1
+    for descricao, texto in CASOS_SEM_CITACAO:
+        resultados = vc.verificar(texto, base)
+        ok = len(resultados) == 0
+        print(f"{'ok   ' if ok else 'FALHA'} {descricao}: "
+              f"{len(resultados)} citação(ões) extraída(s) (esperado 0)")
+        falhas += 0 if ok else 1
     ok, detalhe = testar_contagem_tce(base)
     print(f"{'ok   ' if ok else 'FALHA'} contagem 117/19 TCE de 2026: {detalhe}")
     falhas += 0 if ok else 1
-    print(f"\n{len(CASOS) + 1 - falhas}/{len(CASOS) + 1} testes passaram.")
+    total = len(CASOS) + len(CASOS_SEM_CITACAO) + 1
+    print(f"\n{total - falhas}/{total} testes passaram.")
     return 1 if falhas else 0
 
 

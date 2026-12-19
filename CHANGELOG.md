@@ -1,5 +1,17 @@
 # Changelog
 
+## 19/12/2026 — Verificador sinaliza Decisão do TCU
+
+- `programas/verificador_citacoes.py`: "Decisão N/AAAA-Colegiado" do
+  TCU (ex.: Decisão 215/1999-Plenário) agora é reconhecida e recebe o
+  status `decisão do TCU, fora da base de acórdãos — conferir na fonte
+  oficial` — sinaliza, não acusa invenção e não bloqueia, porque a
+  base é de acórdãos 2021-2026, não de decisões. A extração exige
+  número/ano com colegiado ou "TCU", para a palavra comum "decisão"
+  não virar citação. Quando a decisão aparece citada num enunciado de
+  boletim, o detalhe aponta o boletim (215/1999: Boletim 351/2021).
+  São sete status. Testes: 25/25 passando.
+
 ## 19/12/2026 — Correção: IN 94/2022 e IN 11/2023 vigentes
 
 - `programas/gerar_catalogo.py`: `revogada: null` no cabeçalho virava

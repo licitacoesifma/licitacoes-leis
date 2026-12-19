@@ -48,13 +48,14 @@ as contagens antes de montar qualquer coisa).
 `verificador_citacoes.py` confere as citações de um texto (ETP, TR,
 minuta) contra esta base, somente leitura, sem rede: artigo/inciso de
 lei, decreto, IN, acórdão do TCU (número/ano/colegiado), boletim de
-jurisprudência e citações a outro tribunal (Tribunal de Contas do
-Estado, STF, STJ, parecer da AGU). Cada citação recebe um status:
-`confere`, `vigente`, `existe, mas não trata disso`, `não encontrado`,
-`existe no índice, fora da base enxuta` (acórdão real do TCU fora do
-corte do enxuto, ex.: tomada de contas especial) ou `outro tribunal,
-fora do escopo`. Bloqueiam (código de saída 1) só `não encontrado` e
-`existe, mas não trata disso`.
+jurisprudência, decisões do TCU e citações a outro tribunal (Tribunal
+de Contas do Estado, STF, STJ, parecer da AGU). Cada citação recebe um
+status: `confere`, `vigente`, `existe, mas não trata disso`,
+`não encontrado`, `existe no índice, fora da base enxuta` (acórdão real
+do TCU fora do corte do enxuto, ex.: tomada de contas especial),
+`outro tribunal, fora do escopo` ou `decisão do TCU, fora da base de
+acórdãos — conferir na fonte oficial`. Bloqueiam (código de saída 1)
+só `não encontrado` e `existe, mas não trata disso`.
 
 ```
 python programas/verificador_citacoes.py documento.md
@@ -63,6 +64,9 @@ python programas/teste_verificador_citacoes.py
 ```
 
 Critério temático, limitações e regras estão no cabeçalho do programa.
-Limitação registrada: "Decisão N/AAAA-Colegiado" do TCU (ex.: Decisão
-215/1999-Plenário) não é reconhecida como citação e passa sem aviso —
-a base é de acórdãos, não de decisões.
+"Decisão N/AAAA-Colegiado" do TCU (ex.: Decisão 215/1999-Plenário) é
+reconhecida e sinalizada sem bloquear, porque a base é de acórdãos
+2021-2026, não de decisões: o relatório manda conferir na fonte
+oficial e, quando a decisão aparece citada num enunciado de boletim,
+aponta o boletim. A extração exige número/ano com colegiado ou "TCU",
+para a palavra comum "decisão" não virar citação.
