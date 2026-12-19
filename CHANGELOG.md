@@ -1,5 +1,18 @@
 # Changelog
 
+## 19/12/2026 — Verificador de citações
+
+- `programas/verificador_citacoes.py`: confere citações de um texto
+  (lei/artigo, decreto, IN, acórdão do TCU, boletim, outro tribunal)
+  contra a base, somente leitura, com seis status — confere; vigente;
+  existe, mas não trata disso; não encontrado; existe no índice, fora
+  da base enxuta (tomada de contas especial nunca é "não encontrado");
+  outro tribunal, fora do escopo (TCEstadual/STF/STJ/AGU, sem acusar
+  invenção). Bloqueiam só "não encontrado" e "existe, mas não trata
+  disso" (código de saída 1). Testes em
+  `programas/teste_verificador_citacoes.py` (19 casos, incluindo a
+  contagem 117 enunciados/19 TCE de 2026).
+
 ## 18/12/2026 — Melhorias para busca por IA (relatório de 18/12/2026)
 
 - M1: `catalogo.json` na raiz, gerado por `programas/gerar_catalogo.py`

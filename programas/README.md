@@ -42,3 +42,24 @@ No Windows, instale o Python de python.org marcando
 `montar_pacote.py` adapta a saída dos limpadores à estrutura do
 repositório (fatia arquivos grandes em partes de até ~3,5 MB e valida
 as contagens antes de montar qualquer coisa).
+
+## Verificador de citações
+
+`verificador_citacoes.py` confere as citações de um texto (ETP, TR,
+minuta) contra esta base, somente leitura, sem rede: artigo/inciso de
+lei, decreto, IN, acórdão do TCU (número/ano/colegiado), boletim de
+jurisprudência e citações a outro tribunal (Tribunal de Contas do
+Estado, STF, STJ, parecer da AGU). Cada citação recebe um status:
+`confere`, `vigente`, `existe, mas não trata disso`, `não encontrado`,
+`existe no índice, fora da base enxuta` (acórdão real do TCU fora do
+corte do enxuto, ex.: tomada de contas especial) ou `outro tribunal,
+fora do escopo`. Bloqueiam (código de saída 1) só `não encontrado` e
+`existe, mas não trata disso`.
+
+```
+python programas/verificador_citacoes.py documento.md
+python programas/verificador_citacoes.py documento.md --json
+python programas/teste_verificador_citacoes.py
+```
+
+Critério temático, limitações e regras estão no cabeçalho do programa.
