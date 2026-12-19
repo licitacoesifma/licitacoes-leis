@@ -1,5 +1,13 @@
 # Changelog
 
+## 19/12/2026 — M6: índice por assunto dos manuais
+
+- `manuais/<manual>-indice.json` para os 4 manuais (TCU 206 seções;
+  AGU/MGI comuns 72; TIC 78; obras/engenharia 80), gerados por
+  `programas/gerar_indice_manuais.py`: a IA pesquisa primeiro no
+  índice e depois lê só o trecho entre `linha_inicio` e `linha_fim`.
+  Resumos/palavras-chave são síntese automática, não texto oficial.
+
 ## 19/12/2026 — Verificador sinaliza Decisão do TCU
 
 - `programas/verificador_citacoes.py`: "Decisão N/AAAA-Colegiado" do

@@ -1,0 +1,1791 @@
+{
+ "manual": "Instrumento de Padronização dos Procedimentos de Contratação de Soluções de Tecnologia da Informação e Comunicação — TIC",
+ "arquivo_fonte": "manuais/instrumento-padronizacao-procedimentos-contratacao-tic-agu-mgi-2024.md",
+ "linhas_fonte": 3478,
+ "data_geracao": "2026-12-19",
+ "gerador": "programas/gerar_indice_manuais.py",
+ "metodo_deteccao": "titulos-markdown",
+ "aviso": "Índice de busca gerado automaticamente por programas/gerar_indice_manuais.py. Resumos e palavras-chave são síntese automática e NÃO são texto oficial do manual; cite sempre o trecho do arquivo fonte, lido pelas linhas linha_inicio–linha_fim da seção.",
+ "total_secoes": 78,
+ "secoes": [
+  {
+   "numero": null,
+   "titulo": "ASPECTOS GERAIS SOBRE CONTRATAÇÕES DE SOLUÇÕES DE TIC",
+   "nivel": 2,
+   "linha_inicio": 251,
+   "linha_fim": 373,
+   "palavras_chave": [
+    "aspectos",
+    "gerais",
+    "contratações",
+    "soluções",
+    "serviços",
+    "planejamento",
+    "informação",
+    "digital"
+   ],
+   "resumo": "Os Instrumentos de Padronização dos Procedimentos de Contratação (IPPCs) elaborados pela exitosa parceria Ministério da Gestão e Inovação em Serviços Públicos e Advocacia-Geral da União costumam, em regra, iniciar sua abordagem pela importância de se planejar uma contração e, de…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 19"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "FASE DE PLANEJAMENTO DA CONTRATAÇÃO",
+   "nivel": 2,
+   "linha_inicio": 374,
+   "linha_fim": 655,
+   "palavras_chave": [
+    "fase",
+    "planejamento",
+    "contratação",
+    "contratações",
+    "processo",
+    "gestão",
+    "riscos",
+    "administração"
+   ],
+   "resumo": "O I nstrumento de Padronização dos Procedimentos de Contratação de Soluções de Tecnologia da Informação e Comunicação – TIC da Administração Pública Federal (IPPC – TIC) foi idealizado com o propósito de uniformizar e simplificar a confecção dos artefatos de planejamento de…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 4",
+     "art. 17",
+     "art. 18"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "DOCUMENTO DE FORMALIZAÇÃO DA DEMANDA",
+   "nivel": 2,
+   "linha_inicio": 656,
+   "linha_fim": 745,
+   "palavras_chave": [
+    "documento",
+    "formalização",
+    "demanda"
+   ],
+   "resumo": "O QUE É? Nos termos do",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": [
+     "Acórdão 2.831/2021"
+    ]
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 3,
+   "linha_inicio": 658,
+   "linha_fim": 675,
+   "palavras_chave": [
+    "artefato",
+    "documento",
+    "contratações",
+    "contratação",
+    "compras",
+    "decreto",
+    "formalização",
+    "demanda"
+   ],
+   "resumo": "Nos termos do art. 2º, inciso IV, do Decreto nº 10.947, de 2022, o documento de formalização de demanda (DFD) é o artefato que fundamenta o plano de contratações anual, em que a área requisitante evidencia e detalha a necessidade de",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE PRECISO COLOCAR NO DOCUMENTO?",
+   "nivel": 3,
+   "linha_inicio": 676,
+   "linha_fim": 695,
+   "palavras_chave": [
+    "preciso",
+    "colocar",
+    "documento",
+    "contratação",
+    "objeto",
+    "indicação",
+    "órgão",
+    "entidade"
+   ],
+   "resumo": "O DFD deverá conter, nos termos do artigo 10, §1º da Instrução Normativa SGD/ME nº 94 de 2022, nomeadamente: a) justificativa da necessidade da contratação; b) descrição sucinta do objeto; c) quantidade a ser contratada, quando couber, considerada a expectativa de consumo anual;…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO PREENCHER CADA UM DOS CAMPOS?",
+   "nivel": 3,
+   "linha_inicio": 696,
+   "linha_fim": 745,
+   "palavras_chave": [
+    "preencher",
+    "cada",
+    "campos",
+    "contratação",
+    "picture",
+    "text",
+    "planejamento",
+    "deve"
+   ],
+   "resumo": "No preenchimento do documento, é necessário atenção especificamente: • Justificativa da necessidade da contratação : deve ser explicitada a pertinência da contratação com as necessidades do",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": [
+     "Acórdão 2.831/2021"
+    ]
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "PORTARIA DE DESIGNAÇÃO DA EQUIPE DE PLANEJAMENTO",
+   "nivel": 2,
+   "linha_inicio": 746,
+   "linha_fim": 839,
+   "palavras_chave": [
+    "portaria",
+    "designação",
+    "equipe",
+    "planejamento"
+   ],
+   "resumo": "O QUE É? É o ato formal que designa o conjunto de agentes que reúnem as competências necessárias à completa execução das etapas de planejamento da contratação, o que inclui conhecimentos sobre aspectos técnicos-operacionais e de uso do objeto, licitações e contratos, dentre…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 18"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 3,
+   "linha_inicio": 748,
+   "linha_fim": 773,
+   "palavras_chave": [
+    "contratação",
+    "planejamento",
+    "área",
+    "equipe",
+    "integrante",
+    "indicação",
+    "autoridade",
+    "administrativa"
+   ],
+   "resumo": "É o ato formal que designa o conjunto de agentes que reúnem as competências necessárias à completa execução das etapas de planejamento da contratação, o que inclui conhecimentos sobre aspectos técnicos-operacionais e de uso do objeto, licitações e contratos, dentre",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO FAZER?",
+   "nivel": 3,
+   "linha_inicio": 774,
+   "linha_fim": 781,
+   "palavras_chave": [
+    "fazer",
+    "serviços",
+    "deve-se",
+    "atentar",
+    "existência",
+    "regramentos",
+    "específicos",
+    "órgão"
+   ],
+   "resumo": "Deve-se atentar para a existência de regramentos específicos do órgão ou entidade, mas a portaria possui uma estrutura simples, devendo apontar, no mínimo, o objeto dos serviços, a identificação dos servidores e das funções a serem exercidas e a data de entrada de vigência do…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "MODELO - PORTARIA DE DESIGNAÇÃO DA EQUIPE DE PLANEJAMENTO DA CONTRATAÇÃO",
+   "nivel": 3,
+   "linha_inicio": 782,
+   "linha_fim": 839,
+   "palavras_chave": [
+    "modelo",
+    "portaria",
+    "designação",
+    "equipe",
+    "planejamento",
+    "contratação",
+    "integrante",
+    "matrícula"
+   ],
+   "resumo": "PORTARIA Nº xxx, DE x DE xxxxxx DE 20xx. O [Indicar o cargo da autoridade máxima ou com delegação para a designação do órgão ou entidade], no uso de suas atribuições legais e regimentais, estabelecidas pela [indicar a norma que confere atribuição à autoridade], tendo em vista o…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 18"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "ESTUDO TÉCNICO PRELIMINAR",
+   "nivel": 2,
+   "linha_inicio": 840,
+   "linha_fim": 1460,
+   "palavras_chave": [
+    "estudo",
+    "técnico",
+    "preliminar"
+   ],
+   "resumo": "O QUE É? O Estudo Técnico Preliminar - ETP é o documento constitutivo da primeira etapa do planejamento de uma contratação, que caracteriza o interesse público envolvido e a sua melhor solução, conforme consta no artigo 6º, inciso XX, da Lei nº 14.133, de 2021, e artigo 2º,…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 2",
+     "art. 6",
+     "art. 23",
+     "art. 24",
+     "art. 43",
+     "art. 75",
+     "art. 86",
+     "art. 90"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 3,
+   "linha_inicio": 842,
+   "linha_fim": 888,
+   "palavras_chave": [
+    "contratação",
+    "técnico",
+    "estudo",
+    "preliminar",
+    "solução",
+    "técnicos",
+    "realizar",
+    "integrantes"
+   ],
+   "resumo": "O Estudo Técnico Preliminar - ETP é o documento constitutivo da primeira etapa do planejamento de uma contratação, que caracteriza o interesse público envolvido e a sua melhor solução, conforme consta no artigo 6º, inciso XX, da Lei nº 14.133, de 2021, e artigo 2º, inciso XI, da…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 2",
+     "art. 6",
+     "art. 75",
+     "art. 90"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "QUAIS INFORMAÇÕES DEVEM CONSTAR NO ETP?",
+   "nivel": 3,
+   "linha_inicio": 889,
+   "linha_fim": 988,
+   "palavras_chave": [
+    "informações",
+    "devem",
+    "constar",
+    "solução",
+    "contratação",
+    "necessidade",
+    "serviços",
+    "necessidades"
+   ],
+   "resumo": "Segundo o art. 11 da IN SGD/ME nº 94, de 2022, o Estudo Técnico Preliminar deverá conter, no mínimo, as seguintes informações: Definição e especificação da necessidade (inciso I), contendo: a) descrição da necessidade do negócio : Entende-se as necessidades de negócio como…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO PREENCHER OS CAMPOS DO ETP DIGITAL?",
+   "nivel": 3,
+   "linha_inicio": 989,
+   "linha_fim": 1430,
+   "palavras_chave": [
+    "preencher",
+    "campos",
+    "digital",
+    "requisitos",
+    "necessidade",
+    "serviços",
+    "solução",
+    "contratação"
+   ],
+   "resumo": "O Estudo Técnico Preliminar deverá ser elaborado de forma digital em sistema acessado pela plataforma Portal de Compras do Governo Federal (neste link), nos termos do artigo 9º, §7º, da IN SGD/ME nº 94, de",
+   "referencias": {
+    "artigos_citados": [
+     "art. 23",
+     "art. 24",
+     "art. 43",
+     "art. 86"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "QUAIS OUTRAS FORMALIDADES NÃO PODEM SER ESQUECIDAS?",
+   "nivel": 3,
+   "linha_inicio": 1431,
+   "linha_fim": 1460,
+   "palavras_chave": [
+    "outras",
+    "formalidades",
+    "podem",
+    "esquecidas",
+    "técnico",
+    "contratação",
+    "estudo",
+    "preliminar"
+   ],
+   "resumo": "O Estudo Técnico Preliminar deverá ser realizado, aprovado e assinado pelos integrantes técnico e requisitante da Equipe de Planejamento da",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "GERENCIAMENTO DE RISCOS",
+   "nivel": 2,
+   "linha_inicio": 1461,
+   "linha_fim": 1547,
+   "palavras_chave": [
+    "gerenciamento",
+    "riscos"
+   ],
+   "resumo": "O QUE É? Risco é um evento futuro, identificado e passível de atribuir uma probabilidade de ocorrência e um impacto (caso",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6",
+     "art. 72"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 3,
+   "linha_inicio": 1463,
+   "linha_fim": 1486,
+   "palavras_chave": [
+    "riscos",
+    "gerenciamento",
+    "ações",
+    "risco",
+    "probabilidade",
+    "ocorrência",
+    "gestão",
+    "tratamento"
+   ],
+   "resumo": "Risco é um evento futuro, identificado e passível de atribuir uma probabilidade de ocorrência e um impacto (caso",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO FAZER?",
+   "nivel": 3,
+   "linha_inicio": 1487,
+   "linha_fim": 1547,
+   "palavras_chave": [
+    "fazer",
+    "riscos",
+    "gestão",
+    "gerenciamento",
+    "contratação",
+    "contrato",
+    "mapa",
+    "planejamento"
+   ],
+   "resumo": "O Gerenciamento de Risco se materializa pelo denominado “ Mapa de Gerenciamento de Riscos ” (MGR) e deverá ser confeccionado no módulo de <u>Gestão de Riscos Digital, conforme as orientações da Secretaria Especial</u> de Desburocratização, <u>Gestão e Governo",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6",
+     "art. 72"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "PESQUISA DE PREÇOS E PLANILHA COM OS PREÇOS PESQUISADOS",
+   "nivel": 2,
+   "linha_inicio": 1548,
+   "linha_fim": 1849,
+   "palavras_chave": [
+    "pesquisa",
+    "preços",
+    "planilha",
+    "pesquisados"
+   ],
+   "resumo": "O QUE É? A pesquisa ampla e idônea com base no valor de mercado é essencial para propiciar a adequada estimativa de custos da contratação de forma transparente e",
+   "referencias": {
+    "artigos_citados": [
+     "art. 23",
+     "art. 75"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 3,
+   "linha_inicio": 1550,
+   "linha_fim": 1581,
+   "palavras_chave": [
+    "pesquisa",
+    "preços",
+    "contratação",
+    "valor",
+    "seges",
+    "soluções",
+    "preço",
+    "planejamento"
+   ],
+   "resumo": "A pesquisa ampla e idônea com base no valor de mercado é essencial para propiciar a adequada estimativa de custos da contratação de forma transparente e",
+   "referencias": {
+    "artigos_citados": [
+     "art. 23"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "ONDE FAZER A PESQUISA (PARÂMETROS)?",
+   "nivel": 3,
+   "linha_inicio": 1582,
+   "linha_fim": 1613,
+   "palavras_chave": [
+    "fazer",
+    "pesquisa",
+    "parâmetros",
+    "preços",
+    "data",
+    "governo",
+    "edital",
+    "soluções"
+   ],
+   "resumo": "A pesquisa de preços deve ser conduzida com auxílio do módulo de pesquisa de preços do Portal de Compras do Governo",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO FAZER A PESQUISA NO PAINEL DE PREÇOS?",
+   "nivel": 3,
+   "linha_inicio": 1614,
+   "linha_fim": 1619,
+   "palavras_chave": [
+    "fazer",
+    "pesquisa",
+    "painel",
+    "preços",
+    "pode",
+    "acessado",
+    "code",
+    "lado"
+   ],
+   "resumo": "O <u>Manual do Painel de Preços, com dados e</u> informações apresentados de forma simples para auxiliar a realização da pesquisa de preços, pode ser acessado aqui ou pelo QR Code ao lado: Se preferir, há um tutorial na forma de vídeo, que pode ser acessado pelo QR Code ao",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO FAZER A PESQUISA COM FORNECEDORES?",
+   "nivel": 3,
+   "linha_inicio": 1620,
+   "linha_fim": 1677,
+   "palavras_chave": [
+    "fazer",
+    "pesquisa",
+    "fornecedores",
+    "preços",
+    "empresas",
+    "cotações",
+    "valores",
+    "deve"
+   ],
+   "resumo": "Inicialmente, deve-se avaliar se, realmente, é necessário efetuar cotações de preços junto a empresas do ramo, durante a pesquisa de preços, considerando os riscos envolvidos",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "QUAIS SÃO OS PRINCIPAIS PONTOS DE ATENÇÃO NA PESQUISA DE PREÇOS PARA SOLUÇÕES DE TIC?",
+   "nivel": 3,
+   "linha_inicio": 1678,
+   "linha_fim": 1699,
+   "palavras_chave": [
+    "principais",
+    "pontos",
+    "atenção",
+    "pesquisa",
+    "preços",
+    "soluções",
+    "contratações",
+    "serviços"
+   ],
+   "resumo": "Nas contratações de TIC, deve-se considerar somente os preços de soluções do nicho de mercado que atenda à necessidade que originou a contratação, que é delimitado por elementos como a natureza da solução de TI (o que será contratado), os requisitos da solução, os requisitos de…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "QUAL A IMPORTÂNCIA DA REALIZAÇÃO DE UMA ANÁLISE CRÍTICA DOS VALORES COLETADOS?",
+   "nivel": 3,
+   "linha_inicio": 1700,
+   "linha_fim": 1711,
+   "palavras_chave": [
+    "importância",
+    "realização",
+    "análise",
+    "crítica",
+    "valores",
+    "coletados",
+    "preços",
+    "autoridade"
+   ],
+   "resumo": "A análise crítica dos valores coletados é uma atividade fundamental que deve constar de todo processo de pesquisa de preços de soluções de TIC, pois assegura a obtenção de um orçamento estimado minimamente confiável para a organização pública, justificando o procedimento para o…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO CALCULAR O VALOR ESTIMADO DA CONTRATAÇÃO (METODOLOGIA)?",
+   "nivel": 3,
+   "linha_inicio": 1712,
+   "linha_fim": 1715,
+   "palavras_chave": [
+    "calcular",
+    "valor",
+    "estimado",
+    "contratação",
+    "metodologia",
+    "obtidos",
+    "pesquisa",
+    "valores"
+   ],
+   "resumo": "Com os dados obtidos na pesquisa do preço, o gestor público deve aplicar método para a estimativa do valor da",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "MÉDIA X MEDIANA",
+   "nivel": 3,
+   "linha_inicio": 1716,
+   "linha_fim": 1737,
+   "palavras_chave": [
+    "média",
+    "mediana",
+    "valores",
+    "dados",
+    "conjunto",
+    "preço",
+    "número",
+    "assim"
+   ],
+   "resumo": "A Média é o resultado da soma de todas as informações de um conjunto de dados dividido pelo número de informações que foram",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO IDENTIFICAR PREÇOS INEXEQUÍVEIS, INCONSISTENTES E EXCESSIVAMENTE ELEVADOS?",
+   "nivel": 3,
+   "linha_inicio": 1738,
+   "linha_fim": 1807,
+   "palavras_chave": [
+    "identificar",
+    "preços",
+    "inexequíveis",
+    "inconsistentes",
+    "excessivamente",
+    "elevados",
+    "média",
+    "amostra"
+   ],
+   "resumo": "Para assegurar que o conjunto de preços coletados não estejam enviesados, ou seja, influenciados por valores discrepantes, é necessário verificar o grau de homogeneidade dessa amostra de",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO PROCEDER NOS CASOS DE CONTRATAÇÃO DIRETA DE SOLUÇÕES DE TIC?",
+   "nivel": 3,
+   "linha_inicio": 1808,
+   "linha_fim": 1835,
+   "palavras_chave": [
+    "proceder",
+    "contratação",
+    "direta",
+    "soluções",
+    "preços",
+    "contratações",
+    "objeto",
+    "meio"
+   ],
+   "resumo": "No caso de contratações diretas de soluções de TIC (dispensa e inexigibilidade de licitação), deve-se observar também o procedimento de pesquisa de preços trazido no",
+   "referencias": {
+    "artigos_citados": [
+     "art. 75"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "E DEPOIS DE FINALIZADA A PESQUISA?",
+   "nivel": 3,
+   "linha_inicio": 1836,
+   "linha_fim": 1849,
+   "palavras_chave": [
+    "depois",
+    "finalizada",
+    "pesquisa",
+    "preços",
+    "valor",
+    "contratação",
+    "planilha",
+    "estimado"
+   ],
+   "resumo": "Os dados levantados na pesquisa de preços e a metodologia aplicada para obtenção do preço de referência da contratação pública devem constar nos autos em planilha com os preços pesquisados, junto dos documentos que lhe dão suporte, e devem igualmente ser objeto de nota técnica…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "RELATÓRIO DA PESQUISA DE PREÇOS",
+   "nivel": 2,
+   "linha_inicio": 1850,
+   "linha_fim": 2007,
+   "palavras_chave": [
+    "relatório",
+    "pesquisa",
+    "preços"
+   ],
+   "resumo": "O QUE ELE DEVERÁ CONTER? O documento deverá apresentar, no mínimo, segundo o",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE ELE DEVERÁ CONTER?",
+   "nivel": 3,
+   "linha_inicio": 1852,
+   "linha_fim": 1875,
+   "palavras_chave": [
+    "deverá",
+    "conter",
+    "pesquisa",
+    "valor",
+    "estimado",
+    "documento",
+    "apresentar",
+    "mínimo"
+   ],
+   "resumo": "O documento deverá apresentar, no mínimo, segundo o art. 3o da IN SEGES/ME no 65, de 2021: - descrição do objeto a ser contratado; - identificação do(s) agente(s) responsável(is) pela pesquisa ou, se for o caso, da equipe de planejamento; - caracterização das fontes consultadas;…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO PREENCHER CADA CAMPO?",
+   "nivel": 3,
+   "linha_inicio": 1876,
+   "linha_fim": 1903,
+   "palavras_chave": [
+    "preencher",
+    "cada",
+    "campo",
+    "deverá",
+    "preços",
+    "valores",
+    "administração",
+    "contratação"
+   ],
+   "resumo": "- Descrição do objeto a ser contratado: a descrição aqui constante deverá guardar relação com os demais artefatos da contratação, como o Documento de Formalização da Demanda, o Estudo Técnico Preliminar e o Termo de",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO FAZER?",
+   "nivel": 3,
+   "linha_inicio": 1904,
+   "linha_fim": 2007,
+   "palavras_chave": [
+    "fazer",
+    "preços",
+    "preço",
+    "contratação",
+    "estimado",
+    "seges",
+    "pesquisa",
+    "objeto"
+   ],
+   "resumo": "A formatação da Nota Técnica é, em princípio, livre, sendo as limitações impostas pela IN SEGES/ME no 65, de 2021 apenas de conteúdo",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "DECLARAÇÕES DE DISPONIBILIDADE E DE ADEQUAÇÃO ORÇAMENTÁRIA",
+   "nivel": 2,
+   "linha_inicio": 2008,
+   "linha_fim": 2073,
+   "palavras_chave": [
+    "declarações",
+    "disponibilidade",
+    "adequação",
+    "orçamentária"
+   ],
+   "resumo": "O QUE É? É um ato do gestor que atesta haver previsão de recursos orçamentários que assegurem o pagamento das obrigações a serem assumidas pela Administração",
+   "referencias": {
+    "artigos_citados": [
+     "art. 16",
+     "art. 18",
+     "art. 72",
+     "art. 73",
+     "art. 105",
+     "art. 150",
+     "art. 167"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 3,
+   "linha_inicio": 2010,
+   "linha_fim": 2033,
+   "palavras_chave": [
+    "orçamentária",
+    "despesa",
+    "declaração",
+    "previsão",
+    "exercício",
+    "antes",
+    "contrato",
+    "disponibilidade"
+   ],
+   "resumo": "É um ato do gestor que atesta haver previsão de recursos orçamentários que assegurem o pagamento das obrigações a serem assumidas pela Administração",
+   "referencias": {
+    "artigos_citados": [
+     "art. 16",
+     "art. 73",
+     "art. 105",
+     "art. 150",
+     "art. 167"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO FAZER?",
+   "nivel": 3,
+   "linha_inicio": 2034,
+   "linha_fim": 2073,
+   "palavras_chave": [
+    "fazer",
+    "despesa",
+    "orçamentária",
+    "xxxx",
+    "xxxxx",
+    "xxxxxxxxxxxxxx",
+    "órgão",
+    "gestão"
+   ],
+   "resumo": "O modelo de declaração de disponibilidade orçamentária deve seguir orientação do órgão central (Ministério da Fazenda), com indicação, pelo agente com competência regimental para tal, dos seguintes elementos: - Gestão/Unidade; • PTRES: Natureza da Despesa; - Fonte de Recursos; -…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 16",
+     "art. 18",
+     "art. 72",
+     "art. 150"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "CÓPIA DO ATO DE DESIGNAÇÃO DO AGENTE DE CONTRATAÇÃO E DA EQUIPE DE APOIO",
+   "nivel": 2,
+   "linha_inicio": 2074,
+   "linha_fim": 2147,
+   "palavras_chave": [
+    "cópia",
+    "designação",
+    "agente",
+    "contratação",
+    "equipe",
+    "apoio"
+   ],
+   "resumo": "O QUE É? Consoante previsto no",
+   "referencias": {
+    "artigos_citados": [
+     "art. 7",
+     "art. 9",
+     "art. 64",
+     "art. 78"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 3,
+   "linha_inicio": 2076,
+   "linha_fim": 2079,
+   "palavras_chave": [
+    "agentes",
+    "consoante",
+    "previsto",
+    "caberá",
+    "autoridade",
+    "máxima",
+    "órgão",
+    "entidade"
+   ],
+   "resumo": "Consoante previsto no art. 7º da Lei",
+   "referencias": {
+    "artigos_citados": [
+     "art. 7"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "QUAIS SÃO ESSES REQUISITOS?",
+   "nivel": 3,
+   "linha_inicio": 2080,
+   "linha_fim": 2099,
+   "palavras_chave": [
+    "esses",
+    "requisitos",
+    "administração",
+    "públicos",
+    "público",
+    "quadros",
+    "permanentes",
+    "pública"
+   ],
+   "resumo": "Eles são: - sejam, preferencialmente, servidor efetivo ou empregado público dos quadros permanentes da Administração Pública; - tenham atribuições relacionadas a licitações e contratos ou possuam formação compatível ou qualificação atestada por certificação profissional emitida…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 9"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "QUAIS AS ATRIBUIÇÕES DOS AGENTES DE CONTRATAÇÃO?",
+   "nivel": 3,
+   "linha_inicio": 2100,
+   "linha_fim": 2147,
+   "palavras_chave": [
+    "atribuições",
+    "agentes",
+    "contratação",
+    "licitação",
+    "documentos",
+    "decreto",
+    "habilitação",
+    "apoio"
+   ],
+   "resumo": "Segundo o Decreto nº 11.246, de 2022, são atribuições do agente de contratação: - tomar decisões em prol da boa condução da licitação, dar impulso ao procedimento, inclusive por meio de demandas às áreas das unidades de contratações, descentralizadas ou não, para fins de…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 64",
+     "art. 78"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "TERMO DE REFERÊNCIA",
+   "nivel": 2,
+   "linha_inicio": 2148,
+   "linha_fim": 2700,
+   "palavras_chave": [
+    "termo",
+    "referência"
+   ],
+   "resumo": "O QUE É? Segundo definição trazida pela Lei",
+   "referencias": {
+    "artigos_citados": [
+     "art. 2",
+     "art. 12",
+     "art. 67",
+     "art. 140"
+    ],
+    "acordaos_tcu_citados": [
+     "Acórdão 1978/2013 - Plenário"
+    ]
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 3,
+   "linha_inicio": 2150,
+   "linha_fim": 2155,
+   "palavras_chave": [
+    "termo",
+    "referência",
+    "contratação",
+    "administração",
+    "segundo",
+    "definição",
+    "trazida",
+    "seges"
+   ],
+   "resumo": "Segundo definição trazida pela Lei n. 14.133, de 2023, e pela IN SEGES/ ME nº 81, de 2022, o termo de referência é o documento necessário para a contratação de bens e",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "É SEMPRE NECESSÁRIO MESMO?",
+   "nivel": 3,
+   "linha_inicio": 2156,
+   "linha_fim": 2175,
+   "palavras_chave": [
+    "sempre",
+    "necessário",
+    "mesmo",
+    "contratação",
+    "licitação",
+    "registro",
+    "preços",
+    "somente"
+   ],
+   "resumo": "A IN SGD/ME nº 94, de 2022 somente faculta o Termo de Referência para as dispensas de pequeno valor, sendo sua elaboração obrigatória para todas outras hipóteses de contratação, inclusive para",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "ONDE FAZER?",
+   "nivel": 3,
+   "linha_inicio": 2176,
+   "linha_fim": 2179,
+   "palavras_chave": [
+    "fazer",
+    "razão",
+    "seges",
+    "termos",
+    "referência",
+    "deverão",
+    "elaborados",
+    "sistema"
+   ],
+   "resumo": "Em razão do artigo 4º da IN SEGES/ME nº 81, de 2022, c/c o art. 9º, §7º, da IN SGD/ME nº 94, de 2022, os Termos de Referência deverão ser elaborados no <u>Sistema TR",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO ELABORAR O TERMO DE REFERÊNCIA?",
+   "nivel": 3,
+   "linha_inicio": 2180,
+   "linha_fim": 2224,
+   "palavras_chave": [
+    "elaborar",
+    "termo",
+    "referência",
+    "órgão",
+    "modelos",
+    "contratação",
+    "justificativas",
+    "conforme"
+   ],
+   "resumo": "Como diretrizes gerais para elaboração do Termo de Referência, temse como vedadas as especificações que: i) por excessivas, irrelevantes ou desnecessárias, limitam, injustificadamente, a competitividade ou direcionam ou favoreçam a contratação de prestador específico; ii) não…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO PREENCHER O TERMO DE REFERÊNCIA?",
+   "nivel": 3,
+   "linha_inicio": 2225,
+   "linha_fim": 2694,
+   "palavras_chave": [
+    "preencher",
+    "termo",
+    "referência",
+    "serviços",
+    "contratação",
+    "requisitos",
+    "definir",
+    "solução"
+   ],
+   "resumo": "Nos termos da Lei n. 14.133, de 2021, e pela IN SGD/ME nº 94, de 2022, o Termo de Referência deve conter os seguintes parâmetros e elementos descritivos: a) definição do objeto , incluídos: - condições gerais da contratação : aqui, deve-se fazer a descrição dos elementos…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 2",
+     "art. 67",
+     "art. 140"
+    ],
+    "acordaos_tcu_citados": [
+     "Acórdão 1978/2013 - Plenário"
+    ]
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "E DEPOIS DE FINALIZADO?",
+   "nivel": 3,
+   "linha_inicio": 2695,
+   "linha_fim": 2700,
+   "palavras_chave": [
+    "depois",
+    "finalizado",
+    "final",
+    "termo",
+    "referência",
+    "seges",
+    "divulgação",
+    "elaboração"
+   ],
+   "resumo": "Ao final da elaboração do Termo de Referência, a Administração deve avaliar a necessidade de classificá-lo nos termos da Lei nº 12.527, de 2011 (art.12 da IN SEGES/ME nº 81, de",
+   "referencias": {
+    "artigos_citados": [
+     "art. 12"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "MINUTA DE EDITAL",
+   "nivel": 2,
+   "linha_inicio": 2701,
+   "linha_fim": 2885,
+   "palavras_chave": [
+    "minuta",
+    "edital"
+   ],
+   "resumo": "O QUE É? É o instrumento convocatório da licitação e traz as regras regentes do certame, devendo refletir as escolhas do gestor feitas durante o planejamento da",
+   "referencias": {
+    "artigos_citados": [
+     "art. 2",
+     "art. 3",
+     "art. 5",
+     "art. 6",
+     "art. 19",
+     "art. 23",
+     "art. 25",
+     "art. 32",
+     "art. 36"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 3,
+   "linha_inicio": 2703,
+   "linha_fim": 2706,
+   "palavras_chave": [
+    "instrumento",
+    "convocatório",
+    "licitação",
+    "traz",
+    "regras",
+    "regentes",
+    "certame",
+    "devendo"
+   ],
+   "resumo": "É o instrumento convocatório da licitação e traz as regras regentes do certame, devendo refletir as escolhas do gestor feitas durante o planejamento da",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE PRECISA CONTER O EDITAL DE LICITAÇÃO?",
+   "nivel": 3,
+   "linha_inicio": 2707,
+   "linha_fim": 2812,
+   "palavras_chave": [
+    "precisa",
+    "conter",
+    "edital",
+    "licitação",
+    "preferência",
+    "bens",
+    "serviços",
+    "contratação"
+   ],
+   "resumo": "A Lei n. 14.133, de 2021, em seu",
+   "referencias": {
+    "artigos_citados": [
+     "art. 3",
+     "art. 6",
+     "art. 25"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO FAZER UM EDITAL?",
+   "nivel": 3,
+   "linha_inicio": 2813,
+   "linha_fim": 2865,
+   "palavras_chave": [
+    "fazer",
+    "edital",
+    "prazo",
+    "minutas",
+    "minuta",
+    "texto",
+    "análise",
+    "recebimento"
+   ],
+   "resumo": "Segundo o § 1º do art. 25 da Lei n.º 14.133, de 2021, “sempre que o objeto permitir, a Administração adotará minutas padronizadas de edital e de contrato com cláusulas",
+   "referencias": {
+    "artigos_citados": [
+     "art. 5",
+     "art. 19",
+     "art. 25"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "MODALIDADES E CRITÉRIOS DE JULGAMENTO",
+   "nivel": 3,
+   "linha_inicio": 2866,
+   "linha_fim": 2885,
+   "palavras_chave": [
+    "modalidades",
+    "critérios",
+    "julgamento",
+    "preço",
+    "técnica",
+    "solução",
+    "único",
+    "modalidade"
+   ],
+   "resumo": "O parágrafo único do art. 25 da IN SGD/ME n.º 94, de 2022, estabelece que é obrigatória a utilização da modalidade pregão, sempre que a solução de TIC for enquadrada como bem ou serviço comum , isto é, quando os respectivos padrões de desempenho e qualidade puderem ser…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 2",
+     "art. 6",
+     "art. 23",
+     "art. 25",
+     "art. 32",
+     "art. 36"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "MINUTA DE CONTRATO",
+   "nivel": 2,
+   "linha_inicio": 2886,
+   "linha_fim": 3050,
+   "palavras_chave": [
+    "minuta",
+    "contrato"
+   ],
+   "resumo": "O QUE É? Os contratos administrativos são os instrumentos jurídicos que disciplinam a contratação de solução de TIC por um fornecedor à",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 3,
+   "linha_inicio": 2888,
+   "linha_fim": 2899,
+   "palavras_chave": [
+    "contratos",
+    "contratação",
+    "direito",
+    "público",
+    "será",
+    "administrativos",
+    "instrumentos",
+    "jurídicos"
+   ],
+   "resumo": "Os contratos administrativos são os instrumentos jurídicos que disciplinam a contratação de solução de TIC por um fornecedor à",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "QUAL MINUTA DE CONTRATO UTILIZAR?",
+   "nivel": 3,
+   "linha_inicio": 2900,
+   "linha_fim": 2905,
+   "palavras_chave": [
+    "minuta",
+    "contrato",
+    "utilizar",
+    "serviços",
+    "contínuos",
+    "modelos",
+    "dedicação",
+    "exclusiva"
+   ],
+   "resumo": "O Assessorado deve ficar atento ao seu objeto contratual: a AGU disponibilizou dois modelos de contrato, um para compras de TIC e outro para serviços de",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "QUAIS AS CLÁUSULAS NECESSÁRIAS DE UM CONTRATO ADMINISTRATIVO?",
+   "nivel": 3,
+   "linha_inicio": 2906,
+   "linha_fim": 2989,
+   "palavras_chave": [
+    "cláusulas",
+    "necessárias",
+    "contrato",
+    "administrativo",
+    "execução",
+    "contratação",
+    "objeto",
+    "contratado"
+   ],
+   "resumo": "O instrumento contratual deverá mencionar os nomes das partes e os de seus representantes, a finalidade, o ato que autorizou sua lavratura, o número do processo da licitação ou da contratação direta e a sujeição dos contratantes às normas da Lei",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O INSTRUMENTO DE CONTRATO É OBRIGATÓRIO?",
+   "nivel": 3,
+   "linha_inicio": 2990,
+   "linha_fim": 3009,
+   "palavras_chave": [
+    "instrumento",
+    "contrato",
+    "obrigatório",
+    "nllc",
+    "valor",
+    "cláusulas",
+    "necessárias",
+    "pagamento"
+   ],
+   "resumo": "Em regra, o instrumento contratual é obrigatório , exceto nas hipóteses do art. 95 da NLLC de: - dispensa de licitação em razão do valor; ou - compras com entrega imediata e integral dos bens adquiridos e dos quais não resultem obrigações futuras, inclusive quanto à assistência…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO FAZER UM CONTRATO ADMINISTRATIVO?",
+   "nivel": 3,
+   "linha_inicio": 3010,
+   "linha_fim": 3050,
+   "palavras_chave": [
+    "fazer",
+    "contrato",
+    "administrativo",
+    "gestor",
+    "minuta",
+    "instrumento",
+    "gestão",
+    "modelos"
+   ],
+   "resumo": "As minutas padronizadas de instrumento de contrato são apresentadas e atualizadas, acompanhadas de notas explicativas, pela Secretaria de Gestão do Ministério da Gestão e Inovação em Serviços Públicos, em parceria com a Advocacia-Geral da União, e podem ser acessadas",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "ADOÇÃO DO SISTEMA DE REGISTRO DE PREÇOS E MINUTA DE ATA (SE FOR O CASO)",
+   "nivel": 2,
+   "linha_inicio": 3051,
+   "linha_fim": 3321,
+   "palavras_chave": [
+    "adoção",
+    "sistema",
+    "registro",
+    "preços",
+    "minuta"
+   ],
+   "resumo": "O QUE É SRP? O Sistema de Registro de Preços (SRP) , conforme conceituação trazida pela Lei",
+   "referencias": {
+    "artigos_citados": [
+     "art. 49",
+     "art. 86"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É SRP?",
+   "nivel": 3,
+   "linha_inicio": 3053,
+   "linha_fim": 3064,
+   "palavras_chave": [
+    "preços",
+    "registro",
+    "contratação",
+    "licitações",
+    "instituto",
+    "sistema",
+    "conforme",
+    "conceituação"
+   ],
+   "resumo": "O Sistema de Registro de Preços (SRP) , conforme conceituação trazida pela Lei n. 14.133, de 2021, consiste no conjunto de procedimentos para realização, mediante contratação direta ou licitação nas modalidades pregão e concorrência , de registro formal de preços relativos à…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "QUANDO É POSSÍVEL UTILIZAR O SRP?",
+   "nivel": 3,
+   "linha_inicio": 3065,
+   "linha_fim": 3084,
+   "palavras_chave": [
+    "possível",
+    "utilizar",
+    "contratação",
+    "administração",
+    "decreto",
+    "objeto",
+    "conveniente",
+    "aquisição"
+   ],
+   "resumo": "Conforme o artigo 3º do Decreto nº 11.462, de 2023, a Administração Pública pode adotar o SRP quando entender pertinente, em especial: - quando, pelas características do objeto, houver necessidade de contratações permanentes ou frequentes; - quando for conveniente a aquisição de…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "QUAIS AS CONDIÇÕES PARA O USO DO SRP?",
+   "nivel": 3,
+   "linha_inicio": 3085,
+   "linha_fim": 3108,
+   "palavras_chave": [
+    "condições",
+    "preços",
+    "registro",
+    "serviços",
+    "licitante",
+    "bens",
+    "observadas",
+    "prévia"
+   ],
+   "resumo": "O sistema de registro de preços, previsto nos artigos 82 a 86 do citado diploma legal e regulamentado pelo Decreto n. 11.462, de 2023 poderá ser usado para a contratação de bens e serviços desde que observadas, em síntese, as seguintes condições: - realização prévia de ampla…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "QUEM É QUEM NO SRP?",
+   "nivel": 3,
+   "linha_inicio": 3109,
+   "linha_fim": 3144,
+   "palavras_chave": [
+    "órgão",
+    "entidade",
+    "registro",
+    "preços",
+    "contratação",
+    "órgãos",
+    "entidades",
+    "administração"
+   ],
+   "resumo": "No âmbito do SRP, os órgãos e entidades da Administração Pública podem ser gerenciadores ou participantes . O órgão ou entidade gerenciadora é o órgão ou a entidade da Administração Pública federal responsável pela condução do conjunto de procedimentos para registro de preços e…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "É POSSÍVEL ADESÃO À ATA?",
+   "nivel": 3,
+   "linha_inicio": 3145,
+   "linha_fim": 3176,
+   "palavras_chave": [
+    "possível",
+    "adesão",
+    "órgão",
+    "registro",
+    "preços",
+    "entidade",
+    "órgãos",
+    "entidades"
+   ],
+   "resumo": "Sim! Se não participarem do procedimento de intenção de registro de preços, os órgãos e entidades, excepcionalmente, poderão aderir à ata, na condição de não participantes (‘carona’), observados os seguintes requisitos: - apresentação de justificativa da vantagem da adesão,…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 86"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "É NECESSÁRIO ALGUM ACRÉSCIMO NO EDITAL?",
+   "nivel": 3,
+   "linha_inicio": 3177,
+   "linha_fim": 3224,
+   "palavras_chave": [
+    "necessário",
+    "algum",
+    "acréscimo",
+    "edital",
+    "preços",
+    "registro",
+    "licitação",
+    "objeto"
+   ],
+   "resumo": "Sim! Oportuno constar que o edital de licitação para registro de preços observará, além das regras gerais da Lei 14.133, de 2021: - as especificidades da licitação e de seu objeto, inclusive a quantidade máxima de cada item que poderá ser adquirida; - a quantidade mínima a ser…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 49"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "E A ATA DE REGISTRO DE PREÇOS?",
+   "nivel": 3,
+   "linha_inicio": 3225,
+   "linha_fim": 3269,
+   "palavras_chave": [
+    "registro",
+    "preços",
+    "conforme",
+    "instrumento",
+    "contratação",
+    "registrados",
+    "fornecedores",
+    "participantes"
+   ],
+   "resumo": "A Ata de Registro de Preços é o documento vinculativo e obrigacional, com característica de compromisso para futura contratação, no qual são registrados o objeto, os preços, os fornecedores, os órgãos ou as entidades participantes e as condições a serem praticadas, conforme as…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "E SE OCORRER DISSOCIAÇÃO ENTRE PREÇO REGISTRADO E DE MERCADO?",
+   "nivel": 3,
+   "linha_inicio": 3270,
+   "linha_fim": 3283,
+   "palavras_chave": [
+    "ocorrer",
+    "dissociação",
+    "preço",
+    "registrado",
+    "mercado",
+    "fornecedor",
+    "preços",
+    "registrados"
+   ],
+   "resumo": "Na hipótese de o preço registrado tornar-se superior ao preço praticado no mercado, por motivo superveniente, o órgão ou a entidade gerenciadora convocará o fornecedor para negociar a redução do preço",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "POSSO CANCELAR UM PREÇO REGISTRADO?",
+   "nivel": 3,
+   "linha_inicio": 3284,
+   "linha_fim": 3297,
+   "palavras_chave": [
+    "posso",
+    "cancelar",
+    "preço",
+    "registrado",
+    "preços",
+    "fornecedor",
+    "cancelamento",
+    "registrados"
+   ],
+   "resumo": "Sim! O cancelamento dos preços registrados poderá ser realizado pelo gerenciador, em determinada ata de registro de preços, total ou parcialmente, nas seguintes hipóteses, desde que devidamente comprovadas e justificadas: 128 - por razão de interesse público; - a pedido do…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "E O REGISTRO DO FORNECEDOR?",
+   "nivel": 3,
+   "linha_inicio": 3298,
+   "linha_fim": 3321,
+   "palavras_chave": [
+    "registro",
+    "fornecedor",
+    "gestão",
+    "preços",
+    "inovação",
+    "será",
+    "preço",
+    "registrado"
+   ],
+   "resumo": "Também! O registro do fornecedor será cancelado pelo órgão ou entidade gerenciadora quando: - descumprir as condições da ata de registro de preços sem motivo justificado; - não retirar a nota de empenho, ou instrumento equivalente, no prazo estabelecido pela Administração sem…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "AUTORIZAÇÃO PARA A CONTRATAÇÃO",
+   "nivel": 2,
+   "linha_inicio": 3322,
+   "linha_fim": 3411,
+   "palavras_chave": [
+    "autorização",
+    "contratação"
+   ],
+   "resumo": "O QUE É? É ato da autoridade competente que, de forma fundamentada, autoriza a formalização de uma contratação",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 3,
+   "linha_inicio": 3324,
+   "linha_fim": 3327,
+   "palavras_chave": [
+    "autoridade",
+    "competente",
+    "fundamentada",
+    "autoriza",
+    "formalização",
+    "contratação",
+    "pública"
+   ],
+   "resumo": "É ato da autoridade competente que, de forma fundamentada, autoriza a formalização de uma contratação",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "AO QUE PRECISO ME ATENTAR?",
+   "nivel": 3,
+   "linha_inicio": 3328,
+   "linha_fim": 3411,
+   "palavras_chave": [
+    "preciso",
+    "atentar",
+    "serviços",
+    "decreto",
+    "contratação",
+    "custeio",
+    "valor",
+    "gestão"
+   ],
+   "resumo": "No âmbito do Poder Executivo Federal, o Decreto nº 10.193, de 2019 passou a estabelecer limites e instâncias de governança para a contratação de bens e serviços, aplicáveis aos Órgãos, entidades e fundos do Poder Executivo Federal integrantes do Orçamentos Fiscal e da Seguridade…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "LISTA DE VERIFICAÇÃO DE DOCUMENTOS DA ADVOCACIA-GERAL DA UNIÃO (CHECKLIST)",
+   "nivel": 2,
+   "linha_inicio": 3412,
+   "linha_fim": 3439,
+   "palavras_chave": [
+    "lista",
+    "verificação",
+    "documentos",
+    "advocacia-geral",
+    "união",
+    "checklist"
+   ],
+   "resumo": "O QUE É? É o documento, em formato de lista, que materializa a avaliação da conformidade legal e da suficiência da instrução processual de contratação pública pelo órgão",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 3,
+   "linha_inicio": 3414,
+   "linha_fim": 3417,
+   "palavras_chave": [
+    "documento",
+    "formato",
+    "lista",
+    "materializa",
+    "avaliação",
+    "conformidade",
+    "legal",
+    "suficiência"
+   ],
+   "resumo": "É o documento, em formato de lista, que materializa a avaliação da conformidade legal e da suficiência da instrução processual de contratação pública pelo órgão",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "QUAL O FUNDAMENTO?",
+   "nivel": 3,
+   "linha_inicio": 3418,
+   "linha_fim": 3425,
+   "palavras_chave": [
+    "fundamento",
+    "contratação",
+    "termos",
+    "dispõe",
+    "enunciado",
+    "seges",
+    "aplicável",
+    "força"
+   ],
+   "resumo": "Nos termos do que dispõe o Enunciado BPC nº 06 e o art. 36 da IN SEGES nº 05, de 2017, aplicável à contratação de TIC por força do",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "ONDE ENCONTRO A LISTA DE VERIFICAÇÃO?",
+   "nivel": 3,
+   "linha_inicio": 3426,
+   "linha_fim": 3439,
+   "palavras_chave": [
+    "encontro",
+    "lista",
+    "verificação",
+    "instrução",
+    "devendo",
+    "documento",
+    "advocacia-geral",
+    "união"
+   ],
+   "resumo": "A Advocacia-Geral da União também dispõe de Listas de Verificação previamente elaboradas para contratações de soluções de TIC, acessíveis neste link, servindo de excelente instrumento de apoio para que seja aferida a correção da",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "ENCERRAMENTO",
+   "nivel": 2,
+   "linha_inicio": 3440,
+   "linha_fim": 3478,
+   "palavras_chave": [
+    "encerramento",
+    "setor",
+    "planejamento",
+    "contratação",
+    "modelos",
+    "declaração",
+    "órgão",
+    "requisitante"
+   ],
+   "resumo": "Com a elaboração de modelos a serem utilizados pelos requisitantes quando da formalização da demanda, dos estudos preliminares e do gerenciamento de riscos, aliado ao constante trabalho de atualização e padronização empreendido pela exitosa parceria AGU/MGI quanto aos termos de…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  }
+ ]
+}

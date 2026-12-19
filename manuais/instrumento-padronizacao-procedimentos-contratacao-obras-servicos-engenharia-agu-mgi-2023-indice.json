@@ -1,0 +1,1933 @@
+{
+ "manual": "Instrumento de Padronização dos Procedimentos de Contratação de Obras e Serviços de Engenharia — AGU/MGI (2023)",
+ "arquivo_fonte": "manuais/instrumento-padronizacao-procedimentos-contratacao-obras-servicos-engenharia-agu-mgi-2023.md",
+ "linhas_fonte": 9702,
+ "data_geracao": "2026-12-19",
+ "gerador": "programas/gerar_indice_manuais.py",
+ "metodo_deteccao": "titulos-numerados-caixa-alta",
+ "aviso": "Índice de busca gerado automaticamente por programas/gerar_indice_manuais.py. Resumos e palavras-chave são síntese automática e NÃO são texto oficial do manual; cite sempre o trecho do arquivo fonte, lido pelas linhas linha_inicio–linha_fim da seção.",
+ "total_secoes": 80,
+ "secoes": [
+  {
+   "numero": "1",
+   "titulo": "1. FASE DE PLANEJAMENTO DA CONTRATAÇÃO",
+   "nivel": 1,
+   "linha_inicio": 192,
+   "linha_fim": 724,
+   "palavras_chave": [
+    "fase",
+    "planejamento",
+    "contratação",
+    "serviços",
+    "obras",
+    "engenharia",
+    "gestão",
+    "documentos"
+   ],
+   "resumo": "A excelente receptividade ao recém lançado Instrumento de Padronização da Instrução dos Procedimentos de Contratação da Administração Pública Federal1 pela Advocacia-Geral da União e pelo Ministério da Gestão e Inovação em Serviços Públicos - idealizado com o propósito de…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 191"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "2",
+   "titulo": "2. DOCUMENTO DE FORMALIZAÇÃO DA DEMANDA",
+   "nivel": 1,
+   "linha_inicio": 725,
+   "linha_fim": 910,
+   "palavras_chave": [
+    "documento",
+    "formalização",
+    "demanda"
+   ],
+   "resumo": "O QUE É? Nos termos do artigo 2º, inciso IV, do Decreto nº 10.947, de 25 de janeiro de 2022, o documento de formalização de demanda (DFD) é o artefato que fundamenta o plano de contratações anual, em que a área requisitante evidencia e detalha a necessidade de",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": [
+     "Acórdão 2.831/2021 - Plenário"
+    ]
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 2,
+   "linha_inicio": 726,
+   "linha_fim": 738,
+   "palavras_chave": [
+    "documento",
+    "contratação",
+    "decreto",
+    "formalização",
+    "demanda",
+    "artefato",
+    "plano",
+    "contratações"
+   ],
+   "resumo": "Nos termos do artigo 2º, inciso IV, do Decreto nº 10.947, de 25 de janeiro de 2022, o documento de formalização de demanda (DFD) é o artefato que fundamenta o plano de contratações anual, em que a área requisitante evidencia e detalha a necessidade de",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO FAZER?",
+   "nivel": 2,
+   "linha_inicio": 739,
+   "linha_fim": 762,
+   "palavras_chave": [
+    "fazer",
+    "compras",
+    "artefato",
+    "portal",
+    "governo",
+    "federal",
+    "deverá",
+    "confeccionado"
+   ],
+   "resumo": "O artefato deverá ser confeccionado no Sistema de Planejamento e Gerenciamento de Contratações (PGC), no Portal de Compras do Governo Federal",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE PRECISO COLOCAR NO DOCUMENTO?",
+   "nivel": 2,
+   "linha_inicio": 763,
+   "linha_fim": 808,
+   "palavras_chave": [
+    "preciso",
+    "colocar",
+    "documento",
+    "contratação",
+    "serviços",
+    "obras",
+    "decreto",
+    "contratações"
+   ],
+   "resumo": "Deverá obedecer aos requisitos previstos no artigo 8º do Decreto nº 10.947, de 2022, nomeadamente: Decreto nº 10.947, de 2022",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO PREENCHER CADA UM DOS CAMPOS?",
+   "nivel": 2,
+   "linha_inicio": 809,
+   "linha_fim": 910,
+   "palavras_chave": [
+    "preencher",
+    "cada",
+    "campos",
+    "contratação",
+    "deve",
+    "nllc",
+    "serviços",
+    "administração"
+   ],
+   "resumo": "No preenchimento do documento, é necessário atenção especificamente: • Justificativa da necessidade da contratação: deve ser explicitada a pertinência da contratação com as necessidades do",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": [
+     "Acórdão 2.831/2021 - Plenário"
+    ]
+   }
+  },
+  {
+   "numero": "3",
+   "titulo": "3. PORTARIA DE DESIGNAÇÃO DA EQUIPE DE PLANEJAMENTO",
+   "nivel": 1,
+   "linha_inicio": 911,
+   "linha_fim": 993,
+   "palavras_chave": [
+    "portaria",
+    "designação",
+    "equipe",
+    "planejamento"
+   ],
+   "resumo": "DA EQUIPE DE PLANEJAMENTO O QUE É? É o ato formal que designa o conjunto de agentes que reúnem as competências necessárias à completa execução das etapas de planejamento da contratação, o que inclui conhecimentos sobre aspectos técnicos-operacionais e de uso do objeto,…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 18"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 2,
+   "linha_inicio": 913,
+   "linha_fim": 922,
+   "palavras_chave": [
+    "agentes",
+    "formal",
+    "designa",
+    "conjunto",
+    "reúnem",
+    "competências",
+    "necessárias",
+    "completa"
+   ],
+   "resumo": "É o ato formal que designa o conjunto de agentes que reúnem as competências necessárias à completa execução das etapas de planejamento da contratação, o que inclui conhecimentos sobre aspectos técnicos-operacionais e de uso do objeto, licitações e contratos, dentre",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO FAZER?",
+   "nivel": 2,
+   "linha_inicio": 923,
+   "linha_fim": 944,
+   "palavras_chave": [
+    "fazer",
+    "serviços",
+    "deve-se",
+    "atentar",
+    "existência",
+    "regramentos",
+    "específicos",
+    "órgão"
+   ],
+   "resumo": "Deve-se atentar para a existência de regramentos específicos do órgão ou entidade, mas a portaria possui uma estrutura simples, devendo apontar, no mínimo, o objeto dos serviços, a identificação dos servidores e das funções a serem exercidas e a data de entrada de vigência do…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "MODELO - PORTARIA DE DESIGNAÇÃO DA",
+   "nivel": 2,
+   "linha_inicio": 945,
+   "linha_fim": 993,
+   "palavras_chave": [
+    "modelo",
+    "portaria",
+    "designação",
+    "contratação",
+    "planejamento",
+    "indicar",
+    "equipe",
+    "xxxxxx"
+   ],
+   "resumo": "EQUIPE DE PLANEJAMENTO DA CONTRATAÇÃO PORTARIA Nº xxx, DE x DE xxxxxx DE 20xx. O [Indicar o cargo da autoridade máxima do órgão ou entidade], no uso de suas atribuições legais e regimentais, estabelecidas pela [indicar a norma que confere atribuição à autoridade], tendo em vista…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 18"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "4",
+   "titulo": "4. ESTUDO TÉCNICO PRELIMINAR",
+   "nivel": 1,
+   "linha_inicio": 994,
+   "linha_fim": 1809,
+   "palavras_chave": [
+    "estudo",
+    "técnico",
+    "preliminar"
+   ],
+   "resumo": "O QUE É? Conforme definição do",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6",
+     "art. 11",
+     "art. 15",
+     "art. 18",
+     "art. 20",
+     "art. 23",
+     "art. 24",
+     "art. 49",
+     "art. 50",
+     "art. 75",
+     "art. 90"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 2,
+   "linha_inicio": 995,
+   "linha_fim": 1138,
+   "palavras_chave": [
+    "contratação",
+    "serviços",
+    "administração",
+    "solução",
+    "outros",
+    "contratações",
+    "gestão",
+    "estudo"
+   ],
+   "resumo": "Conforme definição do art. 6º, inciso XX da Lei",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6",
+     "art. 15",
+     "art. 18",
+     "art. 50"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "ONDE E COMO FAZER?",
+   "nivel": 2,
+   "linha_inicio": 1139,
+   "linha_fim": 1154,
+   "palavras_chave": [
+    "fazer",
+    "digital",
+    "pode",
+    "code",
+    "lado",
+    "sistema",
+    "acesso",
+    "estudo"
+   ],
+   "resumo": "O acesso ao Estudo Técnico Preliminar Digital pode se dar no priemeiro QR Code ao lado. A existência de um sistema digital, estruturando de forma prévia os estudos preliminares em tópicos, torna desnecessária a apresentação de um modelo de documento propriamente dito, pois a…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO PREENCHER CADA UM DOS CAMPOS?",
+   "nivel": 2,
+   "linha_inicio": 1155,
+   "linha_fim": 1352,
+   "palavras_chave": [
+    "preencher",
+    "cada",
+    "campos",
+    "contratação",
+    "necessidade",
+    "estudo",
+    "serviços",
+    "técnica"
+   ],
+   "resumo": "Conforme exposto pela Instrução Normativa SEGES n. 58, de agosto de 2022, o estudo técnico preliminar deve privilegiar a consecução dos objetivos de uma contratação, nos termos do",
+   "referencias": {
+    "artigos_citados": [
+     "art. 11",
+     "art. 18",
+     "art. 20"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO PREENCHER OS REQUISITOS DE SUSTENTABILIDADE?",
+   "nivel": 2,
+   "linha_inicio": 1353,
+   "linha_fim": 1809,
+   "palavras_chave": [
+    "preencher",
+    "requisitos",
+    "sustentabilidade",
+    "contratação",
+    "serviços",
+    "contratações",
+    "deverá",
+    "obras"
+   ],
+   "resumo": "Os requisitos devem ser definidos no PLS, que deve ser elaborado levando em conta o Caderno de Logística Sustentável da Secretaria de Gestão e da Inovação do Ministério da Gestão e da Inovação em Serviços Públicos acessível no primeiro QR Code ao",
+   "referencias": {
+    "artigos_citados": [
+     "art. 18",
+     "art. 23",
+     "art. 24",
+     "art. 49",
+     "art. 75",
+     "art. 90"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "5",
+   "titulo": "5. GERENCIAMENTO DE RISCOS",
+   "nivel": 1,
+   "linha_inicio": 1810,
+   "linha_fim": 1907,
+   "palavras_chave": [
+    "gerenciamento",
+    "riscos"
+   ],
+   "resumo": "O QUE É? Risco é um evento futuro, identificado e passível de atribuir uma probabilidade de ocorrência e um impacto (caso",
+   "referencias": {
+    "artigos_citados": [
+     "art. 72"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 2,
+   "linha_inicio": 1811,
+   "linha_fim": 1832,
+   "palavras_chave": [
+    "riscos",
+    "ações",
+    "probabilidade",
+    "ocorrência",
+    "tratamento",
+    "eventos",
+    "impacto",
+    "monitoramento"
+   ],
+   "resumo": "Risco é um evento futuro, identificado e passível de atribuir uma probabilidade de ocorrência e um impacto (caso",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO FAZER?",
+   "nivel": 2,
+   "linha_inicio": 1833,
+   "linha_fim": 1907,
+   "palavras_chave": [
+    "fazer",
+    "riscos",
+    "gestão",
+    "contratação",
+    "mapa",
+    "elaboração",
+    "gerenciamento",
+    "risco"
+   ],
+   "resumo": "O Gerenciamento de Risco se materializa pelo denominado “Mapa de Riscos” e deverá ser confeccionado no módulo de Gestão de Riscos Digital, conforme as orientações da Secretaria Especial de Desburocratização, Gestão e Governo Digital, cujo acesso pode ser feito por este link ou…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 72"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "6",
+   "titulo": "6. DECLARAÇÕES DE DISPONIBILIDADE E DE ADEQUAÇÃO ORÇAMENTÁRIA",
+   "nivel": 1,
+   "linha_inicio": 1908,
+   "linha_fim": 2012,
+   "palavras_chave": [
+    "declarações",
+    "disponibilidade",
+    "adequação",
+    "orçamentária"
+   ],
+   "resumo": "E DE ADEQUAÇÃO ORÇAMENTÁRIA O QUE É? Como é cediço, deve haver previsão de recursos orçamentários que assegurem o pagamento das obrigações a serem assumidas pela Administração",
+   "referencias": {
+    "artigos_citados": [
+     "art. 16",
+     "art. 18",
+     "art. 72",
+     "art. 73",
+     "art. 105",
+     "art. 150",
+     "art. 167"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 2,
+   "linha_inicio": 1910,
+   "linha_fim": 1960,
+   "palavras_chave": [
+    "previsão",
+    "orçamentária",
+    "exercício",
+    "financeiro",
+    "contrato",
+    "orçamentários",
+    "obrigações",
+    "administração"
+   ],
+   "resumo": "Como é cediço, deve haver previsão de recursos orçamentários que assegurem o pagamento das obrigações a serem assumidas pela Administração",
+   "referencias": {
+    "artigos_citados": [
+     "art. 16",
+     "art. 73",
+     "art. 105",
+     "art. 150",
+     "art. 167"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO FAZER?",
+   "nivel": 2,
+   "linha_inicio": 1961,
+   "linha_fim": 1971,
+   "palavras_chave": [
+    "fazer",
+    "orçamentária",
+    "modelo",
+    "declaração",
+    "disponibilidade",
+    "deve",
+    "seguir",
+    "orientação"
+   ],
+   "resumo": "O modelo de declaração de disponibilidade orçamentária deve seguir orientação do órgão central (Ministério da Fazenda), com indicação, pelo agente com competência regimental para tal, dos seguintes elementos: • Gestão/Unidade; • Fonte de Recursos; • Programa de Trabalho; •…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "MODELO OFÍCIO - SOLICITA INFORMAÇÃO DE DOTAÇÃO ORÇAMENTÁRIA",
+   "nivel": 2,
+   "linha_inicio": 1972,
+   "linha_fim": 2012,
+   "palavras_chave": [
+    "modelo",
+    "ofício",
+    "solicita",
+    "informação",
+    "dotação",
+    "orçamentária",
+    "despesa",
+    "xxxx"
+   ],
+   "resumo": "Ofício nº xxxxxx Título: Informação de dotação orçamentária e de classificação da despesa À [Coordenadoria de Orçamento, Gestão de Processos e Documentos], Informamos que o Processo Administrativo nº xxxxx, Unidade Requisitante XXXXXXX, cujo objeto é XXXXXXXXX, foi recebido por…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 16",
+     "art. 18",
+     "art. 72",
+     "art. 150"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "7",
+   "titulo": "7. CÓPIA DO ATO DE DESIGNAÇÃO DO AGENTE DE CONTRATAÇÃO E DA EQUIPE DE APOIO",
+   "nivel": 1,
+   "linha_inicio": 2013,
+   "linha_fim": 2166,
+   "palavras_chave": [
+    "cópia",
+    "designação",
+    "agente",
+    "contratação",
+    "equipe",
+    "apoio"
+   ],
+   "resumo": "DE CONTRATAÇÃO E DA EQUIPE DE APOIO O QUE É? Consoante previsto no",
+   "referencias": {
+    "artigos_citados": [
+     "art. 7",
+     "art. 9",
+     "art. 64",
+     "art. 78"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 2,
+   "linha_inicio": 2015,
+   "linha_fim": 2022,
+   "palavras_chave": [
+    "agentes",
+    "consoante",
+    "previsto",
+    "abril",
+    "caberá",
+    "autoridade",
+    "máxima",
+    "órgão"
+   ],
+   "resumo": "Consoante previsto no art. 7º da Lei",
+   "referencias": {
+    "artigos_citados": [
+     "art. 7"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "QUAIS SÃO ESSES REQUISITOS?",
+   "nivel": 2,
+   "linha_inicio": 2023,
+   "linha_fim": 2069,
+   "palavras_chave": [
+    "esses",
+    "requisitos",
+    "administração",
+    "públicos",
+    "público",
+    "quadros",
+    "permanentes",
+    "pública"
+   ],
+   "resumo": "Eles são: • sejam, preferencialmente, servidor efetivo ou empregado público dos quadros permanentes da Administração Pública; • tenham atribuições relacionadas a licitações e contratos ou possuam formação compatível ou qualificação atestada por certificação profissional emitida…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 9"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "QUAIS AS ATRIBUIÇÕES DOS AGENTES DE CONTRATAÇÃO?",
+   "nivel": 2,
+   "linha_inicio": 2070,
+   "linha_fim": 2166,
+   "palavras_chave": [
+    "atribuições",
+    "agentes",
+    "contratação",
+    "serviços",
+    "documentos",
+    "licitação",
+    "habilitação",
+    "procedimentos"
+   ],
+   "resumo": "Segundo o Decreto nº 11.246, de 27 de outubro de 2022, são atribuições do agente de contratação: • tomar decisões em prol da boa condução da licitação, dar impulso ao procedimento, inclusive por meio de demandas às áreas das unidades de contratações, descentralizadas ou não,…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 64",
+     "art. 78"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "8",
+   "titulo": "8. DEFINIÇÕES TÉCNICAS",
+   "nivel": 1,
+   "linha_inicio": 2167,
+   "linha_fim": 4381,
+   "palavras_chave": [
+    "definições",
+    "técnicas"
+   ],
+   "resumo": "8.1. ENQUADRAMENTO DO OBJETO Conforme já discorrido no capítulo referente ao Estudo Técnico Preliminar, as contratações efetuadas pela Administração Pública ocorrem em razão de necessidades que aportam no âmbito do órgão ou da entidade - sejam elas para atender o seu próprio…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 7",
+     "art. 9",
+     "art. 18",
+     "art. 23",
+     "art. 46",
+     "art. 47",
+     "art. 56",
+     "art. 59"
+    ],
+    "acordaos_tcu_citados": [
+     "Acórdão 1.977/2013 - Plenário",
+     "Acórdão 2.622/2013",
+     "Acórdão 2.622/2013 - Plenário",
+     "Acórdão 356/2020 - Plenário",
+     "Acórdão 6013/2015",
+     "Acórdão 711/2016 - Plenário"
+    ]
+   }
+  },
+  {
+   "numero": "8.1",
+   "titulo": "8.1 ENQUADRAMENTO DO OBJETO",
+   "nivel": 2,
+   "linha_inicio": 2168,
+   "linha_fim": 2459,
+   "palavras_chave": [
+    "enquadramento",
+    "objeto",
+    "engenharia",
+    "serviço",
+    "obra",
+    "modalidade",
+    "licitatória",
+    "serviços"
+   ],
+   "resumo": "Conforme já discorrido no capítulo referente ao Estudo Técnico Preliminar, as contratações efetuadas pela Administração Pública ocorrem em razão de necessidades que aportam no âmbito do órgão ou da entidade - sejam elas para atender o seu próprio funcionamento, sejam elas para…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "8.2",
+   "titulo": "8.2 COMPROVAÇÃO DA RESPONSABILIDADE TÉCNICA",
+   "nivel": 2,
+   "linha_inicio": 2460,
+   "linha_fim": 2518,
+   "palavras_chave": [
+    "comprovação",
+    "responsabilidade",
+    "técnica",
+    "serviços",
+    "registro",
+    "profissional",
+    "engenharia",
+    "exige"
+   ],
+   "resumo": "A elaboração de projetos de natureza técnica relativos a serviços de engenharia, arquitetura ou de técnica industrial exige, conforme determinam a Lei",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "8.3",
+   "titulo": "8.3 REGIMES DE EXECUÇÃO DA OBRA OU SERVIÇO DE ENGENHARIA",
+   "nivel": 2,
+   "linha_inicio": 2519,
+   "linha_fim": 3482,
+   "palavras_chave": [
+    "regimes",
+    "execução",
+    "obra",
+    "serviço",
+    "engenharia",
+    "serviços",
+    "contratado",
+    "preço"
+   ],
+   "resumo": "OU SERVIÇO DE ENGENHARIA A escolha do regime de execução define dois aspectos essenciais da futura contratação: a) como será realizada a remuneração do contratado pelos serviços prestados; b) como se dará a distribuição dos riscos contratuais entre as",
+   "referencias": {
+    "artigos_citados": [
+     "art. 23",
+     "art. 46",
+     "art. 47",
+     "art. 56"
+    ],
+    "acordaos_tcu_citados": [
+     "Acórdão 1.977/2013 - Plenário",
+     "Acórdão 356/2020 - Plenário",
+     "Acórdão 711/2016 - Plenário"
+    ]
+   }
+  },
+  {
+   "numero": "8.4",
+   "titulo": "8.4 ORÇAMENTO DE REFERÊNCIA",
+   "nivel": 2,
+   "linha_inicio": 3483,
+   "linha_fim": 3953,
+   "palavras_chave": [
+    "orçamento",
+    "referência",
+    "custos",
+    "serviço",
+    "sinapi",
+    "serviços",
+    "obra",
+    "unitários"
+   ],
+   "resumo": "O orçamento de referência da obra ou serviço de engenharia é o conjunto de todos os custos e/ou despesas diretos e indiretos implicados naquele objeto, materializado, em regra, por meio de planilhas de custos unitários – sintética e/ou analítica, como veremos",
+   "referencias": {
+    "artigos_citados": [
+     "art. 18",
+     "art. 23"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "8.5",
+   "titulo": "8.5 BENEFICIOS/BONIFICAÇÕES E DESPESAS INDIRETAS",
+   "nivel": 2,
+   "linha_inicio": 3954,
+   "linha_fim": 4137,
+   "palavras_chave": [
+    "beneficios",
+    "bonificações",
+    "despesas",
+    "indiretas",
+    "custos",
+    "percentual",
+    "materiais",
+    "obra"
+   ],
+   "resumo": "Na orçamentação de uma obra ou serviço de engenharia, o responsável técnico deve considerar, além dos custos diretos que acima foram abordados, também os custos indiretos, que não estão exclusiva e diretamente relacionados ao empreendimento, mas que são afetados por",
+   "referencias": {
+    "artigos_citados": [
+     "art. 7",
+     "art. 9",
+     "art. 23"
+    ],
+    "acordaos_tcu_citados": [
+     "Acórdão 2.622/2013",
+     "Acórdão 2.622/2013 - Plenário"
+    ]
+   }
+  },
+  {
+   "numero": "8.6",
+   "titulo": "8.6 REGIME DE DESONERAÇÃO TRIBUTÁRIA",
+   "nivel": 2,
+   "linha_inicio": 4138,
+   "linha_fim": 4174,
+   "palavras_chave": [
+    "regime",
+    "desoneração",
+    "tributária",
+    "referência",
+    "sinapi",
+    "tabelas",
+    "deve",
+    "optar"
+   ],
+   "resumo": "Nos tópicos anteriores, mencionou-se que os sistemas Sinapi e Sicro apresentam tabelas desoneradas e não-desoneradas e que o orçamentista deve optar por uma delas, adotando no orçamento de referência a tabela que se revelar mais",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO IDENTIFICAR QUAL CENÁRIO É O MAIS VANTAJOSO?",
+   "nivel": 2,
+   "linha_inicio": 4175,
+   "linha_fim": 4216,
+   "palavras_chave": [
+    "identificar",
+    "cenário",
+    "vantajoso",
+    "regime",
+    "custos",
+    "tabelas",
+    "desoneradas",
+    "sinapi"
+   ],
+   "resumo": "Recomenda-se simular os dois modelos de orçamento, extraindo os custos diretos das tabelas desoneradas do Sinapi e incluindo a CPRB da composição do BDI ou extraindo os custos diretos das tabelas não desoneradas do Sinapi e excluindo a CPRB da composição do",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": [
+     "Acórdão 6013/2015"
+    ]
+   }
+  },
+  {
+   "numero": "8.7",
+   "titulo": "8.7 CURVA ABC DE INSUMOS E SERVIÇOS",
+   "nivel": 2,
+   "linha_inicio": 4217,
+   "linha_fim": 4277,
+   "palavras_chave": [
+    "curva",
+    "insumos",
+    "serviços",
+    "orçamento",
+    "importância",
+    "relevantes",
+    "obra",
+    "relação"
+   ],
+   "resumo": "Elaborado o orçamento de referência da obra ou serviço de engenharia, cabe elaborar também as Curvas ABC de serviços e",
+   "referencias": {
+    "artigos_citados": [
+     "art. 59"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "8.8",
+   "titulo": "8.8 CRONOGRAMA FÍSICO-FINANCEIRO",
+   "nivel": 2,
+   "linha_inicio": 4278,
+   "linha_fim": 4330,
+   "palavras_chave": [
+    "cronograma",
+    "físico-financeiro",
+    "execução",
+    "empreitada",
+    "obra",
+    "engenharia",
+    "administração",
+    "regime"
+   ],
+   "resumo": "O cronograma físico-financeiro é uma ferramenta de gestão que combina dois elementos essenciais para o controle e planejamento da obra ou serviço de engenharia: o cronograma físico, que descreve as atividades e tarefas a serem realizadas e seus respectivos prazos de execução, e…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "8.9",
+   "titulo": "8.9 TITULARIDADE DO IMÓVEL",
+   "nivel": 2,
+   "linha_inicio": 4331,
+   "linha_fim": 4381,
+   "palavras_chave": [
+    "titularidade",
+    "imóvel",
+    "união",
+    "engenharia",
+    "administração",
+    "serviços",
+    "contratação",
+    "autarquia"
+   ],
+   "resumo": "Constitui medida de precaução, na fase de planejamento da contratação, verificar a titularidade do bem. Significa dizer, é importante perquirir se a União ou a autarquia é a legítima proprietária do imóvel onde se pretende realizar obra ou serviço de engenharia, o que se dá por…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "9",
+   "titulo": "9. TERMO DE JUSTIFICATIVAS TÉCNICAS RELEVANTES",
+   "nivel": 1,
+   "linha_inicio": 4382,
+   "linha_fim": 4450,
+   "palavras_chave": [
+    "termo",
+    "justificativas",
+    "técnicas",
+    "relevantes"
+   ],
+   "resumo": "O QUE É? O Termo de Justificativas Técnicas Relevantes - TJTR - é o documento que reúne as declarações técnicas e as justificativas a serem apresentadas pelos profissionais habilitados para elaboração dos documentos técnicos que instruem o",
+   "referencias": {
+    "artigos_citados": [
+     "art. 19"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 2,
+   "linha_inicio": 4383,
+   "linha_fim": 4391,
+   "palavras_chave": [
+    "justificativas",
+    "técnicas",
+    "termo",
+    "relevantes",
+    "tjtr",
+    "documento",
+    "reúne",
+    "declarações"
+   ],
+   "resumo": "O Termo de Justificativas Técnicas Relevantes - TJTR - é o documento que reúne as declarações técnicas e as justificativas a serem apresentadas pelos profissionais habilitados para elaboração dos documentos técnicos que instruem o",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO ELABORAR?",
+   "nivel": 2,
+   "linha_inicio": 4392,
+   "linha_fim": 4421,
+   "palavras_chave": [
+    "elaborar",
+    "documento",
+    "declarações",
+    "justificativas",
+    "temas",
+    "notas",
+    "explicativas",
+    "cada"
+   ],
+   "resumo": "O documento contém duas partes: DECLARAÇÕES E JUSTIFICATIVAS TÉCNICAS, com campos específicos, organizados por temas, para que os responsáveis técnicos apresentem as declarações e",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "É OBRIGATÓRIO?",
+   "nivel": 2,
+   "linha_inicio": 4422,
+   "linha_fim": 4450,
+   "palavras_chave": [
+    "obrigatório",
+    "contratação",
+    "declarações",
+    "justificativas",
+    "técnicas",
+    "instrumento",
+    "embora",
+    "previsão"
+   ],
+   "resumo": "As declarações e justificativas técnicas devem constar do procedimento de contratação. O instrumento do TJTR, embora não tenha previsão legal, auxilia na ordenação dessas declarações e justificativas, reunindo-as em um único",
+   "referencias": {
+    "artigos_citados": [
+     "art. 19"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "10",
+   "titulo": "10. ANTEPROJETO",
+   "nivel": 1,
+   "linha_inicio": 4451,
+   "linha_fim": 4549,
+   "palavras_chave": [
+    "anteprojeto"
+   ],
+   "resumo": "O QUE É? Segundo definição trazida pelo",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 2,
+   "linha_inicio": 4452,
+   "linha_fim": 4500,
+   "palavras_chave": [
+    "projeto",
+    "técnica",
+    "obra",
+    "estudos",
+    "elaboração",
+    "básico",
+    "deve",
+    "elementos"
+   ],
+   "resumo": "Segundo definição trazida pelo art. 6º, inciso XXIV, da Lei",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO ELABORAR O ANTEPROJETO?",
+   "nivel": 2,
+   "linha_inicio": 4501,
+   "linha_fim": 4549,
+   "palavras_chave": [
+    "elaborar",
+    "anteprojeto",
+    "elaboração",
+    "documento",
+    "projeto",
+    "básico",
+    "termo",
+    "referência"
+   ],
+   "resumo": "Os elementos indicados pela legislação são o mínimo que o documento deve conter. Cabe, portanto, em cada caso concreto, avaliar a necessidade de incluir conteúdo adicional que, de forma clara e orientativa, deverá ser suficiente à elaboração do projeto",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "11",
+   "titulo": "11. TERMO DE REFERÊNCIA",
+   "nivel": 1,
+   "linha_inicio": 4550,
+   "linha_fim": 5769,
+   "palavras_chave": [
+    "termo",
+    "referência"
+   ],
+   "resumo": "O QUE É? Segundo definição trazida pelo",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6",
+     "art. 15",
+     "art. 18",
+     "art. 23",
+     "art. 24",
+     "art. 40",
+     "art. 46",
+     "art. 50",
+     "art. 63",
+     "art. 67",
+     "art. 69",
+     "art. 92",
+     "art. 122"
+    ],
+    "acordaos_tcu_citados": [
+     "Acórdão 698/2021"
+    ]
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 2,
+   "linha_inicio": 4551,
+   "linha_fim": 4562,
+   "palavras_chave": [
+    "termo",
+    "referência",
+    "contratação",
+    "administração",
+    "segundo",
+    "definição",
+    "trazida",
+    "xxiii"
+   ],
+   "resumo": "Segundo definição trazida pelo art. 6º, inciso XXIII, da Lei",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "É SEMPRE NECESSÁRIO MESMO?",
+   "nivel": 2,
+   "linha_inicio": 4563,
+   "linha_fim": 4593,
+   "palavras_chave": [
+    "sempre",
+    "necessário",
+    "mesmo",
+    "serviços",
+    "licitação",
+    "apresentadas",
+    "propostas",
+    "preços"
+   ],
+   "resumo": "A elaboração do Termo de Referência é excepcionada pelo art. 11, da Instrução Normativa SEGES/ME nº 81/2022 apenas nos casos de: • contratação que mantenha todas as condições definidas em edital de licitação realizada há menos de 1 (um) ano, quando se verificar que naquela…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "ONDE FAZER?",
+   "nivel": 2,
+   "linha_inicio": 4594,
+   "linha_fim": 4597,
+   "palavras_chave": [
+    "fazer",
+    "razão",
+    "seges",
+    "termo",
+    "referência",
+    "deverá",
+    "elaborado",
+    "sistema"
+   ],
+   "resumo": "Em razão do artigo 4º da IN SEGES/ME nº 81, de 2022, o Termo de Referência deverá ser elaborado no Sistema TR",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO ELABORAR O TERMO DE REFERÊNCIA?",
+   "nivel": 2,
+   "linha_inicio": 4598,
+   "linha_fim": 4716,
+   "palavras_chave": [
+    "elaborar",
+    "termo",
+    "referência",
+    "contratação",
+    "órgão",
+    "serviços",
+    "modelos",
+    "especificações"
+   ],
+   "resumo": "Como diretrizes gerais para elaboração do Termo de Referência, tem- se como vedadas as especificações que: i) por excessivas, irrelevantes ou desnecessárias, limitam, injustificadamente, a competitividade ou direcionam ou favoreçam a contratação de prestador específico; ii) não…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO PREENCHER O TERMO DE REFERÊNCIA?",
+   "nivel": 2,
+   "linha_inicio": 4717,
+   "linha_fim": 5769,
+   "palavras_chave": [
+    "preencher",
+    "termo",
+    "referência",
+    "serviços",
+    "serviço",
+    "contratação",
+    "execução",
+    "objeto"
+   ],
+   "resumo": "Nos termos da Lei n. 14.133, de 2021, e da IN SEGES/ME nº 81, de 2022, o Termo de Referência deve conter os seguintes parâmetros e elementos descritivos: a) definição do objeto, incluídos: • condições gerais da contratação: aqui, deve-se fazer a descrição dos elementos…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6",
+     "art. 15",
+     "art. 18",
+     "art. 23",
+     "art. 24",
+     "art. 40",
+     "art. 46",
+     "art. 50",
+     "art. 63",
+     "art. 67",
+     "art. 69",
+     "art. 92",
+     "art. 122"
+    ],
+    "acordaos_tcu_citados": [
+     "Acórdão 698/2021"
+    ]
+   }
+  },
+  {
+   "numero": "12",
+   "titulo": "12. PROJETO BÁSICO",
+   "nivel": 1,
+   "linha_inicio": 5770,
+   "linha_fim": 6055,
+   "palavras_chave": [
+    "projeto",
+    "básico"
+   ],
+   "resumo": "O QUE É? Segundo definição trazida pelo",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6",
+     "art. 15",
+     "art. 18",
+     "art. 23",
+     "art. 25",
+     "art. 45",
+     "art. 46",
+     "art. 50",
+     "art. 115"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 2,
+   "linha_inicio": 5771,
+   "linha_fim": 5825,
+   "palavras_chave": [
+    "obra",
+    "execução",
+    "serviços",
+    "definição",
+    "projeto",
+    "necessários",
+    "preço",
+    "empreitada"
+   ],
+   "resumo": "Segundo definição trazida pelo art. 6º, XXV, da Lei nº 14.133, de 2023, o projeto básico é o conjunto de elementos necessários e suficientes, com nível de precisão adequado para definir e dimensionar a obra ou o serviço, ou o complexo de obras ou de serviços objeto da licitação,…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "É SEMPRE NECESSÁRIO MESMO?",
+   "nivel": 2,
+   "linha_inicio": 5826,
+   "linha_fim": 5895,
+   "palavras_chave": [
+    "sempre",
+    "necessário",
+    "mesmo",
+    "contratação",
+    "projeto",
+    "básico",
+    "serviços",
+    "engenharia"
+   ],
+   "resumo": "Em regra, a elaboração do projeto básico é necessária. Contudo, a Administração é dispensada da sua elaboração nos casos de contratação integrada, hipótese em que deverá ser elaborado anteprojeto de acordo com metodologia definida em ato do órgão competente, observados os…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6",
+     "art. 15",
+     "art. 18",
+     "art. 23",
+     "art. 46",
+     "art. 50"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO ELABORAR O PROJETO BÁSICO?",
+   "nivel": 2,
+   "linha_inicio": 5896,
+   "linha_fim": 6055,
+   "palavras_chave": [
+    "elaborar",
+    "projeto",
+    "básico",
+    "obras",
+    "ambiental",
+    "serviços",
+    "engenharia",
+    "licenciamento"
+   ],
+   "resumo": "O Projeto Básico deve contemplar todos os elementos do art. 6º, XXV, da Lei nº 14.133, de 2021 (Súmula TCU nº",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6",
+     "art. 25",
+     "art. 45",
+     "art. 115"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "13",
+   "titulo": "13. PROJETO EXECUTIVO",
+   "nivel": 1,
+   "linha_inicio": 6056,
+   "linha_fim": 6228,
+   "palavras_chave": [
+    "projeto",
+    "executivo"
+   ],
+   "resumo": "O QUE É? O projeto executivo foi definido",
+   "referencias": {
+    "artigos_citados": [
+     "art. 2",
+     "art. 6",
+     "art. 14",
+     "art. 42",
+     "art. 46"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 2,
+   "linha_inicio": 6057,
+   "linha_fim": 6097,
+   "palavras_chave": [
+    "projeto",
+    "técnicas",
+    "normas",
+    "executivo",
+    "necessários",
+    "execução",
+    "obra",
+    "elementos"
+   ],
+   "resumo": "O projeto executivo foi definido (art. 6º, XXVI, da Lei nº 14.133, de 2021) como o conjunto de elementos necessários e suficientes à execução completa da obra, com o detalhamento das soluções previstas no projeto básico, a identificação de serviços, de materiais e de…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 2",
+     "art. 6",
+     "art. 42"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "É SEMPRE NECESSÁRIO MESMO?",
+   "nivel": 2,
+   "linha_inicio": 6098,
+   "linha_fim": 6126,
+   "palavras_chave": [
+    "sempre",
+    "necessário",
+    "mesmo",
+    "projeto",
+    "básico",
+    "obras",
+    "serviços",
+    "engenharia"
+   ],
+   "resumo": "É vedada a realização de obras e serviços de engenharia sem projeto executivo (art. 46, §1º, da Lei nº 14.133, de 2021), ressalvada a hipótese em que demonstrada a inexistência de prejuízo para aferição dos padrões de desempenho e qualidade almejados, possibilitando que a…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6",
+     "art. 14",
+     "art. 46"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO ELABORAR O PROJETO EXECUTIVO?",
+   "nivel": 2,
+   "linha_inicio": 6127,
+   "linha_fim": 6228,
+   "palavras_chave": [
+    "elaborar",
+    "projeto",
+    "executivo",
+    "obras",
+    "elaboração",
+    "técnica",
+    "técnicas",
+    "serviços"
+   ],
+   "resumo": "Para subsidiar a elaboração do Projeto Executivo, sugere-se a observância da ORIENTAÇÃO TÉCNICA IBRAOP OT – IBR 008/2020, do Instituto Brasileiro de Auditoria de Obras Públicas, que dispõe o seguinte: 6.1 O projeto executivo não serve para acrescentar ou complementar o projeto…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "14",
+   "titulo": "14. MINUTA DE EDITAL",
+   "nivel": 1,
+   "linha_inicio": 6229,
+   "linha_fim": 6609,
+   "palavras_chave": [
+    "minuta",
+    "edital"
+   ],
+   "resumo": "O QUE É? É a “lei” da licitação, traz as regras regentes do certame e deve refletir as escolhas do gestor feitas durante o planejamento da",
+   "referencias": {
+    "artigos_citados": [
+     "art. 5",
+     "art. 6",
+     "art. 7",
+     "art. 8",
+     "art. 17",
+     "art. 19",
+     "art. 22",
+     "art. 25",
+     "art. 29",
+     "art. 54",
+     "art. 55",
+     "art. 65",
+     "art. 94",
+     "art. 99",
+     "art. 102",
+     "art. 115"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 2,
+   "linha_inicio": 6230,
+   "linha_fim": 6232,
+   "palavras_chave": [
+    "licitação",
+    "traz",
+    "regras",
+    "regentes",
+    "certame",
+    "deve",
+    "refletir",
+    "escolhas"
+   ],
+   "resumo": "É a “lei” da licitação, traz as regras regentes do certame e deve refletir as escolhas do gestor feitas durante o planejamento da",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO FAZER UM EDITAL?",
+   "nivel": 2,
+   "linha_inicio": 6233,
+   "linha_fim": 6609,
+   "palavras_chave": [
+    "fazer",
+    "edital",
+    "serviços",
+    "obras",
+    "engenharia",
+    "contrato",
+    "administração",
+    "técnica"
+   ],
+   "resumo": "É fácil! Use as minutas padronizadas da",
+   "referencias": {
+    "artigos_citados": [
+     "art. 5",
+     "art. 6",
+     "art. 7",
+     "art. 8",
+     "art. 17",
+     "art. 19",
+     "art. 22",
+     "art. 25",
+     "art. 29",
+     "art. 54",
+     "art. 55",
+     "art. 65",
+     "art. 94",
+     "art. 99",
+     "art. 102",
+     "art. 115"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "15",
+   "titulo": "15. MINUTA DE CONTRATO",
+   "nivel": 1,
+   "linha_inicio": 6610,
+   "linha_fim": 6982,
+   "palavras_chave": [
+    "minuta",
+    "contrato"
+   ],
+   "resumo": "QUAIS AS PECULIARIDADES DOS CONTRATOS DE OBRA E SERVIÇOS DE ENGENHARIA? Os contratos de engenharia têm especificidades em relação aos contratos administrativos em geral a depender do",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6",
+     "art. 22",
+     "art. 25",
+     "art. 92",
+     "art. 105"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "QUAIS AS PECULIARIDADES DOS CONTRATOS",
+   "nivel": 2,
+   "linha_inicio": 6611,
+   "linha_fim": 6639,
+   "palavras_chave": [
+    "peculiaridades",
+    "contratos",
+    "prazo",
+    "engenharia",
+    "vigência",
+    "obra",
+    "serviços",
+    "administrativos"
+   ],
+   "resumo": "DE OBRA E SERVIÇOS DE ENGENHARIA? Os contratos de engenharia têm especificidades em relação aos contratos administrativos em geral a depender do",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO UTILIZAR AS MINUTAS PADRÃO DE CONTRATO?",
+   "nivel": 2,
+   "linha_inicio": 6640,
+   "linha_fim": 6727,
+   "palavras_chave": [
+    "utilizar",
+    "minutas",
+    "padrão",
+    "contrato",
+    "texto",
+    "prazo",
+    "recebimento",
+    "distinta"
+   ],
+   "resumo": "Aqui valem as mesmas considerações sobre a forma de utilização das minutas de edital. As minutas padronizadas da AGU podem ser acessadas no QR Code ao",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "QUAIS CLÁUSULAS SÃO ESPECÍCIFICAS AOS CONTRATO",
+   "nivel": 2,
+   "linha_inicio": 6728,
+   "linha_fim": 6982,
+   "palavras_chave": [
+    "cláusulas",
+    "especícificas",
+    "contrato",
+    "serviços",
+    "contratação",
+    "execução",
+    "riscos",
+    "obras"
+   ],
+   "resumo": "DE OBRAS OU SERVIÇOS DE ENGENHARIA? O instrumento contratual padronizado traz as cláusulas necessárias ao contrato previstas na",
+   "referencias": {
+    "artigos_citados": [
+     "art. 6",
+     "art. 22",
+     "art. 25",
+     "art. 92",
+     "art. 105"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "16",
+   "titulo": "16. ADOÇÃO DO SISTEMA DE REGISTRO DE PREÇOS E MINUTA DE ATA",
+   "nivel": 1,
+   "linha_inicio": 6983,
+   "linha_fim": 7072,
+   "palavras_chave": [
+    "adoção",
+    "sistema",
+    "registro",
+    "preços",
+    "minuta"
+   ],
+   "resumo": "DE PREÇOS E MINUTA DE ATA É POSSÍVEL UTILIZAR O SRP PARA A CONTRATAÇÃO DE OBRAS E SERVIÇOS DE ENGENHARIA?",
+   "referencias": {
+    "artigos_citados": [
+     "art. 12",
+     "art. 85"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "É POSSÍVEL UTILIZAR O SRP PARA A CONTRATAÇÃO",
+   "nivel": 2,
+   "linha_inicio": 6985,
+   "linha_fim": 7034,
+   "palavras_chave": [
+    "possível",
+    "utilizar",
+    "contratação",
+    "serviços",
+    "engenharia",
+    "obras",
+    "utilização",
+    "construção"
+   ],
+   "resumo": "DE OBRAS E SERVIÇOS DE ENGENHARIA?",
+   "referencias": {
+    "artigos_citados": [
+     "art. 85"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO FAZER UM EDITAL?",
+   "nivel": 2,
+   "linha_inicio": 7035,
+   "linha_fim": 7072,
+   "palavras_chave": [
+    "fazer",
+    "edital",
+    "preços",
+    "instrumento",
+    "registro",
+    "contratações",
+    "procedimentos",
+    "gestão"
+   ],
+   "resumo": "Relembra-se que os contratos e outros instrumentos que decorrerem da ata terão prazos de vigência próprios. A indicação da disponibilidade de créditos orçamentários somente será exigida para a formalização do contrato ou de outro instrumento hábil, ficando dispensada no momento…",
+   "referencias": {
+    "artigos_citados": [
+     "art. 12"
+    ],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "17",
+   "titulo": "17. AUTORIZAÇÃO PARA A CONTRATAÇÃO",
+   "nivel": 1,
+   "linha_inicio": 7073,
+   "linha_fim": 7219,
+   "palavras_chave": [
+    "autorização",
+    "contratação"
+   ],
+   "resumo": "O QUE É? É ato da autoridade competente que, de forma fundamentada, autoriza a formalização de uma contratação",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 2,
+   "linha_inicio": 7074,
+   "linha_fim": 7219,
+   "palavras_chave": [
+    "serviços",
+    "decreto",
+    "contratação",
+    "contratos",
+    "atividades",
+    "custeio",
+    "valor",
+    "portaria"
+   ],
+   "resumo": "É ato da autoridade competente que, de forma fundamentada, autoriza a formalização de uma contratação pública. AO QUE PRECISO ME",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "18",
+   "titulo": "18. LISTA DE VERIFICAÇÃO DE DOCUMENTOS DA ADVOCACIA-GERAL DA UNIÃO (CHECKLIST)",
+   "nivel": 1,
+   "linha_inicio": 7220,
+   "linha_fim": 7279,
+   "palavras_chave": [
+    "lista",
+    "verificação",
+    "documentos",
+    "advocacia-geral",
+    "união",
+    "checklist"
+   ],
+   "resumo": "O QUE É? É o documento, em formato de lista, que materializa a avaliação da conformidade legal e da suficiência da instrução processual de contratação pública pelo órgão",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 2,
+   "linha_inicio": 7222,
+   "linha_fim": 7230,
+   "palavras_chave": [
+    "avaliação",
+    "conformidade",
+    "legal",
+    "instrução",
+    "contratação",
+    "documento",
+    "formato",
+    "lista"
+   ],
+   "resumo": "É o documento, em formato de lista, que materializa a avaliação da conformidade legal e da suficiência da instrução processual de contratação pública pelo órgão",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "ONDE ENCONTRO A LISTA DE VERIFICAÇÃO?",
+   "nivel": 2,
+   "linha_inicio": 7231,
+   "linha_fim": 7279,
+   "palavras_chave": [
+    "encontro",
+    "lista",
+    "verificação",
+    "instrumento",
+    "instrução",
+    "devendo",
+    "serviços",
+    "documento"
+   ],
+   "resumo": "A Advocacia-Geral da União também dispõe de Check- Lists previamente elaborados para os diversos tipos de contratações, acessíveis no QR Code ao lado, servindo de excelente instrumento de apoio para que seja aferida a correção da",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "19",
+   "titulo": "19. CADASTRO INTEGRADO DE PROJETOS DE INVESTIMENTOS",
+   "nivel": 1,
+   "linha_inicio": 7280,
+   "linha_fim": 7431,
+   "palavras_chave": [
+    "cadastro",
+    "integrado",
+    "projetos",
+    "investimentos"
+   ],
+   "resumo": "PROJETOS DE INVESTIMENTOS O QUE É? O Cadastro Integrado de Projetos de Investimento - CIPI, operacionalizado por meio da Plataforma",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "O QUE É?",
+   "nivel": 2,
+   "linha_inicio": 7282,
+   "linha_fim": 7343,
+   "palavras_chave": [
+    "obras",
+    "informações",
+    "federal",
+    "recursos",
+    "projetos",
+    "meio",
+    "gestores",
+    "infraestrutura"
+   ],
+   "resumo": "O Cadastro Integrado de Projetos de Investimento - CIPI, operacionalizado por meio da Plataforma Obras. gov.br, é uma solução tecnológica cujo objetivo é o registro centralizado de informações de projetos de investimento em infraestrutura no âmbito dos órgãos e entidades do…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "COMO FAZER?",
+   "nivel": 2,
+   "linha_inicio": 7344,
+   "linha_fim": 7376,
+   "palavras_chave": [
+    "fazer",
+    "órgãos",
+    "acesso",
+    "obrasgov",
+    "sistemas",
+    "sistema",
+    "obras",
+    "momento"
+   ],
+   "resumo": "O momento limite para a realização do cadastro é o do empenho. Ou seja, até o momento do empenho, os órgãos federais devem realizar o cadastro e gerar o ID para acompanhamento do investimento em infraestrutura Formas de Acesso: - O Obrasgov.br disponibiliza serviço para…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "É IMPORTANTE SABER!",
+   "nivel": 2,
+   "linha_inicio": 7377,
+   "linha_fim": 7431,
+   "palavras_chave": [
+    "importante",
+    "saber",
+    "execução",
+    "obras",
+    "obrasgov",
+    "gestão",
+    "painéis",
+    "gerenciais"
+   ],
+   "resumo": "O Obrasgov.br oferece, também, ferramentas de transparência e gestão, que possibilitam o acompanhamento da execução das políticas",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": "20",
+   "titulo": "20. ENCERRAMENTO",
+   "nivel": 1,
+   "linha_inicio": 7432,
+   "linha_fim": 7480,
+   "palavras_chave": [
+    "encerramento",
+    "modelos",
+    "padronização",
+    "uniformização",
+    "requisitantes",
+    "trabalho",
+    "maior",
+    "contratação"
+   ],
+   "resumo": "Com a elaboração de modelos a serem utilizados pelos requisitantes quando da formalização da demanda, dos estudos preliminares, dos termos de referência e do gerenciamento de riscos, aliado ao constante trabalho de atualização e padronização empreendido pela exitosa parceria…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "ANEXO – DOCUMENTOS TÉCNICOS",
+   "nivel": 1,
+   "linha_inicio": 7481,
+   "linha_fim": 9625,
+   "palavras_chave": [
+    "anexo",
+    "documentos",
+    "técnicos",
+    "c-sinapi",
+    "orçamento",
+    "serviços",
+    "serviço",
+    "custo"
+   ],
+   "resumo": "1. OBSERVAÇÃO PRELIMINAR Para demonstração dos elementos técnicos que podem compor o Projeto Básico, será utilizado como exemplo um de recuperação estrutural de 285m² de laje em balanço, envolvendo as seguintes atividades principais: • Demolição do piso e sistema de…",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": [
+     "Acórdão 2369/2011"
+    ]
+   }
+  },
+  {
+   "numero": null,
+   "titulo": "ANEXO – DECLARAÇÕES DE UTILIZAÇÃO",
+   "nivel": 1,
+   "linha_inicio": 9626,
+   "linha_fim": 9702,
+   "palavras_chave": [
+    "anexo",
+    "declarações",
+    "utilização",
+    "setor",
+    "serviços",
+    "declaração",
+    "órgão",
+    "requisitante"
+   ],
+   "resumo": "DECLARAÇÃO DE UTILIZAÇÃO DE MODELOS AGU/MGI ART. 29 e",
+   "referencias": {
+    "artigos_citados": [],
+    "acordaos_tcu_citados": []
+   }
+  }
+ ]
+}

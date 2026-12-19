@@ -5,7 +5,7 @@ em vigor, em Markdown, para que o Claude (ou outro LLM) consulte o
 texto direto, sem carregar um acervo inteiro.
 
 <!-- estado:inicio -->
-**Estado atual: 77 normas, acórdãos do TCU 2021-2026 limpos (17.587 na base enxuta, + índice completo de 147.934 oficializados), Boletins de Jurisprudência do TCU até o 613/2026 (3.490 enunciados limpos) e 4 manuais oficiais, ~158 MB, 182 arquivos** (contagem de todos os arquivos do repositório, incluindo programas e workflows; bloco gerado por `programas/gerar_catalogo.py`, mapa completo em `catalogo.json`).
+**Estado atual: 77 normas, acórdãos do TCU 2021-2026 limpos (17.587 na base enxuta, + índice completo de 147.934 oficializados), Boletins de Jurisprudência do TCU até o 613/2026 (3.490 enunciados limpos) e 4 manuais oficiais, ~158 MB, 187 arquivos** (contagem de todos os arquivos do repositório, incluindo programas e workflows; bloco gerado por `programas/gerar_catalogo.py`, mapa completo em `catalogo.json`).
 <!-- estado:fim -->
 Repositório público:
 https://github.com/licitacoesifma/licitacoes-leis
@@ -262,6 +262,14 @@ consulta junto às normas e à jurisprudência. Manual é orientação,
 não norma: em caso de divergência, prevalecem a lei, o decreto e a
 IN vigentes. Divergências dos manuais conferidas em fonte oficial
 ficam em `manuais/erratas.md` (o texto dos manuais não é editado).
+
+Cada manual tem um **índice por assunto em JSON** ao lado do texto
+(`manuais/<manual>-indice.json`, gerado por
+`programas/gerar_indice_manuais.py`): pesquise primeiro no índice —
+número, título, palavras-chave, resumo e referências de cada seção —
+e depois leia só o trecho do manual entre `linha_inicio` e
+`linha_fim`. Resumos e palavras-chave do índice são síntese gerada
+automaticamente, não texto oficial: citação sempre do trecho lido.
 
 | Arquivo | Manual | Tamanho |
 |---|---|---|
