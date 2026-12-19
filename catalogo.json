@@ -536,7 +536,7 @@
    "ano": 2023,
    "titulo": "INSTRUÇÃO NORMATIVA SEGES /MGI Nº 11, DE 29 DE MARÇO DE 2023",
    "ementa": "",
-   "revogada": true,
+   "revogada": false,
    "fonte": "https://www.in.gov.br/web/dou/-/instrucao-normativa-seges-/mgi-n-11-de-29-de-marco-de-2023-473750351",
    "baixado_em": "2026-10-16"
   },
@@ -896,7 +896,7 @@
    "ano": 2022,
    "titulo": "INSTRUÇÃO NORMATIVA SGD/ME Nº 94, DE 23 DE DEZEMBRO DE 2022",
    "ementa": "",
-   "revogada": true,
+   "revogada": false,
    "fonte": "https://www.in.gov.br/web/dou/-/instrucao-normativa-sgd/me-n-94-de-23-de-dezembro-de-2022-454510332",
    "baixado_em": "2026-10-20"
   },
@@ -1254,7 +1254,7 @@
   "manuais/manual-tcu-licitacoes-contratos-5ed-v4-2026.md"
  ],
  "totais": {
-  "arquivos": 179,
-  "tamanho_mb_aprox": 157
+  "arquivos": 182,
+  "tamanho_mb_aprox": 158
  }
 }

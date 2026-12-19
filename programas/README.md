@@ -63,3 +63,6 @@ python programas/teste_verificador_citacoes.py
 ```
 
 Critério temático, limitações e regras estão no cabeçalho do programa.
+Limitação registrada: "Decisão N/AAAA-Colegiado" do TCU (ex.: Decisão
+215/1999-Plenário) não é reconhecida como citação e passa sem aviso —
+a base é de acórdãos, não de decisões.

@@ -34,6 +34,22 @@ def ler_yaml(caminho):
     return dados
 
 
+def eh_revogada(valor):
+    """Só valor afirmativo explícito marca revogada.
+
+    `null`, vazio, `false` e equivalentes ("None", "0", "~") significam
+    NÃO revogada. Sem isso, o texto "null" do cabeçalho virava
+    bool("null") == True e a norma vigente era gravada como revogada
+    (caso da IN 94/2022 e da IN 11/2023, corrigido em 19/12/2026).
+    """
+    if isinstance(valor, bool):
+        return valor
+    if valor is None:
+        return False
+    return str(valor).strip().strip('"').lower() in (
+        "true", "sim", "1", "yes")
+
+
 def id_curto(caminho, yaml):
     nome = caminho.stem
     m = re.match(r"(lei|dec|in|lc)-(\d+)-(\d{4})", nome)
@@ -58,7 +74,7 @@ def catalogar_normas():
                 "ano": int(ano) if ano.isdigit() else None,
                 "titulo": y.get("titulo", ""),
                 "ementa": y.get("ementa", ""),
-                "revogada": bool(y.get("revogada", False)),
+                "revogada": eh_revogada(y.get("revogada", False)),
                 "fonte": y.get("fonte", ""),
                 "baixado_em": y.get("baixado_em", ""),
             })

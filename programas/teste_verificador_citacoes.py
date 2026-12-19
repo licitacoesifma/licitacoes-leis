@@ -67,9 +67,16 @@ CASOS = [
     ("decreto vigente",
      "O plano de contratações anual segue o Decreto nº 10.947/2022.",
      vc.VIGENTE, False),
-    ("IN revogada não fundamenta",
+    # IN 94/2022 e IN 11/2023 têm `revogada: null` no cabeçalho e são
+    # vigentes; o gerador de catálogo já as gravou como revogadas por
+    # bool("null") == True (corrigido em 19/12/2026). Estes casos travam
+    # a regressão: citação a elas tem de sair `vigente`, sem bloquear.
+    ("IN 94/2022 de TIC vigente (revogada: null no cabeçalho)",
      "A contratação de TIC segue a IN nº 94/2022.",
-     vc.NAO_ENCONTRADO, True),
+     vc.VIGENTE, False),
+    ("IN 11/2023 de pagamento vigente (revogada: null no cabeçalho)",
+     "O pagamento segue a IN nº 11/2023.",
+     vc.VIGENTE, False),
     ("lei fora do acervo vigente",
      "Nos termos da Lei nº 8.666/1993, o procedimento é válido.",
      vc.NAO_ENCONTRADO, True),

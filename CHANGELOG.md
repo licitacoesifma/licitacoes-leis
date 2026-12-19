@@ -1,5 +1,19 @@
 # Changelog
 
+## 19/12/2026 — Correção: IN 94/2022 e IN 11/2023 vigentes
+
+- `programas/gerar_catalogo.py`: `revogada: null` no cabeçalho virava
+  `bool("null") == True` e gravava a norma como revogada no catálogo.
+  Agora só valor afirmativo explícito marca revogada; `null`, vazio e
+  `false` são não revogada. Eram 2 arquivos com `null`
+  (`in-94-2022-tic.md`, `in-11-2023-pagamento.md`) e 48 com `false`.
+- `catalogo.json` e bloco "Estado atual" do README regenerados: 77
+  normas, 0 revogadas, 182 arquivos.
+- Testes do verificador: o caso "IN 94/2022 revogada" (errado) virou
+  IN 94/2022 e IN 11/2023 `vigente`, sem bloquear; 20/20 passando.
+- Limitação registrada: "Decisão N/AAAA-Colegiado" do TCU não é
+  reconhecida como citação pelo verificador e passa sem aviso.
+
 ## 19/12/2026 — Verificador de citações
 
 - `programas/verificador_citacoes.py`: confere citações de um texto

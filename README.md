@@ -5,7 +5,7 @@ em vigor, em Markdown, para que o Claude (ou outro LLM) consulte o
 texto direto, sem carregar um acervo inteiro.
 
 <!-- estado:inicio -->
-**Estado atual: 77 normas, acórdãos do TCU 2021-2026 limpos (17.587 na base enxuta, + índice completo de 147.934 oficializados), Boletins de Jurisprudência do TCU até o 613/2026 (3.490 enunciados limpos) e 4 manuais oficiais, ~157 MB, 179 arquivos** (contagem de todos os arquivos do repositório, incluindo programas e workflows; bloco gerado por `programas/gerar_catalogo.py`, mapa completo em `catalogo.json`).
+**Estado atual: 77 normas, acórdãos do TCU 2021-2026 limpos (17.587 na base enxuta, + índice completo de 147.934 oficializados), Boletins de Jurisprudência do TCU até o 613/2026 (3.490 enunciados limpos) e 4 manuais oficiais, ~158 MB, 182 arquivos** (contagem de todos os arquivos do repositório, incluindo programas e workflows; bloco gerado por `programas/gerar_catalogo.py`, mapa completo em `catalogo.json`).
 <!-- estado:fim -->
 Repositório público:
 https://github.com/licitacoesifma/licitacoes-leis

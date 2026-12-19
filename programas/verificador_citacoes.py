@@ -54,6 +54,10 @@ Limitações honestas:
       oficial antes de concluir que é invenção.
     - A extração é por expressões regulares: citação fora dos formatos
       usuais (ex.: "art. 75" sem dizer de qual lei) não é extraída.
+      "Decisão N/AAAA-Colegiado" do TCU (ex.: Decisão 215/1999-Plenário)
+      também não é reconhecida como citação e passa sem aviso — a base
+      é de acórdãos, não de decisões; tratar isso aguarda decisão do
+      mantenedor (registrado em 19/12/2026).
     - A checagem temática é lexical, não semântica: ela pega o erro
       grosseiro (citar acórdão de outro assunto), não valida a tese.
 """
